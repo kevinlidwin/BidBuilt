@@ -1,0 +1,42 @@
+// Reinforcing items from the book round of Dec 25 2026: CRSI, Reinforcing Bar Detailing (BidLine's library notes RD01 to RD32).
+// The book has no hours and no prices. Hours are BidLine's own task build-ups set beside the present REBAR line (0.01 hours per pound);
+// materials are 2026 starter assumptions to replace with a fabricator's quote. Every quantity is typed: nothing here is added
+// to a bid until a quantity is entered.
+@ 03-concrete
+// Bars by how they are bought and placed (RD01, RD09 to RD15, RD22, RD23, RD26, RD31)
+* REBAR-FURN      | 03 21 00 | LB  | -             | 0     | 0    | 0.95 | 2/4 | Reinforcing bars; furnished only, fabricated and delivered to the site, placing by others | rebar supply;furnish rebar
+* REBAR-PLACE     | 03 21 00 | LB  | IRW 1         | 0.01  | 0.03 | 0.03 | 0/0 | Reinforcing bars; placing labor only, with tie wire, bars furnished by others | rebar placing;place only rebar
+* REBAR-LIGHT     | 03 21 00 | LB  | IRW 1         | 0.016 | 0.15 | 1.1  | 2/4 | Reinforcing bars; ties, stirrups and No. 3 bars, light bending, furnished and installed | stirrups;column ties;light bending
+* REBAR-MAT       | 03 21 00 | LB  | IRW .8 OPE .2 | 0.006 | 0.2  | 0.95 | 2/4 | Reinforcing bars; large bars in a mat foundation or thick slab, placed with a crane | mat foundation rebar;heavy bars
+* REBAR-CAGE      | 03 21 00 | LB  | IRW .85 OPE .15 | 0.009 | 0.2 | 0.98 | 2/4 | Reinforcing bars; column or pier cage tied on the ground and set by crane | rebar cage;pre-tied cage
+* REBAR-GALV      | 03 21 00 | LB  | IRW 1         | 0.01  | 0.15 | 1.45 | 2/5 | Reinforcing bars; hot-dip galvanized, furnished and installed | galvanized rebar
+* REBAR-SS        | 03 21 00 | LB  | IRW 1         | 0.011 | 0.15 | 4.2  | 6/12 | Reinforcing bars; stainless steel, furnished and installed | stainless rebar
+* REBAR-RADIUS    | 03 21 00 | LB  | -             | 0     | 0    | 0.12 | 0/1 | Reinforcing bar adders; bars curved to a radius in the shop | radius bars;curved rebar
+* REBAR-SPIRAL    | 03 21 00 | LB  | IRW 1         | 0.012 | 0.15 | 1.25 | 2/4 | Column spirals; coiled, with spacers, furnished and installed | spiral;column spiral
+* REBAR-STANDEE   | 03 21 00 | LB  | IRW 1         | 0.014 | 0.1  | 1.05 | 2/4 | Standees and support bars; for the top mat of a thick slab or mat foundation | standees;support bars
+* REBAR-SMALL     | 03 21 00 | EA  | -             | 0     | 0    | 350  | 0/1 | Reinforcing bar adders; small order under a truckload, minimum and delivery charge | small order;delivery charge rebar
+* REBAR-DWG       | 03 21 00 | TON | -             | 0     | 0    | 90   | 2/4 | Rebar detailing; placing drawings and bar lists, per ton detailed | rebar shop drawings;bar lists
+* REBAR-UNLOAD    | 03 21 00 | TON | IRW .7 OPE .3 | 1.2   | 18   | 0    | 0/0 | Rebar handling; unloading, sorting and hoisting to the work when the supply is delivered on the truck only | unload rebar;hoist rebar
+// Splices, supports, wire and dowels (RD03, RD07, RD08, RD10, RD13, RD25)
+* REBAR-CPL-SM    | 03 21 00 | EA  | IRW 1         | 0.25  | 0    | 22   | 1/3 | Mechanical splice; coupler on bars up to No. 8, with end preparation | coupler;mechanical splice
+* REBAR-CPL-LG    | 03 21 00 | EA  | IRW 1         | 0.45  | 0    | 65   | 2/4 | Mechanical splice; coupler on bars No. 9 to No. 18, with end preparation | large coupler
+* REBAR-DBS       | 03 21 00 | EA  | IRW .5 CAR .5 | 0.3   | 0    | 18   | 1/3 | Mechanical splice; dowel bar substitute set at a form face, threaded dowel added after stripping | dowel bar substitute;form saver
+* REBAR-WELD      | 03 21 00 | EA  | IRW 1         | 1.2   | 6    | 4    | 0/0 | Welded splice; butt weld of weldable-grade bars, with end preparation | welded splice;butt weld rebar
+* REBAR-SUPPORT   | 03 15 00 | SF  | IRW 1         | 0.001 | 0    | 0.12 | 0/1 | Bar supports; chairs and bolsters for slab steel, per SF of slab | chairs;bolsters;bar supports
+* WWR-ROLL        | 03 22 00 | SF  | IRW .5 LAB .5 | 0.004 | 0    | 0.28 | 0/1 | Welded wire reinforcement; light style in rolls, lapped, on supports | wire mesh;welded wire fabric;6x6 mesh
+* WWR-SHEET       | 03 22 00 | SF  | IRW .5 LAB .5 | 0.005 | 0    | 0.75 | 1/3 | Welded wire reinforcement; heavy style in flat sheets, lapped, on supports | mesh sheets;structural mesh
+* CONC-DOWEL-CAST | 03 21 00 | EA  | IRW 1         | 0.08  | 0    | 3.5  | 0/1 | Dowels; reinforcing bar cast into the first pour at a construction joint, with template | cast in dowel;wall dowel
+* CONC-DOWEL-SM   | 03 15 00 | EA  | CEM .5 LAB .5 | 0.06  | 0    | 4.5  | 0/1 | Dowels; smooth bar at a slab joint with sleeve or cap, or in a basket | smooth dowel;dowel basket
+// Special reinforcement (RD18, RD30)
+* CONC-SHEARHEAD  | 03 21 00 | EA  | IRW 1         | 1.5   | 0    | 420  | 3/6 | Slab shear reinforcement at a column; stud rail or shearhead assembly, per column | stud rail;shearhead;punching shear
+* PC-LIFT         | 03 47 13 | EA  | IRW .5 CAR .5 | 0.35  | 0    | 28   | 1/3 | Tilt-up lifting insert; with the pick-up steel around it | lifting insert;pick up insert
++ Reinforcing and embedded items | REBAR-FURN, REBAR-PLACE, REBAR-LIGHT, REBAR-MAT, REBAR-CAGE, REBAR-GALV, REBAR-SS, REBAR-RADIUS, REBAR-SPIRAL, REBAR-STANDEE, REBAR-SMALL, REBAR-DWG, REBAR-UNLOAD, REBAR-CPL-SM, REBAR-CPL-LG, REBAR-DBS, REBAR-WELD, REBAR-SUPPORT, WWR-ROLL, WWR-SHEET, CONC-DOWEL-CAST, CONC-DOWEL-SM, CONC-SHEARHEAD, PC-LIFT
+x Post-tensioning, and bars welded to structural steel
+n For reinforcing: the steel grade and coating by location, the lap class and whether laps are staggered, lap or mechanical splice at columns, the class of bar supports, and who details, unloads and hoists.
+n Dowels belong to the pour they are cast in (the footing), not to the wall or column above: count them once.
+
+@ 04-masonry
+// RD19
+* MAS-REBAR       | 04 05 19 | LB  | BRK .6 LAB .4 | 0.012 | 0    | 0.95 | 1/3 | Reinforcing bars in masonry; verticals in grouted cells and bond beam bars, placed by the mason | masonry rebar;block wall rebar
++ Block walls | MAS-REBAR
+n For block walls, low-lift or high-lift grouting: low-lift adds a lap to every vertical at each lift.

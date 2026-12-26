@@ -1,0 +1,10 @@
+// Section 343: sound, paging and call systems of schools, found in three public school estimates. Each quantity is typed or taken from the usual parts.
+@ 27-communications
+* AV-VOICELIFT  | 27 51 13 | EA | ELE 1         | 7    | 0    | 1500 | 4/8 | Classroom voice system; teacher's microphone, amplifier and ceiling speakers, one room | speech reinforcement;voice lift
+* AV-BIGROOM    | 27 41 16 | EA | ELE 1         | 90   | 0    | 27000 | 8/14 | Audio-video; sound and picture for a gym, cafeteria or stage, one room | gymnasium sound
+* PA-HEADEND    | 27 51 23 | EA | ELE 1         | 60   | 0    | 20000 | 6/12 | Paging, bell and clock system; central rack with programming, one building | paging head end
+# School sound and paging | AV-VOICELIFT, AV-BIGROOM, PA-HEADEND
+
+@ 28-security
+* FA-REFUGE     | 27 51 29 | EA | ELE 1         | 24   | 0    | 6800 | 4/8 | Call system for places of refuge; panel and two-way stations on the upper floors, one building | area of rescue
+# Call system for refuge | FA-REFUGE

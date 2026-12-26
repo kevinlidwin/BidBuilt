@@ -1,0 +1,64 @@
+// Items from the ground and retaining wall round of Dec 25 2026: chapters 1 to 4 of UFS 3-220-20, Foundations and Earth Structures
+// (free federal document; BidLine's library notes EX01 to EX31). The notes give kinds of work, not hours or prices: hours are
+// BidLine's own task build-ups and materials are 2026 starter assumptions to replace with quotes. Specialty lines were set beside
+// public highway figures where any were found (change list section 232). Every quantity is typed: nothing here is added to a bid
+// until a quantity is entered.
+@ 31-earthwork
+// Rock, fill and moisture (EX10, EX17, EX18, EX14, EX15)
+* ROCK-RIP        | 31 23 16 | CY  | OPE 1         | 0.07  | 9    | 0    | 0/1 | Rock excavation; soft or broken rock loosened by a dozer ripper and loaded, bank measure | ripped rock;rippable rock
+* EXC-SLOPEBENCH  | 31 23 16 | CY  | OPE .9 LAB .1 | 0.04  | 5.2  | 0    | 0/0 | Excavation; steps cut into an existing slope to key in new fill, soil reused | benching;slope benches
+* FILL-ROCK       | 31 23 23 | CY  | OPE .8 LAB .2 | 0.06  | 5.5  | 0    | 0/0 | Rock fill; broken rock from the site, spread in thick lifts and packed with a heavy vibrating roller | rock embankment
+* FILL-ROCKBUY    | 31 23 23 | CY  | OPE .8 LAB .2 | 0.06  | 5.5  | 45   | 0/1 | Rock fill; bought quarry rock, delivered, spread in thick lifts and packed | rock borrow;imported rock fill
+* FILL-RCA        | 31 23 23 | CY  | OPE .5 LAB .5 | 0.09  | 5    | 27   | 0/1 | Recycled concrete fill; crushed, delivered, placed and packed | crushed concrete;recycled concrete aggregate
+* FILL-HAND       | 31 23 23 | CY  | LAB .8 OPE .2 | 0.35  | 3    | 0    | 0/0 | Backfill packed by hand; plates and rammers in thin lifts close to a wall, where rollers may not run, site soil | hand compaction;hand tamped backfill
+* FILL-DRY        | 31 23 23 | CY  | OPE 1         | 0.03  | 2.6  | 0    | 0/0 | Fill adder; wet soil spread, disked and turned until dry enough to pack | disking;aerate soil
+* FILL-WATER      | 31 23 23 | DAY | TMS 1         | 8     | 360  | 50   | 0/0 | Fill moisture; water truck and driver on the fill all day | water truck;moisture conditioning
+* SOIL-PROCTOR    | 01 45 29 | EA  | -             | 0     | 0    | 300  | 0/1 | Fill soil test; laboratory compaction curve with grading and plasticity, per soil | proctor test;moisture density curve
++ Excavation | ROCK-RIP, EXC-SLOPEBENCH
++ Fill, base and stabilization | FILL-ROCK, FILL-ROCKBUY, FILL-RCA, FILL-HAND, FILL-DRY, FILL-WATER, SOIL-PROCTOR
+n For rock: whether the soils report calls it rippable, and whether rock is paid by bank measure or by the truck.
+n For fill: the wettest and driest the soil may be when packed, and who carries drying or wetting it.
+
+@ 31-support
+// EX05, EX08, EX10, EX11, EX26
+* SUP-PRESURVEY   | 31 09 00 | EA  | -             | 0     | 0    | 1200 | 0/2 | Survey of a neighbor's building before work; photos, crack notes and report, per building | pre-construction survey;pre-blast survey
+* SUP-HYDSHORE    | 31 41 00 | DAY | -             | 0     | 0    | 120  | 0/1 | Trench shores; aluminum hydraulic, rental of a set for about 30 ft of trench, per day | hydraulic shores;aluminum shoring
+* SHEET-PERM      | 31 41 16 | SF  | PDR .7 OPC .3 | 0.045 | 5    | 42   | 4/10 | Steel sheet piling; driven and left in place for good | permanent sheet piling;sheet pile wall
+* SHEET-VINYL     | 31 41 16 | SF  | PDR .7 OPC .3 | 0.05  | 3    | 14   | 3/8 | Vinyl sheet piling; low walls and cutoffs, driven and left in place | vinyl sheet pile;pvc sheet pile
+* SHEET-SEALANT   | 31 41 16 | LF  | LAB 1         | 0.03  | 0    | 3.5  | 0/2 | Sheet piling adder; swelling sealant in the joints, per LF of joint | interlock sealant
+// EX04, EX28, EX06, EX27
+* SUP-STRIPDRAIN  | 33 46 00 | SF  | LAB 1         | 0.012 | 0    | 1.1  | 0/1 | Strip drains behind lagging or shotcrete; drain mat tied to an outlet, per SF of strip | geocomposite strip drain;sheet drain strip
+* SUP-NAILTEST    | 31 68 00 | EA  | OPE .5 LAB .5 | 10    | 150  | 260  | 1/3 | Ground anchors; extra soil nail drilled, grouted and pulled to prove the design | soil nail test;verification nail
+* SUP-SLURRYWALL  | 31 56 00 | SF  | OPE .4 LAB .25 IRW .2 CEM .15 | 0.55 | 28 | 55 | 4/12 | Concrete wall cast in a slurry trench; about 30 in thick with cages, spoil and slurry handled, quote line | slurry wall;diaphragm wall
+* SUP-GUIDEWALL   | 31 56 00 | LF  | CAR .4 LAB .4 CEM .2 | 3.5 | 15 | 85  | 0/1 | Guide wall for a slurry wall or overlapping shafts; pair of low concrete curbs cast and later removed | guide walls;template wall
++ Wall systems | SHEET-PERM, SHEET-VINYL, SHEET-SEALANT, SUP-STRIPDRAIN, SUP-SLURRYWALL, SUP-GUIDEWALL
++ Bracing and anchors | SUP-NAILTEST
++ Trenches and underpinning | SUP-HYDSHORE
++ Monitoring and removal | SUP-PRESURVEY
+n Whether sheet piling is pulled or left in place, and which neighboring buildings are surveyed before work.
+
+@ 31-foundations
+// Ground improvement, mostly specialty subcontracts (EX03, EX06, EX19, EX30)
+* SOIL-MIX        | 31 32 00 | CY  | OPE .6 LAB .4 | 0.45  | 48   | 45   | 2/6 | Soil mixed with cement in place by a rig; per CY of treated ground, quote line | soil mixing;deep soil mixing
+* WICK-DRAIN      | 31 32 00 | LF  | OPE .5 LAB .5 | 0.003 | 0.3  | 0.5  | 2/5 | Wick drain; plastic strip drain pushed into soft clay, quote line | wick drains;prefabricated vertical drain
+* SURCHARGE       | 31 23 23 | CY  | OPE .7 TMS .3 | 0.07  | 7    | 0    | 0/0 | Surcharge fill; extra soil piled on soft ground, later taken off and moved on site | preload;surcharge embankment
+* SETTLE-PLATE    | 31 09 00 | EA  | LAB .6 OPE .4 | 8     | 120  | 3200 | 0/2 | Settlement plate; set with a riser, extended with the fill and read about 20 times | settlement plates
+* VIBRO-COL       | 31 34 00 | LF  | OPE .6 LAB .4 | 0.2   | 14   | 19   | 2/6 | Stone column; built with a vibrating probe, quote line | stone columns;vibro replacement
+* DYN-COMPACT     | 31 32 00 | SF  | OPE .8 LAB .2 | 0.006 | 0.9  | 0    | 2/6 | Loose ground packed by dropping a heavy weight from a crane; craters leveled, quote line | dynamic compaction
+* GROUT-COMPACT   | 31 43 00 | CF  | OPE .4 LAB .6 | 0.12  | 6    | 7.5  | 2/5 | Compaction grouting; holes drilled and stiff grout pumped to squeeze loose soil, per CF of grout, quote line | compaction grouting
+* COFFER-CELL     | 31 52 00 | CY  | OPE .7 LAB .3 | 0.08  | 7    | 30   | 0/2 | Cell fill; clean granular soil placed inside a ring of steel sheets, sheets priced apart | cofferdam fill;sheet pile cell fill
+# Ground improvement | SOIL-MIX, WICK-DRAIN, SURCHARGE, SETTLE-PLATE, VIBRO-COL, DYN-COMPACT, GROUT-COMPACT, COFFER-CELL
+n For ground improvement: a specialty contractor's quote with its mobilization, the pattern and depth, the test program, and who builds the working pad.
+
+@ 31-erosion
+// EX25, EX19
+* GABION-MATT     | 31 36 00 | SF  | OPE .3 LAB .7 | 0.05  | 0.8  | 4.2  | 1/3 | Gabion mattress; stone-filled wire mattress about 9 in thick on a bank | reno mattress;stone mattress
+* BARRIER-BASKET  | 31 36 00 | LF  | OPE .4 LAB .6 | 0.16  | 2.2  | 62   | 1/3 | Fabric-lined wire baskets; about 3 ft wide and 4 ft high, opened and filled with soil or sand by loader | earth-filled barrier;flood barrier baskets
+* SLOPE-REINF     | 31 34 00 | SF  | OPE .5 LAB .5 | 0.11  | 5    | 11   | 1/4 | Steep slope with grid between the lifts; face wrapped or seeded, fill priced apart, per SF of face | reinforced soil slope;geogrid slope
++ Slopes and seeding | GABION-MATT, BARRIER-BASKET, SLOPE-REINF
+
+@ 32-walls
+// EX25
+* WALL-CRIB       | 32 32 00 | SF  | OPE .4 LAB .6 | 0.22  | 4    | 34   | 4/10 | Crib retaining wall; stacked precast concrete beams filled with free-draining stone, per SF of face | crib wall;precast crib wall
+* WALL-BIN        | 32 32 00 | SF  | OPE .4 LAB .6 | 0.2   | 4    | 38   | 6/12 | Steel bin retaining wall; bolted galvanized bins, filled with granular soil, per SF of face | bin wall;metal bin wall
++ Other wall types | WALL-CRIB, WALL-BIN, GABION-MATT, SLOPE-REINF

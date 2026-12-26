@@ -1,0 +1,34 @@
+// Items from the seventh technical notes round of Dec 25 2026: block association notes on structural design and special walls
+// (BidLine's library notes ST01 to ST19 and SZ01 to SZ23), and one larger roof fan. The notes give methods, not hours or prices:
+// hours are BidLine's own task build-ups and materials are 2026 starter assumptions to replace with quotes. Every quantity is
+// typed: nothing here is added to a bid until a quantity is entered.
+@ 04-masonry
+// Block walls of a special kind (SZ02, SZ03, SZ04, SZ05, SZ08, SZ09, SZ18 to SZ21, ST09, ST10, ST13, ST19)
+* CMU-SECURITY    | 04 22 00 | SF  | BRK .6 LAB .4 | 0.38  | 0.3  | 10.5 | 1/3 | Block security wall; 8 in units grouted solid with a vertical bar in every cell, bond beams priced apart | security wall;detention wall
+* CMU-CHASEUNIT   | 04 22 00 | VLF | BRK 1         | 0.06  | 0    | 3.5  | 3/6 | Concrete block adders; corner-cut or Y-shaped units that leave a service chase where cells meet, per vertical foot of chase | chase unit;y block
+* CMU-COLUMN      | 04 22 00 | VLF | BRK .6 LAB .4 | 0.8   | 0.5  | 24   | 1/3 | Block column, freestanding; column units, vertical bars, ties and solid grout, per vertical foot | block column;cmu column
+* CMU-DRYSTACK    | 04 22 00 | SF  | BRK .5 LAB .5 | 0.13  | 0.2  | 5.4  | 2/6 | Dry-stacked block; ground or interlocking units over a first course set in mortar, grout and bars priced apart | mortarless block;interlocking block
+* CMU-STACKBOND   | 04 22 00 | SF  | BRK 1         | 0.015 | 0    | 0.2  | 0/0 | Concrete block adders; stack bond in a structural wall, joints kept plumb, added bed joint wire | stack bond block;stacked bond
+* CMU-PATTERN     | 04 22 00 | SF  | BRK 1         | 0.04  | 0.1  | 0.5  | 0/2 | Concrete block adders; ashlar, basket or diagonal pattern, unit heights sorted and units cut at edges and openings | ashlar block;block pattern
+* CMU-ARCHRING    | 04 22 00 | LF  | BRK .7 LAB .3 | 1.5   | 0.5  | 18   | 0/2 | Block arch over an opening; wood form, cut or tapered units with full joints, form kept about a week, per LF of opening | block arch;cmu arch
+* CMU-PARTCLIP    | 04 05 19 | EA  | BRK 1         | 0.25  | 0    | 9    | 1/3 | Block partition or infill panel; clip angle or sliding anchor that holds the top or side and lets the frame move | partition clip;top of wall clip
+* MAS-CHASE       | 04 22 00 | LF  | BRK .7 LAB .3 | 0.2   | 0.2  | 1.2  | 0/0 | Chase or recess built into a block wall; cut or special units, lintel over a wide chase priced apart, per LF of chase | wall chase;recess in block
++ Block walls | CMU-SECURITY, CMU-CHASEUNIT, CMU-COLUMN, CMU-DRYSTACK, CMU-STACKBOND, CMU-PATTERN, CMU-ARCHRING, CMU-PARTCLIP, MAS-CHASE
+// Fences and garden walls of block (SZ10 to SZ13)
+* CMU-FENCE       | 04 22 00 | SF  | BRK .6 LAB .4 | 0.23  | 0.2  | 5.8  | 1/3 | Block fence on a continuous footing; reinforced, end returns, top course tied, footing and coping priced apart | block fence;block wall fence
+* CMU-PIERPANEL   | 04 22 00 | SF  | BRK .6 LAB .4 | 0.24  | 0.2  | 6.2  | 1/4 | Block pier and panel wall; thin panels with horizontal steel and a bottom beam between piers, drilled footings priced apart | block pier and panel
+* CMU-SERP        | 04 22 00 | SF  | BRK .6 LAB .4 | 0.24  | 0.2  | 3.8  | 1/3 | Block garden wall; serpentine or folded in plan, plain, laid to a template | serpentine block wall;folded block wall
+# Block fences and garden walls | CMU-FENCE, CMU-PIERPANEL, CMU-SERP
+// Strengthening an existing wall (SZ14)
+* MAS-PT-RETRO    | 04 01 20 | EA  | BRK .5 IRW .5 | 14    | 260  | 420  | 3/6 | Masonry restoration; existing wall strengthened by a tendon set in a hole drilled down its height, with anchors and stressing, per tendon | tendon retrofit;wall strengthening
++ Hybrid, post-tensioned and diaphragm block walls | MAS-PT-RETRO
+
+@ 08-openings
+// SZ04
+* DOOR-FRAME-GROUT | 08 12 13 | EA | CAR .5 BRK .5 | 2.5   | 1    | 65   | 1/3 | Hollow metal frame adders; frame built into a security or blast wall, anchors round the jamb bars, jambs grouted solid | grouted frame;security frame
++ Doors and frames | DOOR-FRAME-GROUT
+
+@ 23-hvac
+// Larger roof fans: the plain exhaust fan line fits small toilet fans (price check of Dec 25 2026, section 208)
+* HV-EF-ROOF      | 23 34 00 | EA  | SHM 1         | 9     | 60   | 2600 | 4/8 | Fans, roof exhaust fan; about 1,000 to 3,000 CFM, with curb and damper | roof exhaust fan;upblast fan
++ Air equipment | HV-EF-ROOF

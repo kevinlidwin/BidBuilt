@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retaining walls · Bidline</title>
+<link rel="stylesheet" href="/static/shell/shell.css">
+<link rel="stylesheet" href="/static/shell/report.css">
+<style>
+/* The wall estimator's own pieces (project and wall forms, the bid result, the dialogs) in the program's look */
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}
+@media(max-width:620px){.fields{grid-template-columns:minmax(0,1fr)}}
+.fld{display:flex;flex-direction:column;gap:5px;font-size:12.5px;font-weight:600;color:var(--ink2)}
+.fld.wide{grid-column:1/-1}
+.fld input,.fld select{min-height:38px;padding:7px 10px;border:1px solid var(--line2);border-radius:7px;background:var(--card);color:var(--in);font-weight:600;font-size:14px;width:100%}
+.scroll{overflow-x:auto}
+table.walls{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px}
+table.walls th{background:var(--tint);text-align:left;font-size:11.5px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:var(--muted);padding:9px 6px;border-bottom:1px solid var(--line);white-space:nowrap}
+table.walls td{padding:5px 6px;border-bottom:1px solid var(--line)}
+table.walls input,table.walls select{width:100%;min-height:34px;padding:4px 8px;border:1px solid var(--line2);border-radius:6px;background:var(--card);color:var(--in);font-weight:600;font-size:13.5px}
+table.walls td.id{font-weight:700;white-space:nowrap;padding-right:8px}
+.hero{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;align-items:flex-end;margin-bottom:14px}
+.hero .big{font:700 clamp(32px,4.2vw,46px)/1.05 var(--sh-font);color:var(--ink);font-variant-numeric:tabular-nums}
+.hero .sub{font-size:13.5px;color:var(--muted)}
+.hero>.sub:last-child{text-align:right;margin-left:auto}
+.card h3{font-size:14px;font-weight:650;margin:18px 0 8px}
+.card .kpis{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.card .kpi{box-shadow:none;background:var(--tint);border-color:transparent;padding:12px 14px}
+.card .kpi b{font-size:20px}
+.card .kpi span+b+span{display:block;font-size:12px;color:var(--muted);margin-top:2px;font-weight:400}
+.seg{display:flex;height:14px;border-radius:999px;overflow:hidden;background:var(--tint2)}
+.seg div{height:100%;border-right:2px solid var(--card)}
+.stack-legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted);margin:8px 0 6px}
+.stack-legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.bar-row{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) auto;gap:12px;align-items:center;font-size:13px}
+.bar-track{height:12px;background:var(--tint2);border-radius:999px;overflow:hidden}
+.bar-fill{height:100%;background:var(--pri);border-radius:999px}
+.bar-row .v{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;min-width:10ch;font-weight:600}
+.tor{display:grid;gap:8px;margin:4px 0}
+.tor-row{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) auto;gap:12px;align-items:center;font-size:13px}
+.tor-track{position:relative;height:14px;background:var(--tint2);border-radius:999px}
+.tor-track::after{content:'';position:absolute;left:50%;top:-3px;bottom:-3px;border-left:1px solid var(--muted)}
+.tor-neg{position:absolute;right:50%;top:0;bottom:0;background:#E26D5A;border-radius:999px 0 0 999px}
+.tor-pos{position:absolute;left:50%;top:0;bottom:0;background:var(--pri);border-radius:0 999px 999px 0}
+.tor-row .v{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;min-width:17ch;font-size:12.5px}
+@media(max-width:600px){.tor-row,.bar-row{grid-template-columns:minmax(0,110px) minmax(0,1fr) auto}}
+.checks{display:flex;flex-wrap:wrap;gap:8px}
+.pill.pass{background:var(--good-bg);color:var(--good)}.pill.check{background:var(--warn-bg);color:var(--warn)}.pill.fail{background:var(--bad-bg);color:var(--bad)}
+.todo{margin:12px 0 0;padding-left:22px;display:grid;gap:7px}.todo li::marker{color:var(--accent)}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;margin-top:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:36px;padding:7px 14px;border-radius:7px;border:1px solid var(--line2);background:var(--card);color:var(--ink);font-weight:600;font-size:13.5px;cursor:pointer;white-space:nowrap;text-decoration:none}
+.btn:hover{background:var(--hover)}
+.btn.solid,.btn.primary{background:var(--pri);border-color:var(--pri);color:#fff}.btn.solid:hover,.btn.primary:hover{background:var(--pri2)}
+.btn.ghost{background:var(--card)}
+.btn.danger{background:#B42318;border-color:#B42318;color:#fff}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.modal{position:fixed;inset:0;z-index:80;background:#0b141a8c;display:none;align-items:center;justify-content:center;padding:18px}
+.modal.on{display:flex}
+.modal .card{max-width:640px;width:100%;max-height:90vh;overflow:auto;padding:22px 24px}
+.modal .card.wide{max-width:1040px}
+.modal h2{font-size:18px;margin-bottom:8px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px;margin:12px 0}
+.opts label{display:flex;gap:8px;align-items:center;min-height:32px}
+.opts input{width:18px;height:18px;accent-color:var(--pri)}
+.wipe-list{margin:6px 0 12px;padding-left:20px}.wipe-list li{margin:3px 0}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:14px 0 18px}.chk input{margin-top:3px;width:18px;height:18px;flex:none}
+.rd{border-collapse:collapse;width:100%;font-size:13.5px}
+.rd th,.rd td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.rd th{font-size:11.5px;color:var(--muted);font-weight:600;white-space:nowrap;text-transform:uppercase}
+.rd td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rd input[type=checkbox],.rdl input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:var(--pri)}
+.miss{color:var(--bad);font-weight:600}
+.conf{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;font-weight:600}
+.conf.high{background:var(--good-bg);color:var(--good)}.conf.medium{background:var(--warn-bg);color:var(--warn)}.conf.low{background:var(--bad-bg);color:var(--bad)}
+.rdl{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px}
+.rdl li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;align-items:start}
+.rdl .sub{grid-column:2;font-size:12.5px;color:var(--muted)}
+.prog{height:6px;background:var(--tint2);border-radius:3px;overflow:hidden;margin:10px 0}.prog i{display:block;height:100%;background:var(--pri);transition:width .3s}
+.hide{display:none!important}
+#locbar{justify-content:flex-start;margin:0}
+</style>
+</head>
+<body class="sh">
+<div class="sh-app">
+  <aside class="sh-side" aria-label="Bidline">
+    <a class="sh-brand" href="/" title="Start screen and all projects"><svg width="26" height="26" viewBox="0 0 30 30" aria-hidden="true"><rect x="1.5" y="1.5" width="27" height="27" rx="6" fill="#2563EB"/><path d="M8 20.5h14M8 15h9M8 9.5h14" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><path d="M7 24c5-2.4 11-2.4 16.5-.6" stroke="#EB6834" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>Bidline</a>
+    <div class="sh-proj"><b id="projname">Retaining wall estimate</b><span id="projsub">Retaining walls</span></div>
+    <nav class="sh-nav" id="nav" aria-label="Screens"></nav>
+    <div class="sh-side-foot"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>All projects</a></div>
+  </aside>
+  <div class="sh-main">
+    <header class="sh-top" id="top">
+      <div class="sh-title"><h1 id="screenTitle">Setup</h1><span id="projline">Loading the workbook…</span></div>
+      <div class="sh-total" aria-live="polite"><b id="bidtag">–</b><small id="bidsub"></small></div>
+      <div class="sh-acts">
+        <span class="sh-saved" id="savedState">Saved</span>
+        <div class="sh-menu"><button class="sh-btn" id="btnMore" type="button">More</button><div class="sh-pop" id="moreMenu"></div></div>
+        <div class="sh-menu"><button class="sh-btn primary" id="btnExport" type="button">Export</button><div class="sh-pop" id="exportMenu"></div></div>
+      </div>
+      <div hidden>
+        <a class="btn" id="btnBack" hidden>← Bidline project</a>
+        <button class="btn" id="btnRead" type="button" hidden>Read plans</button>
+        <button class="btn" id="btnChanges" type="button" hidden>Bidline changes</button>
+        <button class="btn" id="btnWipe" type="button">Wipe model</button>
+        <button class="btn" id="btnOpen" type="button">Open Excel workbook</button>
+        <button class="btn" id="btnSave" type="button">Save to Excel</button>
+        <button class="btn primary" id="btnPpt" type="button">Build PowerPoint</button>
+      </div>
+    </header>
+    <nav id="tabs" hidden></nav>
+    <main class="sh-content" id="content">
+      <section id="scr-setup" class="sh-screen" hidden aria-label="Setup"></section>
+      <section id="scr-dashboard" class="sh-screen" hidden aria-label="Dashboard"></section>
+      <section id="scr-report" class="sh-screen" hidden aria-label="Report">
+        <div class="sheetbar"><h2 id="sheetname"></h2><p class="desc" id="sheetdesc"></p>
+          <div class="tools"><span class="edhint">Click an input or a filled-in cell to change it; formulas and empty cells are locked · Ctrl+Z undoes</span><a class="sh-btn sm" href="#reports">All reports</a>
+            <span id="locbar" class="row" hidden><button class="btn ghost" type="button" id="btnLocOut" title="Download the location table as a CSV file">Export location table (CSV)</button><button class="btn ghost" type="button" id="btnLocIn" title="Update locations from a CSV made by the refresh script or exported here">Import CSV…</button><input type="file" id="locIn" accept=".csv,text/csv" hidden></span></div>
+          <div class="sh-ckey" id="sheetnote" aria-label="Colour key"></div></div>
+        <div class="paper" id="paper"></div>
+      </section>
+      <section id="overview" hidden></section><section id="sheetview" hidden></section>
+    </main>
+    <iframe id="frame" class="sh-frame" title="Project page" hidden></iframe>
+  </div>
+</div>
+<div class="modal" id="pptModal" role="dialog" aria-modal="true" aria-labelledby="pptTitle">
+  <div class="card ppt">
+    <h2 id="pptTitle">Wall bid deck</h2>
+    <p class="note" style="margin:0">The retaining-wall bid deck: every number comes from the model as it stands now. Charts and tables stay editable in PowerPoint.</p>
+    <div class="fields" style="margin-top:12px">
+      <label class="fld wide">Deck title<input id="pTitle"></label>
+      <label class="fld">Prepared for<input id="pFor"></label>
+      <label class="fld">Prepared by<input id="pBy"></label>
+    </div>
+    <div class="opts" id="pSections"></div>
+    <div class="row"><button class="btn ghost" id="pCancel" type="button">Cancel</button><button class="btn primary" id="pGo" type="button">Build and download</button></div>
+  </div>
+</div>
+<div class="modal" id="wipeModal" role="dialog" aria-modal="true" aria-labelledby="wipeTitle">
+  <div class="card">
+    <h2 id="wipeTitle">Wipe the model and start a new bid?</h2>
+    <p class="note" style="margin:0">This clears:</p>
+    <ul class="wipe-list note">
+      <li>the project, the walls, and every change made on any tab</li>
+      <li>the sample job's records: job cost progress and the work-in-progress list, change orders, pay application progress, certified payroll, apprentice counts and the bid history</li>
+    </ul>
+    <p class="note" style="margin:0">This stays, because the model needs it to price a bid: labor rates and union markets, locations, crews, productivity, equipment, materials, the risk register, the scope checklist, and the markups.</p>
+    <label class="chk"><input type="checkbox" id="wKeepCo" checked><span>Keep the Company Profile (name, address, unions, license, surety and company figures)</span></label>
+    <div class="row"><button class="btn ghost" id="wCancel" type="button">Cancel</button><button class="btn danger" id="wGo" type="button">Wipe the model</button></div>
+  </div>
+</div>
+<div class="modal" id="readModal" role="dialog" aria-modal="true" aria-labelledby="rdTitle">
+  <div class="card wide">
+    <h2 id="rdTitle">Plans read</h2>
+    <p class="note" id="rdSub" style="margin:4px 0 0"></p>
+    <div id="rdBody"></div>
+    <div class="row"><button class="btn ghost" id="rdCancel" type="button">Cancel</button><button class="btn primary" id="rdApply" type="button">Apply to the estimate</button></div>
+  </div>
+</div>
+<input type="file" id="fileIn" accept=".xlsx,.xlsm" class="hide">
+<input type="file" id="pdfIn" accept=".pdf,application/pdf" multiple class="hide">
+<div class="toast" id="toast" role="status" hidden></div>
+<script>window.WALL_HOST = { kind: "bidline" };</script>
+<script src="/static/shell/shell.js"></script>
+<script src="/static/shell/names.js"></script>
+<script src="/static/shell/deck.js"></script>
+<script src="lib/jszip.min.js"></script>
+<script src="lib/pptxgen.bundle.js"></script>
+<script src="model.js"></script>
+<script src="figs.js"></script>
+<script src="engine.js"></script>
+<script src="staff.js"></script>
+<script src="deck.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

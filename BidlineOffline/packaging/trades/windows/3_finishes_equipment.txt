@@ -1,0 +1,383 @@
+@ 09-drywall
+* DRY-WOOD     | 09 29 00 | SF | DRY 1         | 0.022 | 0  | 0.62 | 0/1 | Gypsum board on wood framing; hung, taped and finished, per SF of board | sheetrock
+* DRY-2LAYER   | 09 29 00 | SF | DRY 1         | 0.016 | 0  | 0.6 | 0/1 | Gypsum board adders; second layer, 5/8 in, one side | second layer
+* DRY-MR       | 09 29 00 | SF | -             | 0    | 0   | 0.22 | 0/0 | Gypsum board adders; moisture or abuse resistant | green board
+* DRY-BACKER   | 09 28 00 | SF | DRY 1         | 0.03 | 0   | 1.5 | 0/1 | Tile backer board; cement or glass mat | cement board
+* DRY-SOFFIT   | 09 21 16 | LF | DRY 1         | 0.4  | 0   | 9   | 0/1 | Bulkhead or soffit, framed; to 2 x 2 ft | bulkhead
+* DRY-TRACK    | 09 22 16 | LF | DRY 1         | 0.03 | 0   | 3.4 | 0/2 | Metal framing accessories; deflection track at the deck | slip track
+* DRY-OPENING  | 09 22 16 | EA | DRY 1         | 1    | 0   | 32  | 0/1 | Metal framing accessories; framed door or window opening | door opening
+* DRY-SHEATH   | 06 16 43 | SF | DRY 1         | 0.014 | 0  | 1.05 | 0/2 | Exterior sheathing; gypsum, glass mat | glass mat sheathing
+* DRY-PATCH    | 09 01 20 | EA | DRY 1         | 2    | 0   | 14  | 0/0 | Gypsum board repair; patch, to 4 SF | patch
+* DRY-LIFT     | 01 54 19 | WK | -             | 0    | 260 | 0   | 0/0 | Equipment rental, drywall; scissor lift, per week | lift
+d house_sf | House or apartment floor area to board | SF | 0 | For wood-framed work
+d board_x | Board per SF of that floor | SF | 3.5 | Walls and ceilings; an assumption
+d soffit_lf | Bulkheads and soffits | LF | 0 |
+d openings_n | Door and window openings in the partitions | EA | 0 |
+d to_deck | Partitions that run to the deck | % | 0 |
+d two_layer | Partition length with a second layer each side | LF | 0 |
+~ dry_wood | house_sf * board_x
+= DRY-SOFFIT | dry_soffit + soffit_lf
+= DRY-OPENING | dry_opening + openings_n
+= DRY-TRACK | dry_track + (part_lf + part600_lf) * to_deck / 100
+= DRY-2LAYER | dry_2layer + two_layer * part_ht * 2
+# Metal stud partitions | PART-362-2S, PART-600-2S, PART-362-1S, PART-FURR, PART-SHAFT, DRY-2LAYER, DRY-TRACK, DRY-OPENING, INS-SOUND
+# Ceilings and soffits | CLG-GWB, DRY-SOFFIT
+# Board on wood framing | DRY-WOOD, DRY-MR, DRY-BACKER
+# Exterior and plaster | DRY-SHEATH, STUCCO
+# Finish, patching and access | GWB-L5, DRY-PATCH, DRY-LIFT
+i Framed openings, bulkheads and deflection track as listed
+x Backing and blocking unless listed
+x Firestopping of penetrations by other trades
+t house,multifamily | part_ht=9
+t office,health,school | part_ht=12, to_deck=30
+t retail | part_ht=14
+n Board and stud quotes, and your hang and finish rates by height.
+
+@ 09-ceilings
+* CLG-ANGLE    | 09 53 00 | LF | DRY 1         | 0.03 | 0   | 1   | 0/1 | Ceiling suspension; wall angle | perimeter angle
+* CLG-WOOD     | 09 54 26 | SF | CAR 1         | 0.12 | 0   | 24  | 6/12 | Specialty ceiling; wood panel or grille | wood grille
+* CLG-METAL    | 09 54 23 | SF | DRY 1         | 0.06 | 0   | 15  | 5/9 | Specialty ceiling; metal pan | metal pan
+* CLG-VINYL    | 09 51 00 | SF | DRY 1         | 0.02 | 0   | 2.6 | 1/3 | Acoustical ceiling; washable vinyl-faced tile and grid | kitchen ceiling
+* CLG-BAFFLE   | 09 54 00 | LF | DRY 1         | 0.2  | 0   | 24  | 5/9 | Acoustical baffle; suspended | baffles
+* CLG-TILE     | 09 51 00 | SF | DRY 1         | 0.008 | 0  | 1.3 | 0/2 | Acoustical ceiling; tile only, in existing grid | tile replacement
+* CLG-CUTOUT   | 09 51 00 | EA | DRY 1         | 0.2  | 0   | 0   | 0/0 | Acoustical ceiling; cut and fit at a light, diffuser or head | cutouts
+* CLG-TRIM     | 09 53 00 | LF | DRY 1         | 0.12 | 0   | 11  | 2/5 | Ceiling suspension; perimeter trim at a floating edge | edge trim
+* CLG-ATTIC    | 09 51 00 | SF | -             | 0    | 0   | 1.2 | 0/2 | Acoustical ceiling; attic stock of tile | extra stock
+d room_n | Rooms with tile ceilings | EA | 0 |
+d room_l | Average room length | FT | 15 |
+d room_w | Average room width | FT | 12 |
+d clg_hi | Share in premium tile | % | 0 |
+d stock | Attic stock | % | 0 |
+d fix_sf | Ceiling per light, diffuser or head | SF | 0 | 0 leaves the cutting out
+~ clg_act | room_n * room_l * room_w * (100 - clg_hi) / 100
+~ clg_act_hi | room_n * room_l * room_w * clg_hi / 100
+= CLG-ANGLE | clg_angle + room_n * 2 * (room_l + room_w)
+= CLG-ATTIC | clg_attic + (clg_act + clg_act_hi) * stock / 100
+= CLG-CUTOUT | clg_cutout + (ceil((clg_act + clg_act_hi) / fix_sf) if fix_sf > 0 else 0)
+# Tile and grid | CLG-ACT, CLG-ACT-HI, CLG-VINYL, CLG-ANGLE, CLG-CUTOUT, CLG-TILE, CLG-ATTIC
+# Specialty ceilings | CLG-LINEAR, CLG-WOOD, CLG-METAL, CLG-CLOUD, CLG-BAFFLE, CLG-TRIM
+# Bracing | CLG-SEISMIC
+i Hangers, wall angle and cutting at fixtures
+x Gypsum board ceilings and soffits
+x Removal of existing ceilings unless listed
+t health,school | stock=2
+n Tile and grid quotes by product line, and your SF per day by room size.
+
+@ 09-flooring
+* FLR-MUDBED   | 09 30 00 | SF | FLR 1         | 0.07 | 0   | 1.8 | 0/1 | Tile setting; mortar bed | mud set
+* FLR-CRACK    | 09 30 00 | SF | FLR 1         | 0.015 | 0  | 1.4 | 0/1 | Tile setting; crack isolation membrane | uncoupling membrane
+* TILE-EDGE    | 09 30 00 | LF | FLR 1         | 0.06 | 0   | 6   | 0/2 | Tile accessories; metal edge | tile trim
+* TILE-SHOWER  | 09 30 00 | EA | FLR 1         | 22   | 0   | 780 | 1/3 | Tiled shower; with pan and membrane, to 100 SF of tile | shower pan
+* FLR-LAM      | 09 64 00 | SF | FLR 1         | 0.03 | 0   | 3.4 | 1/2 | Wood flooring; laminate or floating plank with pad | laminate floor
+* FLR-REFIN    | 09 64 00 | SF | FLR 1         | 0.025 | 0.1 | 0.9 | 0/0 | Wood flooring; sand and refinish | refinishing
+* FLR-TERRAZZO | 09 66 00 | SF | FLR 1         | 0.22 | 0.8 | 11  | 4/8 | Terrazzo; epoxy, 3/8 in | terrazzo
+* FLR-COVE     | 09 65 16 | LF | FLR 1         | 0.12 | 0   | 4.5 | 1/2 | Resilient base; integral flash cove | cove base
+* FLR-PROTECT  | 01 76 00 | SF | LAB 1         | 0.004 | 0  | 0.35 | 0/0 | Floor protection; until turnover | floor paper
+* FLR-TEST     | 09 05 61 | EA | -             | 0    | 0   | 65  | 0/0 | Slab moisture test; per probe | rh probe
+* FLR-NOSING   | 09 65 13 | LF | FLR 1         | 0.12 | 0   | 11  | 1/3 | Stair nosing; metal or rubber | stair nose
+d area_sf | Floor area in this trade | SF | 0 |
+d mix_lvt | Vinyl plank or tile | % | 0 |
+d mix_cpt | Carpet tile | % | 0 |
+d mix_tile | Porcelain tile | % | 0 |
+d mix_wood | Wood | % | 0 |
+d mix_lam | Laminate | % | 0 |
+d waste | Waste | % | 8 |
+d base_x | Base per SF of floor | LF | 0.3 | An assumption; measure it when you can
+d wet_lf | Tiled wall length | LF | 0 |
+d wet_ht | Tiled wall height | FT | 6 |
+d protect | Protect finished floors (1 = yes, 0 = no) |  | 0 |
+~ flr_lvt | area_sf * mix_lvt / 100 * (1 + waste / 100)
+~ flr_cpt | area_sf * mix_cpt / 100 * (1 + waste / 100)
+~ flr_pt | area_sf * mix_tile / 100 * (1 + waste / 100)
+~ flr_wood | area_sf * mix_wood / 100 * (1 + waste / 100)
+~ wt_cer | wet_lf * wet_ht * (1 + waste / 100)
+~ base_rb | area_sf * (mix_lvt + mix_cpt) / 100 * base_x
+~ base_tile | area_sf * mix_tile / 100 * base_x
+= FLR-LAM | flr_lam + area_sf * mix_lam / 100 * (1 + waste / 100)
+= FLR-PROTECT | flr_protect + area_sf * protect
+= FLR-TEST | flr_test + (3 + max(0, ceil(area_sf / 1000) - 1) if area_sf > 0 else 0)
+# Resilient and carpet | FLR-LVT, FLR-VCT, FLR-SHEET, FLR-RUBBER, FLR-CPT, FLR-BROADLOOM
+# Tile and stone | FLR-PT, WT-CER, TILE-STONE, TILE-SHOWER, TILE-WP, FLR-CRACK, FLR-MUDBED, TILE-EDGE
+# Wood, laminate, resinous and terrazzo | FLR-WOOD, FLR-LAM, FLR-REFIN, FLR-EPOXY, FLR-TERRAZZO, FLR-ACCESS
+# Base, stairs and transitions | BASE-RB, BASE-TILE, FLR-COVE, FLR-TRANS, STAIR-TREAD, FLR-NOSING
+# Preparation, testing and protection | FLR-PREP, FLR-MOIST, FLR-TEST, FLR-PROTECT
+i Slab moisture tests and floor protection as listed
+x Removal of existing flooring unless listed
+x Leveling beyond the quantity listed
+t house,multifamily | mix_lvt=50, mix_cpt=20, mix_tile=20, mix_wood=10
+t office | mix_cpt=70, mix_lvt=20, mix_tile=10
+t retail | mix_lvt=80, mix_tile=20
+t restaurant | mix_tile=70, mix_lvt=30
+t health | mix_lvt=85, mix_tile=15
+t school | mix_lvt=80, mix_cpt=10, mix_tile=10
+n Product selections with quotes. The mix by building type is only a place to start.
+
+@ 09-painting
+* PNT-PREP     | 09 91 00 | SF | PNT 1         | 0.005 | 0  | 0.03 | 0/0 | Paint preparation; patch and sand existing surfaces | prep
+* PNT-PRIME    | 09 91 23 | SF | PNT 1         | 0.005 | 0  | 0.09 | 0/0 | Interior painting; added primer coat | primer
+* PNT-TRIM     | 09 91 23 | LF | PNT 1         | 0.02 | 0   | 0.14 | 0/0 | Interior painting; base, casing or crown, two coats | trim paint
+* PNT-WINDOW   | 09 91 00 | EA | PNT 1         | 1    | 0   | 6   | 0/0 | Painting, windows; sash and trim | window paint
+* PNT-CAB      | 09 93 00 | LF | PNT 1         | 0.7  | 0   | 9   | 0/0 | Cabinet refinishing; per LF of cabinet | cabinet paint
+* PNT-DRYFALL  | 09 91 23 | SF | PNT 1         | 0.009 | 0.03 | 0.28 | 0/1 | Interior painting; dryfall on exposed deck and structure | exposed ceiling
+* PNT-FLOOR    | 09 67 00 | SF | PNT 1         | 0.012 | 0  | 0.35 | 0/1 | Floor coating; paint, two coats | floor paint
+* PNT-STAIN    | 09 93 00 | SF | PNT 1         | 0.03 | 0   | 0.35 | 0/0 | Transparent finish on wood; stain and two clear coats | varnish
+* PNT-RAIL     | 09 91 00 | LF | PNT 1         | 0.07 | 0   | 0.4 | 0/0 | Painting, metals; railing | handrail paint
+* PNT-PIPE     | 09 91 00 | LF | PNT 1         | 0.035 | 0  | 0.25 | 0/0 | Painting, metals; exposed pipe, with labels | pipe marking
+* PNT-CMU      | 09 91 23 | SF | PNT 1         | 0.019 | 0  | 0.50 | 0/0 | Interior painting; masonry, block filler and two coats | block filler
+* PNT-LIFT     | 01 54 19 | WK | -             | 0    | 280 | 0   | 0/0 | Equipment rental, painting; lift, per week | scissor lift
+* PNT-WASH     | 09 01 90 | SF | PNT 1         | 0.004 | 0.02 | 0.01 | 0/0 | Paint preparation; power wash exterior | pressure wash
+d room_n | Rooms | EA | 0 |
+d room_l | Average room length | FT | 12 |
+d room_w | Average room width | FT | 12 |
+d room_h | Ceiling height | FT | 9 |
+d room_clg | Paint the ceilings (1 = yes, 0 = no) |  | 1 |
+d part_lf | Partition length, both sides painted | LF | 0 |
+d part_ht | Partition height | FT | 10 |
+d ext_lf | Building perimeter to paint | LF | 0 |
+d ext_ht | Exterior wall height | FT | 10 |
+d repaint | Repaint of existing surfaces (1 = yes, 0 = no) |  | 0 |
+~ pnt_wall | room_n * 2 * (room_l + room_w) * room_h + part_lf * part_ht * 2
+~ pnt_clg | room_n * room_l * room_w * room_clg
+~ pnt_ext | ext_lf * ext_ht
+= PNT-TRIM | pnt_trim + room_n * 2 * (room_l + room_w)
+= PNT-PREP | pnt_prep + repaint * (pnt_wall + pnt_clg)
+= PNT-WASH | pnt_wash + repaint * pnt_ext
+# Interior walls and ceilings | PNT-WALL, PNT-CMU, PNT-CLG, PNT-DRYFALL, PNT-PRIME, PNT-PREP, PNT-HP, WALLCOVER
+# Doors, trim and wood | PNT-DOOR, PNT-TRIM, PNT-WINDOW, PNT-STAIN, PNT-CAB
+# Exterior | PNT-EXT, PNT-WASH
+# Metal, pipe and floors | PNT-STEEL, PNT-RAIL, PNT-PIPE, PNT-FLOOR
+# Access | PNT-LIFT
+i Protection of adjacent surfaces and touch-up at completion
+x Repair of drywall or plaster beyond small patches
+x Lead paint removal or containment
+t office,health,school | part_ht=12
+t retail,industrial | room_clg=0
+n Paint quotes by product, and production rates by surface and method. A painting estimating guide (PDCA type) would replace the assumed hours.
+
+@ 09-finishes
+* FIN-HYGIENIC | 09 77 00 | SF | CAR 1         | 0.06 | 0   | 6.5 | 1/3 | Wall panels, washable; PVC hygienic, welded seams | hygienic cladding
+* FRP-TRIM     | 09 77 00 | LF | CAR 1         | 0.03 | 0   | 1.6 | 0/1 | Wall panel accessories; FRP joint, corner and cap trim | frp molding
+* FIN-SS       | 09 77 00 | SF | SHM 1         | 0.14 | 0   | 17  | 2/5 | Wall panels, washable; stainless steel | stainless backsplash
+* FIN-WOODWALL | 09 77 00 | SF | CAR 1         | 0.12 | 0   | 22  | 5/10 | Wall panels, decorative; wood slat or veneer | wood slat
+* FIN-PLASTER  | 09 26 13 | SF | DRY 1         | 0.09 | 0   | 3.2 | 1/3 | Veneer plaster; decorative, polished | venetian plaster
+* FIN-STONEPNL | 09 75 00 | SF | FLR .6 BRK .4 | 0.2  | 0.3 | 48  | 6/12 | Stone wall facing; interior slab | stone wall
+* FIN-ACOUSPRAY| 09 83 16 | SF | PNT .5 INS .5 | 0.02 | 0.15 | 3.2 | 1/3 | Acoustical ceiling coating; spray applied | sprayed acoustical
+* FIN-FELT     | 09 84 00 | SF | CAR 1         | 0.06 | 0   | 11  | 3/6 | Acoustical wall panel; felt or PET tile | pet felt
+* FIN-GRAPHIC  | 09 72 00 | SF | PNT 1         | 0.04 | 0   | 9   | 2/4 | Wall covering; printed graphic | mural
+* FIN-BRICKTHIN| 04 21 13 | SF | BRK .6 FLR .4 | 0.22 | 0   | 11  | 2/5 | Thin brick veneer; interior | thin brick
+* FIN-RESINPNL | 09 77 00 | SF | CAR 1         | 0.12 | 0   | 34  | 5/10 | Wall panels, decorative; translucent resin | resin panel
+* FIN-WALLPROT | 10 26 00 | SF | CAR 1         | 0.05 | 0   | 6   | 2/5 | Wall protection; rigid sheet | wall guard sheet
+* FIN-MICROTOP | 03 54 00 | SF | CEM 1         | 0.08 | 0   | 3.6 | 1/3 | Cement microtopping; walls or floors | microcement
+d kit_lf | Kitchen, janitor or wash wall length | LF | 0 |
+d kit_ht | Panel height | FT | 8 |
+d kit_sys | Panel (1 = FRP, 2 = PVC hygienic, 3 = stainless) |  | 1 |
+d kit_waste | Waste | % | 10 |
+d feat_lf | Feature wall length | LF | 0 |
+d feat_ht | Feature wall height | FT | 9 |
+d feat_sys | Feature finish (1 = wood slat, 2 = plaster, 3 = stone, 4 = felt tile, 5 = thin brick) |  | 1 |
+~ frp | (kit_lf * kit_ht * (1 + kit_waste / 100) if kit_sys == 1 else 0)
+= FIN-HYGIENIC | fin_hygienic + (kit_lf * kit_ht * (1 + kit_waste / 100) if kit_sys == 2 else 0)
+= FIN-SS | fin_ss + (kit_lf * kit_ht * (1 + kit_waste / 100) if kit_sys == 3 else 0)
+= FRP-TRIM | frp_trim + (kit_lf + kit_lf / 4 * kit_ht if kit_sys == 1 else 0)
+= FIN-WOODWALL | fin_woodwall + (feat_lf * feat_ht if feat_sys == 1 else 0)
+= FIN-PLASTER | fin_plaster + (feat_lf * feat_ht if feat_sys == 2 else 0)
+= FIN-STONEPNL | fin_stonepnl + (feat_lf * feat_ht if feat_sys == 3 else 0)
+= FIN-FELT | fin_felt + (feat_lf * feat_ht if feat_sys == 4 else 0)
+= FIN-BRICKTHIN | fin_brickthin + (feat_lf * feat_ht if feat_sys == 5 else 0)
+# Washable wall panels | FRP, FRP-TRIM, FIN-HYGIENIC, FIN-SS, FIN-WALLPROT
+# Feature walls | FIN-WOODWALL, FIN-PLASTER, FIN-MICROTOP, FIN-STONEPNL, FIN-BRICKTHIN, FIN-RESINPNL, FIN-GRAPHIC
+# Acoustical finishes | ACOUSTIC-PANEL, FIN-FELT, FIN-ACOUSPRAY
+i Adhesive, trim, corners and sealant at panel edges
+i Layout and field dimensions for custom panels
+x Substrate repair and leveling
+x Blocking and backing in the walls
+x Paint, tile and standard wall coverings
+n Product selections and quotes. This trade is mostly specified products, so a supplier's price matters more than a book.
+
+@ 10-specialties
+* SP-GRAB      | 10 28 13 | EA | CAR 1         | 0.75 | 0   | 48  | 1/3 | Toilet accessories; grab bar | grab bars
+* SP-DRYER     | 10 28 13 | EA | CAR .5 ELE .5 | 2    | 0   | 420 | 2/4 | Toilet accessories; electric hand dryer | hand dryer
+* SP-BABY      | 10 28 13 | EA | CAR 1         | 1    | 0   | 260 | 1/3 | Toilet accessories; baby changing station | changing table
+* SP-MIRROR    | 10 28 13 | EA | CAR 1         | 0.6  | 0   | 110 | 1/3 | Toilet accessories; framed mirror | mirror
+* SP-DISP      | 10 28 13 | EA | CAR 1         | 0.4  | 0   | 65  | 1/3 | Toilet accessories; towel, tissue or soap dispenser | paper towel dispenser
+* SP-AED       | 10 43 13 | EA | CAR 1         | 1    | 0   | 1650 | 2/4 | Defibrillator; with cabinet | aed
+* SP-KNOX      | 10 44 00 | EA | CAR 1         | 2    | 0   | 520 | 3/6 | Fire department key box; surface or recessed | key box
+* SP-LOCKBENCH | 10 51 13 | LF | CAR 1         | 0.3  | 0   | 52  | 5/9 | Locker accessories; bench | bench
+* SIGN-DIR     | 10 14 00 | EA | CAR 1         | 1.5  | 0   | 320 | 4/8 | Signs; directory or wayfinding | directional sign
+* SIGN-EXT     | 10 14 00 | EA | CAR .6 ELE .4 | 16   | 120 | 5200 | 6/12 | Signs; exterior building or monument, illuminated | monument sign
+* SIGN-LETTER  | 10 14 19 | EA | CAR 1         | 0.75 | 0   | 95  | 5/9 | Dimensional letters; per letter | cast letters
+* SP-WIREMESH  | 10 22 13 | LF | CAR 1         | 0.5  | 0   | 72  | 3/6 | Wire mesh partition; 8 ft high | tenant storage
+* SP-FIREPLACE | 10 31 00 | EA | CAR .6 PLU .4 | 14   | 0   | 3200 | 4/8 | Fireplace, manufactured; gas | gas fireplace
+* SP-AWNING    | 10 73 13 | SF | CAR 1         | 0.12 | 0.5 | 38  | 5/9 | Awning; fabric on frame | awning
+d rest_n | Public restrooms | EA | 0 |
+d rest_stall | Stalls in each | EA | 3 |
+d rest_ur | Urinals in each (average) | EA | 1 |
+d rest_lav | Lavatories in each | EA | 2 |
+d rest_dry | Hand dryers in each | EA | 0 |
+d room_n | Rooms with a sign | EA | 0 |
+d floor_sf | Floor area for extinguishers | SF | 0 |
+d fe_sf | Area per extinguisher | SF | 3000 | Check travel distance and hazard with the fire code
+~ toilet_part | rest_n * rest_stall
+~ urinal_screen | rest_n * rest_ur
+~ sp_ta | rest_n
+~ sign_room | room_n + rest_n
+~ sp_fe | (ceil(floor_sf / fe_sf) if floor_sf > 0 else 0)
+= SP-GRAB | sp_grab + rest_n * 3
+= SP-MIRROR | sp_mirror + rest_n * rest_lav
+= SP-DRYER | sp_dryer + rest_n * rest_dry
+# Restrooms | TOILET-PART, URINAL-SCREEN, SP-TA, SP-GRAB, SP-MIRROR, SP-DISP, SP-DRYER, SP-BABY
+# Signs | SIGN-ROOM, SIGN-DIR, SIGN-LETTER, SIGN-EXT
+# Fire and life safety | SP-FE, SP-AED, SP-KNOX
+# Lockers, shelving and storage | LOCKER, SP-LOCKBENCH, SHELVING-STL, SP-WIREMESH, MAILBOX
+# Wall protection, boards and partitions | CORNER-GUARD, WALL-RAIL, MARKERBOARD, CUBICLE-TRACK, OPER-PART
+# Exterior and fireplaces | FLAGPOLE, CANOPY, SP-AWNING, SP-FIREPLACE
+i Anchors, templates and layout for the items listed
+x Electrical connections
+x Blocking and backing in the walls
+n One supplier quote for the whole specialties package. Prices here are averages by item.
+
+@ 11-equipment
+* FS-WALKIN    | 11 41 00 | SF | CAR .6 PLU .4 | 0.35 | 0   | 115 | 8/14 | Walk-in cooler or freezer; with refrigeration, per SF of floor | walk-in box
+* FS-COUNTER   | 11 40 00 | LF | SHM 1         | 0.8  | 0   | 340 | 6/10 | Foodservice fabrication; stainless counter or work table | stainless counter
+* FS-SINK      | 11 40 00 | EA | PLU 1         | 4    | 0   | 1300 | 3/7 | Foodservice fabrication; three-compartment or prep sink | three comp sink
+* FS-DISH      | 11 48 00 | EA | PLU .6 ELE .4 | 14   | 0   | 11500 | 6/12 | Dishwasher, commercial; door type | warewasher
+* FS-HOODFIRE  | 11 40 00 | EA | PLU 1         | 16   | 0   | 2900 | 2/5 | Hood fire suppression; wet chemical | hood suppression
+* EQ-CONNECT   | 11 05 00 | EA | PLU .5 ELE .5 | 3    | 0   | 90  | 0/1 | Equipment installation; final utility connection | hook-up
+* EQ-RIG       | 11 05 00 | DAY | LAB .6 OPE .4 | 24  | 650 | 0   | 0/1 | Equipment installation; rigging crew, per day | rigging
+* EQ-START     | 11 05 00 | EA | -             | 0    | 0   | 280 | 0/1 | Equipment installation; startup and training, per item | startup
+* DOCK-LIGHT   | 11 13 00 | EA | ELE 1         | 2    | 0   | 210 | 1/3 | Loading dock equipment; dock light | dock light
+* DOCK-RESTR   | 11 13 00 | EA | CAR .5 ELE .5 | 8    | 0   | 3400 | 5/9 | Loading dock equipment; vehicle restraint | trailer restraint
+* EQ-LAUNDRY   | 11 23 00 | EA | PLU .6 ELE .4 | 8    | 0   | 7800 | 6/12 | Laundry equipment; commercial washer or dryer | laundry
+* EQ-HEADWALL  | 11 70 00 | EA | CAR .5 ELE .5 | 14   | 0   | 5200 | 10/18 | Medical equipment; headwall unit | headwall
+* EQ-CHUTE     | 14 91 00 | VLF | SHM 1        | 1.2  | 0   | 145 | 6/12 | Chute; trash or linen, 24 in | trash chute
+* EQ-PLAY      | 11 68 00 | EA | CAR .5 LAB .5 | 60   | 300 | 24000 | 8/16 | Playground equipment; play structure | playground
+* EQ-SCORE     | 11 66 00 | EA | CAR .5 ELE .5 | 12   | 60  | 5400 | 6/10 | Athletic equipment; scoreboard | scoreboard
+* EQ-RACK      | 11 05 00 | EA | CAR .5 LAB .5 | 1.1  | 4   | 190 | 4/9 | Pallet rack; three levels, per bay | pallet racking
+d docks | Truck dock positions | EA | 0 |
+d kit_items | Kitchen equipment items to connect | EA | 0 | Set by this trade, not counting the hood
+d rack_lf | Pallet rack rows, total length | LF | 0 |
+d rack_bay | Rack bay width | FT | 9 |
+~ dock_leveler | docks
+~ dock_seal | docks
+~ dock_bumper | docks * 2
+~ fs_item | kit_items
+= DOCK-LIGHT | dock_light + docks
+= DOCK-RESTR | dock_restr + docks
+= EQ-CONNECT | eq_connect + fs_item
+= EQ-START | eq_start + fs_item
+= EQ-RACK | eq_rack + (ceil(rack_lf / rack_bay) if rack_lf > 0 else 0)
+# Foodservice | FS-ITEM, FS-WALKIN, FS-COUNTER, FS-SINK, FS-DISH, FS-HOODFIRE
+# Loading dock and warehouse | DOCK-LEVELER, DOCK-SEAL, DOCK-BUMPER, DOCK-LIGHT, DOCK-RESTR, EQ-RACK, COMPACTOR
+# Laboratory and medical | FUME-HOOD, EQ-HEADWALL
+# Residential, laundry and athletic | APPL-RES, EQ-LAUNDRY, GYM-GOAL, EQ-SCORE, EQ-PLAY, PROJ-SCREEN, EQ-CHUTE
+# Setting, connection and startup | EQ-RIG, EQ-CONNECT, EQ-START
+i Receiving, uncrating, setting and leveling
+i Startup and owner training as listed
+x Concrete pads, pits and structural supports
+n The equipment schedule with dealer quotes. An average price can be far off for a given item.
+
+@ 12-furnishings
+* CTOP-SPLASH  | 12 36 00 | LF | CAR 1         | 0.15 | 0   | 22  | 3/6 | Countertop accessories; backsplash, 4 in | backsplash
+* CTOP-CUT     | 12 36 00 | EA | -             | 0    | 0   | 175 | 0/0 | Countertop accessories; sink or cooktop cutout | sink cutout
+* CTOP-GRANITE | 12 36 40 | SF | FLR 1         | 0.18 | 0   | 72  | 3/6 | Stone countertop; granite | granite
+* CTOP-LAM     | 12 36 23 | SF | CAR 1         | 0.12 | 0   | 19  | 2/4 | Plastic laminate countertop; with edge | laminate top
+* FURN-STATION | 12 59 00 | EA | CAR 1         | 5    | 0   | 3600 | 8/14 | Systems furniture; workstation, installed | cubicle
+* FURN-DESK    | 12 50 00 | EA | CAR 1         | 1.5  | 0   | 950 | 6/12 | Furniture; desk or table, assembled | desk
+* FURN-CHAIR   | 12 52 00 | EA | LAB 1         | 0.25 | 0   | 320 | 6/12 | Seating; chair, delivered | seating
+* SHADE-MOTOR  | 12 24 13 | EA | CAR .5 ELE .5 | 2    | 0   | 520 | 4/8 | Roller shade adders; motor and control | motorized shade
+* DRAPERY      | 12 22 00 | SF | CAR 1         | 0.04 | 0   | 11  | 5/9 | Drapery; with track | curtains
+* LAB-TOP      | 12 35 53 | LF | CAR 1         | 0.4  | 0   | 165 | 8/14 | Laboratory countertop; epoxy resin | resin top
+* SITE-TABLE   | 12 93 00 | EA | LAB 1         | 3    | 0   | 1500 | 5/9 | Site furnishings; table, anchored | picnic table
+* SITE-PLANTER | 12 93 00 | EA | LAB 1         | 1.5  | 10  | 780 | 5/9 | Site furnishings; planter | planter
+* BLEACHER     | 12 66 00 | EA | CAR 1         | 0.5  | 0   | 210 | 10/18 | Telescoping bleacher; per seat | bleachers
+d win_n | Windows to cover | EA | 0 |
+d win_w | Window width | FT | 4 |
+d win_h | Window height | FT | 5 |
+d win_sys | Covering (1 = roller shade, 2 = blinds) |  | 1 |
+d ct_lf | Countertop length | LF | 0 |
+d ct_d | Countertop depth | IN | 25.5 |
+d ct_sys | Countertop (1 = quartz, 2 = granite, 3 = laminate) |  | 1 |
+d ct_sink | Sinks and cooktops | EA | 0 |
+~ roller_shade | (win_n * win_w * win_h if win_sys == 1 else 0)
+~ blinds | (win_n * win_w * win_h if win_sys == 2 else 0)
+~ ctop_quartz | (ct_lf * ct_d / 12 if ct_sys == 1 else 0)
+= CTOP-GRANITE | ctop_granite + (ct_lf * ct_d / 12 if ct_sys == 2 else 0)
+= CTOP-LAM | ctop_lam + (ct_lf * ct_d / 12 if ct_sys == 3 else 0)
+= CTOP-SPLASH | ctop_splash + ct_lf
+= CTOP-CUT | ctop_cut + ct_sink
+# Window treatments | ROLLER-SHADE, SHADE-MOTOR, BLINDS, DRAPERY
+# Countertops | CTOP-QUARTZ, CTOP-GRANITE, CTOP-LAM, CTOP-SPLASH, CTOP-CUT
+# Casework and laboratory | LAB-CASEWORK, LAB-TOP
+# Furniture and seating | FURN-STATION, FURN-DESK, FURN-CHAIR, FIXED-SEAT, BLEACHER
+# Mats and site furnishings | ENT-MAT, SITE-BENCH, SITE-TABLE, SITE-PLANTER, BIKE-RACK, TRASH-RECEP
+i Field measurement, templates and installation
+x Power to motorized shades
+x Removal of packaging beyond the job dumpster
+n Fabricator and furniture dealer quotes. The hours are assumptions.
+
+@ 13-special
+* PEMB-FDN     | 03 30 00 | EA | CAR .4 LAB .4 CEM .1 IRW .1 | 14 | 60 | 620 | 1/3 | Metal building foundation; column pier and footing | pier
+* PEMB-DOOR    | 13 34 19 | EA | IRS 1         | 5    | 0   | 950 | 6/10 | Metal building accessories; framed opening with trim | framed opening
+* PEMB-CANOPY  | 13 34 19 | SF | IRS 1         | 0.07 | 0.4 | 15  | 8/14 | Metal building accessories; canopy or lean-to | lean-to
+* PEMB-LINER   | 13 34 19 | SF | IRS 1         | 0.03 | 0.1 | 4   | 6/10 | Metal building accessories; interior liner panel | liner panel
+* PEMB-CRANE   | 01 54 19 | DAY | OPC 1        | 10   | 1300 | 0  | 0/1 | Erection crane, metal building; with operator, per day | crane
+* PEMB-ENG     | 13 34 19 | EA | -             | 0    | 0   | 3200 | 2/5 | Metal building engineering; sealed building and foundation drawings | engineering
+* POOL-DECK    | 13 11 00 | SF | CEM .5 LAB .5 | 0.06 | 0.2 | 7.5 | 1/3 | Swimming pool accessories; deck, textured concrete with drains | pool deck
+* POOL-EQUIP   | 13 11 00 | EA | PLU .6 ELE .4 | 40   | 0   | 9800 | 4/10 | Swimming pool accessories; pump, filter, heater and treatment | pool equipment
+* POOL-COVER   | 13 11 00 | SF | CAR 1         | 0.03 | 0   | 11  | 5/10 | Swimming pool accessories; cover | pool cover
+* SPA          | 13 17 00 | EA | PLU .6 ELE .4 | 40   | 0   | 14500 | 5/10 | Spa; built in | hot tub
+* COLD-ROOM    | 13 21 26 | SF | CAR .6 SHM .4 | 0.3  | 1   | 62  | 8/16 | Cold storage room; panels and floor, per SF of floor | freezer room
+* GREENHOUSE   | 13 34 13 | SF | IRS .6 GLZ .4 | 0.15 | 0.5 | 32  | 8/16 | Greenhouse; erected, per SF of floor | greenhouse
+* SOUND-ROOM   | 13 21 48 | SF | CAR 1         | 0.5  | 0   | 145 | 8/14 | Sound isolation room; per SF of floor | audiometric booth
+* LEAD-DOOR    | 13 49 00 | EA | CAR 1         | 6    | 0   | 4200 | 8/14 | Radiation protection; lead-lined door and frame | x-ray door
+* LEAD-GLASS   | 13 49 00 | SF | GLZ 1         | 0.6  | 0   | 290 | 8/14 | Radiation protection; lead glass window | x-ray window
+d pemb_l | Metal building length | FT | 0 |
+d pemb_w | Metal building width | FT | 0 |
+d pemb_h | Eave height | FT | 18 |
+d pemb_bay | Bay spacing | FT | 25 |
+d pemb_ins | Insulate roof and walls (1 = yes, 0 = no) |  | 1 |
+d pemb_sfday | Floor area erected per crane day | SF | 1500 |
+d pool_l | Pool length | FT | 0 |
+d pool_w | Pool width | FT | 0 |
+d pool_dk | Deck width around the pool | FT | 6 |
+~ pemb | pemb_l * pemb_w
+~ pool | pool_l * pool_w
+~ pemb_insul | pemb_ins * (pemb_l * pemb_w * 1.03 + 2 * (pemb_l + pemb_w) * pemb_h if pemb_l * pemb_w > 0 else 0)
+= PEMB-FDN | pemb_fdn + (2 * (ceil(pemb_l / pemb_bay) + 1) if pemb_l * pemb_w > 0 else 0)
+= PEMB-CRANE | pemb_crane + (ceil(pemb_l * pemb_w / pemb_sfday) if pemb_l * pemb_w > 0 else 0)
+= PEMB-ENG | pemb_eng + (1 if pemb_l * pemb_w > 0 else 0)
+= POOL-DECK | pool_deck + ((pool_l + 2 * pool_dk) * (pool_w + 2 * pool_dk) - pool_l * pool_w if pool_l * pool_w > 0 else 0)
+# Metal building | PEMB, PEMB-INSUL, PEMB-FDN, PEMB-DOOR, PEMB-CANOPY, PEMB-LINER, PEMB-CRANE, PEMB-ENG
+# Pool and spa | POOL, POOL-DECK, POOL-EQUIP, POOL-COVER, SPA
+# Controlled rooms | CLEANROOM, COLD-ROOM, SOUND-ROOM, GREENHOUSE
+# Radiation shielding | LEAD-GWB, LEAD-DOOR, LEAD-GLASS
+i Column piers, erection crane and sealed drawings where listed
+x Slab on grade and site work
+x Permits by the owner unless listed
+n A metal building supplier's quote by size and load, and pool contractor prices. These are priced as packages, not from books.
+
+@ 14-conveying
+* ELEV-RES     | 14 24 00 | EA | ELV 1         | 90   | 200 | 24000 | 14/24 | Elevator, residential; 2 stops | home elevator
+* ELEV-MAINT   | 14 01 20 | MO | -             | 0    | 0   | 380 | 0/0 | Elevator maintenance; per car per month | maintenance
+* ELEV-TEMP    | 14 20 00 | WK | ELV 1         | 40   | 0   | 60  | 0/0 | Elevator, temporary use; with operator, per week | construction use
+* ELEV-TEST    | 14 20 00 | EA | ELV 1         | 16   | 0   | 900 | 2/6 | Elevator acceptance; inspection, tests and permit | state inspection
+* ELEV-PITLADR | 05 50 00 | EA | IRS 1         | 3    | 0   | 420 | 2/5 | Hoistway metals; pit ladder | pit ladder
+* ELEV-HOIST   | 05 12 00 | EA | IRS 1         | 6    | 40  | 650 | 2/6 | Hoistway metals; hoist beam | hoist beam
+* ELEV-MOD     | 14 01 20 | EA | ELV 1         | 420  | 500 | 95000 | 20/34 | Elevator modernization; controls, machine and fixtures | elevator modernization
+* ELEV-PROTECT | 14 20 00 | EA | CAR 1         | 6    | 0   | 380 | 0/1 | Elevator, temporary use; cab protection and refurbishing | cab pads
+* STAIR-LIFT   | 14 42 13 | EA | ELV 1         | 10   | 0   | 5200 | 4/8 | Stair lift; straight run | chair lift
+* ELEV-JACK    | 14 24 00 | EA | OPE .5 PDR .5 | 30   | 1800 | 1200 | 2/5 | Hydraulic elevator jack hole; drilled with casing | jack hole
+d cars | Elevators in this bid | EA | 0 | For tests, ladders and hoist beams
+d maint_mo | Maintenance after acceptance | MO | 12 |
+= ELEV-TEST | elev_test + cars
+= ELEV-PITLADR | elev_pitladr + cars
+= ELEV-HOIST | elev_hoist + cars
+= ELEV-MAINT | elev_maint + cars * maint_mo
+# Elevators | ELEV-HYD, ELEV-TRACTION, ELEV-FREIGHT, ELEV-RES, ELEV-STOP, ELEV-CAB, ELEV-JACK, ELEV-MOD
+# Escalators, lifts and dumbwaiters | ESCALATOR, WC-LIFT, STAIR-LIFT, DUMBWAITER
+# Hoistway items | ELEV-PITLADR, ELEV-HOIST
+# Testing, temporary use and maintenance | ELEV-TEST, ELEV-TEMP, ELEV-PROTECT, ELEV-MAINT
+i Acceptance inspection with the authority, and maintenance as listed
+x Pumping of water from the pit
+x Fire alarm and emergency power interface wiring outside the machine room
+n A quote from an elevator company. Every price here is a placeholder until you have one.

@@ -1,0 +1,71 @@
+// Police, fire station, gym, stage, library and display lines, written Dec 25 2026 because published town estimates list them and
+// BidLine had none (change list section 296). Hours are BidLine's own task build-ups, materials are 2026 starter assumptions to
+// replace with quotes. Every quantity is typed.
+@ 08-openings
+* DET-DOOR       | 08 34 63 | EA  | IRW .7 ELE .3 | 24    | 150  | 13500 | 14/26 | Detention door; heavy steel, swinging, with frame, lock and view window, grouted in | cell door
+* DET-SLIDE      | 08 34 63 | EA  | IRW .7 ELE .3 | 34    | 250  | 21000 | 16/30 | Detention door; heavy steel, sliding, motor and release, grouted in | sliding cell door
+* DET-CONTROL    | 08 71 63 | EA  | ELE 1         | 70    | 0    | 24000 | 12/20 | Detention door; control panel for a small lockup, about 8 doors | detention controls
+# Detention doors | DET-DOOR, DET-SLIDE, DET-CONTROL
+* BALL-DOOR      | 08 34 53 | EA  | CAR 1         | 9     | 0    | 5600  | 10/18 | Bullet-resistant door; with frame and hardware, handgun level | ballistic door
++ Overhead and specialty doors | BALL-DOOR
+
+@ 08-glazing
+* BALL-GLASS     | 08 88 53 | SF  | GLZ 1         | 0.45  | 0.5  | 135   | 8/14  | Bullet-resistant glass; in its frame, handgun level | ballistic glass
+* BALL-WINDOW    | 08 56 53 | EA  | GLZ .8 ELE .2 | 12    | 0    | 4600  | 8/16  | Bullet-resistant service window; with tray and speaker, one person | transaction window;teller window
+# Bullet-resistant glass | BALL-GLASS, BALL-WINDOW
+
+@ 09-drywall
+* BALL-PANEL     | 09 29 00 | SF  | DRY 1         | 0.06  | 0    | 21    | 3/6   | Bullet-resistant board; glass fiber sheet behind the drywall, handgun level | ballistic panel
++ Metal stud partitions | BALL-PANEL
+* DET-CEILING    | 09 57 53 | SF  | IRW .5 CAR .5 | 0.16  | 0    | 24    | 6/12  | Security ceiling; steel planks or pans locked together, for a cell or sally port | detention ceiling
++ Ceilings and soffits | DET-CEILING
+
+@ 10-specialties
+* LOCK-GEAR      | 10 51 13 | EA  | CAR 1         | 1.3   | 0    | 1450  | 6/12  | Lockers; open metal locker for fire gear, 24 in | turnout gear locker
+* LOCK-OFFICER   | 10 51 13 | EA  | CAR 1         | 1.5   | 0    | 1600  | 8/14  | Lockers; officer's wardrobe locker with drawer and shelf, about 24 x 36 in | duty locker
+* LOCK-PISTOL    | 10 51 13 | EA  | CAR 1         | 2     | 0    | 1500  | 6/12  | Lockers; pistol locker, two to four doors, in a wall | gun locker
+* LOCK-EVIDENCE  | 10 51 13 | EA  | CAR .8 ELE .2 | 5     | 0    | 5400  | 8/16  | Lockers; evidence locker bank, pass-through, cold section extra | evidence locker
++ Lockers, shelving and storage | LOCK-GEAR, LOCK-OFFICER, LOCK-PISTOL, LOCK-EVIDENCE
+* DISPLAY-CASE   | 10 12 00 | LF  | CAR .8 GLZ .2 | 2     | 0    | 420   | 6/12  | Display case; glass doors, shelves, lights ready to connect | trophy case
++ Wall protection, boards and partitions | DISPLAY-CASE
+* STOR-MOBILE    | 10 56 26 | EA  | CAR 1         | 6     | 0    | 2300  | 8/16  | Moving shelves; on floor rails, one double unit, hand crank | high density storage;compact shelving
+* LIB-SHELF      | 10 56 13 | EA  | CAR 1         | 1     | 0    | 430   | 6/12  | Library shelving; one 3 ft section, both faces, with end panel share | book stacks
+* LIB-RETURN     | 11 51 16 | EA  | CAR .8 LAB .2 | 7     | 0    | 3600  | 6/12  | Library; book return through a wall with a cart | book drop
+* LIB-GATE       | 11 51 13 | EA  | ELE 1         | 14    | 0    | 9500  | 6/12  | Library; tag reader gate at the door, one aisle, with set-up | book security
+# Library | STOR-MOBILE, LIB-SHELF, LIB-RETURN, LIB-GATE
+
+@ 11-equipment
+* DET-TOILET     | 11 19 00 | EA  | PLU 1         | 9     | 0    | 4700  | 8/16  | Detention equipment; steel toilet with basin on top, pipe chase apart | combination toilet
+* DET-BUNK       | 11 19 00 | EA  | IRW 1         | 4     | 0    | 1500  | 6/12  | Detention equipment; steel bunk, anchored | cell bunk
+* DET-BENCH      | 11 19 00 | EA  | IRW 1         | 5     | 0    | 2700  | 6/12  | Detention equipment; holding bench with cuff rail, anchored | booking bench
+* DET-PADDED     | 11 19 00 | SF  | CAR 1         | 0.28  | 0    | 58    | 6/12  | Detention equipment; padded wall or floor in a safe room | padded cell
+# Detention equipment | DET-TOILET, DET-BUNK, DET-BENCH, DET-PADDED
+* STA-HOSERACK   | 11 13 00 | EA  | CAR 1         | 5     | 0    | 2900  | 4/8   | Fire station; hose rack, movable or on a wall | hose storage
+* STA-HOSEDRY    | 11 13 00 | EA  | CAR .5 ELE .3 PLU .2 | 14 | 0  | 11500 | 8/16  | Fire station; hose drying cabinet, wired and drained | hose dryer
+* STA-GEARDRY    | 11 13 00 | EA  | ELE .6 SHM .4 | 9     | 0    | 8800  | 6/14  | Fire station; drying cabinet for about six sets of gear | gear dryer
+* STA-EXTRACTOR  | 11 13 00 | EA  | PLU .6 ELE .4 | 12    | 0    | 11000 | 8/16  | Fire station; washer for fire gear, about 40 lb, bolted down and connected | washer extractor
+* STA-BREATHAIR  | 11 13 00 | EA  | PLU .5 ELE .5 | 30    | 0    | 44000 | 12/22 | Fire station; compressor and fill station for breathing air bottles, tested | scba compressor
+* STA-EXHAUST    | 11 13 00 | EA  | SHM .7 ELE .3 | 24    | 150  | 9200  | 8/16  | Fire station; truck exhaust hose on a rail that lets go at the door, one place, with its share of fan and duct | apparatus exhaust;vehicle exhaust capture
+* STA-POLE       | 11 13 00 | EA  | IRW 1         | 22    | 150  | 8200  | 8/16  | Fire station; slide pole with safety gate and floor pad | fire pole
+* STA-ALERT      | 11 13 00 | EA  | ELE 1         | 170   | 0    | 78000 | 12/24 | Fire station; alerting system with speakers, lights and signs, small station | station alerting
+# Fire station | STA-HOSERACK, STA-HOSEDRY, STA-GEARDRY, STA-EXTRACTOR, STA-BREATHAIR, STA-EXHAUST, STA-POLE, STA-ALERT
+* GYM-PAD        | 11 66 23 | SF  | CAR 1         | 0.045 | 0    | 9.8   | 4/8   | Gym; wall pads, 2 in foam, hung on clips | wall pads
+* GYM-DIVIDER    | 11 66 53 | SF  | CAR .7 ELE .3 | 0.04  | 0.2  | 8.2   | 6/12  | Gym; roll-up divider curtain with motor | divider curtain
+* GYM-FOLDWALL   | 10 22 26 | SF  | CAR .8 ELE .2 | 0.2   | 0.6  | 76    | 12/20 | Gym; folding wall with motor, sound rated, beam apart | folding partition
+* GYM-VOLLEY     | 11 66 23 | EA  | CAR 1         | 5     | 0    | 2700  | 4/8   | Gym; volleyball posts, net and floor sleeves, one court | volleyball
+* GYM-SHOTCLOCK  | 11 66 43 | EA  | ELE 1         | 7     | 0    | 2300  | 4/10  | Gym; shot clock at one basket, wired | shot clock
+* GYM-MATLIFT    | 11 66 23 | EA  | CAR .7 ELE .3 | 24    | 250  | 10800 | 6/12  | Gym; motor lift that stores wrestling mats at the roof | mat hoist
+* GYM-CAGE       | 11 66 23 | EA  | CAR .7 ELE .3 | 18    | 250  | 7200  | 6/12  | Gym; batting cage net that lifts to the roof | batting cage
+* GYM-CLIMB      | 11 66 13 | SF  | CAR 1         | 0.25  | 0.5  | 55    | 8/16  | Gym; climbing wall panels with holds | climbing wall
+# Gymnasium | GYM-PAD, GYM-DIVIDER, GYM-FOLDWALL, GYM-VOLLEY, GYM-SHOTCLOCK, GYM-MATLIFT, GYM-CAGE, GYM-CLIMB
+* STAGE-CURTAIN  | 11 61 43 | SF  | CAR 1         | 0.03  | 0.1  | 11    | 6/14  | Stage; heavy flame-treated curtain with track | stage drapes
+* STAGE-BATTEN   | 11 61 33 | EA  | IRW .6 ELE .4 | 30    | 250  | 9000  | 10/20 | Stage; one motor-driven pipe to lift scenery or lights | line set;rigging batten
+* STAGE-PIPEGRID | 11 61 33 | SF  | IRW 1         | 0.12  | 0.3  | 13    | 4/10  | Stage; fixed pipe grid under the roof for lights | lighting grid
+* STAGE-PLATFORM | 11 61 13 | SF  | CAR 1         | 0.16  | 0    | 52    | 4/10  | Stage; movable platform sections with legs and stairs | portable stage
+* ART-KILN       | 11 57 00 | EA  | ELE .6 SHM .4 | 8     | 0    | 3500  | 4/10  | Art room; electric kiln with vent, connected | kiln
+# Stage and art room | STAGE-CURTAIN, STAGE-BATTEN, STAGE-PIPEGRID, STAGE-PLATFORM, ART-KILN
+n Which police, fire or library equipment the town buys itself and who connects it.
+
+@ 28-security
+* SEC-INTERVIEW  | 28 23 00 | EA  | ELE 1         | 11    | 0    | 5000  | 4/8   | Video surveillance; interview room recorder with two cameras and microphone | interview room recording
++ Video | SEC-INTERVIEW

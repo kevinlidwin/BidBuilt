@@ -1,0 +1,234 @@
+@ 01-general
+* GEN-MOB      | 01 71 13 | EA  | LAB .6 OPE .4 | 24  | 900 | 0    | 0/1 | Mobilization and demobilization; whole job | mobilization
+* GEN-CLOSEOUT | 01 78 00 | EA  | MGR 1         | 40  | 0   | 400  | 0/1 | Closeout; record drawings, manuals, warranties and training | as-builts;o&m manuals
+* GEN-WINTER   | 01 51 23 | WK  | LAB 1         | 6   | 450 | 900  | 0/1 | Temporary heat and weather protection; per week | winter protection
+* GEN-SIGN     | 01 58 00 | EA  | CAR 1         | 6   | 0   | 650  | 1/3 | Project sign; painted, on posts | job sign
+* GEN-FLAG     | 01 55 26 | DAY | LAB 1         | 8   | 40  | 0    | 0/0 | Traffic control; flagger, per day | flagging
+* GEN-LIFT     | 01 54 19 | MO  | -             | 0   | 1900| 0    | 0/1 | Equipment rental; lift or forklift, per month | telehandler;scissor lift
+* GEN-SCHED    | 01 32 16 | MO  | MGR 1         | 10  | 0   | 0    | 0/0 | Schedule updates and progress reports; per month | cpm schedule
+d winter_wk | Weeks that need heat or enclosures | WK | 0 |
+d lifts | Lifts or forklifts on site at once | EA | 0 | Rented for the whole duration
+= GEN-WINTER | winter_wk
+= GEN-LIFT | gen_lift + lifts * weeks / 4.33
+= GEN-SCHED | gen_sched + weeks / 4.33
+# Staff | GEN-SUPER, GEN-PM, GEN-SCHED
+# Site setup and temporary facilities | GEN-MOB, GEN-TRAILER, GEN-TOILET, GEN-TEMP-UTIL, FENCE-TEMP, GEN-SIGN, GEN-LIFT, GEN-WINTER
+# Safety, cleaning and waste | GEN-SAFETY, GEN-FLAG, GEN-CLEAN, GEN-DUMPSTER, GEN-FINAL
+# Layout, permits, testing and closeout | GEN-LAYOUT, GEN-PERMIT, GEN-TESTING, GEN-CLOSEOUT
+t house | weeks=30, pm_share=20
+t interior,retail,restaurant | weeks=14, pm_share=40
+t industrial,sitework,utilities | weeks=36, pm_share=50
+t datacenter,health,school | weeks=78, pm_share=100
+n Your own monthly job overhead records: staff, trailer, utilities and cleaning by job size.
+
+@ 02-demo
+* DEMO-DOOR    | 02 41 19 | EA  | LAB 1         | 0.75 | 0   | 4   | 0/0 | Selective demolition, doors; door and frame | remove door
+* DEMO-FIXT    | 02 41 19 | EA  | LAB .5 PLU .5 | 1.25 | 0   | 5   | 0/0 | Selective demolition, plumbing; fixture, piping capped | remove fixture
+* DEMO-CAP     | 02 41 19 | EA  | PLU .5 ELE .5 | 4    | 0   | 60  | 0/1 | Utility disconnect; cut, cap and make safe | cut and cap
+* DEMO-DUST    | 01 56 16 | SF  | CAR .5 LAB .5 | 0.03 | 0   | 0.9 | 0/0 | Dust control; partition and floor protection | dust barrier
+* DEMO-SHORE   | 02 41 19 | LF  | CAR 1         | 0.6  | 4   | 12  | 0/1 | Temporary shoring; at an opening or bearing wall | needle beam
+* DEMO-CURB    | 02 41 13 | LF  | LAB .5 OPE .5 | 0.05 | 1.4 | 0   | 0/0 | Site demolition; curb | remove curb
+* DEMO-PIPE    | 02 41 13 | LF  | LAB .5 OPE .5 | 0.12 | 3.5 | 0   | 0/0 | Site demolition; buried pipe | remove pipe
+* DEMO-FDN     | 02 41 16 | CY  | LAB .4 OPE .6 | 1    | 45  | 0   | 0/1 | Structure demolition; concrete foundation, broken and loaded | remove footing
+* DEMO-OPENING | 02 41 19 | SF  | LAB .6 CEM .4 | 0.5  | 3   | 1   | 0/0 | Wall sawing; opening in masonry or concrete | cut opening
+d part_lf | Partitions to remove, length | LF | 0 |
+d part_h | Partition height | FT | 10 |
+d haul | Add debris haul and tipping by weight (1 = yes, 0 = no) |  | 1 |
+d bldg_lb | Building debris | LB/CF | 8 | Weight per cubic foot of building volume; an assumption
+~ demo_part | part_lf * part_h
+= DEBRIS-HAUL | debris_haul + haul * (demo_bldg * bldg_lb + demo_int * 10 + demo_part * 8 + demo_clg * 2 + demo_flr * 2 + demo_slab * 62 + demo_mas * 55 + demo_roof * 5 + demo_curb * 110 + demo_fdn * 4050 + demo_steel + demo_stairwd * 30 + demo_stairst * 130 + demo_stairco * 500 + demo_rail * 12) / 2000
+# Building and structure | DEMO-BLDG, DEMO-FDN, DEMO-SLAB, DEMO-MAS, DEMO-OPENING, DEMO-ROOF, DEMO-SHORE
+# Interior | DEMO-INT, DEMO-PART, DEMO-CLG, DEMO-FLR, DEMO-DOOR, DEMO-FIXT, DEMO-CAP, DEMO-DUST
+# Site | DEMO-PAVE, SAWCUT, DEMO-CURB, DEMO-PIPE, TREE-REMOVE, SITE-CLEAR
+# Debris | DEBRIS-HAUL
+i Cutting and capping of utilities at the limits shown
+i Dust control, floor protection and daily cleanup of the work area
+i Debris haul and tipping fees for clean construction debris
+x Shoring designed by an engineer unless listed
+x Salvage or storage of owner's items unless listed
+n Tipping fees and haul distance at your landfill, and your crew output by type of removal.
+
+@ 02-abatement
+* ABATE-NOTIFY   | 02 82 13 | EA | MGR 1       | 6    | 0  | 600 | 1/3 | Abatement setup; work plan, notifications and fees | neshap notice
+* ABATE-DECON    | 02 82 13 | EA | HAZ 1       | 12   | 60 | 280 | 0/1 | Abatement setup; decontamination unit, three stage | decon
+* ABATE-ACM-ROOF | 02 82 13 | SF | HAZ .6 ROF .4 | 0.03 | 0.2 | 0.4 | 1/3 | Asbestos removal; roofing | acm roofing
+* ABATE-ACM-WIN  | 02 82 13 | EA | HAZ 1       | 1.5  | 5  | 12  | 1/3 | Asbestos removal; window caulk and glazing, per opening | acm caulk
+* ABATE-ACM-MECH | 02 82 13 | EA | HAZ 1       | 1    | 4  | 9   | 1/3 | Asbestos removal; fitting or valve insulation, glovebag | glovebag
+* ABATE-PCB      | 02 84 16 | EA | HAZ .5 ELE .5 | 0.3 | 0 | 4   | 0/2 | Universal waste; lamp or ballast, removed and recycled | pcb ballast;mercury lamps
+* ABATE-CLEAR    | 02 82 13 | EA | -           | 0    | 0  | 450 | 0/1 | Air monitoring; clearance sampling, per work area | clearance test
+d areas | Separate work areas | EA | 0 | Each gets a decontamination unit and clearance
+d area_l | Work area size, length | FT | 0 |
+d area_w | Work area size, width | FT | 0 |
+d area_h | Work area size, height | FT | 9 |
+~ abate_contain | areas * (2 * area_l * area_w + 2 * (area_l + area_w) * area_h)
+= ABATE-DECON | abate_decon + areas
+= ABATE-CLEAR | abate_clear + areas
+= HAZ-DISPOSAL | haz_disposal + (abate_acm_flr * 0.04 + abate_acm_surf * 0.1 + abate_acm_pipe * 0.3 + abate_acm_roof * 0.06 + abate_contain * 0.01) / 27
+# Setup and containment | ABATE-NOTIFY, ABATE-DECON, ABATE-CONTAIN
+# Asbestos | ABATE-ACM-PIPE, ABATE-ACM-MECH, ABATE-ACM-FLR, ABATE-ACM-SURF, ABATE-ACM-ROOF, ABATE-ACM-WIN
+# Lead, mold and universal waste | ABATE-LBP, ABATE-MOLD, ABATE-PCB
+# Monitoring, clearance and disposal | AIR-MONITOR, ABATE-CLEAR, HAZ-DISPOSAL
+i Notifications, work plan and worker decontamination units
+i Manifested transport and disposal of the materials listed
+x Replacement of materials removed
+x Emergency or after-hours response
+n The hazardous materials survey for the job, your state's rules and fees, and disposal quotes. No book in the library covers abatement production.
+
+@ 03-concrete
+* CONC-ELEV      | 03 30 00 | CY | CAR .45 LAB .25 CEM .1 IRW .2 | 6.5 | 28 | 390 | 1/3 | Elevated structural slab and beams; formed, reinforced and placed | suspended slab
+* CONC-DOWEL     | 03 21 00 | EA | CAR 1       | 0.25 | 0.5 | 6   | 0/1 | Dowels; drilled and epoxied | epoxy dowel
+* CONC-ISO-JT    | 03 15 00 | LF | CEM 1       | 0.03 | 0   | 1.1 | 0/1 | Slab joints; isolation or expansion, filler and sealant | expansion joint
+* CONC-TURNDOWN  | 03 30 00 | LF | CAR .4 LAB .35 CEM .15 IRW .1 | 0.22 | 0.4 | 11 | 0/1 | Slab edge; thickened turndown | turndown
+* CONC-SOG4      | 03 30 00 | SF | CEM .4 LAB .4 CAR .1 IRW .1 | 0.05 | 0 | 3.98 | 0/1 | Slab on grade, house; 4 in with mesh, on vapor retarder and 4 in stone | house slab;garage slab
+* CONC-HOT-COLD  | 03 30 00 | CY | LAB 1       | 0.15 | 3   | 9   | 0/0 | Weather protection of concrete; hot or cold | winter concrete
+d col_n | Columns | EA | 0 |
+d col_w | Column size, square | IN | 18 |
+d col_h | Column height | FT | 12 |
+d elev_sf | Elevated structural slab | SF | 0 |
+d elev_t | Elevated slab average thickness with beams | IN | 10 |
+d weather | Share of concrete placed in hot or cold weather | % | 0 |
+~ conc_col | col_n * (col_w / 12) ** 2 * col_h / 27
+= CONC-ELEV | conc_elev + elev_sf * elev_t / 324
+= CONC-HOT-COLD | (ftg_lf * ftg_w * ftg_d / 27 + spread * spread_l * spread_l * spread_d / 27 + wall_lf * wall_h * wall_t / 324 + sog_sf * 0.0185 + deck_sf * 0.014 + conc_col + conc_elev + elev_sf * elev_t / 324) * weather / 100
+# Footings and foundations | CONC-FTG, CONC-WALL, CONC-GRBEAM, CONC-PIER, CONC-LEAN, WATERSTOP
+# Slabs | CONC-SOG, CONC-SOG4, SLAB-BASE, CONC-TURNDOWN, CONC-SLAB-DECK, CONC-PAD, CONC-TOPPING, CONC-JOINT, CONC-ISO-JT, CONC-CURE
+# Columns, elevated slabs and stairs | CONC-COL, CONC-ELEV, CONC-STAIR
+# Forming, placing and finishing priced apart | FORM-SFCA, CONC-PLACE, CONC-FINISH
+# Reinforcing and embedded items | REBAR, REBAR-EPOXY, CONC-DOWEL, ANCHOR-BOLT, GROUT-PLATE
+# Finishes, pumping and weather | CONC-PUMP, CONC-HOT-COLD, FLR-POLISH, FLR-SEAL, FORM-LINER
+i Setting of anchor bolts and embeds furnished by others
+x Excavation, backfill and subgrade preparation
+x Moisture mitigation for floor finishes
+n Ready-mix, rebar and form prices from your suppliers.
+
+@ 03-precast
+* PC-DT        | 03 41 16 | SF  | IRS .6 OPC .2 LAB .2 | 0.022 | 1.3 | 14  | 10/18 | Precast deck units; double tee, per SF of deck | double tee
+* PC-BEAM      | 03 41 13 | LF  | IRS .6 OPC .3 LAB .1 | 0.35  | 14  | 210 | 10/18 | Precast framing; beam | inverted tee
+* PC-COL       | 03 41 13 | LF  | IRS .6 OPC .3 LAB .1 | 0.4   | 16  | 190 | 10/18 | Precast framing; column | precast column
+* PC-JOINT     | 07 92 00 | LF  | PNT 1        | 0.05 | 0.05 | 1.3 | 0/1 | Precast joint sealant; with backer rod, one side | panel caulking
+* PC-CONN      | 03 45 00 | EA  | IRS 1        | 1    | 4    | 32  | 1/3 | Panel connection; field welded or bolted | weld plate
+* PC-GROUT     | 03 62 00 | LF  | CEM .5 LAB .5 | 0.06 | 0   | 1.2 | 0/1 | Precast grouting; key or base joint | grout key
+* PC-CRANE     | 01 54 19 | DAY | OPC 1        | 10   | 1900 | 0   | 0/2 | Erection crane, precast; with operator, per day | crane
+* PC-BRACE     | 03 47 13 | EA  | CAR 1        | 1    | 28   | 12  | 0/2 | Tilt-up brace; set and removed | tilt brace
+* PC-MOB       | 01 71 13 | EA  | IRS .5 OPC .5 | 16  | 2800 | 0   | 1/3 | Mobilization, precast; crane and erection crew | crane mobilization
+* PC-CULVERT   | 33 42 13 | LF  | LAB .4 OPE .3 OPC .3 | 0.9 | 28 | 620 | 6/12 | Box culvert, precast; 8 x 6 ft, trench separate | box culvert
+d pan_lf | Wall length in panels | LF | 0 |
+d pan_ht | Panel height | FT | 30 |
+d pan_w | Panel width | FT | 25 |
+d pan_open | Openings in those walls | SF | 0 |
+d pan_type | Panel type (1 = tilt-up, 2 = architectural precast) |  | 1 |
+d pan_day | Panels set per crane day | EA | 14 |
+d plank_sf | Floor or roof in hollow-core plank | SF | 0 |
+~ pc_tiltup | (max(0, pan_lf * pan_ht - pan_open) if pan_type == 1 else 0)
+~ pc_panel | (max(0, pan_lf * pan_ht - pan_open) if pan_type == 2 else 0)
+~ pc_hollowcore | plank_sf
+= PC-JOINT | pc_joint + (2 * ceil(pan_lf / pan_w) * pan_ht if pan_lf > 0 else 0)
+= PC-CONN | pc_conn + (4 * ceil(pan_lf / pan_w) if pan_lf > 0 else 0)
+= PC-BRACE | pc_brace + (2 * ceil(pan_lf / pan_w) if pan_lf > 0 and pan_type == 1 else 0)
+= PC-GROUT | pc_grout + pan_lf + pc_hollowcore / 4
+= PC-CRANE | pc_crane + (ceil(ceil(pan_lf / pan_w) / pan_day) if pan_lf > 0 and pan_type == 1 else 0)
+# Wall panels | PC-TILTUP, PC-PANEL, PC-CONN, PC-JOINT, PC-BRACE
+# Floors, roofs and frame | PC-HOLLOWCORE, PC-DT, PC-BEAM, PC-COL, PC-STAIR, PC-GROUT
+# Site structures | PC-CULVERT
+# Crane and mobilization | PC-CRANE, PC-MOB
+i Engineering of the units, connections and lifting points
+i Erection crane, bracing and grouting as listed
+x Foundations and embedded items cast by others
+x Concrete topping unless listed
+n A plant quote for units and delivery, and a precast erection reference. The library has little on erection rates.
+
+@ 04-masonry
+* CMU-BONDBM   | 04 22 00 | LF | BRK .6 LAB .4 | 0.12 | 0.1 | 5.5 | 0/2 | Concrete block bond beam; grouted and reinforced | bond beam
+* CMU-CJ       | 04 05 23 | LF | BRK 1         | 0.05 | 0   | 2.4 | 0/1 | Masonry control joint; gasket, backer rod and sealant | control joint
+* MAS-CLEAN    | 04 01 20 | SF | LAB .5 BRK .5 | 0.01 | 0.03 | 0.08 | 0/0 | Masonry cleaning; washdown of new work | acid wash
+* MAS-CAP      | 04 72 00 | LF | BRK .6 LAB .4 | 0.25 | 0   | 26  | 3/6 | Wall cap; precast or stone | coping stone
+d cw_lf | Block wall length | LF | 0 |
+d cw_ht | Block wall height | FT | 10 |
+d cw_open | Openings in the block walls | SF | 0 |
+d cw_size | Block width (6, 8 or 12) | IN | 8 |
+d bb_rows | Bond beam courses in the height | EA | 2 |
+d cj_sp | Control joint spacing | FT | 25 |
+d scaf_ht | Add scaffold when the wall is taller than | FT | 5 |
+~ cmu_8 | (max(0, cw_lf * cw_ht - cw_open) if cw_size == 8 else 0)
+~ cmu_12 | (max(0, cw_lf * cw_ht - cw_open) if cw_size == 12 else 0)
+~ cmu_6 | (max(0, cw_lf * cw_ht - cw_open) if cw_size == 6 else 0)
+= CMU-BONDBM | cmu_bondbm + cw_lf * bb_rows
+= CMU-CJ | cmu_cj + (max(0, ceil(cw_lf / cj_sp) - 1) * cw_ht if cw_lf > 0 else 0)
+= GEN-SCAFFOLD | gen_scaffold + (cw_lf * cw_ht if cw_ht > scaf_ht else 0)
+# Block walls | CMU-8, CMU-12, CMU-6, CMU-GROUT, MAS-JR, CMU-BONDBM, CMU-CJ
+# Brick and stone | BRICK-VEN, STONE-VEN, MFG-STONE, CAST-STONE, MAS-CAP, GLASS-BLOCK
+# Veneer accessories and openings | MAS-ANCHOR, STL-LINTEL, SHELF-ANGLE, FLASH-THRU, MAS-WEEP, BRICK-EJ, BRICK-SILL
+# Repair, cleaning, scaffold and mock-up | REPOINT, MAS-CLEAN, GEN-SCAFFOLD, MAS-MOCKUP
+i Masonry scaffold and lintels set in masonry as listed
+x Structural steel shelf angles attached to the frame unless listed
+x Cold weather enclosures and heat unless listed
+n Brick, block and stone quotes. The Brick Industry Association notes already drive the veneer lines.
+
+@ 05-metals
+* STL-CRANE    | 01 54 19 | DAY | OPC 1         | 10   | 1700 | 0   | 0/2 | Erection crane, steel; with operator, per day | crane
+* STL-MOMENT   | 05 12 00 | EA  | IRS 1         | 6    | 25   | 90  | 0/2 | Moment connection; field welded | moment frame
+* STL-DWG      | 05 12 00 | TON | -             | 0    | 0    | 120 | 3/6 | Steel shop drawings; with connection design | detailing
+* STL-DECK-CLOS| 05 31 00 | LF  | IRS 1         | 0.05 | 0    | 3.5 | 2/5 | Deck accessories; closure and pour stop | pour stop;edge angle
+* STL-ROOF-FRM | 05 50 00 | EA  | IRS 1         | 3.5  | 10   | 190 | 2/5 | Roof opening frame; angles welded to the structure | roof frame
+* STL-CABLE    | 05 73 00 | LF  | IRS 1         | 0.9  | 0    | 165 | 5/10 | Railing, decorative; stainless cable or glass infill | cable rail
+* STL-PLATFORM | 05 53 00 | SF  | IRS 1         | 0.2  | 2    | 58  | 5/10 | Platform or mezzanine; steel with grating | catwalk;mezzanine
+* STL-TOUCHUP  | 05 05 13 | SF  | PNT 1         | 0.006 | 0   | 0.05 | 0/1 | Shop primer touch-up; after erection, per SF of floor | field touch-up
+d flights | Stair flights | EA | 0 |
+d risers | Risers in a flight | EA | 11 |
+d stair_rail | Rail per flight, both sides | LF | 24 |
+d tons_day | Steel erected per crane day | TON | 12 |
+d roof_frames | Roof units that need frames | EA | 0 |
+~ stl_stair | flights * risers
+~ stl_guard | flights * stair_rail
+= STL-DWG | stl_struct + frame_sf * steel_psf / 2000
+= STL-CRANE | stl_crane + (ceil((stl_struct + frame_sf * steel_psf / 2000) / tons_day) if stl_struct + frame_sf > 0 else 0)
+= STL-ROOF-FRM | stl_roof_frm + roof_frames
+= STL-TOUCHUP | frame_sf
+# Frame | STL-STRUCT, STL-JOIST, STL-MOMENT, STL-CRANE, STL-DWG, STL-TOUCHUP
+# Deck | STL-DECK, STL-DECK-COMP, STL-STUD-SHEAR, STL-DECK-CLOS, STL-ROOF-FRM
+# Stairs, rails, ladders and platforms | STL-STAIR, RAIL-PIPE, STL-GUARD, STL-CABLE, STL-LADDER, STL-GRATING, STL-PLATFORM
+# Miscellaneous metals | STL-MISC, STL-GALV, STL-LINTEL, STL-BOLLARD, STL-EMBED
+# Cold-formed framing | CFMF-WALL, CFMF-TRUSS
+i Erection crane and shop drawings as listed
+x Special inspection and testing
+x Concrete fill in stairs and deck
+t industrial | steel_psf=8
+t office,health,school | steel_psf=12
+t datacenter | steel_psf=16
+n Fabricator quotes per ton by weight class, and tonnage from the framing plans instead of pounds per SF.
+
+@ 06-wood
+* WD-SILL      | 06 11 00 | LF | CAR 1         | 0.04 | 0   | 3.2 | 0/2 | Sill plate; treated, with sealer and anchors | mudsill
+* WD-HEADER    | 06 11 00 | EA | CAR 1         | 1    | 0   | 38  | 0/2 | Framed opening; header, king and jack studs | header
+* WD-POST      | 06 11 00 | EA | CAR 1         | 0.9  | 0   | 48  | 0/2 | Wood post; with base and cap | column
+* WD-HARDWARE  | 06 05 23 | SF | CAR 1         | 0.004 | 0  | 0.35 | 0/2 | Framing connectors; hangers, straps and hold-downs, per SF of floor | hangers
+* WD-BLOCKING  | 06 11 00 | SF | CAR 1         | 0.003 | 0  | 0.12 | 0/1 | Wall blocking; fire and lateral, per SF of wall | fire blocking
+* WD-CROWN     | 06 22 00 | LF | CAR 1         | 0.08 | 0   | 3.6 | 1/2 | Millwork, molding; crown or chair rail | crown
+* WD-WINTRIM   | 06 22 00 | EA | CAR 1         | 1    | 0   | 35  | 1/2 | Window trim; stool, apron and casing | window casing
+* WD-RAIL      | 06 43 00 | LF | CAR 1         | 0.5  | 0   | 48  | 2/4 | Stair rail, wood; with balusters | balustrade
+* WD-CAB       | 06 41 00 | LF | CAR 1         | 0.9  | 0   | 260 | 5/9 | Cabinets; kitchen or bath, base or wall | cabinets
+* WD-DOOR-HANG | 08 14 00 | EA | CAR 1         | 1.5  | 0   | 260 | 1/4 | Interior door, prehung; with hardware, by the carpenter | prehung door
+d wall_lf | Framed wall length, all floors | LF | 0 | Outside and inside
+d wall_ht | Wall height | FT | 9 |
+d wall_6 | Share of that wall in 2x6 | % | 30 |
+d floor_sf | Framed floor area | SF | 0 |
+d wall_openings | Door and window openings | EA | 0 |
+d base_rooms | Rooms to trim | EA | 0 |
+d base_per | Base per room | LF | 45 |
+~ wd_wall_2x4 | wall_lf * wall_ht * (100 - wall_6) / 100
+~ wd_wall_2x6 | wall_lf * wall_ht * wall_6 / 100
+~ wd_ijoist | floor_sf
+~ wd_sheath_wall | wall_lf * wall_ht * wall_6 / 100
+~ wd_base | base_rooms * base_per
+= WD-HEADER | wd_header + wall_openings
+= WD-HARDWARE | floor_sf + roof_plan_sf
+= WD-BLOCKING | wall_lf * wall_ht
+# Wall framing | WD-WALL-2X4, WD-WALL-2X6, WD-HEADER, WD-BLOCKING, WD-SILL, WD-POST, WD-SHEATH-WALL, MISC-BLOCK
+# Floor and roof framing | WD-IJOIST, WD-SUBFLOOR, WD-TRUSS, WD-RAFTER, WD-SHEATH-ROOF, WD-LVL, WD-GLULAM, WD-HARDWARE
+# Trim, stairs and doors | WD-BASE, WD-CASING, WD-CROWN, WD-WINTRIM, WD-DOOR-HANG, WD-STAIR, WD-RAIL, WD-SHELF, WD-PANEL
+# Cabinets and tops | WD-CAB, CW-PLAM, CW-CTOP
+# Exterior decks | WD-DECK
+i Framing connectors, fasteners and sill sealer
+x Structural steel posts and beams
+x Painting and finishing of wood
+n Current lumber and truss quotes, and your framing hours per SF by house type.

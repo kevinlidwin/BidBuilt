@@ -1,0 +1,82 @@
+// Items from the controls, security, environmental and entry gate round of Dec 26 2026 (list 293): free federal guidance, BidLine's
+// library notes. The notes give kinds of work, not hours or prices: hours are BidLine's own task build-ups and materials are 2026
+// starter assumptions to replace with quotes (change list section 297). Every quantity is typed.
+@ 25-automation
+* BAS-ROUTER     | 25 11 00 | EA  | ELE 1         | 5     | 0    | 1150 | 2/6 | Network devices, controls; router between a device bus and the building network, set up | bacnet router
+* BAS-SEGMENT    | 25 11 00 | EA  | ELE 1         | 4     | 0    | 90   | 1/3 | Network devices, controls; bus segment ended, biased and tested, up to 32 devices | mstp segment
+* BAS-MAPPING    | 25 11 00 | EA  | ELE 1         | 8     | 0    | 0    | 0/2 | Network devices, controls; points mapped through a gateway, per 50 points | point mapping
+* BAS-HANDOFF    | 25 11 00 | EA  | ELE 1         | 3     | 0    | 130  | 1/3 | Network devices, controls; one signal passed by wire between two systems, relay or isolator at both ends | hardwired interface
+* BAS-GUARDSW    | 25 11 00 | EA  | ELE 1         | 14    | 0    | 2600 | 3/8 | Network devices, controls; managed switch as the one connection of the building, set to allow listed traffic only | controls firewall
+* BAS-SCREEN     | 25 14 00 | EA  | ELE 1         | 4     | 0    | 1300 | 3/7 | Control panel; local display on the panel door, set up | panel touch screen
++ Controllers, panels and network | BAS-ROUTER, BAS-SEGMENT, BAS-MAPPING, BAS-HANDOFF, BAS-GUARDSW, BAS-SCREEN
+* BAS-GRAPHIC    | 25 05 00 | EA  | ELE 1         | 5     | 0    | 0    | 0/2 | Controls services; one screen for a floor or a machine, drawn and linked | graphic screen
+* BAS-TREND      | 25 05 00 | EA  | ELE 1         | 4     | 0    | 0    | 0/1 | Controls services; trends set up, per 100 points | trend logs
+* BAS-LICENSE    | 25 05 00 | EA  | -             | 0     | 0    | 5500 | 2/6 | Controls services; software points and engineering tool in the owner's name, an allowance until a quote replaces it | controls software license
+* BAS-SECPAPER   | 25 05 00 | EA  | ELE .6 MGR .4 | 30    | 0    | 0    | 0/3 | Controls services; security papers, passwords changed, closed ports, backup of all files, per building | controls cyber security
+* BAS-SURVEY     | 25 05 00 | EA  | ELE 1         | 24    | 0    | 0    | 0/2 | Controls services; survey of the controls in an existing building, with a points list | controls survey
+* BAS-ASBUILT    | 25 05 00 | EA  | MGR .5 ELE .5 | 12    | 0    | 0    | 0/2 | Controls services; as-built points list handed over for a central system | points list
++ Programming, checkout and training | BAS-GRAPHIC, BAS-TREND, BAS-LICENSE, BAS-SECPAPER, BAS-SURVEY, BAS-ASBUILT
+
+@ 28-security
+* SEC-CONTACT    | 28 16 00 | EA  | ELE 1         | 1.5   | 0    | 45   | 1/3 | Intrusion detection; hidden door switch, wired | recessed door contact
+* SEC-CONTACT-OH | 28 16 00 | EA  | ELE 1         | 2.2   | 0    | 95   | 1/3 | Intrusion detection; switch pair on an overhead door with brackets | overhead door contact
+* SEC-MOTION     | 28 16 00 | EA  | ELE 1         | 1.8   | 0    | 130  | 1/3 | Intrusion detection; motion detector, heat and microwave in one, wired and walk tested | dual technology detector
+* SEC-GLASS      | 28 16 00 | EA  | ELE 1         | 1.5   | 0    | 85   | 1/3 | Intrusion detection; glass break sensor | glass break detector
+* SEC-BEAMDET    | 28 16 00 | EA  | ELE 1         | 5     | 0    | 520  | 2/5 | Intrusion detection; light beam pair, to 200 ft | photoelectric beam
+* SEC-SIREN      | 28 16 00 | EA  | ELE 1         | 2     | 0    | 120  | 1/3 | Intrusion detection; siren with strobe | alarm siren
+* SEC-EXPAND     | 28 16 00 | EA  | ELE 1         | 2     | 0    | 190  | 1/3 | Intrusion detection; input block for eight more sensors | zone expander
++ Intrusion | SEC-CONTACT, SEC-CONTACT-OH, SEC-MOTION, SEC-GLASS, SEC-BEAMDET, SEC-SIREN, SEC-EXPAND
+* SEC-FENCESENS  | 28 16 00 | LF  | ELE 1         | 0.05  | 0.2  | 9    | 6/12 | Perimeter alarm; sensor cable tied to a sound fence, tuned | fence sensor
+* SEC-BURIEDSENS | 28 16 00 | LF  | ELE .7 LAB .3 | 0.09  | 0.5  | 24   | 8/14 | Perimeter alarm; buried pair of sensor cables, trench apart, tuned | buried sensor cable
+* SEC-MWLINK     | 28 16 00 | EA  | ELE .7 LAB .3 | 22    | 200  | 5200 | 6/12 | Perimeter alarm; microwave pair on posts, to about 400 ft | microwave barrier
+* SEC-FIELDBOX   | 28 16 00 | EA  | ELE 1         | 14    | 60   | 2400 | 4/8 | Perimeter alarm; weatherproof field box on a pad with supply, battery, lock and tamper switch | field panel enclosure
+# Fence and yard alarm | SEC-FENCESENS, SEC-BURIEDSENS, SEC-MWLINK, SEC-FIELDBOX
+* SEC-READER2    | 28 13 00 | EA  | ELE 1         | 4     | 0    | 480  | 3/6 | Access control; second reader to log the way out | exit reader
+* SEC-FATIE      | 28 13 00 | EA  | ELE 1         | 7     | 0    | 180  | 1/3 | Access control; tie to the fire alarm that frees the doors, both panels programmed and tested | fire alarm door release
+* SEC-BADGE      | 28 13 00 | EA  | ELE 1         | 8     | 0    | 5200 | 3/7 | Access control; badge station with camera, printer and starter cards | badge printer
+* SEC-LANE       | 28 13 00 | EA  | IRW .5 ELE .5 | 26    | 100  | 23000 | 12/22 | Access control; lobby lane with moving glass, reader and base plate | optical turnstile;speed gate
++ Access control | SEC-READER2, SEC-FATIE, SEC-BADGE, SEC-LANE
+* SEC-CAMPOLE    | 28 23 00 | EA  | ELE .6 LAB .4 | 18    | 250  | 2600 | 6/14 | Video surveillance; pole for a camera with base, box and surge protection | camera pole
+* SEC-CAMTHERM   | 28 23 00 | EA  | ELE 1         | 9     | 25   | 6500 | 6/14 | Video surveillance; heat-seeing camera, an allowance until a quote replaces it | thermal camera
+* SEC-CAMAIM     | 28 23 00 | EA  | ELE 1         | 0.8   | 5    | 0    | 0/1 | Video surveillance; night visit to aim and focus, per camera | camera aiming
+* SEC-WALLSCREEN | 28 23 00 | EA  | ELE 1         | 8     | 0    | 3400 | 3/7 | Video surveillance; viewing place with two screens, desk apart | video workstation
+* SEC-POESW      | 28 05 00 | EA  | ELE 1         | 4     | 0    | 1500 | 3/8 | Security network; switch that feeds cameras, 24 port | poe switch
+* SEC-FIBERCONV  | 28 05 00 | EA  | ELE 1         | 4     | 0    | 520  | 2/6 | Security network; pair of fiber converters for a far camera | media converter
++ Video | SEC-CAMPOLE, SEC-CAMTHERM, SEC-CAMAIM, SEC-WALLSCREEN, SEC-POESW, SEC-FIBERCONV
+* SEC-DOORSURVEY | 28 05 00 | EA  | ELE 1         | 0.8   | 0    | 0    | 0/1 | Security services; one existing door looked at, with frame, fire label and hardware listed | door survey
+* SEC-BURNIN     | 28 08 00 | EA  | ELE 1         | 0.7   | 0    | 0    | 0/1 | Security services; walk tests, burn-in and report, per zone | acceptance test
++ Programming | SEC-DOORSURVEY, SEC-BURNIN
+n Who ties the electric locks to the fire alarm: there is work at both panels, and both bidders tend to leave it out.
+
+@ 08-openings
+* SEC-STRIKE     | 08 71 00 | EA  | CAR .7 ELE .3 | 2.5   | 0    | 320  | 3/7 | Door hardware, electric; strike in an existing or new frame, with cover plate | electric strike
+* SEC-ELOCK      | 08 71 00 | EA  | CAR .7 ELE .3 | 3.5   | 0    | 980  | 4/8 | Door hardware, electric; lock set with wire hinge, reader apart | electric lockset
+* SEC-MAGLOCK    | 08 71 00 | EA  | CAR .4 ELE .6 | 4.5   | 0    | 620  | 3/7 | Door hardware, electric; magnet with release button and exit sensor | magnetic lock
+* SEC-REXBAR     | 08 71 00 | EA  | CAR 1         | 1     | 0    | 170  | 2/6 | Door hardware, electric; switch kit in an exit device | request to exit bar
++ Hardware | SEC-STRIKE, SEC-ELOCK, SEC-MAGLOCK, SEC-REXBAR
+n Whether doors and frames come from the shop already cut for strikes, switches and wires.
+
+@ 34-transportation
+* GATE-ARM       | 34 71 13 | EA  | ELE .5 LAB .3 IRS .2 | 22 | 150 | 5200 | 6/12 | Vehicle entrance; gate arm with loops, set on a base | parking gate;barrier arm
+* GATE-GUARDBOOTH | 13 34 00 | EA | CAR .4 ELE .4 LAB .2 | 26 | 600 | 21000 | 10/18 | Vehicle entrance; factory-built guard booth, heated and wired, set on its slab | guard shack;guardhouse
+* GATE-LANESIGNAL | 34 41 00 | EA | ELE 1         | 7     | 50   | 850  | 4/8 | Vehicle entrance; red and green lane signal, wired | lane signal
+* GATE-SIGN      | 34 71 13 | EA  | ELE .6 LAB .4 | 20    | 250  | 7500 | 8/14 | Vehicle entrance; changing message sign at the lane | message board
+* GATE-ISLAND    | 32 16 13 | LF  | CEM .4 LAB .4 CAR .2 | 0.6 | 4   | 38   | 0/2 | Vehicle entrance; raised lane island with curb, fill and spare conduits, about 5 ft wide | toll island
+# Guarded vehicle entrance | GATE-ARM, GATE-GUARDBOOTH, GATE-LANESIGNAL, GATE-SIGN, GATE-ISLAND
+
+@ 02-abatement
+* ABATE-HGTSTAT  | 02 84 16 | EA  | HAZ .5 ELE .5 | 0.35  | 0    | 9    | 0/2 | Universal waste; mercury thermostat, exit sign or smoke detector taken down and sent off | mercury thermostat
+* ABATE-PCBCAULK | 02 84 00 | LF  | HAZ 1         | 0.16  | 0.6  | 4.5  | 1/3 | PCB removal; caulk cut out at joints, with waste | pcb caulk
+* ABATE-HOTWORK  | 02 83 00 | LF  | HAZ 1         | 0.12  | 0.4  | 1.4  | 0/2 | Lead paint; strip cleaned on old steel before cutting or welding | lead paint hot work
+* ABATE-DROPPINGS | 01 74 00 | SF | HAZ 1         | 0.03  | 0.15 | 0.5  | 0/2 | Cleaning before demolition; bird, bat or rodent droppings wetted, bagged and disposed | guano removal
++ Lead, mold and universal waste | ABATE-HGTSTAT, ABATE-PCBCAULK, ABATE-HOTWORK, ABATE-DROPPINGS
+* ABATE-LEADTEST | 02 83 00 | EA  | -             | 0     | 0    | 140  | 0/2 | Lead paint; waste leaching test or paint sample at a laboratory | tclp test
+* ABATE-WIPE     | 02 82 13 | EA  | -             | 0     | 0    | 420  | 0/2 | Air monitoring; set of wipe samples for metal dust in an old shop | wipe samples
+* ABATE-MOLDPLAN | 02 85 00 | EA  | -             | 0     | 0    | 1900 | 1/3 | Mold remediation; hygienist's plan and check after cleaning | mold protocol
++ Monitoring, clearance and disposal | ABATE-LEADTEST, ABATE-WIPE, ABATE-MOLDPLAN
+* UST-CLOSE      | 02 65 00 | EA  | -             | 0     | 0    | 9500 | 2/6 | Underground storage tank closed in place; pumped, cleaned, filled, pipes capped, report, about 2,000 gal | tank abandonment
+* UST-SLUDGE     | 02 65 00 | GAL | -             | 0     | 0    | 3.6  | 0/2 | Underground storage tank; old product, sludge and wash water pumped and disposed | tank sludge
+* SOIL-WASTETEST | 02 61 13 | EA  | -             | 0     | 0    | 850  | 1/2 | Regulated soil; sample with waste tests for the landfill | waste characterization
+* SOIL-CHLORDANE | 02 61 13 | CY  | LAB .5 OPE .5 | 0.18  | 9    | 2    | 0/2 | Regulated soil; strip with old termite poison dug and put back or hauled apart | termiticide soil
+* RADON-TEST     | 31 21 13 | EA  | -             | 0     | 0    | 160  | 0/12 | Radon mitigation; long test with device and laboratory | radon test
+# Tanks, soil and radon checks | UST-CLOSE, UST-SLUDGE, SOIL-WASTETEST, SOIL-CHLORDANE, RADON-TEST

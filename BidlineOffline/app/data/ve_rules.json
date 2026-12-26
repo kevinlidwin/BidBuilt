@@ -1,0 +1,239 @@
+[
+ {
+  "id": "VE-01",
+  "kind": "swap",
+  "match": [
+   "FLR-PT"
+  ],
+  "alt": "FLR-LVT",
+  "share": 0.7,
+  "title": "Porcelain tile to LVT outside wet areas",
+  "tradeoff": "Keep porcelain at restroom floors; LVT has lower durability under heavy rolling loads.",
+  "approval": "Architect / tenant design"
+ },
+ {
+  "id": "VE-02",
+  "kind": "swap",
+  "match": [
+   "CLG-GWB"
+  ],
+  "alt": "CLG-ACT",
+  "share": 0.6,
+  "title": "GWB ceiling to ACT where a hard lid is not required",
+  "tradeoff": "Check rated assemblies and restroom humidity; ACT gives above-ceiling access.",
+  "approval": "Architect"
+ },
+ {
+  "id": "VE-03",
+  "kind": "swap",
+  "match": [
+   "PART-600-2S"
+  ],
+  "alt": "PART-362-2S",
+  "share": 0.5,
+  "title": "6in studs to 3-5/8in where there is no plumbing or height need",
+  "tradeoff": "Confirm limiting heights and deflection; keep 6in at wet walls and chases.",
+  "approval": "Architect / engineer"
+ },
+ {
+  "id": "VE-04",
+  "kind": "pct",
+  "match": [
+   "PART-362-2S",
+   "PART-600-2S",
+   "PART-362-1S"
+  ],
+  "mat_pct": 0.1,
+  "lab_pct": 0.0,
+  "lead_delta": 0,
+  "title": "25ga equivalent (EQ) studs for non-rated partitions under 14ft",
+  "tradeoff": "Not for rated walls or walls carrying casework; confirm with limiting-height tables.",
+  "approval": "Architect"
+ },
+ {
+  "id": "VE-05",
+  "kind": "swap",
+  "match": [
+   "FLR-LVT"
+  ],
+  "alt": "FLR-SEAL",
+  "share": 0.25,
+  "title": "Sealed concrete in stockroom and back of house instead of LVT",
+  "tradeoff": "Requires sound slab; may need grinding and crack repair.",
+  "approval": "Tenant design"
+ },
+ {
+  "id": "VE-06",
+  "kind": "pct",
+  "match": [
+   "DOOR-HM",
+   "DOOR-WD"
+  ],
+  "mat_pct": 0.08,
+  "lab_pct": 0.0,
+  "lead_delta": -4,
+  "title": "Standardize hardware sets to stocked distributor product",
+  "tradeoff": "Fewer finish and function options; keep keying requirements.",
+  "approval": "Owner / tenant standards"
+ },
+ {
+  "id": "VE-07",
+  "kind": "pct",
+  "match": [
+   "EL-PANEL",
+   "EL-XFMR"
+  ],
+  "mat_pct": 0.0,
+  "lab_pct": 0.0,
+  "lead_delta": -8,
+  "title": "Release panelboards and transformers at award (owner direct purchase)",
+  "tradeoff": "Commits funds early; needs approved submittals fast.",
+  "approval": "Owner"
+ },
+ {
+  "id": "VE-08",
+  "kind": "pct",
+  "match": [
+   "HV-RTU"
+  ],
+  "mat_pct": 0.7,
+  "lab_pct": 0.5,
+  "lead_delta": -14,
+  "title": "Reuse existing rooftop units after a condition survey",
+  "tradeoff": "Remaining life risk; budget for servicing and new controls.",
+  "approval": "Landlord / owner"
+ },
+ {
+  "id": "VE-09",
+  "kind": "pct",
+  "match": [
+   "SF-ALUM"
+  ],
+  "mat_pct": 0.12,
+  "lab_pct": 0.05,
+  "lead_delta": -4,
+  "title": "Standard stocked storefront system instead of custom profiles",
+  "tradeoff": "Limited sightline and finish choices.",
+  "approval": "Architect / landlord"
+ },
+ {
+  "id": "VE-10",
+  "kind": "pct",
+  "match": [
+   "LT-DOWN",
+   "LT-TROFFER",
+   "LT-EXIT",
+   "LT-EM"
+  ],
+  "mat_pct": 0.2,
+  "lab_pct": 0.0,
+  "lead_delta": -4,
+  "title": "Spec-grade equivalent fixtures from a stocking distributor",
+  "tradeoff": "Photometrics and finish must be approved as equals.",
+  "approval": "Lighting designer / tenant"
+ },
+ {
+  "id": "VE-11",
+  "kind": "pct",
+  "match": [
+   "LT-TRACK"
+  ],
+  "mat_pct": 0.15,
+  "lab_pct": 0.1,
+  "lead_delta": -2,
+  "title": "Reduce track runs; use monopoints where merchandising allows",
+  "tradeoff": "Less flexibility for future merchandising.",
+  "approval": "Tenant visual merchandising"
+ },
+ {
+  "id": "VE-12",
+  "kind": "pct",
+  "match": [
+   "CW-PLAM"
+  ],
+  "mat_pct": 0.25,
+  "lab_pct": 0.15,
+  "lead_delta": -4,
+  "title": "Modular stock casework instead of custom millwork",
+  "tradeoff": "Fixed sizes; brand-specific details lost.",
+  "approval": "Tenant design"
+ },
+ {
+  "id": "VE-13",
+  "kind": "pct",
+  "match": [
+   "FRP"
+  ],
+  "mat_pct": 0.35,
+  "lab_pct": 0.1,
+  "lead_delta": -1,
+  "title": "Epoxy paint instead of FRP in stockroom",
+  "tradeoff": "Less impact resistance; check health code where food is handled.",
+  "approval": "Tenant / health dept."
+ },
+ {
+  "id": "VE-14",
+  "kind": "pct",
+  "match": [
+   "WT-CER"
+  ],
+  "mat_pct": 0.4,
+  "lab_pct": 0.4,
+  "lead_delta": 0,
+  "title": "Limit wall tile to wet walls at 4ft high",
+  "tradeoff": "Less finished look in restrooms.",
+  "approval": "Tenant design"
+ },
+ {
+  "id": "VE-15",
+  "kind": "pct",
+  "match": [
+   "FP-HEAD"
+  ],
+  "mat_pct": 0.25,
+  "lab_pct": 0.0,
+  "lead_delta": -1,
+  "title": "Semi-recessed standard heads instead of concealed",
+  "tradeoff": "Visible heads at sales floor ceiling.",
+  "approval": "Tenant / landlord FP vendor"
+ },
+ {
+  "id": "VE-16",
+  "kind": "pct",
+  "match": [
+   "HV-DUCT"
+  ],
+  "mat_pct": 0.2,
+  "lab_pct": 0.2,
+  "lead_delta": 0,
+  "title": "Reuse existing trunk duct; flex runouts up to 6ft",
+  "tradeoff": "Static pressure check by the mechanical engineer.",
+  "approval": "Mechanical engineer"
+ },
+ {
+  "id": "VE-17",
+  "kind": "pct",
+  "match": [
+   "PNT-WALL"
+  ],
+  "mat_pct": 0.1,
+  "lab_pct": 0.1,
+  "lead_delta": 0,
+  "title": "One field color; drop accent and feature-wall colors",
+  "tradeoff": "Brand look reduced.",
+  "approval": "Tenant design"
+ },
+ {
+  "id": "VE-18",
+  "kind": "pct",
+  "match": [
+   "FLR-CPT"
+  ],
+  "mat_pct": 0.15,
+  "lab_pct": 0.0,
+  "lead_delta": -3,
+  "title": "Running-line carpet tile instead of custom colorway",
+  "tradeoff": "Fewer color choices.",
+  "approval": "Tenant design"
+ }
+]

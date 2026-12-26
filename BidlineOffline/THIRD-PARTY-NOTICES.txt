@@ -1,0 +1,105 @@
+THIRD-PARTY COMPONENTS IN BIDLINE
+=================================
+Bidline (Copyright (C) 2026 Bidline, GNU AGPL v3 or later, see NOTICE.txt and LICENSE.txt) includes or
+installs the components below. Each keeps its own license and copyright notice; Bidline has removed none of them.
+
+
+1. SHIPPED INSIDE THIS FOLDER
+-----------------------------
+
+JSZip 3.10.1                                                   app\static\<datacenter, gc, controls, retail, walls>\lib
+  (c) Stuart Knightley and contributors. MIT or GPL v3 (dual). https://github.com/Stuk/jszip
+
+PptxGenJS 4.0.1                                                            app\static\shell\lib
+  (c) Brent Ely. MIT. https://github.com/gitbrent/PptxGenJS
+
+PDF.js 3.11.174                                                            app\static\takeoff\lib
+  (c) Mozilla Foundation. Apache License 2.0. https://github.com/mozilla/pdf.js
+  Draws the plan sheets in the Takeoff Workbench.
+
+ExcelJS 4.4.0                                                              app\static\takeoff\lib
+  (c) 2014-2019 Guyon Roche. MIT. https://github.com/exceljs/exceljs
+  Writes the Takeoff Workbench's Excel export.
+
+jsPDF 2.5.1                                                                app\static\takeoff\lib
+  (c) 2010-2021 James Hall and contributors. MIT. https://github.com/parallax/jsPDF
+  Writes the Takeoff Workbench's marked-set PDF.
+
+Tesseract.js 5.1.1 and tesseract.js-core 5.1.1, with English language data app\static\takeoff\lib\tesseract
+  (c) the Tesseract.js authors; the Tesseract OCR engine (c) Google and contributors. Apache License 2.0.
+  https://github.com/naptha/tesseract.js   Language data from the Tesseract tessdata project (Apache License 2.0).
+  Reads the text of scanned sheets in the Takeoff Workbench.
+
+  These four are used unmodified. Their license texts are in app\static\takeoff\lib (LICENSE-pdfjs.txt,
+  LICENSE-exceljs.txt, LICENSE-jspdf.txt, LICENSE-tesseract.txt), and app\static\takeoff\THIRD-PARTY-NOTICES.txt
+  repeats this list beside the page that uses them.
+
+Libraries of the Takeoff Workbench's agent server                 NOT in this package: installed by npm
+  The agent server (workbench-agent\) is optional. Its libraries are not shipped with Bidline. setup.bat, or Set up
+  under Agent server on a project's Takeoff tab, downloads them from the npm registry into
+  workbench-agent\agent\node_modules, at the exact versions listed in workbench-agent\agent\package-lock.json, each
+  with its own license file. Their install scripts are not run. The ones it uses directly:
+    @modelcontextprotocol/sdk   MIT          https://github.com/modelcontextprotocol/typescript-sdk
+    pdfjs-dist 3.11.174         Apache 2.0   https://github.com/mozilla/pdf.js
+    @napi-rs/canvas             MIT          https://github.com/Brooooooklyn/canvas   (bundles Skia, BSD 3-Clause)
+    pdf-lib 1.17.1              MIT          https://github.com/Hopding/pdf-lib   (with @pdf-lib/standard-fonts and
+                                             @pdf-lib/upng, MIT; pako, MIT and Zlib; tslib, 0BSD)
+    zod                         MIT          https://github.com/colinhacks/zod
+  It runs on Node.js (https://nodejs.org), which is installed separately and is not part of Bidline.
+
+Tesseract OCR English language data (eng.traineddata)                      app\data\tessdata
+  From the Tesseract OCR project, https://github.com/tesseract-ocr/tessdata. Apache License 2.0 (see the LICENSE.txt
+  in that folder). Read by the Tesseract engine built into PyMuPDF.
+
+Unified Facilities Guide Specifications and Unified Master Reference List                    app\data\ufgs
+  The UFGS (November 2026) and UMRL (October 2026) of the U.S. Army Corps of Engineers, Naval Facilities Engineering
+  Systems Command and Air Force Civil Engineer Center: U.S. government works. Bidline ships section outlines, submittal
+  and reference lists, publication titles and dates, and the text of divisions 01-05 and 31-33, read from the PDFs by
+  packaging\ufgs\build_ufgs_data.py. The standards the UMRL lists belong to their publishers and are not included.
+
+Room and symbol models trained on published floor plan datasets      app\data\roomsense, app\data\symbolsense
+  BidLine's own code and models. No plan or drawing from a dataset is included.
+  room_types.json: trained on ResPlan (its authors, github.com/m-agour/ResPlan; the LICENSE says CC BY 4.0, an older
+    description file says CC BY-NC-SA 4.0) and Swiss Dwellings 1.0.0 (Archilyse AG, zenodo.org/records/7070952, CC BY 4.0).
+  symbols.npz: trained on FloorPlanCAD (floorplancad.github.io), annotations CC BY-NC 4.0. NONCOMMERCIAL USE ONLY.
+    Delete the file to remove it; BidLine then reports no recognized symbols and everything else works.
+  CubiCasa5K (CC BY-NC-SA 4.0) and FP-TXT (annotations MIT) were used for tuning and testing only.
+
+Second look for missed walls (not BidLine's own model)                app\data\secondlook
+  walls_cubicasa.onnx: the published weights of the CubiCasa5K model (Kalervo, Ylioinas, Haikio, Karhu, Kannala, 2019;
+    github.com/CubiCasa/CubiCasa5k), CC BY-NC 4.0. NONCOMMERCIAL USE ONLY. Not retrained; converted to ONNX and cut down
+    to wall, window and door likelihoods. It only marks places to look at on the Fix the walls page.
+    Delete the file to remove it; BidLine then works as before without the second look.
+  ONNX Runtime (MIT, Microsoft) runs it; without that package the second look is off.
+
+
+2. INSTALLED BY SETUP.BAT (not in this folder; setup.bat downloads them from the Python Package Index)
+------------------------------------------------------------------------------------------------------
+
+  Flask (and Werkzeug, Jinja2, MarkupSafe, ItsDangerous, Click, Blinker)   BSD-3-Clause     Pallets
+  PyMuPDF                                                                  GNU AGPL v3      Artifex Software
+  scikit-learn                                                             BSD-3-Clause     scikit-learn developers
+  NumPy                                                                    BSD-3-Clause     NumPy developers
+  joblib                                                                   BSD-3-Clause     joblib developers
+  openpyxl                                                                 MIT              openpyxl authors
+  Pillow                                                                   MIT-CMU (HPND)   Jeffrey A. Clark and contributors
+  Requests                                                                 Apache-2.0       Kenneth Reitz and contributors
+
+  rvt 0.30.0 (reads .rvt files for the building modeler; optional)         Apache-2.0       rvt-rs contributors
+    It is an independent reader, not made or approved by Autodesk. BidLine works without it. Revit is a trademark of
+    Autodesk, Inc., named here only to say which files can be opened.
+
+  Python itself comes from python.org (Python Software Foundation License). The optional local AI reader uses Ollama
+  (MIT) and the Qwen2.5-VL 7B model (Apache-2.0), both downloaded by setup.bat only if you choose them.
+
+  Spoken commands (off unless you turn them on). Bidline's own speech recogniser is fetched only when you press Set up
+  under Spoken commands in the Takeoff Workbench; setup.bat does not fetch it and it is not in this folder:
+    sherpa-onnx (speech library)            Apache-2.0   https://github.com/k2-fsa/sherpa-onnx   (from the Python Package Index;
+                                                         it brings ONNX Runtime, MIT, Microsoft)
+    Whisper tiny.en speech model            MIT          OpenAI; as packaged for sherpa-onnx, fetched from that project's
+                                                         releases on GitHub and checked against a SHA-256 kept in app\speech.py
+  The model is kept in userdata\speech. After that one fetch the recogniser needs no connection, and the sound it is
+  given never leaves this computer.
+
+  The one-file program built with packaging\build.bat puts these libraries inside the .exe: when you give that .exe
+  to anyone, give them this file, NOTICE.txt, LICENSE.txt and the source folder too.

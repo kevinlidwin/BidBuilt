@@ -1,0 +1,162 @@
+{
+ "Harborview_Retaining_Walls.pdf": {
+  "project": "HARBORVIEW DISTRIBUTION CENTER - SITE RETAINING WALLS - KEARNY, NEW JERSEY",
+  "folder": "1 Harborview Distribution Center - Kearny NJ",
+  "report": "Harborview_Geotechnical_Report.pdf",
+  "bidline": {
+   "location": "Kearny, NJ",
+   "state": "NJ"
+  },
+  "total_lf": 1400,
+  "walls": {
+   "RW-1": {
+    "type": "Cast-In-Place Concrete Cantilever",
+    "length": 520,
+    "max_h": 15.5,
+    "avg_h": 11.25,
+    "cut_fill": "Cut"
+   },
+   "RW-2": {
+    "type": "Srw With Geogrid (Mse)",
+    "length": 340,
+    "max_h": 11.0,
+    "avg_h": 8.32,
+    "cut_fill": "Fill"
+   },
+   "RW-3": {
+    "type": "Soldier Pile & Precast Lagging",
+    "length": 260,
+    "max_h": 20.0,
+    "avg_h": 18.56,
+    "cut_fill": "Cut"
+   },
+   "RW-4": {
+    "type": "Modular Block Gravity (Redi-Rock)",
+    "length": 180,
+    "max_h": 7.5,
+    "avg_h": 6.33,
+    "cut_fill": "Fill"
+   },
+   "RW-5": {
+    "type": "Cast-In-Place Concrete Cantilever",
+    "length": 100,
+    "max_h": 9.5,
+    "avg_h": 7.95,
+    "cut_fill": "Cut"
+   }
+  }
+ },
+ "Route23_Interchange_Retaining_Walls.pdf": {
+  "project": "ROUTE 23 / PARISH DRIVE INTERCHANGE - RETAINING WALLS - CONTRACT 23-114 - WAYNE TOWNSHIP, NEW JERSEY",
+  "folder": "2 Route 23 Interchange - Wayne NJ",
+  "report": "Route23_Geotechnical_Report.pdf",
+  "bidline": {
+   "location": "Wayne, NJ",
+   "state": "NJ"
+  },
+  "total_lf": 1500,
+  "walls": {
+   "RW-11": {
+    "type": "Mse Wall - Segmental Block Facing With Geogrid",
+    "length": 660,
+    "max_h": 19.0,
+    "avg_h": 14.79,
+    "cut_fill": "Fill"
+   },
+   "RW-12": {
+    "type": "Cast-In-Place Concrete Cantilever",
+    "length": 420,
+    "max_h": 13.5,
+    "avg_h": 10.25,
+    "cut_fill": "Cut"
+   },
+   "RW-13": {
+    "type": "Soldier Pile & Precast Lagging",
+    "length": 180,
+    "max_h": 16.0,
+    "avg_h": 14.83,
+    "cut_fill": "Cut"
+   },
+   "RW-14": {
+    "type": "Cast-In-Place Concrete Cantilever",
+    "length": 240,
+    "max_h": 8.0,
+    "avg_h": 6.44,
+    "cut_fill": "Fill"
+   }
+  }
+ },
+ "Lakeview_Townhomes_Site_Walls.pdf": {
+  "project": "LAKEVIEW TOWNHOMES - PHASE 2 - SITE RETAINING WALLS - NAPERVILLE, ILLINOIS",
+  "folder": "3 Lakeview Townhomes - Naperville IL",
+  "report": "Lakeview_Geotechnical_Report.pdf",
+  "bidline": {
+   "location": "Naperville, IL",
+   "state": "IL"
+  },
+  "total_lf": 740,
+  "walls": {
+   "RW-1": {
+    "type": "Segmental Retaining Wall With Geogrid (Allan Block)",
+    "length": 380,
+    "max_h": 9.5,
+    "avg_h": 6.82,
+    "cut_fill": "Fill"
+   },
+   "RW-2": {
+    "type": "Modular Block Gravity (Redi-Rock)",
+    "length": 210,
+    "max_h": 6.0,
+    "avg_h": 4.98,
+    "cut_fill": "Cut"
+   },
+   "RW-3": {
+    "type": "Modular Block Gravity (Redi-Rock)",
+    "length": 150,
+    "max_h": 4.5,
+    "avg_h": 3.75,
+    "cut_fill": "Fill"
+   }
+  }
+ },
+ "Riverside_Transit_Base_Walls_and_Shoring.pdf": {
+  "project": "RIVERSIDE TRANSIT MAINTENANCE BASE - RETAINING WALLS AND SHORING - SEATTLE, WASHINGTON",
+  "folder": "4 Riverside Transit Maintenance Base - Seattle WA",
+  "report": "Riverside_Geotechnical_Report.pdf",
+  "bidline": {
+   "location": "Seattle, WA",
+   "state": "WA"
+  },
+  "total_lf": 1220,
+  "walls": {
+   "RW-21": {
+    "type": "Soldier Pile & Precast Lagging",
+    "length": 300,
+    "max_h": 22.0,
+    "avg_h": 19.0,
+    "cut_fill": "Cut"
+   },
+   "RW-22": {
+    "type": "Cast-In-Place Concrete Cantilever",
+    "length": 460,
+    "max_h": 14.0,
+    "avg_h": 11.24,
+    "cut_fill": "Cut"
+   },
+   "RW-23": {
+    "type": "Cast-In-Place Concrete Cantilever",
+    "length": 260,
+    "max_h": 9.0,
+    "avg_h": 7.75,
+    "cut_fill": "Fill"
+   },
+   "RW-24": {
+    "type": "Srw With Geogrid (Mse)",
+    "length": 200,
+    "max_h": 10.0,
+    "avg_h": 7.88,
+    "cut_fill": "Fill"
+   }
+  }
+ }
+}

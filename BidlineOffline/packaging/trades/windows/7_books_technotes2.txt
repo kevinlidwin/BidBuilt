@@ -1,0 +1,66 @@
+// Items from the second technical notes round of Dec 25 2026: eleven brick notes and fifteen concrete block notes
+// (BidLine's library notes BV01 to BV21 and CM01 to CM20). The notes give methods, not hours or prices: hours are BidLine's own
+// task build-ups and materials are 2026 starter assumptions to replace with quotes. Every quantity is typed: nothing here is
+// added to a bid until a quantity is entered.
+@ 04-masonry
+// Block (CM01 to CM20)
+* CMU-4           | 04 22 00 | SF  | BRK .6 LAB .4 | 0.19  | 0.2  | 2.6  | 1/3 | Block partition, 4 in; not grouted | 4 inch block;4 in cmu
+* CMU-10          | 04 22 00 | SF  | BRK .6 LAB .4 | 0.3   | 0.2  | 6.4  | 1/3 | Block wall, 10 in; reinforced and grouted | 10 inch block;10 in cmu
+* CMU-LW          | 04 22 00 | SF  | -             | 0     | 0    | 0.45 | 1/3 | Concrete block adders; lightweight units in place of normal weight units | lightweight block
+* CMU-SCREEN      | 04 22 00 | SF  | BRK .6 LAB .4 | 0.28  | 0.2  | 7.5  | 3/6 | Screen block wall; pierced units, nonbearing | screen block;breeze block
+* CMU-VENEER      | 04 22 00 | SF  | BRK .6 LAB .4 | 0.22  | 0.2  | 5.2  | 2/4 | Concrete masonry veneer; 4 in concrete brick or half-high units, ties and joint reinforcement included | concrete brick veneer;block veneer
+* CMU-SURFBOND    | 04 22 00 | SF  | BRK .5 LAB .5 | 0.16  | 0.2  | 4.6  | 1/3 | Dry-stacked block; surface bonding coat on both faces | surface bonded block;dry stack block
+* CMU-CLEANOUT    | 04 05 16 | EA  | BRK 1         | 0.5   | 0    | 6    | 0/0 | Grout cleanout; opening at the base of a pour, cleaned, inspected, closed and braced | cleanout;grout cleanout
+* CMU-GROUT-SCG   | 04 05 16 | SF  | BRK .4 LAB .6 | 0.03  | 0.2  | 2.1  | 0/1 | Grout fill of block cells, self-consolidating grout; per SF of wall fully grouted | self consolidating grout;scg
+* MAS-GROUTDEMO   | 01 43 39 | EA  | BRK .6 LAB .4 | 16    | 100  | 450  | 1/3 | Grout demonstration panel; built, grouted, opened up and approved | grout demonstration;grout panel
+* MAS-GROUTTEST   | 01 45 29 | EA  | -             | 0     | 0    | 380  | 0/2 | Grout tests; sampling and compressive strength, per set | grout testing;grout samples
+* MAS-BRACE       | 04 05 00 | EA  | CAR .5 LAB .5 | 1.5   | 0    | 35   | 0/1 | Masonry wall brace during construction; set, kept and removed | wall bracing;brace masonry
+* MAS-COLD        | 04 05 00 | SF  | LAB 1         | 0.02  | 0.15 | 0.4  | 0/0 | Cold weather masonry; heated materials and insulating covers for the protection period, per SF laid | cold weather masonry;winter masonry
+* CMU-CJ-DOWEL    | 04 05 23 | LF  | BRK 1         | 0.12  | 0    | 5.5  | 0/2 | Masonry control joint that carries load across; sleeved dowels or a grouted key, with sealant | dowelled control joint;shear key joint
+* MAS-SLIP        | 04 05 23 | EA  | BRK 1         | 0.5   | 0    | 14   | 0/1 | Slip plane under a lintel bearing at a control joint; bond breaker, with joint reinforcement below | slip plane;lintel slip
+// Brick (BV08 to BV20)
+* BRICK-SALVCLEAN | 04 21 13 | M   | LAB 1         | 12    | 0    | 25   | 0/0 | Salvaged brick; sorted, cleaned of old mortar and stacked, per thousand kept | clean salvaged brick;reclaimed brick
+* BRICK-GARDEN    | 04 21 13 | SF  | BRK .6 LAB .4 | 0.42  | 0.2  | 14   | 3/6 | Brick garden wall; freestanding, straight, two wythes, per SF of face | garden wall;freestanding brick wall
+* BRICK-PIERPANEL | 04 21 13 | SF  | BRK .6 LAB .4 | 0.3   | 0.2  | 9.5  | 3/6 | Brick garden wall; pier and panel, reinforced panels between piers, pier footings priced apart | pier and panel wall
+* BRICK-SERP      | 04 21 13 | SF  | BRK .6 LAB .4 | 0.3   | 0.2  | 7.5  | 3/6 | Brick garden wall; serpentine, one brick thick | serpentine wall
+* BRICK-REVENEER  | 04 21 13 | SF  | BRK .6 LAB .4 | 0.27  | 0.3  | 7.4  | 3/6 | Brick veneer added to an existing building; ties fastened through the old cladding into the frame | reveneer;veneer over siding
+* MAS-ANGLE-FDN   | 05 50 00 | LF  | IRS .5 BRK .5 | 0.4   | 1.5  | 30   | 3/6 | Steel angle bolted to an existing foundation; carries added veneer, galvanized, with anchors | foundation angle;veneer support angle
+* CONC-FTG-WIDEN  | 03 30 00 | LF  | LAB .5 CAR .3 CEM .2 | 0.9 | 3 | 22  | 0/1 | Existing footing widened for added veneer; dug by hand, dowelled in and cast | widen footing;footing extension
+* BRICK-OPENTRIM  | 06 20 00 | LF  | CAR 1         | 0.12  | 0    | 4.5  | 0/2 | Closure trim at existing openings after veneer is added; heads and jambs | jamb extension trim;opening trim veneer
+* ROOF-EAVE-EXT   | 06 10 00 | LF  | CAR .7 ROF .3 | 0.6   | 0    | 14   | 0/2 | Eave or rake extended to cover added veneer; framing, fascia, soffit and roofing patched | extend eave;rake extension
+* MAS-ANCHOR-HD   | 04 05 19 | EA  | BRK 1         | 0.025 | 0    | 1.9  | 1/3 | Brick veneer anchor for a wide cavity; heavier wire adjustable tie | wide cavity tie;heavy duty tie
+// Repair of old brickwork (BV17 to BV19)
+* MAS-SURVEY      | 04 01 20 | DAY | BRK 1         | 8     | 450  | 0    | 0/1 | Masonry restoration; brickwork condition survey, per day, with lift | condition survey;facade survey
+* MAS-IVY         | 04 01 20 | SF  | LAB 1         | 0.03  | 0.05 | 0.05 | 0/0 | Masonry restoration; removal of ivy and other growth | ivy removal;vegetation removal
+* MAS-FACEGROUT   | 04 01 20 | SF  | BRK 1         | 0.04  | 0    | 0.3  | 0/0 | Masonry restoration; face grouting of fine cracks in mortar joints | face grouting;grout coat
+* MAS-BRICKREPL   | 04 01 20 | EA  | BRK 1         | 0.35  | 0    | 2.5  | 0/2 | Masonry restoration; damaged brick cut out and replaced, per brick | replace brick;brick replacement
+* MAS-RETROFLASH  | 04 01 20 | LF  | BRK .7 LAB .3 | 1.6   | 1.5  | 9    | 0/2 | Masonry restoration; through-wall flashing put into an existing wall in alternate sections, brick relaid | retrofit flashing;flashing replacement
+* MAS-WEEPRETRO   | 04 01 20 | EA  | BRK 1         | 0.15  | 0    | 0.8  | 0/0 | Masonry restoration; weep drilled or cut into an existing head joint | retrofit weep;drill weeps
+* MAS-RETROTIE    | 04 01 20 | EA  | BRK 1         | 0.2   | 0.3  | 6.5  | 1/3 | Masonry restoration; remedial wall tie, drilled in from the face | remedial tie;helical tie;retrofit anchor
+* MAS-TIETEST     | 04 01 20 | EA  | BRK 1         | 0.5   | 5    | 0    | 0/1 | Masonry restoration; pull test of a remedial tie | tie pull test
+* MAS-DPCINJ      | 04 01 20 | LF  | BRK .5 LAB .5 | 0.3   | 1    | 7    | 0/2 | Masonry restoration; injected damp-proof course at the base of a wall | dpc injection;damp proof course
+# Veneer added to an existing building | BRICK-REVENEER, MAS-ANGLE-FDN, CONC-FTG-WIDEN, BRICK-OPENTRIM, ROOF-EAVE-EXT
+# Garden walls and salvaged brick | BRICK-GARDEN, BRICK-PIERPANEL, BRICK-SERP, BRICK-SALVCLEAN
++ Block walls | CMU-4, CMU-10, CMU-LW, CMU-SCREEN, CMU-VENEER, CMU-SURFBOND, CMU-CLEANOUT, CMU-GROUT-SCG, CMU-CJ-DOWEL, MAS-SLIP, MAS-BRACE, MAS-COLD
++ Veneer accessories and openings | MAS-ANCHOR-HD
++ Repair, cleaning, scaffold and mock-up | MAS-GROUTDEMO, MAS-GROUTTEST, MAS-SURVEY, MAS-IVY, MAS-FACEGROUT, MAS-BRICKREPL, MAS-RETROFLASH, MAS-WEEPRETRO, MAS-RETROTIE, MAS-TIETEST, MAS-DPCINJ
+n Footings for garden wall piers and widened footings under added veneer are priced on their own lines.
+
+@ 32-walls
+// Block retaining walls (CM14, CM15)
+* WALL-CMU-CANT   | 32 32 19 | SF  | BRK .5 LAB .4 OPE .1 | 0.34 | 0.5 | 11 | 1/3 | Block retaining wall, reinforced cantilever; stem grouted solid, per SF of face, footing priced apart | block retaining wall;cmu retaining wall
+* WALL-CMU-GRAV   | 32 32 19 | SF  | BRK .5 LAB .5 | 0.3   | 0.4  | 9    | 1/3 | Block retaining wall, gravity; unreinforced, cores filled, per SF of face | gravity block wall
+* WALL-KEY        | 32 32 19 | LF  | LAB .6 OPE .2 CAR .2 | 0.15 | 1.2 | 9  | 0/0 | Shear key under a retaining wall footing; trenched and cast with the footing | shear key;footing key
+* WALL-WEEP       | 32 32 19 | EA  | LAB 1         | 0.5   | 0    | 14   | 0/0 | Weep hole or drain pipe through a retaining wall; with stone pocket | weep hole;wall weep
++ Other wall types | WALL-CMU-CANT, WALL-CMU-GRAV
++ Concrete wall | WALL-KEY
++ Excavation, backfill and drainage | WALL-WEEP
+
+@ 32-paving
+// Permeable and mortar-set paving (BV03 to BV07)
+* PAVER-PERM      | 32 14 43 | SF  | LAB .6 OPE .2 BRK .2 | 0.1 | 0.35 | 8.2 | 2/4 | Permeable unit pavers; joint stone on an open-graded bedding course, base priced apart | permeable pavers;porous pavers
+* PAVER-RESERVOIR | 32 11 23 | CY  | OPE .5 LAB .5 | 0.12  | 5    | 52   | 0/1 | Permeable paver base; open-graded stone base and subbase reservoir | stone reservoir;open graded base
+* PAVER-LINER     | 32 14 43 | SF  | LAB 1         | 0.006 | 0    | 0.55 | 0/1 | Permeable paver base; liner or geotextile on the sides and floor of the reservoir | reservoir liner
+* PAVER-MEMBRANE  | 32 14 16 | SF  | LAB 1         | 0.005 | 0    | 0.4  | 0/1 | Pavers set in mortar; cleavage membrane under an unbonded bed | cleavage membrane
+* PAVER-ROOTBAR   | 32 94 00 | LF  | LAB 1         | 0.08  | 0.5  | 6.5  | 0/2 | Root barrier along paving near trees; trenched in | root barrier
++ Unit pavers | PAVER-PERM, PAVER-RESERVOIR, PAVER-LINER, PAVER-MEMBRANE, PAVER-ROOTBAR

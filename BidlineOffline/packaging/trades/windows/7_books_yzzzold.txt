@@ -1,0 +1,80 @@
+// Items from the round of Dec 26 2026 on old buildings, turnover, cold places, water plants and boiler controls (list 322):
+// free federal guidance, BidLine's library notes. The notes give kinds of work, not hours or prices: hours are BidLine's own
+// task build-ups and materials are 2026 starter assumptions to replace with quotes (change list section 330). All typed.
+@ 02-demo
+* CHK-QUICK     | 02 20 00 | EA | -             | 0    | 0    | 1600 | 1/2 | Old building check; quick look for danger by two people, with a written list | rapid safety evaluation
+* CHK-TRADES    | 02 20 00 | EA | -             | 0    | 0    | 2400 | 1/3 | Old building check; one trade looks over its systems, with photos and list | condition assessment
+* CHK-STRUCT    | 02 25 00 | EA | -             | 0    | 0    | 1900 | 1/3 | Old building check; lean, sag and cracks measured on one floor | structural survey
+* CHK-CRACKLOG  | 02 25 00 | EA | -             | 0    | 0    | 85   | 1/2 | Old building check; crack measured, marked and drawn on a plan | crack mapping
+* SAFE-LOOSE    | 02 41 19 | EA | LAB .7 OPE .3 | 8    | 420  | 40   | 1/2 | Loose parts overhead; piece of parapet, cladding or canopy taken down from a lift | loose masonry removal
+# Checks of an old building | CHK-QUICK, CHK-TRADES, CHK-STRUCT, CHK-CRACKLOG, SAFE-LOOSE, CHK-PCBHAUL
+* CHK-PCBHAUL   | 02 84 00 | EA | -             | 0    | 0    | 9500 | 4/10 | Old transformer; oil-filled unit with PCB removed and hauled by a licensed firm, starter figure until a quote replaces it | pcb transformer disposal
+
+@ 26-electrical
+* CHK-ONELINE   | 02 26 00 | EA | ELE 1         | 32   | 0    | 1500 | 2/4 | Electrical survey; one-line diagram and panel lists of an old building drawn up | existing one-line diagram
+* CHK-GROUND    | 26 05 26 | EA | ELE 1         | 5    | 40   | 0    | 1/2 | Electrical survey; ground resistance tested at the service | ground resistance test
+* CHK-PCB       | 02 84 00 | EA | ELE 1         | 2    | 0    | 140  | 2/4 | Electrical survey; old transformer oil tested for PCB, laboratory included | pcb oil test
+# Survey of an old electrical system | CHK-ONELINE, CHK-GROUND, CHK-PCB
+
+@ 22-plumbing
+* CHK-DRAINCAM  | 02 26 00 | LF | PLU 1         | 0.02 | 0.6  | 0    | 1/2 | Old drain; looked at with a camera, with recording | drain camera inspection
+* WTP-FEEDPUMP  | 22 32 00 | EA | PLU .7 ELE .3 | 12   | 0    | 3400 | 4/8 | Water plant; metering pump with chemical tank and safety valve | chemical feed pump
+* WTP-CONTAIN   | 22 32 00 | EA | LAB 1         | 3    | 0    | 850  | 2/4 | Water plant; spill tray for drums, with a coated floor strip | chemical containment
+* WTP-ANALYZER  | 22 32 00 | EA | PLU .5 ELE .5 | 12   | 0    | 5200 | 6/12 | Water plant; analyzer for chlorine or cloudiness, with sample pipe | chlorine analyzer;turbidity meter
+* WTP-LABKIT    | 22 32 00 | EA | LAB 1         | 4    | 0    | 3800 | 3/6 | Water plant; test kit and bench for the operator | water test bench
+* WTP-PACKAGE   | 22 32 00 | EA | PLU .6 ELE .2 OPE .2 | 180 | 2500 | 210000 | 24/40 | Water plant; factory-made unit, about 50 gpm, set and connected, starter figure until a quote replaces it | package water treatment
+* WTP-PILOT     | 22 32 00 | MO | -             | 0    | 0    | 14000 | 6/12 | Water plant; small trial unit on the real water, rented, per month | pilot plant
+* WTP-WASTETANK | 22 32 00 | EA | PLU .6 OPE .4 | 20   | 350  | 9500 | 6/12 | Water plant; holding tank for wash water or salt water, about 3,000 gal | brine waste tank
+* WTP-WASTEHAUL | 02 81 00 | EA | -             | 0    | 0    | 1300 | 1/2 | Water plant; truckload of salt water or sludge hauled away | brine hauling
+# Small water plants and drain checks | CHK-DRAINCAM, WTP-FEEDPUMP, WTP-CONTAIN, WTP-ANALYZER, WTP-LABKIT, WTP-PACKAGE, WTP-PILOT, WTP-WASTETANK, WTP-WASTEHAUL
+
+@ 09-drywall
+* FIRE-WINCLOSE | 09 29 00 | SF | DRY 1         | 0.14 | 0    | 4.6  | 1/2 | Window closed from inside; board on studs, with insulation, for a fire wall | window infill
+* FIRE-FOAMCOVER | 09 29 00 | SF | DRY 1        | 0.03 | 0    | 1.15 | 1/2 | Board over bare foam; half-inch gypsum on furring or long screws | thermal barrier board
+# Fire repairs in an old building | FIRE-WINCLOSE, FIRE-FOAMCOVER
+
+@ 05-metals
+* FIRE-ESCLADDER | 05 51 33 | EA | CAR 1        | 1.5  | 0    | 260  | 1/3 | Fire escape; portable ladder in a box at a window | escape ladder
+* FIRE-ESCAPE   | 05 51 00 | EA | IRS .85 OPE .15 | 46 | 900  | 9800 | 8/14 | Fire escape; steel stair on an outside wall, with landing and railing, one story | exterior steel stair
+# Fire escapes | FIRE-ESCLADDER, FIRE-ESCAPE
+
+@ 01-general
+* TURN-EQLIST   | 01 77 00 | EA | MGR 1         | 0.5  | 0    | 0    | 0/1 | Turnover papers; one item of equipment on the list, with plate, photo and warranty | equipment inventory;cobie
+* TURN-ASSETTAG | 01 77 00 | EA | LAB 1         | 0.15 | 0    | 4    | 1/3 | Turnover papers; bar code tag on one item of equipment | asset tag
+* TURN-COSTSPLIT | 01 77 00 | HR | MGR 1        | 1    | 0    | 0    | 0/1 | Turnover papers; final cost split by building, parking and utility | asset cost breakdown
+* TURN-PUNCH    | 01 77 00 | HR | CAR .5 LAB .5 | 1    | 6    | 8    | 0/1 | Punch list; small items finished on return trips, per hour | punch list work
+* TURN-WARREXT  | 01 78 36 | EA | -             | 0    | 0    | 2800 | 1/3 | Longer warranty; bought for equipment that starts early, starter figure until a quote replaces it | extended warranty
+# Turnover papers and punch list | TURN-EQLIST, TURN-ASSETTAG, TURN-COSTSPLIT, TURN-PUNCH, TURN-WARREXT
+* COLD-ICEROAD  | 32 15 00 | LF | OPE .6 LAB .4 | 0.03 | 2.2  | 0.15 | 1/3 | Winter road; ice flooded, plowed and marked | ice road
+* COLD-ICEDRILL | 01 55 00 | DAY | LAB 1        | 20   | 350  | 0    | 1/2 | Winter road; ice drilled and measured along the way, per day | ice thickness check
+* COLD-AIRFREIGHT | 01 65 00 | LB | -           | 0    | 0    | 1.6  | 1/3 | Remote site; freight by small plane, per pound | bush plane freight
+* COLD-WARMSHED | 01 52 00 | MO | -             | 0    | 0    | 7500 | 2/4 | Remote site; heated bay for machines, per month | heated equipment shelter
+# Remote and frozen sites | COLD-ICEROAD, COLD-ICEDRILL, COLD-AIRFREIGHT, COLD-WARMSHED
+
+@ 31-foundations
+* COLD-SENSORSTR | 31 09 00 | EA | OPE .4 LAB .4 ELE .2 | 10 | 450 | 1300 | 4/8 | Frozen ground; string of temperature sensors set in a drilled hole, about 30 ft | thermistor string
+* COLD-LOGGER   | 31 09 00 | EA | ELE 1         | 5    | 0    | 2600 | 4/8 | Frozen ground; temperature logger with radio and first reading | ground temperature logger
+* COLD-THERMOPILE | 31 62 00 | EA | PDR .7 OPE .3 | 20 | 1100 | 8500 | 12/20 | Frozen ground; pile that cools the ground, set in a drilled hole with slurry, starter figure until a quote replaces it | thermopile
+* COLD-DRILLICE | 31 23 16 | EA | OPE .5 LAB .5 | 5    | 420  | 45   | 1/3 | Frozen ground; pile hole drilled, about 25 ft | permafrost pile hole
+# Building on frozen ground | COLD-SENSORSTR, COLD-LOGGER, COLD-THERMOPILE, COLD-DRILLICE
+
+@ 31-earthwork
+* COLD-NFSFILL  | 31 23 23 | CY | OPE .6 LAB .4 | 0.07 | 5    | 34   | 1/2 | Fill that does not heave; screened gravel with few fines, placed and compacted | non-frost-susceptible fill
+* COLD-CULVTHAW | 33 42 13 | LF | LAB .6 PLU .4 | 0.1  | 0    | 9    | 2/4 | Culvert thaw pipe; small steel pipe in the crown, with a riser | culvert steam pipe
+# Fill and culverts in cold ground | COLD-NFSFILL, COLD-CULVTHAW
+
+@ 23-hvac
+* BLR-MASTER    | 23 09 00 | EA | ELE 1         | 26   | 0    | 7800 | 4/10 | Boiler controls; master for several boilers, set and programmed | boiler sequencer;plant master
+* BLR-SAFETYPLC | 23 09 00 | EA | ELE 1         | 40   | 0    | 19500 | 8/16 | Boiler controls; burner safety controller of its own, one boiler | burner management system
+* BLR-PANEL     | 23 09 00 | LF | ELE 1         | 12   | 40   | 4200 | 10/18 | Boiler controls; control room panel, wired in the shop, per foot of face | boiler control panel
+* BLR-FLAME     | 23 09 00 | EA | ELE 1         | 3    | 0    | 1450 | 2/5 | Boiler controls; flame sensor on one burner | flame scanner
+* BLR-O2TRIM    | 23 09 00 | EA | ELE .7 PLU .3 | 22   | 0    | 11500 | 6/12 | Boiler controls; oxygen sensor in the flue, with trim | oxygen trim
+* BLR-DRUMLEVEL | 23 09 00 | EA | ELE .6 PLU .4 | 30   | 0    | 9800 | 6/12 | Boiler controls; water level control by level, steam and feedwater signals | three-element feedwater control
+* BLR-ALARMTEST | 23 08 00 | EA | ELE .5 PLU .5 | 12   | 0    | 0    | 1/2 | Boiler controls; every alarm and stop tested, one boiler | boiler safety test
+* BLR-VALVESET  | 23 05 23 | EA | PLU 1         | 14   | 0    | 4300 | 4/10 | Steam control valve; 2 in, with two shutoffs, way around and drain | control valve station
+* BLR-METERRUN  | 23 05 19 | EA | PLU .7 ELE .3 | 12   | 0    | 5600 | 6/12 | Steam or water flow meter; 4 in shop-made pipe piece with plate and transmitter | orifice meter run
+* BLR-WELL      | 23 05 19 | EA | PLU 1         | 1.2  | 0    | 85   | 1/3 | Plant instruments; heat sensor pocket, steel, welded or screwed into a pipe | thermowell
+* BLR-MANIFOLD  | 23 05 19 | EA | PLU .5 ELE .5 | 4    | 0    | 1650 | 3/8 | Plant instruments; pressure transmitter with valve block and small pipe | pressure transmitter
+* BLR-SIPHON    | 23 05 19 | EA | PLU 1         | 1.2  | 0    | 190  | 1/3 | Plant instruments; steam gauge with loop, valve and snubber | steam gauge siphon
+* BLR-TAGS      | 23 05 53 | EA | LAB 1         | 0.15 | 0    | 9    | 1/3 | Plant instruments; engraved steel tag, wired on | instrument tag
+# Steam boiler controls and instruments | BLR-MASTER, BLR-SAFETYPLC, BLR-PANEL, BLR-FLAME, BLR-O2TRIM, BLR-DRUMLEVEL, BLR-ALARMTEST, BLR-VALVESET, BLR-METERRUN, BLR-WELL, BLR-MANIFOLD, BLR-SIPHON, BLR-TAGS

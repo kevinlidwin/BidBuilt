@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building model · Bidline</title>
+<link rel="icon" href="/static/bidline.ico">
+<link rel="stylesheet" href="/static/shell/shell.css">
+<link rel="stylesheet" href="modeler.css">
+</head>
+<body class="sh">
+<div id="app">
+  <header class="top">
+    <a class="back" id="back" href="/" title="Back to the project"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg>BidLine</a>
+    <div class="nm"><b id="pname">Building model</b><span id="saved" role="status">Loading</span></div>
+    <div class="tabs" role="tablist" aria-label="Pages"><button role="tab" data-tab="model" aria-selected="true">Model</button><button role="tab" data-tab="schedules" aria-selected="false">Schedules</button><button role="tab" data-tab="estimate" aria-selected="false">Estimate</button></div>
+    <button class="tb" id="undo" title="Undo (Ctrl+Z)">Undo</button><button class="tb" id="redo" title="Redo (Ctrl+Y)">Redo</button>
+    <button class="tb" id="start">New</button><button class="tb" id="open">Open Revit or IFC</button>
+    <div class="sh-menu"><button class="tb" id="exp" aria-haspopup="true">Export</button><div class="sh-pop" id="expPop"></div></div>
+  </header>
+  <main id="model">
+    <nav class="tools" id="tools" aria-label="Drawing tools"></nav>
+    <div class="mid">
+      <div class="opts" id="opts"></div>
+      <div class="panes" id="panes" data-v="split">
+        <div class="pane p2"><canvas id="plan" tabindex="0" aria-label="Plan drawing"></canvas><canvas id="sec" tabindex="0" aria-label="Section or elevation" hidden></canvas><div class="bar" id="bar2"></div></div>
+        <div class="pane p3"><canvas id="v3" tabindex="0" aria-label="3D view"></canvas><div class="bar" id="bar3"></div><div id="cutbox" hidden></div><div id="msg3" hidden></div></div>
+      </div>
+    </div>
+    <aside class="side" id="side" aria-label="Properties"></aside>
+  </main>
+  <main id="schedules" class="full" hidden></main>
+  <main id="estimate" class="full" hidden></main>
+  <footer class="st" id="status"></footer>
+</div>
+<dialog id="dlg"></dialog>
+<input type="file" id="file" accept=".rvt,.rfa,.ifc,.ifczip" hidden>
+<div id="toast" hidden role="alert"></div>
+<datalist id="asm"></datalist>
+<script src="view3d.js"></script>
+<script src="sections.js"></script><script src="tags.js"></script><script src="remodel.js"></script><script src="shapes.js"></script><script src="site.js"></script><script src="units.js"></script><script src="deck.js"></script><script src="paper.js"></script><script src="colors.js"></script><script src="details.js"></script><script src="aids.js"></script><script src="kitchen.js"></script><script src="restroom.js"></script><script src="walk.js"></script><script src="edit.js"></script><script src="framing.js"></script>
+<script src="trace.js"></script><script src="lists.js"></script><script src="revs.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

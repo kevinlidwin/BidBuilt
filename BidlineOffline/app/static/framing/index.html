@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FrameOps · Bidline</title>
+<link rel="stylesheet" href="/static/shell/shell.css">
+<link rel="stylesheet" href="/static/shell/report.css">
+<style>
+.scns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 14px}
+@media(max-width:1100px){.scns{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.scn{display:flex;flex-direction:column;gap:4px;text-align:left;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;font:inherit}
+.scn:hover{border-color:var(--pri)}
+.scn .nm{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:13px;color:var(--ink2)}
+.scn b{font-size:24px;font-variant-numeric:tabular-nums}
+.scn small{color:var(--muted);font-size:12px}
+.scn.on{border:2px solid var(--pri);padding:13px 15px;box-shadow:0 0 0 3px light-dark(#E3ECFD,#172A47)}
+.scn.low b{color:var(--bad)}
+.sh-warn{border:1px solid light-dark(#F5C77E,#6B4E16);background:var(--warn-bg);color:var(--ink);border-radius:10px;padding:10px 14px;margin:0 0 14px}
+.sh-warn p{margin:3px 0;font-size:13.5px}
+.chk{display:flex;flex-direction:column;gap:8px}.chk label{display:flex;gap:8px;align-items:flex-start;font-size:13.5px;cursor:pointer}.chk input{margin-top:3px}
+.prop{font-size:13.5px;line-height:1.5}.prop h4{margin:14px 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--ink2)}
+.prop .ph{display:flex;justify-content:space-between;gap:12px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:10px}
+.prop .ph b{display:block;font-size:17px}.prop .ph span{display:block;color:var(--muted);font-size:12.5px}.prop .pr{text-align:right}
+.prop .pp{display:flex;justify-content:space-between;align-items:center;background:var(--tint);border-radius:8px;padding:10px 14px;margin:8px 0}
+.prop .pp b{font-size:22px;font-variant-numeric:tabular-nums}.prop ul{margin:0;padding-left:18px}.prop .g2c{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.prop table.pq{border-collapse:collapse;margin:4px 0}.prop table.pq td{padding:3px 14px 3px 0;border-bottom:1px solid var(--line)}.prop .n{text-align:right;font-variant-numeric:tabular-nums}
+.prop .sig{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:22px}.prop .sig div{border-top:1px solid var(--ink);padding-top:6px}.prop .sig span{display:block;font-size:11.5px;color:var(--muted)}.prop .sig small{color:var(--muted)}
+.sh-modal .box.wide{width:min(860px,94vw)}
+.good{color:var(--good)}.bad{color:var(--bad)}
+</style>
+</head>
+<body class="sh">
+<div class="sh-loading" id="loading">Loading FrameOps…</div>
+<div class="sh-app">
+  <aside class="sh-side" aria-label="Bidline">
+    <a class="sh-brand" href="/" title="Start screen and all projects"><svg width="26" height="26" viewBox="0 0 30 30" aria-hidden="true"><rect x="1.5" y="1.5" width="27" height="27" rx="6" fill="#2563EB"/><path d="M8 20.5h14M8 15h9M8 9.5h14" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><path d="M7 24c5-2.4 11-2.4 16.5-.6" stroke="#EB6834" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>Bidline</a>
+    <div class="sh-proj"><b id="projname">Framing bid</b><span id="projsub">FrameOps · framing subcontract</span></div>
+    <nav class="sh-nav" id="nav" aria-label="Screens"></nav>
+    <div class="sh-side-foot"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>All projects</a></div>
+  </aside>
+  <div class="sh-main">
+    <header class="sh-top">
+      <div class="sh-title"><h1 id="screenTitle">Dashboard</h1><span id="projline"></span></div>
+      <div class="sh-total" aria-live="polite"><b id="bidtag">–</b><small id="bidsub"></small></div>
+      <div class="sh-acts">
+        <span class="sh-saved" id="savedState">Saved</span>
+        <div class="sh-menu"><button class="sh-btn" id="btnMore" type="button">More</button><div class="sh-pop" id="moreMenu"></div></div>
+        <div class="sh-menu"><button class="sh-btn primary" id="btnExport" type="button">Export</button><div class="sh-pop" id="exportMenu"></div></div>
+      </div>
+    </header>
+    <main class="sh-content" id="content">
+    </main>
+    <iframe id="frame" class="sh-frame" title="Project page" hidden></iframe>
+  </div>
+</div>
+<input type="file" id="fileIn" accept=".json" hidden>
+
+<script src="/static/shell/shell.js"></script>
+<script src="/static/shell/names.js"></script>
+<script src="/static/shell/deck.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1428 @@
+{
+ "types": [
+  "safety",
+  "garage",
+  "recreation",
+  "school",
+  "office",
+  "health",
+  "lab"
+ ],
+ "jobs": {
+  "C": {
+   "name": "police station",
+   "place": "Caribou, Maine",
+   "sf": 12200,
+   "types": [
+    "safety"
+   ],
+   "url": "https://www.cariboumaine.org/wp-content/uploads/2025/08/2025-03-19-email-attachment-29-013-Caribou-Police-Station-Progress-Estimate-3-19-25-002.pdf"
+  },
+  "T": {
+   "name": "public works building",
+   "place": "Truro, Massachusetts",
+   "sf": 21040,
+   "types": [
+    "garage"
+   ],
+   "url": "https://www.truro-ma.gov/DocumentCenter/View/2688"
+  },
+  "A": {
+   "name": "public works building",
+   "place": "Acton, Massachusetts",
+   "sf": 42530,
+   "types": [
+    "garage"
+   ],
+   "url": "https://www.actonma.gov/DocumentCenter/View/10552"
+  },
+  "W": {
+   "name": "community center gym",
+   "place": "Madison, Wisconsin",
+   "sf": 13100,
+   "types": [
+    "recreation"
+   ],
+   "url": "https://www.cityofmadison.com/Business/PW/contracts/documents/9502%20REF%20DOC%204%20-%20Cost%20estimate.pdf"
+  },
+  "B": {
+   "name": "middle school",
+   "place": "Bristol, Connecticut",
+   "sf": 134881,
+   "types": [
+    "school"
+   ],
+   "url": "https://www.bristolct.gov/DocumentCenter/View/44409"
+  },
+  "J": {
+   "name": "library",
+   "place": "Amherst, Massachusetts",
+   "sf": 62662,
+   "types": [
+    "school"
+   ],
+   "url": "https://www.amherstindy.org/wp-content/uploads/2022/09/Jones-Library-Cost-Estimate-RLB.pdf"
+  },
+  "S": {
+   "name": "middle school",
+   "place": "Somerset, Massachusetts",
+   "sf": 124200,
+   "types": [
+    "school"
+   ],
+   "url": "https://www.somersetschools.org/documents/Building%20Committee/Somerset-Middle-School-60CD-Estimate-2.9.22.pdf"
+  },
+  "H": {
+   "name": "elementary school",
+   "place": "Wellesley, Massachusetts",
+   "sf": 79039,
+   "types": [
+    "school"
+   ],
+   "url": "https://www.wellesleyma.gov/DocumentCenter/View/29550"
+  },
+  "M": {
+   "name": "elementary school",
+   "place": "Amherst, Massachusetts",
+   "sf": 105750,
+   "types": [
+    "school"
+   ],
+   "url": "https://www.amherstma.gov/DocumentCenter/View/66161"
+  },
+  "V": {
+   "name": "town hall",
+   "place": "Westford, Massachusetts",
+   "sf": 11728,
+   "types": [
+    "office"
+   ],
+   "url": "https://westfordma.gov/DocumentCenter/View/903/Town-Hall-Cost-Estimate-PDF?bidId="
+  },
+  "O": {
+   "name": "town hall",
+   "place": "Stow, Massachusetts",
+   "sf": 5833,
+   "types": [
+    "office"
+   ],
+   "url": "https://www.stow-ma.gov/DocumentCenter/View/703/Construction-Document-Estimate-August-23-2021-PDF"
+  },
+  "K": {
+   "name": "fire headquarters",
+   "place": "Milton, Massachusetts",
+   "sf": 19922,
+   "types": [
+    "safety"
+   ],
+   "url": "https://www.miltonma.gov/DocumentCenter/View/7118/Construction-Phase-Budget-Estimates-20210217pdf"
+  },
+  "P": {
+   "name": "public safety building",
+   "place": "Somerville, Massachusetts",
+   "sf": 79120,
+   "types": [
+    "safety"
+   ],
+   "url": "https://s3.amazonaws.com/somervillema-live/s3fs-public/PMC%20SPSB%20SD%20Estimate%2009.08.21.pdf"
+  },
+  "L": {
+   "name": "light and public works building",
+   "place": "Hull, Massachusetts",
+   "sf": 35653,
+   "types": [
+    "garage"
+   ],
+   "url": "https://www.town.hull.ma.us/DocumentCenter/View/3006/06262026-Hull-MA-MLP-and-DPW-SD-Estimate"
+  },
+  "N": {
+   "name": "senior center",
+   "place": "Norton, Massachusetts",
+   "sf": 10825,
+   "types": [
+    "recreation"
+   ],
+   "url": "https://www.nortonma.gov/DocumentCenter/View/758/Norton-Community-Center-Estimate-PDF"
+  },
+  "G": {
+   "name": "medical office building",
+   "place": "Townshend, Vermont",
+   "sf": 21120,
+   "types": [
+    "health"
+   ],
+   "url": "https://gmcboard.vermont.gov/sites/gmcb/files/documents/Binder1.pdf"
+  },
+  "R": {
+   "name": "health crisis center",
+   "place": "Linn County, Oregon",
+   "sf": 5822,
+   "types": [
+    "health"
+   ],
+   "url": "https://www.linncountyor.gov/sites/g/files/vyhlif14341/files/media/health-administration/file/41516/2024.11.22_2425.lcw_-_schematic_design_packet_1.pdf"
+  }
+ },
+ "parts": [
+  {
+   "trade": "21-fire",
+   "key": "fp_riser",
+   "one": true
+  },
+  {
+   "trade": "21-fire",
+   "key": "fp_fdc",
+   "one": true
+  },
+  {
+   "trade": "21-fire",
+   "key": "fp_bfp",
+   "one": true
+  },
+  {
+   "trade": "21-fire",
+   "key": "fp_main",
+   "counts": {
+    "A": 1200,
+    "B": 4000
+   }
+  },
+  {
+   "trade": "21-fire",
+   "key": "fp_itc",
+   "one": true
+  },
+  {
+   "trade": "21-fire",
+   "key": "fp_signs",
+   "one": true
+  },
+  {
+   "trade": "21-fire",
+   "key": "fp_spares",
+   "one": true
+  },
+  {
+   "trade": "21-fire",
+   "key": "fp_test",
+   "one": true
+  },
+  {
+   "trade": "21-fire",
+   "key": "fp_flowtest",
+   "one": true
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_wc",
+   "counts": {
+    "C": 10,
+    "T": 10,
+    "A": 8,
+    "W": 7,
+    "B": 35,
+    "J": 15,
+    "S": 50,
+    "H": 28,
+    "M": 34,
+    "V": 4,
+    "O": 5,
+    "K": 9,
+    "P": 34,
+    "L": 10,
+    "N": 6,
+    "G": 6,
+    "R": 6
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_urinal",
+   "counts": {
+    "C": 0,
+    "T": 2,
+    "A": 2,
+    "W": 0,
+    "B": 9,
+    "J": 1,
+    "S": 10,
+    "H": 2,
+    "M": 8,
+    "V": 0,
+    "O": 0,
+    "K": 0,
+    "P": 2,
+    "L": 4,
+    "N": 2,
+    "G": 0,
+    "R": 0
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_lav",
+   "counts": {
+    "C": 10,
+    "T": 10,
+    "A": 8,
+    "W": 7,
+    "B": 25,
+    "J": 15,
+    "S": 51,
+    "H": 21,
+    "M": 37,
+    "V": 4,
+    "O": 4,
+    "K": 9,
+    "P": 32,
+    "L": 10,
+    "N": 6,
+    "G": 6,
+    "R": 7
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_sink",
+   "types": [
+    "safety",
+    "garage",
+    "recreation",
+    "office",
+    "lab"
+   ],
+   "counts": {
+    "C": 2,
+    "T": 3,
+    "A": 4,
+    "W": 1,
+    "B": 34,
+    "J": 4,
+    "V": 2,
+    "O": 1,
+    "K": 3,
+    "P": 12,
+    "L": 4,
+    "N": 3
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_shower",
+   "counts": {
+    "C": 3,
+    "T": 4,
+    "A": 3,
+    "W": 1,
+    "B": 2,
+    "J": 0,
+    "S": 4,
+    "H": 1,
+    "M": 0,
+    "V": 0,
+    "O": 0,
+    "K": 8,
+    "P": 18,
+    "L": 5,
+    "N": 0,
+    "G": 0,
+    "R": 1
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_mop",
+   "counts": {
+    "C": 2,
+    "T": 2,
+    "A": 1,
+    "J": 3,
+    "S": 6,
+    "H": 2,
+    "M": 4,
+    "V": 2,
+    "O": 1,
+    "K": 2,
+    "P": 5,
+    "L": 5,
+    "N": 1,
+    "G": 1,
+    "R": 1
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_df",
+   "counts": {
+    "C": 1,
+    "T": 1,
+    "A": 1,
+    "W": 2,
+    "B": 7,
+    "J": 3,
+    "S": 8,
+    "H": 3,
+    "M": 4,
+    "V": 2,
+    "O": 0,
+    "K": 2,
+    "P": 1,
+    "L": 2,
+    "N": 0,
+    "G": 2,
+    "R": 0
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_fd",
+   "counts": {
+    "C": 10,
+    "T": 9,
+    "A": 23,
+    "W": 8,
+    "S": 33,
+    "H": 10,
+    "M": 35,
+    "O": 2,
+    "K": 12,
+    "P": 35,
+    "L": 16,
+    "N": 2,
+    "G": 3,
+    "R": 2
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_primer",
+   "counts": {
+    "T": 6,
+    "A": 9,
+    "S": 9,
+    "O": 1,
+    "P": 27,
+    "L": 8,
+    "N": 1,
+    "R": 2
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_co",
+   "counts": {
+    "T": 1,
+    "A": 12,
+    "W": 14,
+    "H": 25,
+    "M": 32,
+    "K": 8,
+    "L": 24,
+    "G": 3
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_vtr",
+   "counts": {
+    "T": 12,
+    "A": 24,
+    "G": 1
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_hb",
+   "edge": true,
+   "counts": {
+    "C": 3,
+    "T": 9,
+    "A": 8,
+    "W": 2,
+    "J": 10,
+    "S": 8,
+    "H": 4,
+    "M": 10,
+    "O": 3,
+    "K": 19,
+    "P": 15,
+    "L": 16,
+    "N": 2,
+    "G": 4
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_wh_comm",
+   "one": true
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_recirc",
+   "one": true
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_mixvalve",
+   "one": true
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_exptank",
+   "one": true
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_bfp",
+   "one": true
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_meter",
+   "one": true
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_test",
+   "one": true
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_permit",
+   "one": true
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_trenchdr",
+   "types": [
+    "safety"
+   ],
+   "counts": {
+    "C": 48,
+    "T": 33,
+    "A": 200,
+    "K": 110,
+    "P": 90,
+    "L": 360
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_emshower",
+   "types": [
+    "safety"
+   ],
+   "counts": {
+    "C": 1,
+    "T": 1,
+    "A": 1,
+    "K": 0,
+    "P": 1,
+    "L": 2
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_trenchdr",
+   "types": [
+    "garage"
+   ],
+   "counts": {
+    "C": 48,
+    "T": 33,
+    "A": 200,
+    "K": 110,
+    "P": 90,
+    "L": 360
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_emshower",
+   "types": [
+    "garage"
+   ],
+   "counts": {
+    "C": 1,
+    "T": 1,
+    "A": 1,
+    "K": 0,
+    "P": 1,
+    "L": 2
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_sink",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "B": 34,
+    "J": 4,
+    "S": 100,
+    "H": 55,
+    "M": 81
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_frosthyd",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "S": 11,
+    "H": 4,
+    "M": 4
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_emshower",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "S": 7,
+    "H": 0,
+    "M": 1
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_grease",
+   "types": [
+    "school"
+   ],
+   "one": true
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_sink",
+   "types": [
+    "health"
+   ],
+   "counts": {
+    "G": 26
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_eyewash",
+   "types": [
+    "health"
+   ],
+   "counts": {
+    "G": 4
+   }
+  },
+  {
+   "trade": "22-plumbing",
+   "key": "pl_clinsink",
+   "types": [
+    "health"
+   ],
+   "counts": {
+    "G": 2
+   }
+  },
+  {
+   "trade": "23-hvac",
+   "key": "hv_curb",
+   "same": "HV-RTU",
+   "why": "one for each rooftop unit"
+  },
+  {
+   "trade": "23-hvac",
+   "key": "hv_startup",
+   "same": "HV-RTU",
+   "why": "one for each rooftop unit"
+  },
+  {
+   "trade": "23-hvac",
+   "key": "hv_ddc",
+   "same": "HV-RTU",
+   "why": "one for each rooftop unit"
+  },
+  {
+   "trade": "23-hvac",
+   "key": "hv_ef",
+   "counts": {
+    "T": 12,
+    "A": 8,
+    "W": 3,
+    "G": 4
+   }
+  },
+  {
+   "trade": "23-hvac",
+   "key": "hv_uh",
+   "counts": {
+    "C": 2,
+    "T": 9,
+    "A": 0,
+    "W": 2,
+    "G": 6
+   }
+  },
+  {
+   "trade": "23-hvac",
+   "key": "hv_permit",
+   "one": true
+  },
+  {
+   "trade": "23-hvac",
+   "key": "hv_closeout",
+   "one": true
+  },
+  {
+   "trade": "23-hvac",
+   "key": "hv_firedamp",
+   "types": [
+    "health"
+   ],
+   "counts": {
+    "G": 11
+   }
+  },
+  {
+   "trade": "23-hvac",
+   "key": "hv_fsd",
+   "types": [
+    "health"
+   ],
+   "counts": {
+    "G": 5
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "lt_exit",
+   "counts": {
+    "C": 18,
+    "T": 14,
+    "W": 11,
+    "S": 81,
+    "H": 26,
+    "M": 37,
+    "V": 8,
+    "O": 9,
+    "G": 32,
+    "R": 8
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "lt_em",
+   "types": [
+    "safety",
+    "garage",
+    "recreation",
+    "office",
+    "health",
+    "lab"
+   ],
+   "counts": {
+    "C": 32,
+    "T": 42,
+    "W": 17,
+    "V": 34,
+    "O": 37,
+    "G": 0,
+    "R": 18
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "lt_wallpack",
+   "edge": true,
+   "counts": {
+    "C": 4,
+    "T": 18,
+    "W": 2,
+    "S": 4,
+    "H": 9,
+    "M": 1,
+    "G": 4
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "lt_pole",
+   "edge": true,
+   "counts": {
+    "C": 8,
+    "T": 9,
+    "A": 7,
+    "S": 59,
+    "M": 61,
+    "K": 8,
+    "L": 6,
+    "G": 4
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_occ",
+   "counts": {
+    "C": 52,
+    "T": 43,
+    "W": 14,
+    "S": 333,
+    "V": 34,
+    "R": 40
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_gfci",
+   "counts": {
+    "C": 42,
+    "T": 26,
+    "W": 10,
+    "S": 193,
+    "H": 116,
+    "M": 91,
+    "V": 12,
+    "O": 15,
+    "K": 27,
+    "G": 31,
+    "R": 10
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_floorbox",
+   "counts": {
+    "C": 4,
+    "T": 8,
+    "W": 0,
+    "S": 15,
+    "H": 9,
+    "M": 10,
+    "V": 0,
+    "O": 4,
+    "K": 1,
+    "G": 0,
+    "R": 0
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_swbd",
+   "counts": {
+    "C": 600,
+    "T": 1000,
+    "A": 800,
+    "S": 3000,
+    "H": 1200,
+    "M": 4000,
+    "V": 800,
+    "O": 200,
+    "K": 1000,
+    "P": 2000
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_feed200",
+   "counts": {
+    "C": 400,
+    "T": 200,
+    "S": 6730,
+    "H": 750,
+    "V": 220,
+    "O": 70,
+    "K": 200
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_feeder",
+   "counts": {
+    "T": 830,
+    "S": 3530,
+    "H": 815,
+    "V": 0,
+    "O": 70
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_xfmr",
+   "counts": {
+    "C": 0,
+    "T": 7,
+    "A": 3,
+    "S": 12,
+    "H": 2,
+    "G": 0
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_disc",
+   "counts": {
+    "T": 35,
+    "S": 16,
+    "G": 15
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_ground",
+   "one": true
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_spd",
+   "one": true
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_testing",
+   "one": true
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_permit",
+   "one": true
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_gen",
+   "types": [
+    "safety"
+   ],
+   "counts": {
+    "C": 150,
+    "K": 180,
+    "P": 750
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_ats400",
+   "types": [
+    "safety"
+   ],
+   "one": true
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_gen",
+   "types": [
+    "garage"
+   ],
+   "counts": {
+    "T": 400,
+    "L": 350
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_ats400",
+   "types": [
+    "garage"
+   ],
+   "one": true
+  },
+  {
+   "trade": "26-electrical",
+   "key": "lt_em",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "S": 0,
+    "H": 0,
+    "M": 0
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_gen",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "S": 700,
+    "H": 400,
+    "M": 600
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_ats100",
+   "types": [
+    "school"
+   ],
+   "one": true
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_ats800",
+   "types": [
+    "school"
+   ],
+   "one": true
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_xfmr75",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "S": 5,
+    "H": 3
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_xfmr112",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "S": 3,
+    "H": 1
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_dimmer",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "S": 247
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_study",
+   "types": [
+    "school"
+   ],
+   "one": true
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_homerun",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "S": 42,
+    "H": 40,
+    "M": 59
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_cordreel",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "S": 20,
+    "H": 6
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_conn_sm",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "S": 57,
+    "H": 109
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_conn_md",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "S": 33,
+    "H": 18
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_conn_sm",
+   "types": [
+    "office"
+   ],
+   "counts": {
+    "V": 46,
+    "O": 53
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_conn_sm",
+   "types": [
+    "health"
+   ],
+   "counts": {
+    "G": 17
+   }
+  },
+  {
+   "trade": "26-electrical",
+   "key": "el_conn_md",
+   "types": [
+    "health"
+   ],
+   "counts": {
+    "G": 5
+   }
+  },
+  {
+   "trade": "27-communications",
+   "key": "com_panel",
+   "same": "DATA-RACK",
+   "why": "one for each rack"
+  },
+  {
+   "trade": "27-communications",
+   "key": "com_entrance",
+   "one": true
+  },
+  {
+   "trade": "27-communications",
+   "key": "com_ground",
+   "one": true
+  },
+  {
+   "trade": "27-communications",
+   "key": "com_sleeve",
+   "counts": {
+    "T": 10,
+    "S": 20
+   }
+  },
+  {
+   "trade": "27-communications",
+   "key": "pa_speaker",
+   "types": [
+    "safety",
+    "garage",
+    "recreation",
+    "office",
+    "health",
+    "lab"
+   ],
+   "counts": {
+    "T": 2,
+    "W": 13
+   }
+  },
+  {
+   "trade": "27-communications",
+   "key": "com_dwg",
+   "one": true
+  },
+  {
+   "trade": "27-communications",
+   "key": "pa_headend",
+   "types": [
+    "school"
+   ],
+   "one": true
+  },
+  {
+   "trade": "27-communications",
+   "key": "pa_speaker",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "H": 178,
+    "M": 81
+   }
+  },
+  {
+   "trade": "27-communications",
+   "key": "com_clock",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "H": 55,
+    "M": 86
+   }
+  },
+  {
+   "trade": "27-communications",
+   "key": "com_tv",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "H": 113,
+    "M": 139
+   }
+  },
+  {
+   "trade": "27-communications",
+   "key": "av_voicelift",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "S": 47,
+    "H": 54,
+    "M": 55
+   }
+  },
+  {
+   "trade": "27-communications",
+   "key": "av_bigroom",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "H": 3,
+    "M": 3
+   }
+  },
+  {
+   "trade": "27-communications",
+   "key": "com_intercom",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "S": 8,
+    "H": 10
+   }
+  },
+  {
+   "trade": "28-security",
+   "key": "fa_panel",
+   "one": true
+  },
+  {
+   "trade": "28-security",
+   "key": "fa_annun",
+   "one": true
+  },
+  {
+   "trade": "28-security",
+   "key": "exits",
+   "counts": {
+    "C": 6,
+    "T": 12,
+    "W": 2,
+    "H": 12,
+    "M": 16,
+    "V": 8,
+    "K": 9,
+    "G": 9,
+    "R": 4
+   }
+  },
+  {
+   "trade": "28-security",
+   "key": "fa_duct",
+   "counts": {
+    "W": 2,
+    "S": 1,
+    "H": 5,
+    "M": 23,
+    "K": 4,
+    "G": 3
+   }
+  },
+  {
+   "trade": "28-security",
+   "key": "fa_design",
+   "one": true
+  },
+  {
+   "trade": "28-security",
+   "key": "doors_n",
+   "edge": true,
+   "counts": {
+    "C": 20,
+    "T": 13,
+    "S": 27,
+    "H": 18,
+    "M": 16,
+    "K": 13,
+    "G": 11,
+    "R": 23
+   }
+  },
+  {
+   "trade": "28-security",
+   "key": "cams_n",
+   "edge": true,
+   "counts": {
+    "C": 19,
+    "T": 12,
+    "W": 5,
+    "S": 130,
+    "H": 20,
+    "M": 35,
+    "K": 7,
+    "G": 5
+   }
+  },
+  {
+   "trade": "28-security",
+   "key": "sec_extcam",
+   "edge": true,
+   "counts": {
+    "C": 3,
+    "T": 8,
+    "W": 0,
+    "S": 69,
+    "H": 7,
+    "M": 26,
+    "K": 9
+   }
+  },
+  {
+   "trade": "28-security",
+   "key": "sec_contact",
+   "edge": true,
+   "counts": {
+    "C": 18,
+    "T": 27,
+    "S": 96,
+    "H": 31,
+    "M": 20,
+    "K": 12
+   }
+  },
+  {
+   "trade": "28-security",
+   "key": "sec_head",
+   "one": true
+  },
+  {
+   "trade": "28-security",
+   "key": "fa_module",
+   "types": [
+    "safety"
+   ],
+   "counts": {
+    "K": 18
+   }
+  },
+  {
+   "trade": "28-security",
+   "key": "fa_erces",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "S": 124200,
+    "H": 79039,
+    "M": 105750
+   }
+  },
+  {
+   "trade": "28-security",
+   "key": "fa_refuge",
+   "types": [
+    "school"
+   ],
+   "one": true
+  },
+  {
+   "trade": "28-security",
+   "key": "fa_module",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "S": 50,
+    "H": 30,
+    "M": 23
+   }
+  },
+  {
+   "trade": "28-security",
+   "key": "fa_doorhold",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "H": 20,
+    "M": 20
+   }
+  },
+  {
+   "trade": "28-security",
+   "key": "fa_nac",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "S": 1,
+    "H": 2,
+    "M": 7
+   }
+  },
+  {
+   "trade": "28-security",
+   "key": "sec_motion",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "S": 70,
+    "H": 31,
+    "M": 48
+   }
+  },
+  {
+   "trade": "28-security",
+   "key": "sec_intpanel",
+   "types": [
+    "school"
+   ],
+   "one": true
+  },
+  {
+   "trade": "28-security",
+   "key": "sec_panic",
+   "types": [
+    "school"
+   ],
+   "counts": {
+    "S": 11,
+    "H": 3
+   }
+  },
+  {
+   "trade": "28-security",
+   "key": "fa_module",
+   "types": [
+    "office"
+   ],
+   "counts": {
+    "O": 6
+   }
+  },
+  {
+   "trade": "28-security",
+   "key": "fa_module",
+   "types": [
+    "health"
+   ],
+   "counts": {
+    "R": 2
+   }
+  }
+ ]
+}

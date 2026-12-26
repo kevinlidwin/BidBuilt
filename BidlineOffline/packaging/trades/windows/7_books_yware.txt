@@ -1,0 +1,109 @@
+// Items from the warehouse, office, hotel, dining, car charging, lightning protection and generator round of Dec 25 2026: free federal
+// building criteria (BidLine's library notes WY, OF, LO, DG, VC, LJ, GN). The notes give kinds of work, not hours or prices: hours are
+// BidLine's own task build-ups and materials are 2026 starter assumptions to replace with quotes (change list section 286). Every quantity is typed.
+@ 01-general
+// LO05
+* GEN-SAMPLEROOM | 01 43 39 | EA  | CAR .5 LAB .5 | 60    | 0    | 4500 | 0/2 | Sample room; one full guest room finished early, reviewed and kept, extra cost | model room;mock-up room
++ Site setup and temporary facilities | GEN-SAMPLEROOM
+
+@ 03-concrete
+// WY04, WY13, DG08
+* DOCK-PIT       | 03 30 00 | EA  | CAR .5 CEM .3 LAB .2 | 14  | 40   | 850  | 2/4 | Dock leveler pit; formed in the slab with steel curb angles | leveler pit
+* CONC-SPILLCURB | 03 30 00 | LF  | CEM .5 CAR .5 | 0.32  | 0.4  | 9.5  | 0/1 | Spill curb; 6 in concrete curb round a room for dangerous goods, sealed | containment curb
+* CONC-COLDPIT   | 03 30 00 | SF  | CAR .4 CEM .4 LAB .2 | 0.06 | 0.3 | 5.8 | 1/3 | Slab recess for a cold room floor; edges formed, 4 in insulation laid in | cooler floor recess
+# Pits, curbs and recesses in a slab | DOCK-PIT, CONC-SPILLCURB, CONC-COLDPIT
+
+@ 05-metals
+// WY13
+* EQ-SPILLGRATE  | 05 53 00 | LF  | IRS .5 CEM .5 | 0.7   | 1    | 115  | 4/8 | Spill trench; steel grate and frame over a trench in the floor | trench grate
++ Stairs, rails, ladders and platforms | EQ-SPILLGRATE
+
+@ 08-openings
+// LO06
+* HW-CARDLOCK    | 08 71 00 | EA  | CAR 1         | 1.3   | 0    | 310  | 5/10 | Door hardware; hotel card lock, battery powered, fitted and set up | hotel lock;keycard lock
+* HW-VIEWER      | 08 71 00 | EA  | CAR 1         | 0.4   | 0    | 16   | 1/3 | Door hardware; door viewer | peephole
++ Hardware | HW-CARDLOCK, HW-VIEWER
+
+@ 09-drywall
+// OF04
+* DRY-DECKSEAL   | 09 21 16 | LF  | CAR 1         | 0.09  | 0    | 2.4  | 1/2 | Sound wall; top closed at a ribbed deck and round pipes | deck flute closure
++ Metal stud partitions | DRY-DECKSEAL
+
+@ 09-flooring
+// WY09
+* FIN-ACIDCOAT   | 09 67 00 | SF  | PNT 1         | 0.06  | 0.4  | 7.5  | 2/4 | Resinous flooring; acid proof coat on floor and curb, for a battery room | battery room floor;chemical resistant coating
++ Wood, laminate, resinous and terrazzo | FIN-ACIDCOAT
+
+@ 10-specialties
+// LO06
+* SP-HAIRDRY     | 10 28 13 | EA  | ELE 1         | 0.8   | 0    | 85   | 2/4 | Toilet accessories; fixed hair dryer | wall hair dryer
++ Restrooms | SP-HAIRDRY
+
+@ 11-equipment
+// WY04, WY06, WY08, WY11
+* EQ-RACKGUARD   | 10 56 13 | EA  | CAR .5 LAB .5 | 0.5   | 1    | 58   | 2/4 | Pallet rack; steel guard at an upright, anchored | column protector;rack post guard
+* EQ-RACKMESH    | 10 56 13 | EA  | LAB 1         | 0.08  | 0.3  | 34   | 2/5 | Pallet rack; wire deck for one pallet place | wire decking
+* EQ-RACKENG     | 10 56 13 | EA  | -             | 0     | 0    | 4800 | 2/5 | Pallet rack; engineer's calculation and permit for high racks | rack permit;high-piled storage permit
+* EQ-GUIDEWIRE   | 11 27 00 | LF  | ELE .6 LAB .4 | 0.045 | 0.6  | 0.9  | 2/4 | Forklift guidance; wire in a saw cut in the floor, sealed | wire guidance
+* EQ-GUIDERAIL   | 11 27 00 | LF  | IRS .5 LAB .5 | 0.14  | 0.3  | 13   | 2/5 | Forklift guidance; steel angle rail along an aisle, anchored | rail guidance
+* DOCK-CHOCK     | 11 13 00 | EA  | LAB 1         | 0.7   | 0    | 95   | 1/2 | Loading dock equipment; wheel chock on a chain | wheel chock
++ Loading dock and warehouse | EQ-RACKGUARD, EQ-RACKMESH, EQ-RACKENG, EQ-GUIDEWIRE, EQ-GUIDERAIL, DOCK-CHOCK
+// DG08
+* FS-HANDSINK    | 11 40 00 | EA  | PLU 1         | 3.5   | 0    | 390  | 2/5 | Foodservice fabrication; hand sink with splash guards, faucet and trap | kitchen hand sink
+* PL-ICEMACH     | 11 41 00 | EA  | PLU .7 ELE .3 | 7     | 0    | 4600 | 3/7 | Ice machine; about 300 lb a day, with bin, water and drain | ice maker
++ Foodservice | FS-HANDSINK, PL-ICEMACH
+n Whether the kitchen and rack suppliers set their own equipment: BidLine's lines include setting it.
+
+@ 21-fire
+// WY12
+* FP-INRACK      | 21 13 13 | EA  | PLU 1         | 2     | 1    | 88   | 2/4 | Sprinkler heads; in-rack head with guard and its pipe | in-rack sprinkler
++ Heads and piping | FP-INRACK
+
+@ 22-plumbing
+// LO06, DG05
+* PL-SURROUND    | 22 41 00 | EA  | PLU .5 CAR .5 | 6     | 0    | 950  | 3/6 | Tub and shower; one piece solid surface wall set | tub surround;shower wall panels
+* PL-CANWASH     | 22 40 00 | EA  | PLU 1         | 7     | 0    | 780  | 2/5 | Can wash; curbed basin with drain and hose valve | trash can wash
++ Fixtures | PL-SURROUND, PL-CANWASH
+* PL-BEVCOND     | 22 11 00 | LF  | PLU .7 LAB .3 | 0.26  | 0.3  | 14   | 1/3 | Drink line pipe; empty 8 in under the slab, with pull line, digging priced apart | beverage conduit;beer line chase
+* PL-BEVBOX      | 22 11 00 | EA  | PLU 1         | 3     | 0    | 420  | 2/4 | Drink line pipe; pull box in the floor | beverage pull box
++ Water piping and heating | PL-BEVCOND, PL-BEVBOX
+
+@ 23-hvac
+// OF04, LO09
+* HV-XFERBOOT    | 23 33 00 | EA  | SHM 1         | 1.6   | 0    | 120  | 1/3 | Duct accessories; lined air transfer duct over a quiet wall | transfer duct;sound boot
+* HV-DRYVENT     | 23 31 13 | EA  | SHM 1         | 7     | 0    | 480  | 2/4 | Laundry exhaust; commercial dryer vent to the roof with lint trap and cap | commercial dryer exhaust
++ Duct and air distribution | HV-XFERBOOT, HV-DRYVENT
+// WY09
+* HV-H2DET       | 23 09 23 | EA  | ELE 1         | 7     | 0    | 1500 | 3/6 | Gas detection; hydrogen sensor tied to the fan and the battery charger | hydrogen detector;battery room sensor
++ Controls, balancing and startup | HV-H2DET
+
+@ 26-electrical
+// DG07
+* EL-CORDREEL    | 26 27 26 | EA  | ELE 1         | 3.2   | 0    | 340  | 2/4 | Cord reel; at the ceiling, with outlet and circuit | ceiling cord reel
++ Devices | EL-CORDREEL
+// VC01, VC02, VC03, VC04
+* EL-EVREADY     | 26 05 33 | EA  | ELE .7 LAB .3 | 14    | 60   | 900  | 2/4 | Vehicle charger; make-ready place with conduit, wire and pad, no charger | ev ready space;make-ready
+* EL-EVDUAL      | 26 27 00 | EA  | ELE .8 LAB .2 | 20    | 60   | 7200 | 6/12 | Vehicle charger; level 2 on a post, two plugs, set and started, feed priced apart | dual port charger
+* EL-EVFAST      | 26 27 00 | EA  | ELE .8 LAB .2 | 60    | 500  | 58000 | 20/40 | Vehicle charger; fast charger, direct current, about 150 kW, with pad and start-up, feed priced apart | dc fast charger;level 3 charger
+* EL-EVLOAD      | 26 09 00 | EA  | ELE 1         | 12    | 0    | 3200 | 4/8 | Vehicle charger; load sharing control for a group, with network set-up | ev load management
+# Vehicle charging | EL-EVREADY, EL-EVDUAL, EL-EVFAST, EL-EVLOAD
+// LJ04, LJ06, LJ07, LJ08
+* EL-LPCERT      | 26 41 13 | EA  | -             | 0     | 0    | 2200 | 2/5 | Lightning protection; outside inspection and certificate | lightning certificate;master label
+* EL-LPRESET     | 26 41 13 | LF  | ELE 1         | 0.085 | 0    | 0.9  | 1/2 | Lightning protection; taken down and put back for roof work | lightning protection reset
+* EL-STATICBAR   | 26 05 26 | LF  | ELE 1         | 0.22  | 0    | 28   | 2/4 | Grounding; copper static bar on a wall, with clamps | static ground bar
+* EL-FLOORGND    | 26 05 26 | EA  | ELE .7 LAB .3 | 3     | 0    | 190  | 1/3 | Grounding; ground point in a hangar floor with rod and cover | aircraft static ground;hangar ground point
+* EL-TANKGND     | 26 05 26 | EA  | ELE 1         | 1.6   | 0    | 60   | 1/2 | Grounding; connection at a steel tank, welded tab | tank ground
+# Lightning protection and static grounding | EL-LPCERT, EL-LPRESET, EL-STATICBAR, EL-FLOORGND, EL-TANKGND
+// GN06, GN08, GN09, GN11
+* EL-GENSTOP     | 26 32 13 | EA  | ELE 1         | 7     | 0    | 900  | 3/6 | Generators; stop button and alarm panel away from the set, wired | generator annunciator;remote stop
+* EL-GENTANK     | 23 13 00 | EA  | PLU .7 ELE .3 | 26    | 60   | 9800 | 10/18 | Generators; day tank with pump, float and leak alarm | generator day tank
+* EL-GENFUEL     | 26 32 13 | GAL | -             | 0     | 0    | 4.6  | 0/1 | Generators; first fill and test fuel | generator diesel fuel
+* EL-GENPARA     | 26 23 00 | EA  | ELE 1         | 70    | 120  | 46000 | 24/44 | Generators; paralleling section for one set, with controls | paralleling switchgear
+* EL-GENCUT      | 01 91 13 | EA  | ELE 1         | 24    | 0    | 600  | 1/3 | Generators; night test with the incoming power cut | black start test;pull the plug test
+# Generator extras | EL-GENSTOP, EL-GENTANK, EL-GENFUEL, EL-GENPARA, EL-GENCUT
+n Who brings power to the car chargers and who pays the utility: the charger lines leave the feed out.
+
+@ 07-roofing
+// LJ02
+* RF-LPSTRIP     | 07 50 00 | EA  | ROF 1         | 0.3   | 0    | 9    | 1/2 | Low slope roofing; membrane strip over a lightning cable, each | lightning cable strap
++ Accessories | RF-LPSTRIP

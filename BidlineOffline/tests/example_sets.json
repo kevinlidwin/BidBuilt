@@ -1,0 +1,4172 @@
+{
+ "Harborview_Retaining_Walls.pdf": {
+  "key": "HV",
+  "file": "Harborview_Retaining_Walls.pdf",
+  "report": "Harborview_Geotechnical_Report.pdf",
+  "folder": "1 Harborview Distribution Center - Kearny NJ",
+  "project": "HARBORVIEW DISTRIBUTION CENTER - SITE RETAINING WALLS - KEARNY, NEW JERSEY",
+  "bidline": {
+   "location": "Kearny, NJ",
+   "state": "NJ"
+  },
+  "walls": {
+   "RW-1": {
+    "id": "RW-1",
+    "sys": "CIP",
+    "type": "Cast-In-Place Concrete Cantilever",
+    "begin": 1000,
+    "end": 1520,
+    "length": 520,
+    "max_h": 15.5,
+    "avg_h": 11.25,
+    "cut_fill": "Cut",
+    "remarks": "ARCH. FORM LINER ON EXPOSED FACE",
+    "location": "NORTH OF BUILDING, ALONG THE FIRE LANE",
+    "pp_sheet": "C-201",
+    "section": "S-301",
+    "q": {
+     "panels": 17,
+     "stem_cy": 309.388,
+     "ftg_cy": 460.948,
+     "rebar_lb": 78019.529,
+     "ej": 5,
+     "cj": 11,
+     "drain_lf": 520,
+     "weeps": 53,
+     "face_sf": 5849.189,
+     "forms_sf": 14963.037
+    },
+    "profile": [
+     [
+      1000,
+      103.0,
+      100.0
+     ],
+     [
+      1060,
+      108.0,
+      100.0
+     ],
+     [
+      1120,
+      112.5,
+      100.5
+     ],
+     [
+      1180,
+      115.0,
+      100.5
+     ],
+     [
+      1240,
+      116.5,
+      101.0
+     ],
+     [
+      1300,
+      116.5,
+      101.0
+     ],
+     [
+      1360,
+      115.0,
+      101.0
+     ],
+     [
+      1420,
+      112.0,
+      101.5
+     ],
+     [
+      1480,
+      108.0,
+      102.0
+     ],
+     [
+      1520,
+      105.0,
+      102.0
+     ]
+    ],
+    "panels": [
+     {
+      "no": 1,
+      "s0": 1000.0,
+      "s1": 1030.59,
+      "design_h": 10.0,
+      "B": 9.25,
+      "bof": 97.0,
+      "tof": 98.0,
+      "joint": "CJ"
+     },
+     {
+      "no": 2,
+      "s0": 1030.59,
+      "s1": 1061.18,
+      "design_h": 12.0,
+      "B": 10.5,
+      "bof": 97.0,
+      "tof": 98.25,
+      "joint": "CJ"
+     },
+     {
+      "no": 3,
+      "s0": 1061.18,
+      "s1": 1091.76,
+      "design_h": 14.0,
+      "B": 11.75,
+      "bof": 97.0,
+      "tof": 98.5,
+      "joint": "EJ"
+     },
+     {
+      "no": 4,
+      "s0": 1091.76,
+      "s1": 1122.35,
+      "design_h": 16.0,
+      "B": 13.25,
+      "bof": 97.0,
+      "tof": 98.75,
+      "joint": "CJ"
+     },
+     {
+      "no": 5,
+      "s0": 1122.35,
+      "s1": 1152.94,
+      "design_h": 18.0,
+      "B": 14.75,
+      "bof": 97.5,
+      "tof": 99.5,
+      "joint": "CJ"
+     },
+     {
+      "no": 6,
+      "s0": 1152.94,
+      "s1": 1183.53,
+      "design_h": 18.0,
+      "B": 14.75,
+      "bof": 97.5,
+      "tof": 99.5,
+      "joint": "EJ"
+     },
+     {
+      "no": 7,
+      "s0": 1183.53,
+      "s1": 1214.12,
+      "design_h": 20.0,
+      "B": 16.25,
+      "bof": 97.5,
+      "tof": 99.5,
+      "joint": "CJ"
+     },
+     {
+      "no": 8,
+      "s0": 1214.12,
+      "s1": 1244.71,
+      "design_h": 20.0,
+      "B": 16.25,
+      "bof": 97.5,
+      "tof": 99.5,
+      "joint": "CJ"
+     },
+     {
+      "no": 9,
+      "s0": 1244.71,
+      "s1": 1275.29,
+      "design_h": 20.0,
+      "B": 16.25,
+      "bof": 98.0,
+      "tof": 100.0,
+      "joint": "EJ"
+     },
+     {
+      "no": 10,
+      "s0": 1275.29,
+      "s1": 1305.88,
+      "design_h": 20.0,
+      "B": 16.25,
+      "bof": 98.0,
+      "tof": 100.0,
+      "joint": "CJ"
+     },
+     {
+      "no": 11,
+      "s0": 1305.88,
+      "s1": 1336.47,
+      "design_h": 20.0,
+      "B": 16.25,
+      "bof": 98.0,
+      "tof": 100.0,
+      "joint": "CJ"
+     },
+     {
+      "no": 12,
+      "s0": 1336.47,
+      "s1": 1367.06,
+      "design_h": 18.0,
+      "B": 14.75,
+      "bof": 98.0,
+      "tof": 100.0,
+      "joint": "EJ"
+     },
+     {
+      "no": 13,
+      "s0": 1367.06,
+      "s1": 1397.65,
+      "design_h": 18.0,
+      "B": 14.75,
+      "bof": 98.0,
+      "tof": 100.0,
+      "joint": "CJ"
+     },
+     {
+      "no": 14,
+      "s0": 1397.65,
+      "s1": 1428.24,
+      "design_h": 16.0,
+      "B": 13.25,
+      "bof": 98.0,
+      "tof": 99.75,
+      "joint": "CJ"
+     },
+     {
+      "no": 15,
+      "s0": 1428.24,
+      "s1": 1458.82,
+      "design_h": 14.0,
+      "B": 11.75,
+      "bof": 98.5,
+      "tof": 100.0,
+      "joint": "EJ"
+     },
+     {
+      "no": 16,
+      "s0": 1458.82,
+      "s1": 1489.41,
+      "design_h": 12.0,
+      "B": 10.5,
+      "bof": 98.5,
+      "tof": 99.75,
+      "joint": "CJ"
+     },
+     {
+      "no": 17,
+      "s0": 1489.41,
+      "s1": 1520.0,
+      "design_h": 10.0,
+      "B": 9.25,
+      "bof": 99.0,
+      "tof": 100.0,
+      "joint": "CJ"
+     }
+    ]
+   },
+   "RW-2": {
+    "id": "RW-2",
+    "sys": "SRW",
+    "type": "Srw With Geogrid (Mse)",
+    "begin": 2000,
+    "end": 2340,
+    "length": 340,
+    "max_h": 11.0,
+    "avg_h": 8.32,
+    "cut_fill": "Fill",
+    "remarks": "DELEGATED DESIGN BY CONTRACTOR",
+    "location": "EAST EDGE OF TRUCK COURT",
+    "pp_sheet": "C-202",
+    "section": "S-302",
+    "q": {
+     "face_sf": 3335.0,
+     "units": 3335.0,
+     "cap_lf": 340,
+     "grid_sy": 2264.444,
+     "grid_by_type": {
+      "TYPE 1": 2264.444
+     },
+     "pad_lf": 340,
+     "drain_cy": 130.864,
+     "rfill_cy": 1007.16,
+     "drain_lf": 340
+    },
+    "profile": [
+     [
+      2000,
+      95.5,
+      91.5
+     ],
+     [
+      2060,
+      98.0,
+      91.5
+     ],
+     [
+      2120,
+      100.5,
+      91.5
+     ],
+     [
+      2180,
+      102.5,
+      91.5
+     ],
+     [
+      2240,
+      102.5,
+      92.0
+     ],
+     [
+      2300,
+      100.0,
+      92.0
+     ],
+     [
+      2340,
+      97.0,
+      92.5
+     ]
+    ],
+    "zones": [
+     {
+      "s0": 2000.0,
+      "s1": 2020.0,
+      "pad": 90.0,
+      "courses": 10
+     },
+     {
+      "s0": 2020.0,
+      "s1": 2040.0,
+      "pad": 90.0,
+      "courses": 11
+     },
+     {
+      "s0": 2040.0,
+      "s1": 2060.0,
+      "pad": 90.0,
+      "courses": 12
+     },
+     {
+      "s0": 2060.0,
+      "s1": 2080.0,
+      "pad": 90.0,
+      "courses": 14
+     },
+     {
+      "s0": 2080.0,
+      "s1": 2100.0,
+      "pad": 90.0,
+      "courses": 15
+     },
+     {
+      "s0": 2100.0,
+      "s1": 2120.0,
+      "pad": 90.0,
+      "courses": 16
+     },
+     {
+      "s0": 2120.0,
+      "s1": 2140.0,
+      "pad": 90.0,
+      "courses": 17
+     },
+     {
+      "s0": 2140.0,
+      "s1": 2160.0,
+      "pad": 90.0,
+      "courses": 18
+     },
+     {
+      "s0": 2160.0,
+      "s1": 2180.0,
+      "pad": 90.0,
+      "courses": 19
+     },
+     {
+      "s0": 2180.0,
+      "s1": 2200.0,
+      "pad": 90.0,
+      "courses": 19
+     },
+     {
+      "s0": 2200.0,
+      "s1": 2220.0,
+      "pad": 90.0,
+      "courses": 19
+     },
+     {
+      "s0": 2220.0,
+      "s1": 2240.0,
+      "pad": 90.667,
+      "courses": 18
+     },
+     {
+      "s0": 2240.0,
+      "s1": 2260.0,
+      "pad": 90.667,
+      "courses": 18
+     },
+     {
+      "s0": 2260.0,
+      "s1": 2280.0,
+      "pad": 90.667,
+      "courses": 17
+     },
+     {
+      "s0": 2280.0,
+      "s1": 2300.0,
+      "pad": 90.667,
+      "courses": 16
+     },
+     {
+      "s0": 2300.0,
+      "s1": 2320.0,
+      "pad": 90.667,
+      "courses": 14
+     },
+     {
+      "s0": 2320.0,
+      "s1": 2340.0,
+      "pad": 90.667,
+      "courses": 12
+     }
+    ]
+   },
+   "RW-3": {
+    "id": "RW-3",
+    "sys": "SP",
+    "type": "Soldier Pile & Precast Lagging",
+    "begin": 4000,
+    "end": 4260,
+    "length": 260,
+    "max_h": 20.0,
+    "avg_h": 18.56,
+    "cut_fill": "Cut",
+    "remarks": "ADJACENT TO CONRAIL ROW",
+    "location": "SOUTH ACCESS ROAD ALONG CONRAIL",
+    "pp_sheet": "C-203",
+    "section": "S-303",
+    "q": {
+     "piles": 44,
+     "section": "W24X104",
+     "wt": 104,
+     "pile_lf": 1832.163,
+     "pile_tons": 95.272,
+     "shaft_cy": 185.169,
+     "lean_cy": 147.928,
+     "lagging_sf": 4824.589,
+     "cap_cy": 0.0,
+     "drain_sf": 4824.589,
+     "face_sf": 4824.589
+    },
+    "profile": [
+     [
+      4000,
+      121.0,
+      104.0
+     ],
+     [
+      4060,
+      123.5,
+      104.0
+     ],
+     [
+      4120,
+      124.5,
+      104.5
+     ],
+     [
+      4180,
+      124.0,
+      105.0
+     ],
+     [
+      4240,
+      122.0,
+      105.5
+     ],
+     [
+      4260,
+      120.0,
+      105.5
+     ]
+    ],
+    "piles": [
+     {
+      "no": 1,
+      "sta": 4000.0,
+      "top": 121.0,
+      "exc": 104.0,
+      "H": 17.0,
+      "emb": 21.5,
+      "tip": 82.5,
+      "length": 38.5
+     },
+     {
+      "no": 2,
+      "sta": 4006.05,
+      "top": 121.25,
+      "exc": 104.0,
+      "H": 17.25,
+      "emb": 22.0,
+      "tip": 82.0,
+      "length": 39.25
+     },
+     {
+      "no": 3,
+      "sta": 4012.09,
+      "top": 121.5,
+      "exc": 104.0,
+      "H": 17.5,
+      "emb": 22.0,
+      "tip": 82.0,
+      "length": 39.5
+     },
+     {
+      "no": 4,
+      "sta": 4018.14,
+      "top": 121.76,
+      "exc": 104.0,
+      "H": 17.76,
+      "emb": 22.5,
+      "tip": 81.5,
+      "length": 40.26
+     },
+     {
+      "no": 5,
+      "sta": 4024.19,
+      "top": 122.01,
+      "exc": 104.0,
+      "H": 18.01,
+      "emb": 22.5,
+      "tip": 81.5,
+      "length": 40.51
+     },
+     {
+      "no": 6,
+      "sta": 4030.23,
+      "top": 122.26,
+      "exc": 104.0,
+      "H": 18.26,
+      "emb": 23.0,
+      "tip": 81.0,
+      "length": 41.26
+     },
+     {
+      "no": 7,
+      "sta": 4036.28,
+      "top": 122.51,
+      "exc": 104.0,
+      "H": 18.51,
+      "emb": 23.0,
+      "tip": 81.0,
+      "length": 41.51
+     },
+     {
+      "no": 8,
+      "sta": 4042.33,
+      "top": 122.76,
+      "exc": 104.0,
+      "H": 18.76,
+      "emb": 23.5,
+      "tip": 80.5,
+      "length": 42.26
+     },
+     {
+      "no": 9,
+      "sta": 4048.37,
+      "top": 123.02,
+      "exc": 104.0,
+      "H": 19.02,
+      "emb": 23.5,
+      "tip": 80.5,
+      "length": 42.52
+     },
+     {
+      "no": 10,
+      "sta": 4054.42,
+      "top": 123.27,
+      "exc": 104.0,
+      "H": 19.27,
+      "emb": 24.0,
+      "tip": 80.0,
+      "length": 43.27
+     },
+     {
+      "no": 11,
+      "sta": 4060.47,
+      "top": 123.51,
+      "exc": 104.0,
+      "H": 19.5,
+      "emb": 24.0,
+      "tip": 80.0,
+      "length": 43.5
+     },
+     {
+      "no": 12,
+      "sta": 4066.51,
+      "top": 123.61,
+      "exc": 104.05,
+      "H": 19.55,
+      "emb": 24.5,
+      "tip": 79.55,
+      "length": 44.05
+     },
+     {
+      "no": 13,
+      "sta": 4072.56,
+      "top": 123.71,
+      "exc": 104.1,
+      "H": 19.6,
+      "emb": 24.5,
+      "tip": 79.6,
+      "length": 44.1
+     },
+     {
+      "no": 14,
+      "sta": 4078.6,
+      "top": 123.81,
+      "exc": 104.16,
+      "H": 19.66,
+      "emb": 24.5,
+      "tip": 79.66,
+      "length": 44.16
+     },
+     {
+      "no": 15,
+      "sta": 4084.65,
+      "top": 123.91,
+      "exc": 104.21,
+      "H": 19.71,
+      "emb": 24.5,
+      "tip": 79.71,
+      "length": 44.21
+     },
+     {
+      "no": 16,
+      "sta": 4090.7,
+      "top": 124.01,
+      "exc": 104.26,
+      "H": 19.76,
+      "emb": 24.5,
+      "tip": 79.76,
+      "length": 44.26
+     },
+     {
+      "no": 17,
+      "sta": 4096.74,
+      "top": 124.11,
+      "exc": 104.31,
+      "H": 19.81,
+      "emb": 24.5,
+      "tip": 79.81,
+      "length": 44.31
+     },
+     {
+      "no": 18,
+      "sta": 4102.79,
+      "top": 124.21,
+      "exc": 104.36,
+      "H": 19.86,
+      "emb": 24.5,
+      "tip": 79.86,
+      "length": 44.36
+     },
+     {
+      "no": 19,
+      "sta": 4108.84,
+      "top": 124.31,
+      "exc": 104.41,
+      "H": 19.91,
+      "emb": 24.5,
+      "tip": 79.91,
+      "length": 44.41
+     },
+     {
+      "no": 20,
+      "sta": 4114.88,
+      "top": 124.41,
+      "exc": 104.46,
+      "H": 19.96,
+      "emb": 24.5,
+      "tip": 79.96,
+      "length": 44.46
+     },
+     {
+      "no": 21,
+      "sta": 4120.93,
+      "top": 124.49,
+      "exc": 104.51,
+      "H": 19.98,
+      "emb": 25.0,
+      "tip": 79.51,
+      "length": 44.98
+     },
+     {
+      "no": 22,
+      "sta": 4126.98,
+      "top": 124.44,
+      "exc": 104.56,
+      "H": 19.88,
+      "emb": 24.5,
+      "tip": 80.06,
+      "length": 44.38
+     },
+     {
+      "no": 23,
+      "sta": 4133.02,
+      "top": 124.39,
+      "exc": 104.61,
+      "H": 19.78,
+      "emb": 24.5,
+      "tip": 80.11,
+      "length": 44.28
+     },
+     {
+      "no": 24,
+      "sta": 4139.07,
+      "top": 124.34,
+      "exc": 104.66,
+      "H": 19.68,
+      "emb": 24.5,
+      "tip": 80.16,
+      "length": 44.18
+     },
+     {
+      "no": 25,
+      "sta": 4145.12,
+      "top": 124.29,
+      "exc": 104.71,
+      "H": 19.58,
+      "emb": 24.5,
+      "tip": 80.21,
+      "length": 44.08
+     },
+     {
+      "no": 26,
+      "sta": 4151.16,
+      "top": 124.24,
+      "exc": 104.76,
+      "H": 19.48,
+      "emb": 24.0,
+      "tip": 80.76,
+      "length": 43.48
+     },
+     {
+      "no": 27,
+      "sta": 4157.21,
+      "top": 124.19,
+      "exc": 104.81,
+      "H": 19.38,
+      "emb": 24.0,
+      "tip": 80.81,
+      "length": 43.38
+     },
+     {
+      "no": 28,
+      "sta": 4163.26,
+      "top": 124.14,
+      "exc": 104.86,
+      "H": 19.28,
+      "emb": 24.0,
+      "tip": 80.86,
+      "length": 43.28
+     },
+     {
+      "no": 29,
+      "sta": 4169.3,
+      "top": 124.09,
+      "exc": 104.91,
+      "H": 19.18,
+      "emb": 24.0,
+      "tip": 80.91,
+      "length": 43.18
+     },
+     {
+      "no": 30,
+      "sta": 4175.35,
+      "top": 124.04,
+      "exc": 104.96,
+      "H": 19.08,
+      "emb": 24.0,
+      "tip": 80.96,
+      "length": 43.08
+     },
+     {
+      "no": 31,
+      "sta": 4181.4,
+      "top": 123.95,
+      "exc": 105.01,
+      "H": 18.94,
+      "emb": 23.5,
+      "tip": 81.51,
+      "length": 42.44
+     },
+     {
+      "no": 32,
+      "sta": 4187.44,
+      "top": 123.75,
+      "exc": 105.06,
+      "H": 18.69,
+      "emb": 23.5,
+      "tip": 81.56,
+      "length": 42.19
+     },
+     {
+      "no": 33,
+      "sta": 4193.49,
+      "top": 123.55,
+      "exc": 105.11,
+      "H": 18.44,
+      "emb": 23.0,
+      "tip": 82.11,
+      "length": 41.44
+     },
+     {
+      "no": 34,
+      "sta": 4199.53,
+      "top": 123.35,
+      "exc": 105.16,
+      "H": 18.19,
+      "emb": 23.0,
+      "tip": 82.16,
+      "length": 41.19
+     },
+     {
+      "no": 35,
+      "sta": 4205.58,
+      "top": 123.15,
+      "exc": 105.21,
+      "H": 17.93,
+      "emb": 22.5,
+      "tip": 82.71,
+      "length": 40.43
+     },
+     {
+      "no": 36,
+      "sta": 4211.63,
+      "top": 122.95,
+      "exc": 105.26,
+      "H": 17.68,
+      "emb": 22.5,
+      "tip": 82.76,
+      "length": 40.18
+     },
+     {
+      "no": 37,
+      "sta": 4217.67,
+      "top": 122.74,
+      "exc": 105.31,
+      "H": 17.43,
+      "emb": 22.0,
+      "tip": 83.31,
+      "length": 39.43
+     },
+     {
+      "no": 38,
+      "sta": 4223.72,
+      "top": 122.54,
+      "exc": 105.36,
+      "H": 17.18,
+      "emb": 21.5,
+      "tip": 83.86,
+      "length": 38.68
+     },
+     {
+      "no": 39,
+      "sta": 4229.77,
+      "top": 122.34,
+      "exc": 105.41,
+      "H": 16.93,
+      "emb": 21.5,
+      "tip": 83.91,
+      "length": 38.43
+     },
+     {
+      "no": 40,
+      "sta": 4235.81,
+      "top": 122.14,
+      "exc": 105.47,
+      "H": 16.67,
+      "emb": 21.0,
+      "tip": 84.47,
+      "length": 37.67
+     },
+     {
+      "no": 41,
+      "sta": 4241.86,
+      "top": 121.81,
+      "exc": 105.5,
+      "H": 16.31,
+      "emb": 21.0,
+      "tip": 84.5,
+      "length": 37.31
+     },
+     {
+      "no": 42,
+      "sta": 4247.91,
+      "top": 121.21,
+      "exc": 105.5,
+      "H": 15.71,
+      "emb": 20.0,
+      "tip": 85.5,
+      "length": 35.71
+     },
+     {
+      "no": 43,
+      "sta": 4253.95,
+      "top": 120.6,
+      "exc": 105.5,
+      "H": 15.1,
+      "emb": 19.5,
+      "tip": 86.0,
+      "length": 34.6
+     },
+     {
+      "no": 44,
+      "sta": 4260.0,
+      "top": 120.0,
+      "exc": 105.5,
+      "H": 14.5,
+      "emb": 19.0,
+      "tip": 86.5,
+      "length": 33.5
+     }
+    ],
+    "section_shape": "W24X104",
+    "spacing": 6.047,
+    "shaft_in": 30.0
+   },
+   "RW-4": {
+    "id": "RW-4",
+    "sys": "MB",
+    "type": "Modular Block Gravity (Redi-Rock)",
+    "begin": 3000,
+    "end": 3180,
+    "length": 180,
+    "max_h": 7.5,
+    "avg_h": 6.33,
+    "cut_fill": "Fill",
+    "remarks": "AT DETENTION BASIN",
+    "location": "WEST SIDE OF DETENTION BASIN",
+    "pp_sheet": "C-203",
+    "section": "S-304",
+    "q": {
+     "face_sf": 1710.0,
+     "blocks": {
+      "41 IN. BASE": 23.415,
+      "41 IN. MIDDLE": 132.683,
+      "41 IN. TOP": 46.829,
+      "60 IN. BASE": 23.415,
+      "60 IN. MIDDLE": 70.244
+     },
+     "block_total": 296.585,
+     "pad_lf": 180,
+     "drain_lf": 180,
+     "drain_cy": 63.333
+    },
+    "profile": [
+     [
+      3000,
+      87.0,
+      83.0
+     ],
+     [
+      3060,
+      90.0,
+      83.0
+     ],
+     [
+      3120,
+      91.0,
+      83.5
+     ],
+     [
+      3180,
+      88.5,
+      83.5
+     ]
+    ],
+    "zones": [
+     {
+      "s0": 3000.0,
+      "s1": 3015.0,
+      "pad": 81.0,
+      "courses": 5
+     },
+     {
+      "s0": 3015.0,
+      "s1": 3030.0,
+      "pad": 81.0,
+      "courses": 5
+     },
+     {
+      "s0": 3030.0,
+      "s1": 3045.0,
+      "pad": 81.0,
+      "courses": 6
+     },
+     {
+      "s0": 3045.0,
+      "s1": 3060.0,
+      "pad": 81.0,
+      "courses": 6
+     },
+     {
+      "s0": 3060.0,
+      "s1": 3075.0,
+      "pad": 81.0,
+      "courses": 7
+     },
+     {
+      "s0": 3075.0,
+      "s1": 3090.0,
+      "pad": 81.0,
+      "courses": 7
+     },
+     {
+      "s0": 3090.0,
+      "s1": 3105.0,
+      "pad": 81.0,
+      "courses": 7
+     },
+     {
+      "s0": 3105.0,
+      "s1": 3120.0,
+      "pad": 81.0,
+      "courses": 7
+     },
+     {
+      "s0": 3120.0,
+      "s1": 3135.0,
+      "pad": 81.0,
+      "courses": 7
+     },
+     {
+      "s0": 3135.0,
+      "s1": 3150.0,
+      "pad": 81.0,
+      "courses": 7
+     },
+     {
+      "s0": 3150.0,
+      "s1": 3165.0,
+      "pad": 81.0,
+      "courses": 6
+     },
+     {
+      "s0": 3165.0,
+      "s1": 3180.0,
+      "pad": 81.0,
+      "courses": 6
+     }
+    ]
+   },
+   "RW-5": {
+    "id": "RW-5",
+    "sys": "CIP",
+    "type": "Cast-In-Place Concrete Cantilever",
+    "begin": 5000,
+    "end": 5100,
+    "length": 100,
+    "max_h": 9.5,
+    "avg_h": 7.95,
+    "cut_fill": "Cut",
+    "remarks": "LOADING DOCK RAMP RETURN",
+    "location": "WEST END OF DEPRESSED LOADING DOCK",
+    "pp_sheet": "C-204",
+    "section": "S-301",
+    "q": {
+     "panels": 3,
+     "stem_cy": 39.705,
+     "ftg_cy": 59.722,
+     "rebar_lb": 10024.078,
+     "ej": 0,
+     "cj": 2,
+     "drain_lf": 100,
+     "weeps": 11,
+     "face_sf": 793.323,
+     "forms_sf": 2226.567
+    },
+    "profile": [
+     [
+      5000,
+      104.0,
+      97.0
+     ],
+     [
+      5040,
+      106.5,
+      97.0
+     ],
+     [
+      5080,
+      105.0,
+      97.5
+     ],
+     [
+      5100,
+      102.5,
+      97.5
+     ]
+    ],
+    "panels": [
+     {
+      "no": 1,
+      "s0": 5000.0,
+      "s1": 5033.33,
+      "design_h": 14.0,
+      "B": 11.75,
+      "bof": 94.0,
+      "tof": 95.5,
+      "joint": "CJ"
+     },
+     {
+      "no": 2,
+      "s0": 5033.33,
+      "s1": 5066.67,
+      "design_h": 14.0,
+      "B": 11.75,
+      "bof": 94.0,
+      "tof": 95.5,
+      "joint": "CJ"
+     },
+     {
+      "no": 3,
+      "s0": 5066.67,
+      "s1": 5100.0,
+      "design_h": 12.0,
+      "B": 10.5,
+      "bof": 94.0,
+      "tof": 95.25,
+      "joint": "CJ"
+     }
+    ]
+   }
+  },
+  "pavers": [
+   {
+    "id": "P-1",
+    "desc": "FRONT ENTRY PLAZA",
+    "system": "Concrete pavers 80 mm",
+    "use": "Vehicular / commercial",
+    "pattern": "Herringbone 45",
+    "cuts": "Average",
+    "site": 1.0,
+    "gtx": "Yes",
+    "seal": "Yes",
+    "soil": "Export",
+    "count": 1,
+    "sf": 6016,
+    "edge": 169,
+    "ud": 0,
+    "sub_override": null,
+    "section": {
+     "t": 3.125,
+     "bed": 1.0,
+     "base": 12,
+     "perm": false,
+     "sub": 0
+    }
+   },
+   {
+    "id": "P-2",
+    "desc": "EMPLOYEE WALKWAY",
+    "system": "Concrete pavers 60 mm",
+    "use": "Pedestrian",
+    "pattern": "Running bond / stack",
+    "cuts": "Few",
+    "site": 1.0,
+    "gtx": "No",
+    "seal": "No",
+    "soil": "Export",
+    "count": 1,
+    "sf": 1800,
+    "edge": 324,
+    "ud": 0,
+    "sub_override": null,
+    "section": {
+     "t": 2.375,
+     "bed": 1.0,
+     "base": 6,
+     "perm": false,
+     "sub": 0
+    }
+   },
+   {
+    "id": "P-3",
+    "desc": "EMPLOYEE BREAK PATIO",
+    "system": "Permeable pavers (PICP)",
+    "use": "Pedestrian",
+    "pattern": "Running bond / stack",
+    "cuts": "Many",
+    "site": 1.0,
+    "gtx": "Yes",
+    "seal": "No",
+    "soil": "Export",
+    "count": 1,
+    "sf": 4560,
+    "edge": 196,
+    "ud": 144,
+    "sub_override": null,
+    "section": {
+     "t": 3.125,
+     "bed": 2.0,
+     "base": 4,
+     "perm": true,
+     "sub": 6
+    }
+   }
+  ],
+  "total_lf": 1400,
+  "soil": {
+   "phi1": 32,
+   "g1": 120,
+   "phi2": 32,
+   "g2": 120,
+   "qall": 3500,
+   "mu": 0.45,
+   "frost_in": 36,
+   "D": 3.0
+  },
+  "report_values": {
+   "groundwater": [
+    6.0,
+    10.0
+   ],
+   "perched": false,
+   "rock": "auger refusal at 22 ft (B-4)",
+   "efp_active": 37,
+   "efp_at_rest": 55,
+   "efp_passive": 260,
+   "osha": "C",
+   "site_class": "D",
+   "reuse": "not suitable as wall backfill",
+   "infiltration": [
+    {
+     "id": "I-1",
+     "near": "B-7",
+     "at": null,
+     "depth": 2.0,
+     "rate": 0.1,
+     "area": "P-3 break patio",
+     "method": "double-ring infiltrometer (ASTM D3385)"
+    }
+   ]
+  },
+  "borings": 8,
+  "sheets": [
+   [
+    "G-001",
+    "COVER SHEET AND SHEET INDEX"
+   ],
+   [
+    "G-002",
+    "GENERAL NOTES, DESIGN CRITERIA, LEGEND AND ABBREVIATIONS"
+   ],
+   [
+    "C-101",
+    "OVERALL RETAINING WALL PLAN"
+   ],
+   [
+    "C-201",
+    "RW-1 PLAN AND PROFILE"
+   ],
+   [
+    "C-202",
+    "RW-2 PLAN AND PROFILE"
+   ],
+   [
+    "C-203",
+    "RW-3 AND RW-4 PLAN AND PROFILE"
+   ],
+   [
+    "C-204",
+    "RW-5 PLAN AND PROFILE"
+   ],
+   [
+    "C-501",
+    "RETAINING WALL SCHEDULE AND CONSTRUCTION NOTES"
+   ],
+   [
+    "S-301",
+    "CAST-IN-PLACE CANTILEVER WALLS - TYPICAL SECTION AND DESIGN TABLE"
+   ],
+   [
+    "S-302",
+    "SEGMENTAL RETAINING WALLS - TYPICAL SECTION AND GEOGRID BID LAYOUT"
+   ],
+   [
+    "S-303",
+    "SOLDIER PILE AND LAGGING WALL - SECTIONS, DETAILS AND PILE SCHEDULE"
+   ],
+   [
+    "S-304",
+    "MODULAR BLOCK GRAVITY WALLS - TYPICAL SECTION AND UNIT SCHEDULE"
+   ],
+   [
+    "S-501",
+    "RETAINING WALL DETAILS"
+   ],
+   [
+    "L-101",
+    "HARDSCAPE PLAN AND PAVER SCHEDULE"
+   ],
+   [
+    "L-501",
+    "PAVER SECTIONS AND DETAILS"
+   ]
+  ]
+ },
+ "Route23_Interchange_Retaining_Walls.pdf": {
+  "key": "R23",
+  "file": "Route23_Interchange_Retaining_Walls.pdf",
+  "report": "Route23_Geotechnical_Report.pdf",
+  "folder": "2 Route 23 Interchange - Wayne NJ",
+  "project": "ROUTE 23 / PARISH DRIVE INTERCHANGE - RETAINING WALLS - CONTRACT 23-114 - WAYNE TOWNSHIP, NEW JERSEY",
+  "bidline": {
+   "location": "Wayne, NJ",
+   "state": "NJ"
+  },
+  "walls": {
+   "RW-11": {
+    "id": "RW-11",
+    "sys": "SRW",
+    "type": "Mse Wall - Segmental Block Facing With Geogrid",
+    "begin": 11000,
+    "end": 11660,
+    "length": 660,
+    "max_h": 19.0,
+    "avg_h": 14.79,
+    "cut_fill": "Fill",
+    "remarks": "RAMP B EMBANKMENT - DELEGATED DESIGN",
+    "location": "RAMP B, SOUTH SIDE",
+    "pp_sheet": "C-201",
+    "section": "S-302",
+    "q": {
+     "face_sf": 11258.874,
+     "units": 11258.874,
+     "cap_lf": 660,
+     "grid_sy": 12686.667,
+     "grid_by_type": {
+      "TYPE 1": 9298.889,
+      "TYPE 2": 3387.778
+     },
+     "pad_lf": 660,
+     "drain_cy": 433.086,
+     "rfill_cy": 5640.0,
+     "drain_lf": 660
+    },
+    "profile": [
+     [
+      11000,
+      412.0,
+      404.0
+     ],
+     [
+      11110,
+      418.0,
+      404.5
+     ],
+     [
+      11220,
+      422.5,
+      405.0
+     ],
+     [
+      11330,
+      424.5,
+      405.5
+     ],
+     [
+      11440,
+      424.0,
+      406.0
+     ],
+     [
+      11550,
+      419.5,
+      406.5
+     ],
+     [
+      11660,
+      414.5,
+      407.0
+     ]
+    ],
+    "zones": [
+     {
+      "s0": 11000.0,
+      "s1": 11020.0,
+      "pad": 402.0,
+      "courses": 17
+     },
+     {
+      "s0": 11020.0,
+      "s1": 11040.0,
+      "pad": 402.0,
+      "courses": 19
+     },
+     {
+      "s0": 11040.0,
+      "s1": 11060.0,
+      "pad": 402.0,
+      "courses": 20
+     },
+     {
+      "s0": 11060.0,
+      "s1": 11080.0,
+      "pad": 402.0,
+      "courses": 22
+     },
+     {
+      "s0": 11080.0,
+      "s1": 11100.0,
+      "pad": 402.0,
+      "courses": 24
+     },
+     {
+      "s0": 11100.0,
+      "s1": 11120.0,
+      "pad": 402.0,
+      "courses": 25
+     },
+     {
+      "s0": 11120.0,
+      "s1": 11140.0,
+      "pad": 402.0,
+      "courses": 26
+     },
+     {
+      "s0": 11140.0,
+      "s1": 11160.0,
+      "pad": 402.667,
+      "courses": 27
+     },
+     {
+      "s0": 11160.0,
+      "s1": 11180.0,
+      "pad": 402.667,
+      "courses": 28
+     },
+     {
+      "s0": 11180.0,
+      "s1": 11200.0,
+      "pad": 402.667,
+      "courses": 29
+     },
+     {
+      "s0": 11200.0,
+      "s1": 11220.0,
+      "pad": 402.667,
+      "courses": 30
+     },
+     {
+      "s0": 11220.0,
+      "s1": 11240.0,
+      "pad": 402.667,
+      "courses": 31
+     },
+     {
+      "s0": 11240.0,
+      "s1": 11260.0,
+      "pad": 402.667,
+      "courses": 31
+     },
+     {
+      "s0": 11260.0,
+      "s1": 11280.0,
+      "pad": 402.667,
+      "courses": 32
+     },
+     {
+      "s0": 11280.0,
+      "s1": 11300.0,
+      "pad": 403.333,
+      "courses": 31
+     },
+     {
+      "s0": 11300.0,
+      "s1": 11320.0,
+      "pad": 403.333,
+      "courses": 32
+     },
+     {
+      "s0": 11320.0,
+      "s1": 11340.0,
+      "pad": 403.333,
+      "courses": 32
+     },
+     {
+      "s0": 11340.0,
+      "s1": 11360.0,
+      "pad": 403.333,
+      "courses": 32
+     },
+     {
+      "s0": 11360.0,
+      "s1": 11380.0,
+      "pad": 403.333,
+      "courses": 32
+     },
+     {
+      "s0": 11380.0,
+      "s1": 11400.0,
+      "pad": 403.333,
+      "courses": 32
+     },
+     {
+      "s0": 11400.0,
+      "s1": 11420.0,
+      "pad": 403.333,
+      "courses": 32
+     },
+     {
+      "s0": 11420.0,
+      "s1": 11440.0,
+      "pad": 404.0,
+      "courses": 31
+     },
+     {
+      "s0": 11440.0,
+      "s1": 11460.0,
+      "pad": 404.0,
+      "courses": 30
+     },
+     {
+      "s0": 11460.0,
+      "s1": 11480.0,
+      "pad": 404.0,
+      "courses": 29
+     },
+     {
+      "s0": 11480.0,
+      "s1": 11500.0,
+      "pad": 404.0,
+      "courses": 28
+     },
+     {
+      "s0": 11500.0,
+      "s1": 11520.0,
+      "pad": 404.0,
+      "courses": 27
+     },
+     {
+      "s0": 11520.0,
+      "s1": 11540.0,
+      "pad": 404.0,
+      "courses": 26
+     },
+     {
+      "s0": 11540.0,
+      "s1": 11560.0,
+      "pad": 404.0,
+      "courses": 24
+     },
+     {
+      "s0": 11560.0,
+      "s1": 11580.0,
+      "pad": 404.0,
+      "courses": 23
+     },
+     {
+      "s0": 11580.0,
+      "s1": 11600.0,
+      "pad": 404.667,
+      "courses": 21
+     },
+     {
+      "s0": 11600.0,
+      "s1": 11620.0,
+      "pad": 404.667,
+      "courses": 19
+     },
+     {
+      "s0": 11620.0,
+      "s1": 11640.0,
+      "pad": 404.667,
+      "courses": 18
+     },
+     {
+      "s0": 11640.0,
+      "s1": 11660.0,
+      "pad": 404.667,
+      "courses": 17
+     }
+    ]
+   },
+   "RW-12": {
+    "id": "RW-12",
+    "sys": "CIP",
+    "type": "Cast-In-Place Concrete Cantilever",
+    "begin": 12000,
+    "end": 12420,
+    "length": 420,
+    "max_h": 13.5,
+    "avg_h": 10.25,
+    "cut_fill": "Cut",
+    "remarks": "TRAFFIC BARRIER ON TOP OF WALL",
+    "location": "ROUTE 23 EB, SOUTH SIDE",
+    "pp_sheet": "C-202",
+    "section": "S-301",
+    "q": {
+     "panels": 14,
+     "stem_cy": 245.984,
+     "ftg_cy": 327.5,
+     "rebar_lb": 54213.461,
+     "ej": 4,
+     "cj": 9,
+     "drain_lf": 420,
+     "weeps": 43,
+     "face_sf": 4304.217,
+     "forms_sf": 12208.434
+    },
+    "profile": [
+     [
+      12000,
+      424.0,
+      418.0
+     ],
+     [
+      12084,
+      428.4,
+      418.4
+     ],
+     [
+      12168,
+      432.3,
+      418.8
+     ],
+     [
+      12252,
+      432.2,
+      419.2
+     ],
+     [
+      12336,
+      428.6,
+      419.6
+     ],
+     [
+      12420,
+      425.5,
+      420.0
+     ]
+    ],
+    "panels": [
+     {
+      "no": 1,
+      "s0": 12000.0,
+      "s1": 12030.0,
+      "design_h": 12.0,
+      "B": 9.75,
+      "bof": 414.0,
+      "tof": 415.25,
+      "joint": "CJ"
+     },
+     {
+      "no": 2,
+      "s0": 12030.0,
+      "s1": 12060.0,
+      "design_h": 14.0,
+      "B": 10.5,
+      "bof": 414.0,
+      "tof": 415.5,
+      "joint": "CJ"
+     },
+     {
+      "no": 3,
+      "s0": 12060.0,
+      "s1": 12090.0,
+      "design_h": 16.0,
+      "B": 11.75,
+      "bof": 414.0,
+      "tof": 415.75,
+      "joint": "EJ"
+     },
+     {
+      "no": 4,
+      "s0": 12090.0,
+      "s1": 12120.0,
+      "design_h": 18.0,
+      "B": 13.0,
+      "bof": 414.0,
+      "tof": 416.0,
+      "joint": "CJ"
+     },
+     {
+      "no": 5,
+      "s0": 12120.0,
+      "s1": 12150.0,
+      "design_h": 18.0,
+      "B": 13.0,
+      "bof": 414.5,
+      "tof": 416.5,
+      "joint": "CJ"
+     },
+     {
+      "no": 6,
+      "s0": 12150.0,
+      "s1": 12180.0,
+      "design_h": 18.0,
+      "B": 13.0,
+      "bof": 414.5,
+      "tof": 416.5,
+      "joint": "EJ"
+     },
+     {
+      "no": 7,
+      "s0": 12180.0,
+      "s1": 12210.0,
+      "design_h": 18.0,
+      "B": 13.0,
+      "bof": 414.5,
+      "tof": 416.5,
+      "joint": "CJ"
+     },
+     {
+      "no": 8,
+      "s0": 12210.0,
+      "s1": 12240.0,
+      "design_h": 18.0,
+      "B": 13.0,
+      "bof": 415.0,
+      "tof": 417.0,
+      "joint": "CJ"
+     },
+     {
+      "no": 9,
+      "s0": 12240.0,
+      "s1": 12270.0,
+      "design_h": 18.0,
+      "B": 13.0,
+      "bof": 415.0,
+      "tof": 417.0,
+      "joint": "EJ"
+     },
+     {
+      "no": 10,
+      "s0": 12270.0,
+      "s1": 12300.0,
+      "design_h": 18.0,
+      "B": 13.0,
+      "bof": 415.0,
+      "tof": 417.0,
+      "joint": "CJ"
+     },
+     {
+      "no": 11,
+      "s0": 12300.0,
+      "s1": 12330.0,
+      "design_h": 16.0,
+      "B": 11.75,
+      "bof": 415.0,
+      "tof": 416.75,
+      "joint": "CJ"
+     },
+     {
+      "no": 12,
+      "s0": 12330.0,
+      "s1": 12360.0,
+      "design_h": 14.0,
+      "B": 10.5,
+      "bof": 415.5,
+      "tof": 417.0,
+      "joint": "EJ"
+     },
+     {
+      "no": 13,
+      "s0": 12360.0,
+      "s1": 12390.0,
+      "design_h": 14.0,
+      "B": 10.5,
+      "bof": 415.5,
+      "tof": 417.0,
+      "joint": "CJ"
+     },
+     {
+      "no": 14,
+      "s0": 12390.0,
+      "s1": 12420.0,
+      "design_h": 12.0,
+      "B": 9.75,
+      "bof": 415.5,
+      "tof": 416.75,
+      "joint": "CJ"
+     }
+    ]
+   },
+   "RW-13": {
+    "id": "RW-13",
+    "sys": "SP",
+    "type": "Soldier Pile & Precast Lagging",
+    "begin": 13000,
+    "end": 13180,
+    "length": 180,
+    "max_h": 16.0,
+    "avg_h": 14.83,
+    "cut_fill": "Cut",
+    "remarks": "AT PARISH DRIVE BRIDGE ABUTMENT",
+    "location": "WEST OF PARISH DRIVE BRIDGE, SOUTH SIDE",
+    "pp_sheet": "C-203",
+    "section": "S-303",
+    "q": {
+     "piles": 27,
+     "section": "HP14X89",
+     "wt": 89,
+     "pile_lf": 829.096,
+     "pile_tons": 36.895,
+     "shaft_cy": 50.091,
+     "lean_cy": 46.379,
+     "lagging_sf": 2669.512,
+     "cap_cy": 0.0,
+     "drain_sf": 2669.512,
+     "face_sf": 2669.512
+    },
+    "profile": [
+     [
+      13000,
+      422.0,
+      410.0
+     ],
+     [
+      13060,
+      425.7,
+      410.2
+     ],
+     [
+      13120,
+      426.3,
+      410.3
+     ],
+     [
+      13180,
+      424.5,
+      410.5
+     ]
+    ],
+    "piles": [
+     {
+      "no": 1,
+      "sta": 13000.0,
+      "top": 422.0,
+      "exc": 410.0,
+      "H": 12.0,
+      "emb": 13.5,
+      "tip": 396.5,
+      "length": 25.5
+     },
+     {
+      "no": 2,
+      "sta": 13006.92,
+      "top": 422.43,
+      "exc": 410.02,
+      "H": 12.4,
+      "emb": 13.5,
+      "tip": 396.52,
+      "length": 25.9
+     },
+     {
+      "no": 3,
+      "sta": 13013.85,
+      "top": 422.85,
+      "exc": 410.05,
+      "H": 12.81,
+      "emb": 14.0,
+      "tip": 396.05,
+      "length": 26.81
+     },
+     {
+      "no": 4,
+      "sta": 13020.77,
+      "top": 423.28,
+      "exc": 410.07,
+      "H": 13.21,
+      "emb": 14.5,
+      "tip": 395.57,
+      "length": 27.71
+     },
+     {
+      "no": 5,
+      "sta": 13027.69,
+      "top": 423.71,
+      "exc": 410.09,
+      "H": 13.62,
+      "emb": 15.0,
+      "tip": 395.09,
+      "length": 28.62
+     },
+     {
+      "no": 6,
+      "sta": 13034.62,
+      "top": 424.13,
+      "exc": 410.12,
+      "H": 14.02,
+      "emb": 15.0,
+      "tip": 395.12,
+      "length": 29.02
+     },
+     {
+      "no": 7,
+      "sta": 13041.54,
+      "top": 424.56,
+      "exc": 410.14,
+      "H": 14.42,
+      "emb": 15.5,
+      "tip": 394.64,
+      "length": 29.92
+     },
+     {
+      "no": 8,
+      "sta": 13048.46,
+      "top": 424.99,
+      "exc": 410.16,
+      "H": 14.83,
+      "emb": 16.0,
+      "tip": 394.16,
+      "length": 30.83
+     },
+     {
+      "no": 9,
+      "sta": 13055.38,
+      "top": 425.42,
+      "exc": 410.18,
+      "H": 15.23,
+      "emb": 16.5,
+      "tip": 393.68,
+      "length": 31.73
+     },
+     {
+      "no": 10,
+      "sta": 13062.31,
+      "top": 425.72,
+      "exc": 410.2,
+      "H": 15.52,
+      "emb": 16.5,
+      "tip": 393.7,
+      "length": 32.02
+     },
+     {
+      "no": 11,
+      "sta": 13069.23,
+      "top": 425.79,
+      "exc": 410.22,
+      "H": 15.58,
+      "emb": 16.5,
+      "tip": 393.72,
+      "length": 32.08
+     },
+     {
+      "no": 12,
+      "sta": 13076.15,
+      "top": 425.86,
+      "exc": 410.23,
+      "H": 15.63,
+      "emb": 17.0,
+      "tip": 393.23,
+      "length": 32.63
+     },
+     {
+      "no": 13,
+      "sta": 13083.08,
+      "top": 425.93,
+      "exc": 410.24,
+      "H": 15.69,
+      "emb": 17.0,
+      "tip": 393.24,
+      "length": 32.69
+     },
+     {
+      "no": 14,
+      "sta": 13090.0,
+      "top": 426.0,
+      "exc": 410.25,
+      "H": 15.75,
+      "emb": 17.0,
+      "tip": 393.25,
+      "length": 32.75
+     },
+     {
+      "no": 15,
+      "sta": 13096.92,
+      "top": 426.07,
+      "exc": 410.26,
+      "H": 15.81,
+      "emb": 17.0,
+      "tip": 393.26,
+      "length": 32.81
+     },
+     {
+      "no": 16,
+      "sta": 13103.85,
+      "top": 426.14,
+      "exc": 410.27,
+      "H": 15.87,
+      "emb": 17.0,
+      "tip": 393.27,
+      "length": 32.87
+     },
+     {
+      "no": 17,
+      "sta": 13110.77,
+      "top": 426.21,
+      "exc": 410.28,
+      "H": 15.92,
+      "emb": 17.0,
+      "tip": 393.28,
+      "length": 32.92
+     },
+     {
+      "no": 18,
+      "sta": 13117.69,
+      "top": 426.28,
+      "exc": 410.3,
+      "H": 15.98,
+      "emb": 17.0,
+      "tip": 393.3,
+      "length": 32.98
+     },
+     {
+      "no": 19,
+      "sta": 13124.62,
+      "top": 426.16,
+      "exc": 410.32,
+      "H": 15.85,
+      "emb": 17.0,
+      "tip": 393.32,
+      "length": 32.85
+     },
+     {
+      "no": 20,
+      "sta": 13131.54,
+      "top": 425.95,
+      "exc": 410.34,
+      "H": 15.62,
+      "emb": 17.0,
+      "tip": 393.34,
+      "length": 32.62
+     },
+     {
+      "no": 21,
+      "sta": 13138.46,
+      "top": 425.75,
+      "exc": 410.36,
+      "H": 15.38,
+      "emb": 16.5,
+      "tip": 393.86,
+      "length": 31.88
+     },
+     {
+      "no": 22,
+      "sta": 13145.38,
+      "top": 425.54,
+      "exc": 410.38,
+      "H": 15.15,
+      "emb": 16.5,
+      "tip": 393.88,
+      "length": 31.65
+     },
+     {
+      "no": 23,
+      "sta": 13152.31,
+      "top": 425.33,
+      "exc": 410.41,
+      "H": 14.92,
+      "emb": 16.0,
+      "tip": 394.41,
+      "length": 30.92
+     },
+     {
+      "no": 24,
+      "sta": 13159.23,
+      "top": 425.12,
+      "exc": 410.43,
+      "H": 14.69,
+      "emb": 16.0,
+      "tip": 394.43,
+      "length": 30.69
+     },
+     {
+      "no": 25,
+      "sta": 13166.15,
+      "top": 424.92,
+      "exc": 410.45,
+      "H": 14.46,
+      "emb": 15.5,
+      "tip": 394.95,
+      "length": 29.96
+     },
+     {
+      "no": 26,
+      "sta": 13173.08,
+      "top": 424.71,
+      "exc": 410.48,
+      "H": 14.23,
+      "emb": 15.5,
+      "tip": 394.98,
+      "length": 29.73
+     },
+     {
+      "no": 27,
+      "sta": 13180.0,
+      "top": 424.5,
+      "exc": 410.5,
+      "H": 14.0,
+      "emb": 15.0,
+      "tip": 395.5,
+      "length": 29.0
+     }
+    ],
+    "section_shape": "HP14X89",
+    "spacing": 6.923,
+    "shaft_in": 24.0
+   },
+   "RW-14": {
+    "id": "RW-14",
+    "sys": "CIP",
+    "type": "Cast-In-Place Concrete Cantilever",
+    "begin": 14000,
+    "end": 14240,
+    "length": 240,
+    "max_h": 8.0,
+    "avg_h": 6.44,
+    "cut_fill": "Fill",
+    "remarks": "MEDIAN WALL - FORM LINER",
+    "location": "ROUTE 23 MEDIAN, EAST OF PARISH DRIVE",
+    "pp_sheet": "C-203",
+    "section": "S-301",
+    "q": {
+     "panels": 8,
+     "stem_cy": 87.915,
+     "ftg_cy": 102.986,
+     "rebar_lb": 20233.503,
+     "ej": 2,
+     "cj": 5,
+     "drain_lf": 240,
+     "weeps": 25,
+     "face_sf": 1545.0,
+     "forms_sf": 5130.0
+    },
+    "profile": [
+     [
+      14000,
+      400.5,
+      396.0
+     ],
+     [
+      14060,
+      403.2,
+      396.2
+     ],
+     [
+      14120,
+      404.5,
+      396.5
+     ],
+     [
+      14180,
+      403.3,
+      396.8
+     ],
+     [
+      14240,
+      401.0,
+      397.0
+     ]
+    ],
+    "panels": [
+     {
+      "no": 1,
+      "s0": 14000.0,
+      "s1": 14030.0,
+      "design_h": 10.0,
+      "B": 8.0,
+      "bof": 392.0,
+      "tof": 393.0,
+      "joint": "CJ"
+     },
+     {
+      "no": 2,
+      "s0": 14030.0,
+      "s1": 14060.0,
+      "design_h": 12.0,
+      "B": 9.75,
+      "bof": 392.0,
+      "tof": 393.25,
+      "joint": "CJ"
+     },
+     {
+      "no": 3,
+      "s0": 14060.0,
+      "s1": 14090.0,
+      "design_h": 12.0,
+      "B": 9.75,
+      "bof": 392.0,
+      "tof": 393.25,
+      "joint": "EJ"
+     },
+     {
+      "no": 4,
+      "s0": 14090.0,
+      "s1": 14120.0,
+      "design_h": 14.0,
+      "B": 10.5,
+      "bof": 392.0,
+      "tof": 393.5,
+      "joint": "CJ"
+     },
+     {
+      "no": 5,
+      "s0": 14120.0,
+      "s1": 14150.0,
+      "design_h": 12.0,
+      "B": 9.75,
+      "bof": 392.5,
+      "tof": 393.75,
+      "joint": "CJ"
+     },
+     {
+      "no": 6,
+      "s0": 14150.0,
+      "s1": 14180.0,
+      "design_h": 12.0,
+      "B": 9.75,
+      "bof": 392.5,
+      "tof": 393.75,
+      "joint": "EJ"
+     },
+     {
+      "no": 7,
+      "s0": 14180.0,
+      "s1": 14210.0,
+      "design_h": 12.0,
+      "B": 9.75,
+      "bof": 392.5,
+      "tof": 393.75,
+      "joint": "CJ"
+     },
+     {
+      "no": 8,
+      "s0": 14210.0,
+      "s1": 14240.0,
+      "design_h": 10.0,
+      "B": 8.0,
+      "bof": 392.5,
+      "tof": 393.5,
+      "joint": "CJ"
+     }
+    ]
+   }
+  },
+  "pavers": [],
+  "total_lf": 1500,
+  "soil": {
+   "phi1": 34,
+   "g1": 125,
+   "efp": 35,
+   "phi2": 36,
+   "g2": 130,
+   "qall": 6000,
+   "mu": 0.45,
+   "frost_in": 36,
+   "D": 4.0
+  },
+  "report_values": {
+   "groundwater": [
+    12.0,
+    15.0
+   ],
+   "perched": false,
+   "rock": "gneiss at 18 to 24 ft (B-7 to B-9)",
+   "efp_active": 35,
+   "efp_at_rest": 55,
+   "efp_passive": 335,
+   "osha": "B",
+   "site_class": "C",
+   "reuse": "not suitable as wall backfill",
+   "infiltration": []
+  },
+  "borings": 12,
+  "sheets": [
+   [
+    "G-001",
+    "COVER SHEET AND SHEET INDEX"
+   ],
+   [
+    "G-002",
+    "GENERAL NOTES, DESIGN CRITERIA, LEGEND AND ABBREVIATIONS"
+   ],
+   [
+    "C-101",
+    "OVERALL RETAINING WALL PLAN"
+   ],
+   [
+    "C-201",
+    "RW-11 PLAN AND PROFILE"
+   ],
+   [
+    "C-202",
+    "RW-12 PLAN AND PROFILE"
+   ],
+   [
+    "C-203",
+    "RW-13 AND RW-14 PLAN AND PROFILE"
+   ],
+   [
+    "C-501",
+    "RETAINING WALL SCHEDULE AND CONSTRUCTION NOTES"
+   ],
+   [
+    "S-301",
+    "CAST-IN-PLACE CANTILEVER WALLS - TYPICAL SECTION AND DESIGN TABLE"
+   ],
+   [
+    "S-302",
+    "SEGMENTAL RETAINING WALLS - TYPICAL SECTION AND GEOGRID BID LAYOUT"
+   ],
+   [
+    "S-303",
+    "SOLDIER PILE AND LAGGING WALL - SECTIONS, DETAILS AND PILE SCHEDULE"
+   ],
+   [
+    "S-501",
+    "RETAINING WALL DETAILS"
+   ]
+  ]
+ },
+ "Lakeview_Townhomes_Site_Walls.pdf": {
+  "key": "LV",
+  "file": "Lakeview_Townhomes_Site_Walls.pdf",
+  "report": "Lakeview_Geotechnical_Report.pdf",
+  "folder": "3 Lakeview Townhomes - Naperville IL",
+  "project": "LAKEVIEW TOWNHOMES - PHASE 2 - SITE RETAINING WALLS - NAPERVILLE, ILLINOIS",
+  "bidline": {
+   "location": "Naperville, IL",
+   "state": "IL"
+  },
+  "walls": {
+   "RW-1": {
+    "id": "RW-1",
+    "sys": "SRW",
+    "type": "Segmental Retaining Wall With Geogrid (Allan Block)",
+    "begin": 1000,
+    "end": 1380,
+    "length": 380,
+    "max_h": 9.5,
+    "avg_h": 6.82,
+    "cut_fill": "Fill",
+    "remarks": "ORNAMENTAL FENCE ON TOP",
+    "location": "SOUTH OF LAKEVIEW LANE",
+    "pp_sheet": "C-201",
+    "section": "S-302",
+    "q": {
+     "face_sf": 3074.708,
+     "units": 3202.821,
+     "cap_lf": 380,
+     "grid_sy": 1573.333,
+     "grid_by_type": {
+      "TYPE 1": 1573.333
+     },
+     "pad_lf": 380,
+     "drain_cy": 122.377,
+     "rfill_cy": 698.017,
+     "drain_lf": 380
+    },
+    "profile": [
+     [
+      1000,
+      705.5,
+      702.0
+     ],
+     [
+      1060,
+      708.7,
+      702.2
+     ],
+     [
+      1120,
+      711.5,
+      702.5
+     ],
+     [
+      1180,
+      712.2,
+      702.7
+     ],
+     [
+      1240,
+      710.9,
+      702.9
+     ],
+     [
+      1300,
+      708.7,
+      703.2
+     ],
+     [
+      1380,
+      706.5,
+      703.5
+     ]
+    ],
+    "zones": [
+     {
+      "s0": 1000.0,
+      "s1": 1020.0,
+      "pad": 700.865,
+      "courses": 9
+     },
+     {
+      "s0": 1020.0,
+      "s1": 1040.0,
+      "pad": 700.865,
+      "courses": 11
+     },
+     {
+      "s0": 1040.0,
+      "s1": 1060.0,
+      "pad": 700.865,
+      "courses": 13
+     },
+     {
+      "s0": 1060.0,
+      "s1": 1080.0,
+      "pad": 700.865,
+      "courses": 14
+     },
+     {
+      "s0": 1080.0,
+      "s1": 1100.0,
+      "pad": 700.865,
+      "courses": 16
+     },
+     {
+      "s0": 1100.0,
+      "s1": 1120.0,
+      "pad": 700.865,
+      "courses": 17
+     },
+     {
+      "s0": 1120.0,
+      "s1": 1140.0,
+      "pad": 701.5,
+      "courses": 17
+     },
+     {
+      "s0": 1140.0,
+      "s1": 1160.0,
+      "pad": 701.5,
+      "courses": 17
+     },
+     {
+      "s0": 1160.0,
+      "s1": 1180.0,
+      "pad": 701.5,
+      "courses": 17
+     },
+     {
+      "s0": 1180.0,
+      "s1": 1200.0,
+      "pad": 701.5,
+      "courses": 17
+     },
+     {
+      "s0": 1200.0,
+      "s1": 1220.0,
+      "pad": 701.5,
+      "courses": 17
+     },
+     {
+      "s0": 1220.0,
+      "s1": 1240.0,
+      "pad": 701.5,
+      "courses": 16
+     },
+     {
+      "s0": 1240.0,
+      "s1": 1260.0,
+      "pad": 701.5,
+      "courses": 15
+     },
+     {
+      "s0": 1260.0,
+      "s1": 1280.0,
+      "pad": 701.5,
+      "courses": 14
+     },
+     {
+      "s0": 1280.0,
+      "s1": 1300.0,
+      "pad": 702.135,
+      "courses": 12
+     },
+     {
+      "s0": 1300.0,
+      "s1": 1320.0,
+      "pad": 702.135,
+      "courses": 11
+     },
+     {
+      "s0": 1320.0,
+      "s1": 1340.0,
+      "pad": 702.135,
+      "courses": 10
+     },
+     {
+      "s0": 1340.0,
+      "s1": 1360.0,
+      "pad": 702.135,
+      "courses": 9
+     },
+     {
+      "s0": 1360.0,
+      "s1": 1380.0,
+      "pad": 702.135,
+      "courses": 8
+     }
+    ]
+   },
+   "RW-2": {
+    "id": "RW-2",
+    "sys": "MB",
+    "type": "Modular Block Gravity (Redi-Rock)",
+    "begin": 2000,
+    "end": 2210,
+    "length": 210,
+    "max_h": 6.0,
+    "avg_h": 4.98,
+    "cut_fill": "Cut",
+    "remarks": "BEHIND BUILDINGS 4 TO 6",
+    "location": "NORTH OF BUILDINGS 4 AND 5",
+    "pp_sheet": "C-202",
+    "section": "S-304",
+    "q": {
+     "face_sf": 1687.5,
+     "blocks": {
+      "41 IN. BASE": 54.634,
+      "41 IN. MIDDLE": 183.415,
+      "41 IN. TOP": 54.634
+     },
+     "block_total": 292.683,
+     "pad_lf": 210,
+     "drain_lf": 210,
+     "drain_cy": 62.5
+    },
+    "profile": [
+     [
+      2000,
+      711.0,
+      708.0
+     ],
+     [
+      2050,
+      713.2,
+      708.2
+     ],
+     [
+      2100,
+      714.5,
+      708.5
+     ],
+     [
+      2160,
+      714.3,
+      708.8
+     ],
+     [
+      2210,
+      712.5,
+      709.0
+     ]
+    ],
+    "zones": [
+     {
+      "s0": 2000.0,
+      "s1": 2015.0,
+      "pad": 706.5,
+      "courses": 4
+     },
+     {
+      "s0": 2015.0,
+      "s1": 2030.0,
+      "pad": 706.5,
+      "courses": 4
+     },
+     {
+      "s0": 2030.0,
+      "s1": 2045.0,
+      "pad": 706.5,
+      "courses": 5
+     },
+     {
+      "s0": 2045.0,
+      "s1": 2060.0,
+      "pad": 706.5,
+      "courses": 5
+     },
+     {
+      "s0": 2060.0,
+      "s1": 2075.0,
+      "pad": 706.5,
+      "courses": 5
+     },
+     {
+      "s0": 2075.0,
+      "s1": 2090.0,
+      "pad": 706.5,
+      "courses": 6
+     },
+     {
+      "s0": 2090.0,
+      "s1": 2105.0,
+      "pad": 706.5,
+      "courses": 6
+     },
+     {
+      "s0": 2105.0,
+      "s1": 2120.0,
+      "pad": 706.5,
+      "courses": 6
+     },
+     {
+      "s0": 2120.0,
+      "s1": 2135.0,
+      "pad": 706.5,
+      "courses": 6
+     },
+     {
+      "s0": 2135.0,
+      "s1": 2150.0,
+      "pad": 706.5,
+      "courses": 6
+     },
+     {
+      "s0": 2150.0,
+      "s1": 2165.0,
+      "pad": 706.5,
+      "courses": 6
+     },
+     {
+      "s0": 2165.0,
+      "s1": 2180.0,
+      "pad": 706.5,
+      "courses": 6
+     },
+     {
+      "s0": 2180.0,
+      "s1": 2195.0,
+      "pad": 706.5,
+      "courses": 5
+     },
+     {
+      "s0": 2195.0,
+      "s1": 2210.0,
+      "pad": 706.5,
+      "courses": 5
+     }
+    ]
+   },
+   "RW-3": {
+    "id": "RW-3",
+    "sys": "MB",
+    "type": "Modular Block Gravity (Redi-Rock)",
+    "begin": 3000,
+    "end": 3150,
+    "length": 150,
+    "max_h": 4.5,
+    "avg_h": 3.75,
+    "cut_fill": "Fill",
+    "remarks": "AT STORMWATER POND",
+    "location": "NORTH EDGE OF STORMWATER POND",
+    "pp_sheet": "C-202",
+    "section": "S-304",
+    "q": {
+     "face_sf": 1102.5,
+     "blocks": {
+      "41 IN. BASE": 39.024,
+      "41 IN. MIDDLE": 113.171,
+      "41 IN. TOP": 39.024
+     },
+     "block_total": 191.22,
+     "pad_lf": 150,
+     "drain_lf": 150,
+     "drain_cy": 40.833
+    },
+    "profile": [
+     [
+      3000,
+      696.5,
+      694.0
+     ],
+     [
+      3050,
+      698.2,
+      694.2
+     ],
+     [
+      3100,
+      698.8,
+      694.3
+     ],
+     [
+      3150,
+      697.5,
+      694.5
+     ]
+    ],
+    "zones": [
+     {
+      "s0": 3000.0,
+      "s1": 3015.0,
+      "pad": 691.5,
+      "courses": 4
+     },
+     {
+      "s0": 3015.0,
+      "s1": 3030.0,
+      "pad": 691.5,
+      "courses": 5
+     },
+     {
+      "s0": 3030.0,
+      "s1": 3045.0,
+      "pad": 691.5,
+      "courses": 5
+     },
+     {
+      "s0": 3045.0,
+      "s1": 3060.0,
+      "pad": 691.5,
+      "courses": 5
+     },
+     {
+      "s0": 3060.0,
+      "s1": 3075.0,
+      "pad": 691.5,
+      "courses": 5
+     },
+     {
+      "s0": 3075.0,
+      "s1": 3090.0,
+      "pad": 691.5,
+      "courses": 5
+     },
+     {
+      "s0": 3090.0,
+      "s1": 3105.0,
+      "pad": 691.5,
+      "courses": 5
+     },
+     {
+      "s0": 3105.0,
+      "s1": 3120.0,
+      "pad": 691.5,
+      "courses": 5
+     },
+     {
+      "s0": 3120.0,
+      "s1": 3135.0,
+      "pad": 691.5,
+      "courses": 5
+     },
+     {
+      "s0": 3135.0,
+      "s1": 3150.0,
+      "pad": 691.5,
+      "courses": 5
+     }
+    ]
+   }
+  },
+  "pavers": [
+   {
+    "id": "P-1",
+    "desc": "UNIT DRIVEWAYS (18 @ 18 FT X 24 FT)",
+    "system": "Concrete pavers 60 mm",
+    "use": "Residential driveway",
+    "pattern": "Herringbone 90",
+    "cuts": "Average",
+    "site": 1.0,
+    "gtx": "Yes",
+    "seal": "Yes",
+    "soil": "Export",
+    "count": 18,
+    "sf": 7776,
+    "edge": 864,
+    "ud": 0,
+    "sub_override": null,
+    "section": {
+     "t": 2.375,
+     "bed": 1.0,
+     "base": 8,
+     "perm": false,
+     "sub": 0
+    }
+   },
+   {
+    "id": "P-2",
+    "desc": "REAR PATIOS (18 @ 16 FT X 14 FT)",
+    "system": "Concrete pavers 60 mm",
+    "use": "Pedestrian",
+    "pattern": "Running bond / stack",
+    "cuts": "Few",
+    "site": 1.25,
+    "gtx": "No",
+    "seal": "No",
+    "soil": "Keep on site",
+    "count": 18,
+    "sf": 4032,
+    "edge": 792,
+    "ud": 0,
+    "sub_override": null,
+    "section": {
+     "t": 2.375,
+     "bed": 1.0,
+     "base": 6,
+     "perm": false,
+     "sub": 0
+    }
+   },
+   {
+    "id": "P-3",
+    "desc": "FRONT WALKS (18 @ 4 FT X 12 FT)",
+    "system": "Clay brick pavers",
+    "use": "Pedestrian",
+    "pattern": "Herringbone 90",
+    "cuts": "Many",
+    "site": 1.25,
+    "gtx": "No",
+    "seal": "No",
+    "soil": "Keep on site",
+    "count": 18,
+    "sf": 864,
+    "edge": 432,
+    "ud": 0,
+    "sub_override": null,
+    "section": {
+     "t": 2.25,
+     "bed": 1.0,
+     "base": 6,
+     "perm": false,
+     "sub": 0
+    }
+   },
+   {
+    "id": "P-4",
+    "desc": "GUEST PARKING (PERMEABLE)",
+    "system": "Permeable pavers (PICP)",
+    "use": "Residential driveway",
+    "pattern": "Running bond / stack",
+    "cuts": "Average",
+    "site": 1.0,
+    "gtx": "Yes",
+    "seal": "No",
+    "soil": "Export",
+    "count": 1,
+    "sf": 3240,
+    "edge": 180,
+    "ud": 172,
+    "sub_override": null,
+    "section": {
+     "t": 3.125,
+     "bed": 2.0,
+     "base": 4,
+     "perm": true,
+     "sub": 10
+    }
+   }
+  ],
+  "total_lf": 740,
+  "soil": {
+   "phi1": 32,
+   "g1": 125,
+   "phi2": 0,
+   "g2": 120,
+   "c2": 1500,
+   "qall": 2500,
+   "efp": 45,
+   "mu": 0.3,
+   "frost_in": 42,
+   "D": 3.5
+  },
+  "report_values": {
+   "groundwater": [
+    4.0,
+    6.0
+   ],
+   "perched": true,
+   "rock": "not encountered",
+   "efp_active": 45,
+   "efp_at_rest": 75,
+   "efp_passive": 250,
+   "osha": "B",
+   "site_class": "D",
+   "reuse": "not suitable as wall backfill",
+   "infiltration": [
+    {
+     "id": "I-1",
+     "near": "B-6",
+     "at": null,
+     "depth": 2.5,
+     "rate": 0.05,
+     "area": "P-4 guest parking",
+     "method": "double-ring infiltrometer (ASTM D3385)"
+    }
+   ]
+  },
+  "borings": 6,
+  "sheets": [
+   [
+    "G-001",
+    "COVER SHEET AND SHEET INDEX"
+   ],
+   [
+    "G-002",
+    "GENERAL NOTES, DESIGN CRITERIA, LEGEND AND ABBREVIATIONS"
+   ],
+   [
+    "C-101",
+    "OVERALL RETAINING WALL PLAN"
+   ],
+   [
+    "C-201",
+    "RW-1 PLAN AND PROFILE"
+   ],
+   [
+    "C-202",
+    "RW-2 AND RW-3 PLAN AND PROFILE"
+   ],
+   [
+    "C-501",
+    "RETAINING WALL SCHEDULE AND CONSTRUCTION NOTES"
+   ],
+   [
+    "S-302",
+    "SEGMENTAL RETAINING WALLS - TYPICAL SECTION AND GEOGRID BID LAYOUT"
+   ],
+   [
+    "S-304",
+    "MODULAR BLOCK GRAVITY WALLS - TYPICAL SECTION AND UNIT SCHEDULE"
+   ],
+   [
+    "S-501",
+    "RETAINING WALL DETAILS"
+   ],
+   [
+    "L-101",
+    "HARDSCAPE PLAN AND PAVER SCHEDULE"
+   ],
+   [
+    "L-501",
+    "PAVER SECTIONS AND DETAILS"
+   ]
+  ]
+ },
+ "Riverside_Transit_Base_Walls_and_Shoring.pdf": {
+  "key": "RV",
+  "file": "Riverside_Transit_Base_Walls_and_Shoring.pdf",
+  "report": "Riverside_Geotechnical_Report.pdf",
+  "folder": "4 Riverside Transit Maintenance Base - Seattle WA",
+  "project": "RIVERSIDE TRANSIT MAINTENANCE BASE - RETAINING WALLS AND SHORING - SEATTLE, WASHINGTON",
+  "bidline": {
+   "location": "Seattle, WA",
+   "state": "WA"
+  },
+  "walls": {
+   "RW-21": {
+    "id": "RW-21",
+    "sys": "SP",
+    "type": "Soldier Pile & Precast Lagging",
+    "begin": 2100,
+    "end": 2400,
+    "length": 300,
+    "max_h": 22.0,
+    "avg_h": 19.0,
+    "cut_fill": "Cut",
+    "remarks": "ADJACENT TO MAINLINE TRACK",
+    "location": "SOUTH EDGE OF BUS YARD ALONG THE MAINLINE",
+    "pp_sheet": "C-201",
+    "section": "S-303",
+    "q": {
+     "piles": 51,
+     "section": "W24X117",
+     "wt": 117,
+     "pile_lf": 2064.0,
+     "pile_tons": 120.744,
+     "shaft_cy": 294.524,
+     "lean_cy": 252.506,
+     "lagging_sf": 5700.0,
+     "cap_cy": 83.889,
+     "drain_sf": 5700.0,
+     "face_sf": 5700.0
+    },
+    "profile": [
+     [
+      2100,
+      46.0,
+      32.0
+     ],
+     [
+      2160,
+      51.2,
+      32.2
+     ],
+     [
+      2220,
+      54.4,
+      32.4
+     ],
+     [
+      2280,
+      54.1,
+      32.6
+     ],
+     [
+      2340,
+      50.8,
+      32.8
+     ],
+     [
+      2400,
+      48.0,
+      33.0
+     ]
+    ],
+    "piles": [
+     {
+      "no": 1,
+      "sta": 2100.0,
+      "top": 45.5,
+      "exc": 32.0,
+      "H": 14.0,
+      "emb": 17.0,
+      "tip": 15.0,
+      "length": 30.5
+     },
+     {
+      "no": 2,
+      "sta": 2106.0,
+      "top": 46.02,
+      "exc": 32.02,
+      "H": 14.5,
+      "emb": 17.5,
+      "tip": 14.52,
+      "length": 31.5
+     },
+     {
+      "no": 3,
+      "sta": 2112.0,
+      "top": 46.54,
+      "exc": 32.04,
+      "H": 15.0,
+      "emb": 18.0,
+      "tip": 14.04,
+      "length": 32.5
+     },
+     {
+      "no": 4,
+      "sta": 2118.0,
+      "top": 47.06,
+      "exc": 32.06,
+      "H": 15.5,
+      "emb": 18.5,
+      "tip": 13.56,
+      "length": 33.5
+     },
+     {
+      "no": 5,
+      "sta": 2124.0,
+      "top": 47.58,
+      "exc": 32.08,
+      "H": 16.0,
+      "emb": 19.0,
+      "tip": 13.08,
+      "length": 34.5
+     },
+     {
+      "no": 6,
+      "sta": 2130.0,
+      "top": 48.1,
+      "exc": 32.1,
+      "H": 16.5,
+      "emb": 19.5,
+      "tip": 12.6,
+      "length": 35.5
+     },
+     {
+      "no": 7,
+      "sta": 2136.0,
+      "top": 48.62,
+      "exc": 32.12,
+      "H": 17.0,
+      "emb": 20.0,
+      "tip": 12.12,
+      "length": 36.5
+     },
+     {
+      "no": 8,
+      "sta": 2142.0,
+      "top": 49.14,
+      "exc": 32.14,
+      "H": 17.5,
+      "emb": 20.5,
+      "tip": 11.64,
+      "length": 37.5
+     },
+     {
+      "no": 9,
+      "sta": 2148.0,
+      "top": 49.66,
+      "exc": 32.16,
+      "H": 18.0,
+      "emb": 21.0,
+      "tip": 11.16,
+      "length": 38.5
+     },
+     {
+      "no": 10,
+      "sta": 2154.0,
+      "top": 50.18,
+      "exc": 32.18,
+      "H": 18.5,
+      "emb": 21.5,
+      "tip": 10.68,
+      "length": 39.5
+     },
+     {
+      "no": 11,
+      "sta": 2160.0,
+      "top": 50.7,
+      "exc": 32.2,
+      "H": 19.0,
+      "emb": 22.0,
+      "tip": 10.2,
+      "length": 40.5
+     },
+     {
+      "no": 12,
+      "sta": 2166.0,
+      "top": 51.02,
+      "exc": 32.22,
+      "H": 19.3,
+      "emb": 22.5,
+      "tip": 9.72,
+      "length": 41.3
+     },
+     {
+      "no": 13,
+      "sta": 2172.0,
+      "top": 51.34,
+      "exc": 32.24,
+      "H": 19.6,
+      "emb": 23.0,
+      "tip": 9.24,
+      "length": 42.1
+     },
+     {
+      "no": 14,
+      "sta": 2178.0,
+      "top": 51.66,
+      "exc": 32.26,
+      "H": 19.9,
+      "emb": 23.0,
+      "tip": 9.26,
+      "length": 42.4
+     },
+     {
+      "no": 15,
+      "sta": 2184.0,
+      "top": 51.98,
+      "exc": 32.28,
+      "H": 20.2,
+      "emb": 23.5,
+      "tip": 8.78,
+      "length": 43.2
+     },
+     {
+      "no": 16,
+      "sta": 2190.0,
+      "top": 52.3,
+      "exc": 32.3,
+      "H": 20.5,
+      "emb": 23.5,
+      "tip": 8.8,
+      "length": 43.5
+     },
+     {
+      "no": 17,
+      "sta": 2196.0,
+      "top": 52.62,
+      "exc": 32.32,
+      "H": 20.8,
+      "emb": 24.0,
+      "tip": 8.32,
+      "length": 44.3
+     },
+     {
+      "no": 18,
+      "sta": 2202.0,
+      "top": 52.94,
+      "exc": 32.34,
+      "H": 21.1,
+      "emb": 24.5,
+      "tip": 7.84,
+      "length": 45.1
+     },
+     {
+      "no": 19,
+      "sta": 2208.0,
+      "top": 53.26,
+      "exc": 32.36,
+      "H": 21.4,
+      "emb": 24.5,
+      "tip": 7.86,
+      "length": 45.4
+     },
+     {
+      "no": 20,
+      "sta": 2214.0,
+      "top": 53.58,
+      "exc": 32.38,
+      "H": 21.7,
+      "emb": 25.0,
+      "tip": 7.38,
+      "length": 46.2
+     },
+     {
+      "no": 21,
+      "sta": 2220.0,
+      "top": 53.9,
+      "exc": 32.4,
+      "H": 22.0,
+      "emb": 25.0,
+      "tip": 7.4,
+      "length": 46.5
+     },
+     {
+      "no": 22,
+      "sta": 2226.0,
+      "top": 53.87,
+      "exc": 32.42,
+      "H": 21.95,
+      "emb": 25.0,
+      "tip": 7.42,
+      "length": 46.45
+     },
+     {
+      "no": 23,
+      "sta": 2232.0,
+      "top": 53.84,
+      "exc": 32.44,
+      "H": 21.9,
+      "emb": 25.0,
+      "tip": 7.44,
+      "length": 46.4
+     },
+     {
+      "no": 24,
+      "sta": 2238.0,
+      "top": 53.81,
+      "exc": 32.46,
+      "H": 21.85,
+      "emb": 25.0,
+      "tip": 7.46,
+      "length": 46.35
+     },
+     {
+      "no": 25,
+      "sta": 2244.0,
+      "top": 53.78,
+      "exc": 32.48,
+      "H": 21.8,
+      "emb": 25.0,
+      "tip": 7.48,
+      "length": 46.3
+     },
+     {
+      "no": 26,
+      "sta": 2250.0,
+      "top": 53.75,
+      "exc": 32.5,
+      "H": 21.75,
+      "emb": 25.0,
+      "tip": 7.5,
+      "length": 46.25
+     },
+     {
+      "no": 27,
+      "sta": 2256.0,
+      "top": 53.72,
+      "exc": 32.52,
+      "H": 21.7,
+      "emb": 25.0,
+      "tip": 7.52,
+      "length": 46.2
+     },
+     {
+      "no": 28,
+      "sta": 2262.0,
+      "top": 53.69,
+      "exc": 32.54,
+      "H": 21.65,
+      "emb": 25.0,
+      "tip": 7.54,
+      "length": 46.15
+     },
+     {
+      "no": 29,
+      "sta": 2268.0,
+      "top": 53.66,
+      "exc": 32.56,
+      "H": 21.6,
+      "emb": 25.0,
+      "tip": 7.56,
+      "length": 46.1
+     },
+     {
+      "no": 30,
+      "sta": 2274.0,
+      "top": 53.63,
+      "exc": 32.58,
+      "H": 21.55,
+      "emb": 25.0,
+      "tip": 7.58,
+      "length": 46.05
+     },
+     {
+      "no": 31,
+      "sta": 2280.0,
+      "top": 53.6,
+      "exc": 32.6,
+      "H": 21.5,
+      "emb": 24.5,
+      "tip": 8.1,
+      "length": 45.5
+     },
+     {
+      "no": 32,
+      "sta": 2286.0,
+      "top": 53.27,
+      "exc": 32.62,
+      "H": 21.15,
+      "emb": 24.5,
+      "tip": 8.12,
+      "length": 45.15
+     },
+     {
+      "no": 33,
+      "sta": 2292.0,
+      "top": 52.94,
+      "exc": 32.64,
+      "H": 20.8,
+      "emb": 24.0,
+      "tip": 8.64,
+      "length": 44.3
+     },
+     {
+      "no": 34,
+      "sta": 2298.0,
+      "top": 52.61,
+      "exc": 32.66,
+      "H": 20.45,
+      "emb": 23.5,
+      "tip": 9.16,
+      "length": 43.45
+     },
+     {
+      "no": 35,
+      "sta": 2304.0,
+      "top": 52.28,
+      "exc": 32.68,
+      "H": 20.1,
+      "emb": 23.5,
+      "tip": 9.18,
+      "length": 43.1
+     },
+     {
+      "no": 36,
+      "sta": 2310.0,
+      "top": 51.95,
+      "exc": 32.7,
+      "H": 19.75,
+      "emb": 23.0,
+      "tip": 9.7,
+      "length": 42.25
+     },
+     {
+      "no": 37,
+      "sta": 2316.0,
+      "top": 51.62,
+      "exc": 32.72,
+      "H": 19.4,
+      "emb": 22.5,
+      "tip": 10.22,
+      "length": 41.4
+     },
+     {
+      "no": 38,
+      "sta": 2322.0,
+      "top": 51.29,
+      "exc": 32.74,
+      "H": 19.05,
+      "emb": 22.0,
+      "tip": 10.74,
+      "length": 40.55
+     },
+     {
+      "no": 39,
+      "sta": 2328.0,
+      "top": 50.96,
+      "exc": 32.76,
+      "H": 18.7,
+      "emb": 22.0,
+      "tip": 10.76,
+      "length": 40.2
+     },
+     {
+      "no": 40,
+      "sta": 2334.0,
+      "top": 50.63,
+      "exc": 32.78,
+      "H": 18.35,
+      "emb": 21.5,
+      "tip": 11.28,
+      "length": 39.35
+     },
+     {
+      "no": 41,
+      "sta": 2340.0,
+      "top": 50.3,
+      "exc": 32.8,
+      "H": 18.0,
+      "emb": 21.0,
+      "tip": 11.8,
+      "length": 38.5
+     },
+     {
+      "no": 42,
+      "sta": 2346.0,
+      "top": 50.02,
+      "exc": 32.82,
+      "H": 17.7,
+      "emb": 21.0,
+      "tip": 11.82,
+      "length": 38.2
+     },
+     {
+      "no": 43,
+      "sta": 2352.0,
+      "top": 49.74,
+      "exc": 32.84,
+      "H": 17.4,
+      "emb": 20.5,
+      "tip": 12.34,
+      "length": 37.4
+     },
+     {
+      "no": 44,
+      "sta": 2358.0,
+      "top": 49.46,
+      "exc": 32.86,
+      "H": 17.1,
+      "emb": 20.5,
+      "tip": 12.36,
+      "length": 37.1
+     },
+     {
+      "no": 45,
+      "sta": 2364.0,
+      "top": 49.18,
+      "exc": 32.88,
+      "H": 16.8,
+      "emb": 20.0,
+      "tip": 12.88,
+      "length": 36.3
+     },
+     {
+      "no": 46,
+      "sta": 2370.0,
+      "top": 48.9,
+      "exc": 32.9,
+      "H": 16.5,
+      "emb": 19.5,
+      "tip": 13.4,
+      "length": 35.5
+     },
+     {
+      "no": 47,
+      "sta": 2376.0,
+      "top": 48.62,
+      "exc": 32.92,
+      "H": 16.2,
+      "emb": 19.5,
+      "tip": 13.42,
+      "length": 35.2
+     },
+     {
+      "no": 48,
+      "sta": 2382.0,
+      "top": 48.34,
+      "exc": 32.94,
+      "H": 15.9,
+      "emb": 19.0,
+      "tip": 13.94,
+      "length": 34.4
+     },
+     {
+      "no": 49,
+      "sta": 2388.0,
+      "top": 48.06,
+      "exc": 32.96,
+      "H": 15.6,
+      "emb": 18.5,
+      "tip": 14.46,
+      "length": 33.6
+     },
+     {
+      "no": 50,
+      "sta": 2394.0,
+      "top": 47.78,
+      "exc": 32.98,
+      "H": 15.3,
+      "emb": 18.5,
+      "tip": 14.48,
+      "length": 33.3
+     },
+     {
+      "no": 51,
+      "sta": 2400.0,
+      "top": 47.5,
+      "exc": 33.0,
+      "H": 15.0,
+      "emb": 18.0,
+      "tip": 15.0,
+      "length": 32.5
+     }
+    ],
+    "section_shape": "W24X117",
+    "spacing": 6.0,
+    "shaft_in": 36.0
+   },
+   "RW-22": {
+    "id": "RW-22",
+    "sys": "CIP",
+    "type": "Cast-In-Place Concrete Cantilever",
+    "begin": 2500,
+    "end": 2960,
+    "length": 460,
+    "max_h": 14.0,
+    "avg_h": 11.24,
+    "cut_fill": "Cut",
+    "remarks": "SHORING REQUIRED - SEE NOTE 4",
+    "location": "SERVICE LANE NORTH OF THE MAINTENANCE BUILDING",
+    "pp_sheet": "C-202",
+    "section": "S-301",
+    "q": {
+     "panels": 15,
+     "stem_cy": 269.746,
+     "ftg_cy": 371.62,
+     "rebar_lb": 60723.021,
+     "ej": 4,
+     "cj": 10,
+     "drain_lf": 460,
+     "weeps": 47,
+     "face_sf": 5169.345,
+     "forms_sf": 13388.025
+    },
+    "profile": [
+     [
+      2500,
+      43.0,
+      36.0
+     ],
+     [
+      2580,
+      47.3,
+      36.3
+     ],
+     [
+      2660,
+      50.5,
+      36.5
+     ],
+     [
+      2740,
+      50.8,
+      36.8
+     ],
+     [
+      2820,
+      49.0,
+      37.0
+     ],
+     [
+      2900,
+      46.3,
+      37.3
+     ],
+     [
+      2960,
+      43.5,
+      37.5
+     ]
+    ],
+    "panels": [
+     {
+      "no": 1,
+      "s0": 2500.0,
+      "s1": 2530.67,
+      "design_h": 12.0,
+      "B": 9.75,
+      "bof": 33.0,
+      "tof": 34.25,
+      "joint": "CJ"
+     },
+     {
+      "no": 2,
+      "s0": 2530.67,
+      "s1": 2561.33,
+      "design_h": 14.0,
+      "B": 11.0,
+      "bof": 33.0,
+      "tof": 34.5,
+      "joint": "CJ"
+     },
+     {
+      "no": 3,
+      "s0": 2561.33,
+      "s1": 2592.0,
+      "design_h": 16.0,
+      "B": 12.25,
+      "bof": 33.0,
+      "tof": 34.75,
+      "joint": "EJ"
+     },
+     {
+      "no": 4,
+      "s0": 2592.0,
+      "s1": 2622.67,
+      "design_h": 18.0,
+      "B": 13.5,
+      "bof": 33.0,
+      "tof": 35.0,
+      "joint": "CJ"
+     },
+     {
+      "no": 5,
+      "s0": 2622.67,
+      "s1": 2653.33,
+      "design_h": 18.0,
+      "B": 13.5,
+      "bof": 33.0,
+      "tof": 35.0,
+      "joint": "CJ"
+     },
+     {
+      "no": 6,
+      "s0": 2653.33,
+      "s1": 2684.0,
+      "design_h": 18.0,
+      "B": 13.5,
+      "bof": 33.0,
+      "tof": 35.0,
+      "joint": "EJ"
+     },
+     {
+      "no": 7,
+      "s0": 2684.0,
+      "s1": 2714.67,
+      "design_h": 18.0,
+      "B": 13.5,
+      "bof": 33.5,
+      "tof": 35.5,
+      "joint": "CJ"
+     },
+     {
+      "no": 8,
+      "s0": 2714.67,
+      "s1": 2745.33,
+      "design_h": 18.0,
+      "B": 13.5,
+      "bof": 33.5,
+      "tof": 35.5,
+      "joint": "CJ"
+     },
+     {
+      "no": 9,
+      "s0": 2745.33,
+      "s1": 2776.0,
+      "design_h": 18.0,
+      "B": 13.5,
+      "bof": 33.5,
+      "tof": 35.5,
+      "joint": "EJ"
+     },
+     {
+      "no": 10,
+      "s0": 2776.0,
+      "s1": 2806.67,
+      "design_h": 18.0,
+      "B": 13.5,
+      "bof": 33.5,
+      "tof": 35.5,
+      "joint": "CJ"
+     },
+     {
+      "no": 11,
+      "s0": 2806.67,
+      "s1": 2837.33,
+      "design_h": 16.0,
+      "B": 12.25,
+      "bof": 33.5,
+      "tof": 35.25,
+      "joint": "CJ"
+     },
+     {
+      "no": 12,
+      "s0": 2837.33,
+      "s1": 2868.0,
+      "design_h": 16.0,
+      "B": 12.25,
+      "bof": 34.0,
+      "tof": 35.75,
+      "joint": "EJ"
+     },
+     {
+      "no": 13,
+      "s0": 2868.0,
+      "s1": 2898.67,
+      "design_h": 14.0,
+      "B": 11.0,
+      "bof": 34.0,
+      "tof": 35.5,
+      "joint": "CJ"
+     },
+     {
+      "no": 14,
+      "s0": 2898.67,
+      "s1": 2929.33,
+      "design_h": 14.0,
+      "B": 11.0,
+      "bof": 34.0,
+      "tof": 35.5,
+      "joint": "CJ"
+     },
+     {
+      "no": 15,
+      "s0": 2929.33,
+      "s1": 2960.0,
+      "design_h": 12.0,
+      "B": 9.75,
+      "bof": 34.0,
+      "tof": 35.25,
+      "joint": "CJ"
+     }
+    ]
+   },
+   "RW-23": {
+    "id": "RW-23",
+    "sys": "CIP",
+    "type": "Cast-In-Place Concrete Cantilever",
+    "begin": 3100,
+    "end": 3360,
+    "length": 260,
+    "max_h": 9.0,
+    "avg_h": 7.75,
+    "cut_fill": "Fill",
+    "remarks": "AT FUEL ISLAND - SEE NOTE 6",
+    "location": "EAST OF THE FUEL ISLAND",
+    "pp_sheet": "C-203",
+    "section": "S-301",
+    "q": {
+     "panels": 9,
+     "stem_cy": 99.06,
+     "ftg_cy": 122.644,
+     "rebar_lb": 23133.245,
+     "ej": 2,
+     "cj": 6,
+     "drain_lf": 260,
+     "weeps": 27,
+     "face_sf": 2014.444,
+     "forms_sf": 5712.395
+    },
+    "profile": [
+     [
+      3100,
+      33.0,
+      28.0
+     ],
+     [
+      3165,
+      36.1,
+      28.1
+     ],
+     [
+      3230,
+      37.2,
+      28.2
+     ],
+     [
+      3295,
+      36.9,
+      28.4
+     ],
+     [
+      3360,
+      34.5,
+      28.5
+     ]
+    ],
+    "panels": [
+     {
+      "no": 1,
+      "s0": 3100.0,
+      "s1": 3128.89,
+      "design_h": 10.0,
+      "B": 8.5,
+      "bof": 25.0,
+      "tof": 26.0,
+      "joint": "CJ"
+     },
+     {
+      "no": 2,
+      "s0": 3128.89,
+      "s1": 3157.78,
+      "design_h": 12.0,
+      "B": 9.75,
+      "bof": 25.0,
+      "tof": 26.25,
+      "joint": "CJ"
+     },
+     {
+      "no": 3,
+      "s0": 3157.78,
+      "s1": 3186.67,
+      "design_h": 12.0,
+      "B": 9.75,
+      "bof": 25.0,
+      "tof": 26.25,
+      "joint": "EJ"
+     },
+     {
+      "no": 4,
+      "s0": 3186.67,
+      "s1": 3215.56,
+      "design_h": 12.0,
+      "B": 9.75,
+      "bof": 25.0,
+      "tof": 26.25,
+      "joint": "CJ"
+     },
+     {
+      "no": 5,
+      "s0": 3215.56,
+      "s1": 3244.44,
+      "design_h": 14.0,
+      "B": 11.0,
+      "bof": 25.0,
+      "tof": 26.5,
+      "joint": "CJ"
+     },
+     {
+      "no": 6,
+      "s0": 3244.44,
+      "s1": 3273.33,
+      "design_h": 14.0,
+      "B": 11.0,
+      "bof": 25.0,
+      "tof": 26.5,
+      "joint": "EJ"
+     },
+     {
+      "no": 7,
+      "s0": 3273.33,
+      "s1": 3302.22,
+      "design_h": 12.0,
+      "B": 9.75,
+      "bof": 25.0,
+      "tof": 26.25,
+      "joint": "CJ"
+     },
+     {
+      "no": 8,
+      "s0": 3302.22,
+      "s1": 3331.11,
+      "design_h": 12.0,
+      "B": 9.75,
+      "bof": 25.0,
+      "tof": 26.25,
+      "joint": "CJ"
+     },
+     {
+      "no": 9,
+      "s0": 3331.11,
+      "s1": 3360.0,
+      "design_h": 12.0,
+      "B": 9.75,
+      "bof": 25.0,
+      "tof": 26.25,
+      "joint": "CJ"
+     }
+    ]
+   },
+   "RW-24": {
+    "id": "RW-24",
+    "sys": "SRW",
+    "type": "Srw With Geogrid (Mse)",
+    "begin": 3500,
+    "end": 3700,
+    "length": 200,
+    "max_h": 10.0,
+    "avg_h": 7.88,
+    "cut_fill": "Fill",
+    "remarks": "EMPLOYEE PARKING",
+    "location": "SOUTH EDGE OF EMPLOYEE PARKING",
+    "pp_sheet": "C-203",
+    "section": "S-302",
+    "q": {
+     "face_sf": 1848.724,
+     "units": 1848.724,
+     "cap_lf": 200,
+     "grid_sy": 1230.0,
+     "grid_by_type": {
+      "TYPE 1": 1230.0
+     },
+     "pad_lf": 200,
+     "drain_cy": 75.062,
+     "rfill_cy": 553.827,
+     "drain_lf": 200
+    },
+    "profile": [
+     [
+      3500,
+      30.0,
+      26.0
+     ],
+     [
+      3550,
+      33.6,
+      26.1
+     ],
+     [
+      3600,
+      36.2,
+      26.2
+     ],
+     [
+      3650,
+      35.4,
+      26.4
+     ],
+     [
+      3700,
+      32.5,
+      26.5
+     ]
+    ],
+    "zones": [
+     {
+      "s0": 3500.0,
+      "s1": 3520.0,
+      "pad": 24.667,
+      "courses": 11
+     },
+     {
+      "s0": 3520.0,
+      "s1": 3540.0,
+      "pad": 24.667,
+      "courses": 13
+     },
+     {
+      "s0": 3540.0,
+      "s1": 3560.0,
+      "pad": 24.667,
+      "courses": 15
+     },
+     {
+      "s0": 3560.0,
+      "s1": 3580.0,
+      "pad": 24.667,
+      "courses": 16
+     },
+     {
+      "s0": 3580.0,
+      "s1": 3600.0,
+      "pad": 24.667,
+      "courses": 18
+     },
+     {
+      "s0": 3600.0,
+      "s1": 3620.0,
+      "pad": 24.667,
+      "courses": 18
+     },
+     {
+      "s0": 3620.0,
+      "s1": 3640.0,
+      "pad": 24.667,
+      "courses": 17
+     },
+     {
+      "s0": 3640.0,
+      "s1": 3660.0,
+      "pad": 25.333,
+      "courses": 16
+     },
+     {
+      "s0": 3660.0,
+      "s1": 3680.0,
+      "pad": 25.333,
+      "courses": 15
+     },
+     {
+      "s0": 3680.0,
+      "s1": 3700.0,
+      "pad": 25.333,
+      "courses": 13
+     }
+    ]
+   }
+  },
+  "pavers": [
+   {
+    "id": "P-1",
+    "desc": "EMPLOYEE PLAZA (PERMEABLE)",
+    "system": "Permeable pavers (PICP)",
+    "use": "Pedestrian",
+    "pattern": "Herringbone 90",
+    "cuts": "Average",
+    "site": 1.0,
+    "gtx": "Yes",
+    "seal": "No",
+    "soil": "Export",
+    "count": 1,
+    "sf": 8800,
+    "edge": 220,
+    "ud": 252,
+    "sub_override": 12,
+    "section": {
+     "t": 3.125,
+     "bed": 2.0,
+     "base": 4,
+     "perm": true,
+     "sub": 12
+    }
+   },
+   {
+    "id": "P-2",
+    "desc": "WALKWAY TO EMPLOYEE PARKING",
+    "system": "Concrete pavers 80 mm",
+    "use": "Pedestrian",
+    "pattern": "Running bond / stack",
+    "cuts": "Few",
+    "site": 1.0,
+    "gtx": "No",
+    "seal": "No",
+    "soil": "Export",
+    "count": 1,
+    "sf": 360,
+    "edge": 84,
+    "ud": 0,
+    "sub_override": null,
+    "section": {
+     "t": 3.125,
+     "bed": 1.0,
+     "base": 6,
+     "perm": false,
+     "sub": 0
+    }
+   }
+  ],
+  "total_lf": 1220,
+  "soil": {
+   "phi1": 34,
+   "g1": 125,
+   "phi2": 34,
+   "g2": 125,
+   "qall": 4000,
+   "mu": 0.45,
+   "frost_in": 12,
+   "D": 3.0,
+   "seis_kh": 0.16
+  },
+  "report_values": {
+   "groundwater": [
+    5.0,
+    8.0
+   ],
+   "perched": false,
+   "rock": "not encountered",
+   "efp_active": 35,
+   "efp_at_rest": 55,
+   "efp_passive": 295,
+   "osha": "C",
+   "site_class": "D",
+   "reuse": "not suitable as wall backfill",
+   "infiltration": [
+    {
+     "id": "I-1",
+     "near": "B-10",
+     "at": null,
+     "depth": 3.0,
+     "rate": 0.4,
+     "area": "P-1 employee plaza",
+     "method": "small-scale pilot infiltration test"
+    }
+   ]
+  },
+  "borings": 10,
+  "sheets": [
+   [
+    "G-001",
+    "COVER SHEET AND SHEET INDEX"
+   ],
+   [
+    "G-002",
+    "GENERAL NOTES, DESIGN CRITERIA, LEGEND AND ABBREVIATIONS"
+   ],
+   [
+    "C-101",
+    "OVERALL RETAINING WALL PLAN"
+   ],
+   [
+    "C-201",
+    "RW-21 PLAN AND PROFILE"
+   ],
+   [
+    "C-202",
+    "RW-22 PLAN AND PROFILE"
+   ],
+   [
+    "C-203",
+    "RW-23 AND RW-24 PLAN AND PROFILE"
+   ],
+   [
+    "C-501",
+    "RETAINING WALL SCHEDULE AND CONSTRUCTION NOTES"
+   ],
+   [
+    "S-301",
+    "CAST-IN-PLACE CANTILEVER WALLS - TYPICAL SECTION AND DESIGN TABLE"
+   ],
+   [
+    "S-302",
+    "SEGMENTAL RETAINING WALLS - TYPICAL SECTION AND GEOGRID BID LAYOUT"
+   ],
+   [
+    "S-303",
+    "SOLDIER PILE AND LAGGING WALL - SECTIONS, DETAILS AND PILE SCHEDULE"
+   ],
+   [
+    "S-501",
+    "RETAINING WALL DETAILS"
+   ],
+   [
+    "L-101",
+    "HARDSCAPE PLAN AND PAVER SCHEDULE"
+   ],
+   [
+    "L-501",
+    "PAVER SECTIONS AND DETAILS"
+   ]
+  ]
+ }
+}

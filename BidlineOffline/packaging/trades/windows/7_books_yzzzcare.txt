@@ -1,0 +1,122 @@
+// Items from the hospital, dental, courtroom, small boat dock and pier round of Dec 26 2026 (list 312): free federal guidance,
+// BidLine's library notes. The notes give kinds of work, not hours or prices: hours are BidLine's own task build-ups and
+// materials are 2026 starter assumptions to replace with quotes (change list section 319). Every quantity is typed.
+@ 22-plumbing
+* PL-MEDAIRPLANT | 22 61 00 | EA | PLU .8 ELE .2 | 60 | 600 | 62000 | 14/26 | Medical gas plant; medical air, two compressors with dryers and receiver, starter figure until a quote replaces it | medical air compressor
+* PL-MEDVACPLANT | 22 62 00 | EA | PLU .8 ELE .2 | 50 | 500 | 46000 | 14/26 | Medical gas plant; medical vacuum, two pumps on a tank, with exhaust pipe, starter figure until a quote replaces it | medical vacuum pump
+* PL-MEDMANIF   | 22 63 00 | EA | PLU 1         | 16  | 0   | 8500 | 4/10 | Medical gas plant; bottle manifold, two banks with automatic change, racks and chains | medical gas manifold
+* PL-O2PAD      | 22 63 00 | EA | LAB .4 CEM .3 ELE .3 | 70 | 900 | 14000 | 4/8 | Medical gas plant; pad, fence and lights for a leased oxygen tank, piping apart | bulk oxygen pad
+* PL-O2CONN     | 22 63 00 | EA | PLU 1         | 9   | 0   | 5200 | 4/10 | Medical gas plant; emergency oxygen connection box on the outside wall | emergency oxygen inlet
+* PL-VACBRKT    | 22 62 00 | EA | PLU 1         | 0.3 | 0   | 75   | 1/3 | Medical gas specialties; bracket for a suction bottle beside an inlet | vacuum slide
+* PL-MEDCERT    | 22 60 00 | DAY | -            | 0   | 0   | 1800 | 1/3 | Medical gas specialties; outside firm checks pipes, outlets and alarms, a specialist's price per day | medical gas verifier
+# Medical gas plant and checks | PL-MEDAIRPLANT, PL-MEDVACPLANT, PL-MEDMANIF, PL-O2PAD, PL-O2CONN, PL-VACBRKT, PL-MEDCERT
+* PL-DENTCHAIR  | 22 60 00 | EA | PLU .75 ELE .25 | 14 | 0  | 950  | 2/4 | Dental utilities; air, water, waste, suction and power brought to one chair box | dental chair rough-in
+* PL-DENTPLANT  | 22 62 00 | EA | PLU .8 ELE .2 | 22  | 0   | 15500 | 4/10 | Dental utilities; suction pump with tank and metal separator, for about 8 chairs, starter figure until a quote replaces it | dental vacuum;amalgam separator
+* PL-DENTSUCT   | 22 62 00 | LF | PLU 1         | 0.16 | 0  | 7    | 0/2 | Dental utilities; suction pipe laid to an even fall below a slab, trench apart | dental suction pipe
+* PL-ACIDPIPE   | 22 66 00 | LF | PLU 1         | 0.24 | 0  | 34   | 2/4 | Chemical waste; acid-proof drain pipe, about 2 to 3 in, with fittings and hangers | acid waste pipe;polypropylene drain
+* PL-ACIDTANK   | 22 66 00 | EA | PLU .8 LAB .2 | 14  | 100 | 4200 | 4/8 | Chemical waste; neutralizing tank with stone chips and sample port | acid neutralization tank
+* PL-DRIPPAN    | 22 05 00 | SF | SHM .8 PLU .2 | 0.22 | 0  | 21   | 2/4 | Pipe over a clean room; drip pan below, with its own drain and leak alarm | pipe drip pan
+# Dental and chemical waste | PL-DENTCHAIR, PL-DENTPLANT, PL-DENTSUCT, PL-ACIDPIPE, PL-ACIDTANK, PL-DRIPPAN
+* PL-LINEARDR   | 22 13 19 | EA | PLU 1         | 3   | 0   | 480  | 2/4 | Drains; long narrow shower drain, about 3 ft, with membrane clamp | linear shower drain
++ Waste, vent and storm | PL-LINEARDR
+n Who hires the outside firm that checks medical gas, and who pays for a second visit.
+
+@ 23-hvac
+* HV-ORCEIL     | 23 37 00 | EA | SHM .7 ELE .3 | 60  | 400 | 36000 | 12/20 | Air outlets; ceiling field over an operating table, with frame, lights and arms apart, starter figure until a quote replaces it | operating room diffuser array;laminar flow ceiling
++ Duct and air distribution | HV-ORCEIL
+* HV-ROOMPRESS  | 23 09 00 | EA | ELE 1         | 4.5 | 0   | 1450 | 3/6 | Room pressure monitor; gauge with alarm beside the door, wired and set | isolation room monitor
+* HV-SMOKETEST  | 23 05 93 | EA | SHM 1         | 3   | 0   | 25   | 0/1 | Room pressure test; one critical room checked for leaks with smoke | smoke tube test
++ Controls, balancing and startup | HV-ROOMPRESS, HV-SMOKETEST
+* HV-DUCTCAP    | 23 31 00 | SF | SHM 1         | 0.015 | 0 | 0.25 | 0/1 | Clean ducts; openings capped and duct wiped clean during the work, per SF of duct | duct protection level
+* HV-NEGAIR     | 01 56 16 | WK | LAB 1         | 2   | 150 | 85   | 0/1 | Dust control; fan unit with fine filter in a work area, filters changed, per week | negative air machine;hepa unit
++ Alterations, coordination and closeout | HV-DUCTCAP, HV-NEGAIR
+* HV-QUENCH     | 23 51 00 | LF | PLU .6 SHM .4 | 1.1 | 10  | 190  | 6/12 | Magnet room; insulated vent pipe for cold gas, non-magnetic, starter figure until a quote replaces it | quench pipe;mri vent
+# Magnet room | HV-QUENCH
+
+@ 13-special
+* MED-RFROOM    | 13 49 00 | SF | CAR 1         | 0.12 | 0.3 | 30  | 8/16 | Magnet room; copper or like lining against radio waves, floor, walls and ceiling, with test, starter figure until a quote replaces it | rf shielding;mri shield
+* MED-XRAYCHAN  | 05 12 00 | LF | IRS 1         | 0.35 | 2  | 32   | 3/6 | X-ray room; steel channel above the ceiling, braced to the structure | x-ray equipment support
+* MED-FLRDUCT   | 26 05 33 | LF | ELE .7 LAB .3 | 0.6 | 2   | 95   | 4/10 | X-ray room; large trench duct in the slab with steel cover | floor trench duct
+* MED-LEADCERT  | 13 49 00 | EA | -             | 0   | 0   | 1500 | 1/3 | Radiation protection; test and report for one room, a specialist's price | radiation survey;physicist report
+# X-ray and magnet rooms | MED-RFROOM, MED-XRAYCHAN, MED-FLRDUCT, MED-LEADCERT
+
+@ 11-equipment
+* MED-ORLIGHT   | 11 70 00 | EA | IRS .5 ELE .5 | 14  | 0   | 650  | 2/4 | Medical equipment; operating light or gas arm set on a steel plate fixed to the structure, light by the owner | surgical light support;equipment boom
+* MED-STERIL    | 11 70 00 | EA | PLU .7 ELE .3 | 18  | 150 | 700  | 1/3 | Medical equipment; steam sterilizer set and connected, unit by the owner | autoclave hookup
++ Laboratory and medical | MED-ORLIGHT, MED-STERIL
+
+@ 12-furnishings
+* MED-CASESS    | 12 35 70 | LF | CAR 1         | 1   | 0   | 820  | 8/14 | Casework; stainless steel cabinets with welded top | stainless casework
++ Casework and laboratory | MED-CASESS
+* SHADE-SIDE    | 12 24 13 | EA | CAR 1         | 0.9 | 0   | 190  | 3/6 | Roller shade adders; side channels and head box that shut out all light | blackout shade channel
++ Window treatments | SHADE-SIDE
+* COURT-PEW     | 12 67 00 | LF | CAR 1         | 0.35 | 0  | 185  | 10/16 | Courtroom; wood bench seating, fixed to the floor | gallery bench;pew
++ Furniture and seating | COURT-PEW
+
+@ 26-electrical
+* EL-HGRADE     | 26 27 26 | EA | ELE 1         | 1   | 0   | 58   | 1/3 | Wiring devices; hospital grade receptacle, red or white, with engraved plate, wired | hospital grade outlet;red outlet
++ Devices | EL-HGRADE
+* EL-ISOPANEL   | 26 20 00 | EA | ELE 1         | 26  | 0   | 17500 | 12/24 | Isolated power; panel for an operating room, with monitor, set and tested | isolation panel
+* EL-DRAWOUT    | 26 23 00 | EA | ELE .9 OPE .1 | 60  | 600 | 58000 | 40/70 | Switchgear; draw-out section, about 2,000 A, set, joined and tested, starter figure until a quote replaces it | switchgear section
++ Service and distribution | EL-ISOPANEL, EL-DRAWOUT
+* EL-BATTRED    | 26 33 00 | EA | ELE 1         | 36  | 300 | 38000 | 16/30 | Battery backup; small clinic, 90 minutes, with switch and plug for a rented generator, starter figure until a quote replaces it | clinic battery backup
++ Solar and battery extras | EL-BATTRED
+* EL-FUELFILT   | 26 32 13 | EA | PLU .6 ELE .4 | 14  | 0   | 7800 | 6/12 | Generators; fuel filter skid with pump and water separator | fuel polishing
++ Generator extras | EL-FUELFILT
+* HELIPAD-LIGHTS | 26 56 00 | EA | ELE 1        | 70  | 600 | 21000 | 8/16 | Helicopter pad; edge lights, wind sock, beacon and radio control, starter figure until a quote replaces it | heliport lighting
++ Lighting | HELIPAD-LIGHTS
+* MAR-SLIPPOWER | 26 27 00 | EA | ELE .7 PLU .3 | 8   | 20  | 2100 | 8/14 | Dock utilities; slip post with power, water and light, set and wired | marina power pedestal;shore power
+# Dock power | MAR-SLIPPOWER
+
+@ 09-finishes
+* FIN-SOLIDWALL | 09 72 00 | SF | FLR 1         | 0.16 | 0  | 24   | 3/6 | Wall panels, washable; solid surface sheet, full height, seams bonded | solid surface wall panel
++ Washable wall panels | FIN-SOLIDWALL
+
+@ 09-drywall
+* DRY-IMPACT    | 09 29 00 | SF | DRY 1         | 0.004 | 0 | 0.85 | 1/2 | Gypsum board adders; impact-resistant board, hard to cut | high impact drywall
++ Metal stud partitions | DRY-IMPACT
+
+@ 08-openings
+* HW-ROUNDED    | 08 71 00 | EA | CAR 1         | 3.2 | 0   | 1650 | 6/14 | Door hardware; sloped set for a mental health room: lever, hinge and closer | ligature resistant hardware
++ Hardware | HW-ROUNDED
+
+@ 10-specialties
+* BATH-ROUNDED  | 10 28 00 | EA | CAR 1         | 0.9 | 0   | 260  | 3/6 | Bath accessories; tamper-proof bar, hook or shelf for a mental health room | ligature resistant grab bar
++ Restrooms | BATH-ROUNDED
+
+@ 14-conveying
+* PTUBE-STATION | 14 92 00 | EA | PLU .5 ELE .5 | 26  | 0   | 14500 | 12/20 | Pneumatic tube; station, set, wired and tested, starter figure until a quote replaces it | tube station
+* PTUBE-PIPE    | 14 92 00 | LF | PLU 1         | 0.22 | 0  | 19   | 4/8 | Pneumatic tube; 6 in steel tube with bends and hangers | tube system pipe
+# Pneumatic tube | PTUBE-STATION, PTUBE-PIPE
+
+@ 05-metals
+* IBS-DECK      | 05 31 00 | SF | IRS 1         | 0.11 | 1  | 26   | 6/12 | Service floor above a ceiling; walk-on deck hung from the structure, starter figure until a quote replaces it | interstitial deck
++ Deck | IBS-DECK
+* MAR-RACK      | 05 50 00 | EA | IRS .8 OPE .2 | 9   | 150 | 2100 | 8/14 | Boat storage; steel rack, per boat | dry stack rack
++ Miscellaneous metals | MAR-RACK
+
+@ 06-wood
+* COURT-BENCH   | 06 40 00 | LF | CAR 1         | 5   | 0   | 1400 | 10/18 | Courtroom; judge's bench, clerk and witness stand, built-in wood, starter figure until a quote replaces it | judges bench;witness stand
+* COURT-RAIL    | 06 40 00 | LF | CAR 1         | 1.2 | 0   | 260  | 8/14 | Courtroom; low wood rail with gate | bar rail;spectator rail
+# Courtroom | COURT-BENCH, COURT-RAIL
+
+@ 35-marine
+* MAR-GUIDEPILE | 35 51 00 | EA | PDR 1         | 3   | 40  | 420  | 4/8 | Dock accessories; hoop or roller guide at a guide pile | pile guide;pile hoop
+* MAR-DOCKPIPE  | 33 11 00 | LF | PLU 1         | 0.25 | 1  | 17   | 1/3 | Dock utilities; water or fire pipe hung below a dock, with flexible joint at the gangway | dock water line
+* MAR-PUMPOUT   | 22 13 00 | EA | PLU .7 ELE .3 | 32  | 200 | 16500 | 8/14 | Dock utilities; station that empties boat holding tanks | sewage pumpout
+* MAR-LIFERING  | 35 51 00 | EA | CAR 1         | 1   | 0   | 210  | 1/3 | Dock accessories; life ring with 90 ft of line in a box | ring buoy
+* MAR-LIFTWELL  | 35 51 00 | EA | PDR .7 OPE .3 | 420 | 14000 | 110000 | 12/24 | Boat lift; runway beams on piles for a travel lift, starter figure until a quote replaces it | travel lift pier
+* MAR-RAMPPANEL | 35 31 00 | SF | PDR .7 OPE .3 | 0.05 | 1.5 | 21   | 3/6 | Launch ramp; precast concrete planks set below the water | boat ramp planks
+# Marina parts | MAR-GUIDEPILE, MAR-DOCKPIPE, MAR-PUMPOUT, MAR-LIFERING, MAR-LIFTWELL, MAR-RAMPPANEL
+* MAR-FENDPILE  | 35 59 13 | EA | PDR 1         | 16  | 2200 | 3600 | 6/14 | Fender system; pile of treated wood or plastic, about 60 ft, driven and bolted | fender pile
+* MAR-FENDTIMBER | 35 59 13 | BF | PDR 1        | 0.035 | 0.4 | 2.9 | 3/6 | Fender system; treated timber between piles, drilled and bolted | chock and wale
+* MAR-CAMEL     | 35 59 13 | EA | PDR .7 OPE .3 | 8   | 350 | 9000 | 8/16 | Fender system; floating spacer between ship and pier | separator float
+* MAR-BOLLARD   | 35 59 29 | EA | IRW 1         | 18  | 250 | 8200 | 10/18 | Dock accessories; cast bollard for ships, about 100 tons, bolts set by template | mooring bollard
+* MAR-PIERDECK  | 03 31 29 | SF | CAR .5 IRW .2 CEM .2 OPE .1 | 0.55 | 4 | 17 | 2/5 | Pier deck; concrete slab over water, forms hung from the piles | wharf deck
+* MAR-PILECAP   | 03 31 29 | CY | CAR .6 IRW .2 CEM .2 | 11 | 80 | 420 | 2/5 | Pier deck; pile caps over water, formed, reinforced and placed | wharf pile cap
+* MAR-UTILTRENCH | 03 40 00 | LF | CAR .6 IRW .4 | 1.6 | 8  | 240  | 6/12 | Pier deck; trench for pipes along the edge, with covers that carry trucks | pier utility trench
+* MAR-CRANERAIL | 34 11 00 | LF | IRW 1         | 1.1 | 6   | 150  | 8/16 | Pier deck; crane rail set in the deck, with plate, clips and grout | gantry crane rail
+# Pier deck and fenders | MAR-FENDPILE, MAR-FENDTIMBER, MAR-CAMEL, MAR-BOLLARD, MAR-PIERDECK, MAR-PILECAP, MAR-UTILTRENCH, MAR-CRANERAIL
+* MAR-HYDFILL   | 35 20 23 | CY | OPE .6 LAB .4 | 0.03 | 9  | 1.5  | 2/6 | Making land; sand pumped in by dredge, with dikes and drain pipes | hydraulic fill
++ Dredging and water quality | MAR-HYDFILL
+n What the permits allow for work in the water and in which months.

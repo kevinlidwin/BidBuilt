@@ -1,0 +1,54 @@
+// Items from the eighth technical notes round of Dec 25 2026: brick association notes (BidLine's library notes BH01 to BH29 and
+// BJ01 to BJ23), and one heavier metal building line from the price check of section 225. The notes give methods, not hours or
+// prices: hours are BidLine's own task build-ups and materials are 2026 starter assumptions to replace with quotes. Every quantity
+// is typed: nothing here is added to a bid until a quantity is entered.
+@ 04-masonry
+// Brick walls and special units (BJ19, BH20, BH08, BH06, BH07, BJ18, BH26)
+* BRICK-HOLLOW    | 04 21 13 | SF  | BRK .6 LAB .4 | 0.32  | 0.2  | 9.5  | 3/6  | Structural hollow brick wall; one layer of 12 in long units, 6 in thick, laid on face shells, bars and grout priced apart | structural brick;hollow brick wall
+* BRICK-HOLLOW8   | 04 21 13 | SF  | BRK .6 LAB .4 | 0.35  | 0.25 | 11.5 | 3/6  | Structural hollow brick wall; one layer of 12 in long units, 8 in thick, laid on face shells, bars and grout priced apart | reinforced hollow brick
+* BRICK-GLAZED    | 04 21 13 | SF  | BRK 1         | 0.03  | 0    | 13   | 6/12 | Brick veneer adder; glazed brick in place of face brick, per SF of wall | glazed brick
+* BRICK-SHAPE     | 04 21 13 | EA  | BRK 1         | 0.06  | 0    | 9    | 6/12 | Special shape brick; sill, corner, water table or arch wedge, furnished and laid, each | molded brick;water table brick;angled brick
+* BRICK-SOFFIT    | 04 21 13 | SF  | BRK .6 CAR .4 | 0.7   | 1    | 18   | 3/6  | Brick soffit; units hung or tied to a frame, forms and shores left until cured | brick ceiling;hung brick
+* BRICK-PANEL     | 04 21 13 | SF  | IRS .6 OPC .2 BRK .2 | 0.08 | 2.5 | 48 | 10/18 | Factory-made brick panel; full brick, reinforced, with inserts and connections, set by crane | prefabricated brick panel;panelized brick
+* BRICK-PLANTER   | 04 21 13 | LF  | BRK .6 LAB .4 | 1.3   | 0.6  | 44   | 1/3  | Brick planter wall; two layers, 2 ft high, damp-proofed inside, with weeps and gravel, footing and soil priced apart | planter wall;raised brick planter
+* BRICK-SCREEN    | 04 21 13 | SF  | BRK .6 LAB .4 | 0.3   | 0.2  | 7.5  | 1/3  | Open brick screen wall; units spaced apart, footing priced apart | pierced brick wall;brick screen
+* BRICK-TREEWELL  | 04 21 13 | EA  | BRK .5 LAB .5 | 22    | 60   | 620  | 1/3  | Brick tree well; round, about 6 ft across and 3 ft deep, kept inside a fill, with gravel and drain pipes | tree well
++ Brick and stone | BRICK-HOLLOW, BRICK-HOLLOW8, BRICK-GLAZED, BRICK-SHAPE, BRICK-SOFFIT, BRICK-PANEL
++ Garden walls and salvaged brick | BRICK-PLANTER, BRICK-SCREEN, BRICK-TREEWELL
+// Weather, cavity and tests (BJ02, BH22, BJ13, BJ16, BJ17)
+* MAS-HOT         | 04 05 00 | SF  | LAB 1         | 0.012 | 0.05 | 0.2  | 0/0  | Hot weather masonry; shade, cooled water and misting for three days, per SF laid | hot weather masonry;fog curing masonry
+* MAS-CAVCLOSE    | 04 05 23 | LF  | BRK 1         | 0.08  | 0    | 4.5  | 1/2  | Masonry accessories; upright closure across the cavity at corners and between compartments | cavity closure;compartment barrier
+* MAS-BRICKTEST   | 01 45 29 | EA  | -             | 0     | 0    | 750  | 0/2  | Brick tests; strength, absorption and suction, by a laboratory, per set of five | brick testing;absorption test
+* MAS-BONDTEST    | 01 45 29 | EA  | BRK 1         | 1.5   | 0    | 600  | 0/2  | Brick and mortar bond test; joints pried apart one by one by a laboratory, prisms built on site, per set | bond wrench test;flexural bond
++ Block walls | MAS-HOT
++ Veneer accessories and openings | MAS-CAVCLOSE
++ Masonry tests and inspection | MAS-BRICKTEST, MAS-BONDTEST
+// Fireplaces and chimneys (BH11, BH12, BH13, BH15, BH16, BH17)
+* MAS-FP-SHALLOW  | 04 57 00 | EA  | BRK .6 LAB .4 | 56    | 60   | 2300 | 2/4  | Masonry fireplace; tall, shallow firebox with flared sides, throat and hearth built in place, chimney priced by the foot | rumford fireplace;shallow fireplace
+* MAS-HEATER      | 04 57 00 | EA  | BRK .7 LAB .3 | 90    | 120  | 9500 | 6/12 | Masonry heater; firebrick core with a long smoke path, brick outer layer, doors and dampers, footing and chimney priced apart | masonry stove;russian fireplace
+* MAS-OUTAIR      | 04 57 00 | EA  | BRK .5 SHM .5 | 4     | 0    | 190  | 1/2  | Masonry fireplace parts; outside air kit, duct, damper, screen and grille | combustion air kit;outside air
+* MAS-ASHDOOR     | 04 57 00 | EA  | BRK 1         | 1.5   | 0    | 95   | 1/2  | Masonry fireplace parts; ash dump in the hearth and cleanout door at the base | ash dump;cleanout door
+* MAS-CHIMCAP     | 04 51 00 | EA  | BRK .6 LAB .4 | 7     | 10   | 260  | 1/2  | Chimney cap; cast, with drip, on flashing, flue liner free to move | chimney crown;chimney cap
+# Fireplace parts, chimney caps and heaters | MAS-FP-SHALLOW, MAS-HEATER, MAS-OUTAIR, MAS-ASHDOOR, MAS-CHIMCAP
+// Old buildings (BJ20, BJ21)
+* MAS-THRUBOLT    | 04 01 20 | EA  | BRK .6 LAB .4 | 1.8   | 4    | 42   | 1/3  | Masonry restoration; bolt through an existing wall with a bearing plate on the far face | through bolt;wall plate;star bolt
+* MAS-JOISTANCH   | 04 01 20 | EA  | CAR .6 BRK .4 | 2     | 2    | 38   | 0/2  | Masonry restoration; strap anchor from an existing brick wall to floor or roof joists, with blocking | wall anchor;joist strap;government anchor
++ Repair, cleaning, scaffold and mock-up | MAS-THRUBOLT, MAS-JOISTANCH
+
+@ 05-metals
+// BH24, BH27
+* SHELF-ANGLE-OFF | 05 50 00 | LF  | IRS .8 BRK .2 | 0.12  | 0    | 24   | 4/8  | Steel shelf angle adder; angle held off the frame on brackets so insulation runs behind it | thermal shelf angle;offset shelf angle
+* MAS-ARCHSTEEL   | 05 50 00 | LF  | IRS .6 BRK .4 | 0.3   | 0    | 58   | 4/8  | Curved steel lintel; angle bent for a brick arch, ends flat, galvanized | arched lintel;bent angle
++ Miscellaneous metals | SHELF-ANGLE-OFF, MAS-ARCHSTEEL
+
+@ 09-painting
+// BH02, BH03
+* PNT-LIMEWASH    | 09 91 13 | SF  | PNT 1         | 0.03  | 0    | 0.4  | 0/2  | Brick coating, outside; limewash, thin coats on damp brick a day apart | limewash;whitewash
+* PNT-MINERAL     | 09 91 13 | SF  | PNT 1         | 0.026 | 0    | 1.25 | 1/3  | Brick coating, outside; mineral silicate paint, primer and two coats | silicate paint;mineral paint
+* BRICK-STAIN     | 09 93 00 | SF  | PNT 1         | 0.05  | 0    | 0.9  | 1/3  | Brick stain; applied unit by unit by a trained applicator | brick staining;masonry stain
+# Coatings on brick | PNT-LIMEWASH, PNT-MINERAL, BRICK-STAIN
+
+@ 13-special
+// A shell for garages and public works buildings: public estimates of 2024 and 2025 price it well above a plain shell (section 225)
+* PEMB-IMP        | 13 34 19 | SF  | IRS .7 OPC .15 LAB .15 | 0.15 | 1.8 | 65 | 14/24 | Metal building system, heavy; insulated metal panel walls and standing seam roof with insulation, gutters and snow guards, per SF of floor | insulated metal building;public works garage shell
++ Metal building | PEMB-IMP

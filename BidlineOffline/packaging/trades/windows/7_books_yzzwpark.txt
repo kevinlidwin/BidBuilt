@@ -1,0 +1,49 @@
+// Concrete repair and parking garage lines, written Dec 25 2026: public bids for garage repair list them and BidLine had almost none
+// (change list section 301). Hours are BidLine's own task build-ups, materials are 2026 starter assumptions to replace with quotes.
+// Every quantity is typed.
+@ 03-concrete
+* REP-SOUND      | 03 01 30 | SF  | CEM .5 LAB .5 | 0.004 | 0.02 | 0    | 0/1 | Structural concrete repair; floor sounded by chain or hammer, bad spots marked and drawn | chain drag
+* REP-FULL       | 03 01 30 | SF  | LAB .45 CEM .25 CAR .3 | 0.75 | 4 | 14  | 0/2 | Structural concrete repair; floor patched full depth, cut out, formed below, bars cleaned | full depth repair
+* REP-PARTIAL    | 03 01 30 | SF  | LAB .55 CEM .45 | 0.62 | 3   | 12   | 0/2 | Structural concrete repair; floor patched part depth, about 3 in, chipped, blasted and filled | partial depth repair
+* REP-OVERHEAD   | 03 01 30 | SF  | LAB .4 CEM .6 | 1.35  | 7    | 17   | 0/2 | Structural concrete repair; ceiling or beam bottom patched by hand from a lift | overhead patch
+* REP-VERT       | 03 01 30 | SF  | LAB .4 CEM .6 | 1.05  | 5    | 14   | 0/2 | Structural concrete repair; wall or column face patched | vertical patch
+* REP-BAR        | 03 01 30 | LF  | IRW 1         | 0.12  | 0.2  | 3.2  | 0/2 | Structural concrete repair; new bar beside a rusted one, tied or coupled | added reinforcing
+* REP-CRACKINJ   | 03 01 30 | LF  | CEM 1         | 0.36  | 2    | 8    | 0/2 | Structural concrete repair; crack filled with epoxy under pressure, floor bottom from a lift | overhead crack injection
+* REP-CRACKROUT  | 03 01 30 | LF  | CEM .5 LAB .5 | 0.05  | 0.3  | 1.1  | 0/1 | Structural concrete repair; floor crack routed and sealed | rout and seal
+* REP-FRP        | 03 01 40 | SF  | CEM 1         | 0.2   | 0.6  | 27   | 2/5 | Structural concrete repair; fiber sheet glued on, one layer, face ground first | carbon fiber wrap;fiberglass wrap
+* REP-ANODE      | 03 01 30 | EA  | CEM 1         | 0.16  | 0    | 21   | 1/3 | Structural concrete repair; zinc anode tied to the bars in a patch | galvanic anode
+* REP-INHIBIT    | 03 01 30 | SF  | LAB 1         | 0.01  | 0.05 | 0.7  | 0/2 | Structural concrete repair; rust slowing liquid sprayed on clean concrete, two coats | corrosion inhibitor
+* REP-FLOORSEAL  | 03 01 30 | SF  | LAB 1         | 0.007 | 0.04 | 0.45 | 0/2 | Structural concrete repair; clear sealer that soaks into a garage floor, blast cleaning apart | silane sealer
+* REP-SHORE      | 03 01 30 | EA  | CAR .5 LAB .5 | 1.3   | 22   | 4    | 0/1 | Structural concrete repair; post shore under a repair, set, moved and taken away | repair shoring
+* REP-TENDON     | 03 01 40 | EA  | IRW .7 LAB .3 | 18    | 220  | 650  | 2/4 | Structural concrete repair; broken floor tendon spliced and pulled tight again, opening apart | post tension repair
+# Structural concrete repair | REP-SOUND, REP-FULL, REP-PARTIAL, REP-OVERHEAD, REP-VERT, REP-BAR, REP-CRACKINJ, REP-CRACKROUT, REP-FRP, REP-ANODE, REP-INHIBIT, REP-FLOORSEAL, REP-SHORE, REP-TENDON
+n Who marks the repair areas and how extra patches found during the work are paid: usually by the SF at the bid price.
+
+@ 03-precast
+* REP-TEEJOINT   | 03 01 40 | LF  | LAB .5 CEM .5 | 0.7   | 5    | 42   | 1/3 | Precast garage repair; worn joint at the end of the tees cut out and rebuilt with nosing and seal | tee end joint
+* REP-TEEWELD    | 03 01 40 | EA  | IRS .7 LAB .3 | 3     | 22   | 45   | 0/2 | Precast garage repair; broken steel connection between tees cut out and welded new | flange connector
+# Precast garage repair | REP-TEEJOINT, REP-TEEWELD
+
+@ 07-waterproofing
+* PARK-TOPCOAT   | 07 18 00 | SF  | PNT 1         | 0.022 | 0.08 | 2.9  | 1/3 | Traffic coating kept up; old coating cleaned, new wear coat with grit and top coat | recoat garage deck
++ Decks | PARK-TOPCOAT
+
+@ 07-sealants
+* PARK-TEESEAL   | 07 92 00 | LF  | PNT 1         | 0.095 | 0.1  | 2.5  | 0/2 | Garage floor joints; old sealant cut out and new put in between tees | tee joint sealant
+* PARK-COVE      | 07 92 00 | LF  | PNT 1         | 0.09  | 0.1  | 2.6  | 0/2 | Garage floor joints; cove bead where the floor meets a wall or column | cove sealant
+* PARK-EXPJT     | 07 95 00 | LF  | PNT .5 CEM .5 | 0.55  | 1.5  | 52   | 3/8 | Garage floor joints; rubber expansion joint with side nosing, for cars | winged expansion joint
++ Floors and paving | PARK-TEESEAL, PARK-COVE, PARK-EXPJT
+
+@ 05-metals
+* PARK-CABLE     | 05 52 00 | LF  | IRW 1         | 0.3   | 1    | 44   | 4/10 | Vehicle barrier in a garage; row of about 8 to 11 steel ropes between columns, pulled tight | barrier cable
++ Miscellaneous metals | PARK-CABLE
+
+@ 11-equipment
+* PARK-ENTRY     | 11 12 00 | EA  | ELE 1         | 16    | 0    | 9800 | 8/16 | Parking equipment; entry station with ticket, card and call button, gate arm apart | ticket dispenser
+* PARK-EXIT      | 11 12 00 | EA  | ELE 1         | 16    | 0    | 12000 | 8/16 | Parking equipment; exit station that takes tickets and cards, gate arm apart | exit terminal
+* PARK-PAY       | 11 12 00 | EA  | ELE 1         | 20    | 0    | 24000 | 10/18 | Parking equipment; walk-up pay station | pay on foot station
+* PARK-PLATECAM  | 11 12 00 | EA  | ELE 1         | 10    | 0    | 5200 | 6/12 | Parking equipment; camera that reads plates, one lane | license plate reader
+* PARK-COUNT     | 11 12 00 | EA  | ELE 1         | 18    | 0    | 6400 | 8/14 | Parking equipment; sign with open spaces for one level and its counters | occupancy sign
+* PARK-SPACELIGHT | 11 12 00 | EA | ELE 1         | 0.9   | 0    | 230  | 8/14 | Parking equipment; sensor and light over one space | parking guidance
+* PARK-CLEARBAR  | 11 12 00 | EA  | LAB .6 IRW .4 | 3     | 10   | 380  | 2/6 | Parking equipment; hanging bar that shows the clear height | clearance bar
+# Parking equipment | PARK-ENTRY, PARK-EXIT, PARK-PAY, PARK-PLATECAM, PARK-COUNT, PARK-SPACELIGHT, PARK-CLEARBAR

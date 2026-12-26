@@ -1,0 +1,27 @@
+// Electrical items from the book round of Dec 25 2026: Penn, Electrical Estimator's Manual (BidLine's library notes PN01 to PN17).
+// The book showed which lines were missing. None of its hours or wording is used: hours are BidLine's own task build-ups and
+// materials are 2026 starter assumptions to replace with quotes. Every quantity is typed: nothing here is added to a bid until
+// a quantity is entered.
+@ 26-electrical
+// PN02, PN03, PN06, PN07, PN09, PN10, PN12, PN14
+* EL-POKETHRU     | 26 05 33 | EA | ELE 1         | 1.5   | 0    | 240  | 2/5 | Boxes; poke-through fitting with a power or data device, set in a cored floor hole, coring priced apart | poke through;poke-thru
+* EL-FLATCABLE    | 26 05 19 | LF | ELE 1         | 0.06  | 0    | 9    | 3/6 | Under-carpet flat cable; with a share of transitions and floor fittings | flat cable;undercarpet cable
+* EL-TRENCHDUCT   | 26 05 39 | LF | ELE 1         | 0.5   | 0    | 95   | 6/10 | Trench duct; with covers and supports, set before the slab | trench duct
+* EL-MICABLE      | 26 05 19 | LF | ELE 1         | 0.09  | 0    | 16   | 4/8 | Mineral-insulated cable; with a share of terminations and supports | mi cable;mineral insulated
+* EL-SEAL         | 26 05 33 | EA | ELE 1         | 0.75  | 0    | 55   | 1/3 | Hazardous locations; conduit seal fitting, poured | seal off;conduit seal;explosion proof seal
+* EL-MVCABLE      | 26 05 13 | LF | ELE 1         | 0.045 | 0.15 | 11   | 6/12 | Medium-voltage cable; shielded, 15 kV, one conductor pulled in conduit, terminations priced apart | medium voltage cable;15 kv cable
+* EL-MVTERM       | 26 05 13 | EA | ELE 1         | 3     | 0    | 180  | 3/6 | Medium-voltage cable termination; indoor or outdoor kit, per conductor | mv termination;stress cone
+* EL-LTGCONT      | 26 09 23 | EA | ELE 1         | 4     | 0    | 620  | 2/5 | Lighting controls; lighting contactor in an enclosure, wired | lighting contactor
+* EL-PHOTOCELL    | 26 09 23 | EA | ELE 1         | 1     | 0    | 70   | 0/2 | Lighting controls; photocell or time switch for exterior lighting | photocell;time clock;time switch
+* EL-STARTER-OFCI | 26 29 13 | EA | ELE 1         | 3     | 0    | 15   | 0/0 | Motor starter furnished by others; received, mounted and power wired, labor only | starter by others;mount starter
+* EL-PITCHPKT     | 26 05 00 | EA | ELE .5 ROF .5 | 1.5   | 0    | 85   | 0/2 | Roof penetration for conduit; pitch pocket or portal, flashed and sealed | pitch pocket;roof portal
+* EL-WOODPOLE     | 33 71 16 | EA | ELE .5 LAB .5 | 4     | 0    | 650  | 2/5 | Wood pole; 30 to 35 ft, set in an augered hole, backfilled and tamped, auger and bucket truck priced apart | wood pole;utility pole
+* EL-SNOWMELT     | 23 83 13 | SF | ELE 1         | 0.03  | 0    | 11   | 3/6 | Snow melting mat or cable in a slab or paving; leads connected, power source and controls priced apart | snow melt;snow melting
++ Devices | EL-POKETHRU
++ Feeders and raceway | EL-FLATCABLE, EL-TRENCHDUCT, EL-MICABLE, EL-SEAL, EL-MVCABLE, EL-MVTERM, EL-PITCHPKT, EL-WOODPOLE
++ Lighting | EL-LTGCONT, EL-PHOTOCELL
++ Equipment, standby power and renewables | EL-STARTER-OFCI, EL-SNOWMELT
+n For each powered item of another trade: who furnishes it, who mounts it, who wires power and who wires controls.
+n For site lighting, whether base digging, base setting, standing the poles with a truck and survey layout are inside the price.
+n Who digs and backfills the service trench, and what the utility requires.
+n Spare lamps or fixtures handed to the owner, and for time and material work a signed authorization with daily approved sheets.

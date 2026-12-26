@@ -1,0 +1,21 @@
+// Cable tray items from the trade book round (Dec 23 2026): NECA/NEMA 105-2015, read for what a tray takeoff must include.
+// Hours are BidLine's own task build-ups (tray per foot includes splice plates and its share of supports); materials are 2026 starter assumptions to replace with quotes.
+@ 26-electrical
+* EL-TRAY6      | 26 05 36 | LF | ELE 1         | 0.18 | 0    | 14   | 2/4 | Cable tray, ladder; 6 in wide, aluminum, with splices and support share | ladder tray 6
+* EL-TRAY24     | 26 05 36 | LF | ELE 1         | 0.32 | 0.2  | 32   | 2/4 | Cable tray, ladder; 24 in wide, aluminum, with splices and support share | ladder tray 24
+* EL-TRAY36     | 26 05 36 | LF | ELE 1         | 0.4  | 0.3  | 42   | 3/5 | Cable tray, ladder; 36 in wide, aluminum, with splices and support share | ladder tray 36
+* EL-TRAYVT     | 26 05 36 | LF | ELE 1         | 0.3  | 0    | 30   | 2/4 | Cable tray, ventilated trough; 18 in wide, galvanized steel | ventilated trough
+* EL-TRAYSB     | 26 05 36 | LF | ELE 1         | 0.34 | 0    | 36   | 2/4 | Cable tray, solid bottom; 18 in wide, galvanized steel | solid bottom tray
+* EL-TRAYWM     | 26 05 36 | LF | ELE 1         | 0.14 | 0    | 12   | 1/3 | Cable tray, wire mesh; 12 in wide, with splices and support share | wire basket;wire mesh tray
+* EL-TRAYFTG    | 26 05 36 | EA | ELE 1         | 1.5  | 0    | 260  | 2/4 | Cable tray, fitting; elbow, tee, cross or reducer, about 24 in | tray fitting;tray elbow
+* EL-TRAYEXP    | 26 05 36 | EA | ELE 1         | 0.75 | 0    | 65   | 1/3 | Cable tray, expansion splice plate pair; with bonding jumper | expansion splice
+* EL-TRAYWALL   | 26 05 36 | EA | ELE 1         | 0.6  | 0    | 45   | 1/2 | Cable tray, wall bracket; cantilever, anchored | tray bracket
+* EL-TRAYCOVER  | 26 05 36 | LF | ELE 1         | 0.06 | 0    | 12   | 2/4 | Cable tray, cover; ventilated or solid, with clamps, about 24 in | tray cover
+* EL-TRAYBARR   | 26 05 36 | LF | ELE 1         | 0.04 | 0    | 6    | 1/3 | Cable tray, barrier strip; fastened in the tray | barrier strip
+* EL-TRAYDROP   | 26 05 36 | EA | ELE 1         | 0.3  | 0    | 40   | 1/2 | Cable tray, drop-out; with bushing | dropout
+* EL-TRAYGND    | 26 05 36 | LF | ELE 1         | 0.03 | 0    | 3.5  | 0/2 | Cable tray, grounding conductor; bare or insulated copper in the tray, with a clamp on each section | tray ground
+* EL-TRAYPULL   | 26 05 19 | LF | ELE 1         | 0.03 | 0.02 | 0    | 0/0 | Cable installation in tray; pulled and laid with rollers, tied on vertical runs, per LF of cable | cable pull tray
+* EL-TRAYABAND  | 26 01 00 | LF | ELE 1         | 0.02 | 0    | 0.05 | 0/0 | Electrical demolition, abandoned cable; removed from tray, per LF of cable | abandoned cable
++ Feeders and raceway | EL-TRAY6, EL-TRAY24, EL-TRAY36, EL-TRAYVT, EL-TRAYSB, EL-TRAYWM, EL-TRAYFTG, EL-TRAYEXP, EL-TRAYWALL, EL-TRAYCOVER, EL-TRAYBARR, EL-TRAYDROP, EL-TRAYGND, EL-TRAYPULL
++ Temporary power, demolition, testing and permit | EL-TRAYABAND
+i Cable tray with splices, fittings, supports, bonding jumpers and grounding as listed

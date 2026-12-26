@@ -1,0 +1,41 @@
+// Items from the fifth technical notes round of Dec 25 2026: block association notes on details, anchorage, lintels, pilasters,
+// testing, inspection and fire walls (BidLine's library notes TD01 to TD31 and TQ01 to TQ24). The notes give methods, not hours
+// or prices: hours are BidLine's own task build-ups and materials are 2026 starter assumptions to replace with quotes. Every
+// quantity is typed: nothing here is added to a bid until a quantity is entered.
+@ 04-masonry
+// Block wall details (TD02 to TD31, TQ22, TQ23)
+* MAS-COLANCHOR     | 04 05 19 | EA  | BRK 1         | 0.12  | 0    | 6.5  | 1/3 | Column anchor between a block wall and a frame column; adjustable up and down, at a control joint | column anchor;column tie
+* CMU-BASEHINGE     | 04 22 00 | LF  | BRK .7 LAB .3 | 0.1   | 0    | 4.8  | 0/1 | Block wall base on a metal building; short dowels and through-wall flashing at the first course | hinged base;wall base metal building
+* CMU-CURVE         | 04 22 00 | SF  | BRK .6 LAB .4 | 0.07  | 0.1  | 0.6  | 0/0 | Concrete block adders; curved wall, units cut or beveled and laid to a radius | curved block wall;radius wall
+* MAS-TRUSSANCH     | 04 05 19 | EA  | BRK 1         | 0.15  | 0    | 9    | 1/2 | Roof truss anchor cast into a grouted bond beam; one per truss | truss anchor;hurricane strap in bond beam
+* CMU-RAKEBEAM      | 04 22 00 | LF  | BRK .6 LAB .4 | 0.3   | 0.2  | 8.5  | 0/1 | Concrete block bond beam; sloped along a gable, units cut to the slope, with bars and grout | rake beam;gable bond beam
+* CMU-TALL          | 04 22 00 | SF  | -             | 0     | 0    | 0.6  | 3/6 | Concrete block adders; oversize units, 12 in high or 24 in long, in place of standard units | oversize block;jumbo block
+* CMU-OPENEND       | 04 22 00 | SF  | BRK .6 LAB .4 | 0.01  | 0    | 0.45 | 2/4 | Concrete block adders; open-end units in a reinforced wall, grout priced apart | open end block;a block;h block
+* MAS-WIRE-SS       | 04 05 19 | SF  | -             | 0     | 0    | 0.55 | 2/4 | Masonry adders; stainless or hot-dip galvanized ties and joint wire in place of mill galvanized, per SF of wall | stainless ties;hot dip joint reinforcement
+* MAS-FASTEN-ADH    | 05 05 19 | EA  | BRK .5 CAR .5 | 0.25  | 0.5  | 7.5  | 0/1 | Adhesive anchor in block; hole drilled, adhesive and threaded rod, with a screen in hollow units | adhesive anchor;epoxy anchor in block
+* MAS-FASTEN-EXP    | 05 05 19 | EA  | CAR 1         | 0.12  | 0.3  | 3.2  | 0/1 | Expansion anchor in block; sleeve anchor in grouted cells or a toggle in hollow units, drilled and set | sleeve anchor;toggle bolt;expansion anchor
+* CMU-LINTEL        | 04 22 00 | LF  | BRK .6 LAB .4 | 0.4   | 0.5  | 11   | 0/1 | Block lintel over an opening; lintel units, bars and grout, shored until cured, with end bearing | block lintel;masonry lintel
+* CMU-PILASTER      | 04 22 00 | VLF | BRK .6 LAB .4 | 0.6   | 0.5  | 22   | 1/3 | Block pilaster; pilaster units, vertical bars, ties and solid grout, per vertical foot | pilaster
+* CMU-FIREWALL-ANCH | 04 05 19 | EA  | BRK .5 CAR .5 | 0.3   | 0    | 14   | 1/3 | Fire wall anchor to floor or roof framing; break-away type or a tie through the wall | fire wall anchor;breakaway anchor
+* FIRESTOP-MORTAR   | 07 84 13 | EA  | BRK 1         | 0.3   | 0    | 3    | 0/0 | Penetration firestopping; metal pipe through a rated block wall packed with mortar or grout, by the mason | mortar packed sleeve;grouted penetration
+// Tests and inspection of new work (TQ02 to TQ10)
+* MAS-PRISMTEST     | 01 45 29 | EA  | BRK 1         | 2     | 0    | 520  | 0/2 | Masonry prism tests; set of three built on site, bagged, carried and crushed by a laboratory, per set | prism test;compressive strength of masonry
+* CMU-UNITTEST      | 01 45 29 | EA  | -             | 0     | 0    | 700  | 0/2 | Block unit tests; six units sampled for strength, absorption, density and size, per set | cmu unit test;block testing
+* MAS-MORTARFIELD   | 01 45 29 | EA  | -             | 0     | 0    | 260  | 0/1 | Mortar tests during construction; field samples checked against the job's own baseline, per set | field mortar test;mortar aggregate ratio
+* MAS-INSPECT       | 01 45 23 | DAY | -             | 0     | 0    | 950  | 0/1 | Masonry special inspection; inspector's visit for grouting, bars and anchors, per day, where the builder pays | special inspection masonry
+// Finding out what an existing wall is (TQ03, TQ16, TQ17)
+* MAS-SAMPLEUNIT    | 04 01 20 | EA  | BRK 1         | 1.5   | 2    | 185  | 0/2 | Masonry restoration; unit taken from an existing wall for laboratory tests, hole rebuilt | sample unit;remove block for test
+* MAS-CORE          | 04 01 20 | EA  | BRK .5 LAB .5 | 1.5   | 45   | 140  | 0/2 | Masonry restoration; core cut from a grouted wall for testing, hole patched | masonry core;core sample wall
+* MAS-PRISMCUT      | 04 01 20 | EA  | BRK .6 LAB .4 | 6     | 60   | 420  | 0/2 | Masonry restoration; prism saw-cut from an existing wall, crated and carried, wall rebuilt | cut prism;saw cut prism
+* MAS-MORTARPETRO   | 04 01 20 | EA  | -             | 0     | 0    | 900  | 0/3 | Masonry restoration; laboratory examination of old mortar to estimate its proportions, per sample | petrographic;mortar analysis
+* MAS-INPLACETEST   | 04 01 20 | EA  | BRK 1         | 4     | 0    | 1500 | 0/2 | Masonry restoration; in-place test of an existing wall by flatjack or joint shear, joints cut and repointed, per test | flatjack;in place shear test
+* MAS-NDT           | 04 01 20 | SF  | -             | 0     | 0    | 2.2  | 0/1 | Masonry restoration; scan of an existing block wall for grouted cells, voids or bars, with report | wall scan;gpr masonry;nondestructive
+# Masonry tests and inspection | MAS-PRISMTEST, CMU-UNITTEST, MAS-MORTARFIELD, MAS-INSPECT
+# Tests of an existing wall | MAS-SAMPLEUNIT, MAS-CORE, MAS-PRISMCUT, MAS-MORTARPETRO, MAS-INPLACETEST, MAS-NDT
++ Block walls | CMU-BASEHINGE, CMU-CURVE, CMU-RAKEBEAM, CMU-TALL, CMU-OPENEND, CMU-LINTEL, CMU-PILASTER, FIRESTOP-MORTAR
++ Veneer accessories and openings | MAS-COLANCHOR, MAS-TRUSSANCH, MAS-WIRE-SS, MAS-FASTEN-ADH, MAS-FASTEN-EXP, CMU-FIREWALL-ANCH
+
+@ 09-drywall
+// TD20
+* STUCCO-CJ         | 09 24 23 | LF  | DRY 1         | 0.06  | 0    | 1.6  | 0/1 | Stucco control joint; accessory set over a block control joint, or a sealant joint | stucco control joint
++ Exterior and plaster | STUCCO-CJ

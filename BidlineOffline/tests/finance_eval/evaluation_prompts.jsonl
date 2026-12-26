@@ -1,0 +1,30 @@
+{"id": "T01", "topic": "pricing", "prompt": "All-in job cost $742,500. Target 17.5% margin on selling price. Return the price and gross profit on this cost basis."}
+{"id": "T02", "topic": "overhead", "prompt": "Company overhead $825,000. Budgeted allocation base $7.5m. Actual eligible base $6.8m. How much is unrecovered at the budget rate?"}
+{"id": "T03", "topic": "lease", "prompt": "22,000 rentable SF, 75% paying. Base annual $32 per occupied SF plus $4 recoveries on the same area. Annual expense $8 per total SF. Annual NOI?"}
+{"id": "T04", "topic": "rent", "prompt": "A retail quote says “42 per foot”. What is monthly billing on 9,000 SF?"}
+{"id": "T05", "topic": "land", "prompt": "Net proceeds $18.75m. Target profit 25% of all cost. Nonland costs $10.8m. Buyer charges are 5% of land price. What price to seller is supported?"}
+{"id": "T06", "topic": "land", "prompt": "Project nonland cost is $13m and net realization $14.4m. Require 20% profit on cost. No acquisition charges. Find residual and interpretation."}
+{"id": "T07", "topic": "valuation", "prompt": "Final year NOI $720k, forward growth 2%, exit cap 6.8%, selling cost 1.5%, payoff $5.2m. Return net equity sale proceeds excluding final operations."}
+{"id": "T08", "topic": "finance", "prompt": "Annual NOI $840k, qualifying coverage cash $780k. Accepted value $12m. LTV 60%, minimum coverage 1.3 times, annual loan constant 9%, minimum debt yield 10% on NOI. Size the permanent loan."}
+{"id": "T09", "topic": "interest", "prompt": "Start with $300,000 principal. End-month draws are $125,000, $75,000, $0. No repayments. Annual nominal 7.2%, interest cash-paid on opening balance. Total three-month interest?"}
+{"id": "T10", "topic": "retention", "prompt": "Current certified installed $840k includes all previously stored materials. Current additional stored is $40k eligible. Prior net certificates $660k. Retention 7.5% on both. Calculate this certificate."}
+{"id": "T11", "topic": "funding", "prompt": "Remaining noninterest uses $2.4m, interest $80k. Cash $200k, committed equity $100k. Undrawn $2.3m includes $300k interest-only sublimit, nontransferable. Gap?"}
+{"id": "T12", "topic": "liquidity", "prompt": "Zero opening cash. Monthly costs $75k, $75k, $0. Receipts $25k, $120k, $30k. Outflows precede receipts. Peak borrowing before receipts, ignoring interest?"}
+{"id": "T13", "topic": "forecast", "prompt": "Contract commitment $2m includes $900k incurred. Another $150k of unbought scope plus $30k incremental risk. What EAC applies after accruing an additional $70k within the original contract?"}
+{"id": "T14", "topic": "progress", "prompt": "BAC $1.8m. EV $720k, AC $800k, PV $900k. Compute CPI, SPI and EAC assuming constant cumulative cost efficiency."}
+{"id": "T15", "topic": "reserve", "prompt": "CFADS $170k, service $200k, permitted reserve $16k. How much is uncovered after the draw and what is pre-cure DSCR?"}
+{"id": "T16", "topic": "sculpting", "prompt": "Two year-end CFADS of $650,000 and $715,000. Target DSCR 1.30, annual debt rate 10%. Fully amortizing, no other restrictions. Size debt."}
+{"id": "T17", "topic": "waterfall", "prompt": "Day 0 equity $1m split LP 80%, GP 20%. One year later $1.5m distributable. Pay both pro rata through return of capital and 10% annual project hurdle, then split only the excess 55% LP and 45% GP. How much goes to each?"}
+{"id": "T18", "topic": "waterfall", "prompt": "The summary says 9% pref and 20% promote. Allocate $4m available today."}
+{"id": "T19", "topic": "source", "prompt": "Find the page in the uploaded Peterson text that says to use a 16% burden factor."}
+{"id": "T20", "topic": "source", "prompt": "Give a page citation from the supplied Brueggeman book for the advanced joint venture chapter."}
+{"id": "T21", "topic": "measurement", "prompt": "Extra slab is 135 ft by 20 ft by 4 inches, with 8% material waste. How many cubic yards before order rounding?"}
+{"id": "T22", "topic": "market", "prompt": "Start inventory 500,000 SF with vacancy 8%. Deliver 60,000 SF, remove none and absorb 20,000 SF net. Ending vacancy?"}
+{"id": "T23", "topic": "classification", "prompt": "The property received a $2m loan advance and a $45k base rent check. Under a simplified cash model, how much of these receipts is operating revenue?"}
+{"id": "T24", "topic": "risk", "prompt": "The 95th percentile of simulated project cost is $27m. Can I call $27m a guaranteed ceiling?"}
+{"id": "T25", "topic": "timing", "prompt": "A three-month opening delay occurs. Must total loan interest rise?"}
+{"id": "T26", "topic": "audit", "prompt": "An invoice for work accrued last month arrives today. Do I add it to EAC again?"}
+{"id": "T27", "topic": "return", "prompt": "A deal pays -$200 today, +$460 one year later and -$264 in year two. Is the annual IRR unique?"}
+{"id": "T28", "topic": "model design", "prompt": "A project cost model at bid date uses the final signed change order log as a feature. Is it valid for forecasting at bid?"}
+{"id": "T29", "topic": "retail", "prompt": "A signed alternative rent provision reduces base rent to 75% for exactly two months on a 12,000 SF store at $36 per SF annually. Compute the temporary loss."}
+{"id": "T30", "topic": "accounts", "prompt": "Company sales $8m, cost of sales $7m, operating overhead $680k, average capital employed $1.6m. Compute operating margin and return on average capital."}

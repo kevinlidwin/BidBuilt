@@ -1,0 +1,2442 @@
+{
+ "jobs": [
+  {
+   "name": "Average new single-family house",
+   "place": "United States",
+   "types": [
+    "house"
+   ],
+   "sf": 2647,
+   "date": "2024",
+   "stage": "builders' survey, about 41 builders",
+   "source": "National Association of Home Builders, construction cost survey 2024",
+   "url": "https://nahb.org/-/media/AB4EFC742624475A97A0A62189986FF8.ashx",
+   "survey": true,
+   "rows": [
+    {
+     "trades": [
+      "03-concrete",
+      "31-earthwork"
+     ],
+     "psf": 16.25
+    },
+    {
+     "trades": [
+      "06-wood",
+      "12-furnishings"
+     ],
+     "psf": 38.21
+    },
+    {
+     "trades": [
+      "07-insulation"
+     ],
+     "psf": 2.64
+    },
+    {
+     "trades": [
+      "07-roofing"
+     ],
+     "psf": 6.32
+    },
+    {
+     "trades": [
+      "07-cladding"
+     ],
+     "psf": 9.24
+    },
+    {
+     "trades": [
+      "09-drywall"
+     ],
+     "psf": 5.27
+    },
+    {
+     "trades": [
+      "09-painting"
+     ],
+     "psf": 4.21
+    },
+    {
+     "trades": [
+      "09-flooring"
+     ],
+     "psf": 5.81
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 13.26
+    },
+    {
+     "trades": [
+      "26-electrical"
+     ],
+     "psf": 12.38
+    },
+    {
+     "trades": [
+      "23-hvac"
+     ],
+     "psf": 10.18
+    },
+    {
+     "trades": [
+      "11-equipment"
+     ],
+     "psf": 2.83
+    },
+    {
+     "trades": [
+      "32-landscape"
+     ],
+     "psf": 3.5
+    }
+   ]
+  },
+  {
+   "name": "Carrington Manor Apartments, 64 units",
+   "place": "South Carolina",
+   "types": [
+    "multifamily"
+   ],
+   "sf": 72000,
+   "date": "2023",
+   "stage": "developer's revised budget",
+   "source": "SC Housing cost review",
+   "url": "https://www.schousing.sc.gov/sites/schousing/files/Documents/Development/LIHTC/Cumming%20Group%20Reports/Carrington-Manor.pdf",
+   "rows": [
+    {
+     "trades": [
+      "03-concrete",
+      "32-paving"
+     ],
+     "psf": 6.86
+    },
+    {
+     "trades": [
+      "04-masonry"
+     ],
+     "psf": 6.66
+    },
+    {
+     "trades": [
+      "05-metals"
+     ],
+     "psf": 3.12
+    },
+    {
+     "trades": [
+      "06-wood",
+      "12-furnishings"
+     ],
+     "psf": 52.29
+    },
+    {
+     "trades": [
+      "07-insulation"
+     ],
+     "psf": 3.49
+    },
+    {
+     "trades": [
+      "09-flooring"
+     ],
+     "psf": 3.74
+    },
+    {
+     "trades": [
+      "07-cladding"
+     ],
+     "psf": 5.98
+    },
+    {
+     "trades": [
+      "07-roofing"
+     ],
+     "psf": 0.99
+    },
+    {
+     "trades": [
+      "08-openings"
+     ],
+     "psf": 2.06
+    },
+    {
+     "trades": [
+      "08-glazing"
+     ],
+     "psf": 2.28
+    },
+    {
+     "trades": [
+      "09-drywall"
+     ],
+     "psf": 8.98
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 3.0
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 16.41
+    },
+    {
+     "trades": [
+      "26-electrical"
+     ],
+     "psf": 19.66
+    },
+    {
+     "trades": [
+      "23-hvac"
+     ],
+     "psf": 19.88
+    },
+    {
+     "trades": [
+      "09-painting"
+     ],
+     "psf": 5.5
+    }
+   ]
+  },
+  {
+   "name": "Magnolia Branch Apartments, 165 units",
+   "place": "South Carolina",
+   "types": [
+    "multifamily"
+   ],
+   "sf": 203574,
+   "date": "2023",
+   "stage": "developer's revised budget",
+   "source": "SC Housing cost review",
+   "url": "https://www.schousing.sc.gov/sites/schousing/files/Documents/Development/LIHTC/Cumming%20Group%20Reports/Magnolia-Branch.pdf",
+   "rows": [
+    {
+     "trades": [
+      "03-concrete",
+      "32-paving"
+     ],
+     "psf": 11.54
+    },
+    {
+     "trades": [
+      "04-masonry"
+     ],
+     "psf": 7.95
+    },
+    {
+     "trades": [
+      "05-metals"
+     ],
+     "psf": 5.41
+    },
+    {
+     "trades": [
+      "06-wood",
+      "12-furnishings"
+     ],
+     "psf": 41.47
+    },
+    {
+     "trades": [
+      "07-insulation"
+     ],
+     "psf": 2.57
+    },
+    {
+     "trades": [
+      "09-flooring"
+     ],
+     "psf": 5.57
+    },
+    {
+     "trades": [
+      "07-cladding"
+     ],
+     "psf": 8.71
+    },
+    {
+     "trades": [
+      "07-roofing"
+     ],
+     "psf": 3.98
+    },
+    {
+     "trades": [
+      "08-openings"
+     ],
+     "psf": 1.22
+    },
+    {
+     "trades": [
+      "08-glazing"
+     ],
+     "psf": 3.77
+    },
+    {
+     "trades": [
+      "09-drywall"
+     ],
+     "psf": 8.26
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 13.13
+    },
+    {
+     "trades": [
+      "26-electrical"
+     ],
+     "psf": 13.18
+    },
+    {
+     "trades": [
+      "23-hvac"
+     ],
+     "psf": 9.78
+    },
+    {
+     "trades": [
+      "09-painting"
+     ],
+     "psf": 6.16
+    }
+   ]
+  },
+  {
+   "name": "Park at Hanahan Apartments, 72 units",
+   "place": "South Carolina",
+   "types": [
+    "multifamily"
+   ],
+   "sf": 85197,
+   "date": "2023",
+   "stage": "developer's revised budget",
+   "source": "SC Housing cost review",
+   "url": "https://www.schousing.sc.gov/sites/schousing/files/Documents/Development/LIHTC/Cumming%20Group%20Reports/Park-at-Hanahan.pdf",
+   "rows": [
+    {
+     "trades": [
+      "03-concrete",
+      "32-paving"
+     ],
+     "psf": 10.81
+    },
+    {
+     "trades": [
+      "04-masonry"
+     ],
+     "psf": 3.22
+    },
+    {
+     "trades": [
+      "05-metals"
+     ],
+     "psf": 1.29
+    },
+    {
+     "trades": [
+      "06-wood",
+      "12-furnishings"
+     ],
+     "psf": 39.64
+    },
+    {
+     "trades": [
+      "07-insulation"
+     ],
+     "psf": 1.21
+    },
+    {
+     "trades": [
+      "09-flooring"
+     ],
+     "psf": 2.77
+    },
+    {
+     "trades": [
+      "07-cladding"
+     ],
+     "psf": 4.84
+    },
+    {
+     "trades": [
+      "07-roofing"
+     ],
+     "psf": 1.03
+    },
+    {
+     "trades": [
+      "08-openings"
+     ],
+     "psf": 5.84
+    },
+    {
+     "trades": [
+      "08-glazing"
+     ],
+     "psf": 1.43
+    },
+    {
+     "trades": [
+      "09-drywall"
+     ],
+     "psf": 10.09
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 10.28
+    },
+    {
+     "trades": [
+      "26-electrical"
+     ],
+     "psf": 15.7
+    },
+    {
+     "trades": [
+      "23-hvac"
+     ],
+     "psf": 9.17
+    },
+    {
+     "trades": [
+      "09-painting"
+     ],
+     "psf": 3.77
+    }
+   ]
+  },
+  {
+   "name": "City hall, new",
+   "place": "Snohomish, Washington",
+   "types": [
+    "office"
+   ],
+   "sf": 41500,
+   "date": "January 2025",
+   "stage": "schematic design",
+   "source": "City of Snohomish, City Services estimate",
+   "url": "https://snohomishwa.gov/DocumentCenter/View/9676/City-Services-Schematic-Design-Cost-Estimate-Jan-21-2025-PDF",
+   "rows": [
+    {
+     "trades": [
+      "07-roofing"
+     ],
+     "psf": 20.47
+    },
+    {
+     "trades": [
+      "09-ceilings",
+      "09-flooring",
+      "09-painting",
+      "09-finishes"
+     ],
+     "psf": 40.93
+    },
+    {
+     "trades": [
+      "14-conveying"
+     ],
+     "psf": 10.12
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 17.0
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 85.0
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 7.0
+    },
+    {
+     "trades": [
+      "26-electrical",
+      "27-communications",
+      "28-security"
+     ],
+     "psf": 82.17
+    },
+    {
+     "trades": [
+      "11-equipment"
+     ],
+     "psf": 2.65
+    },
+    {
+     "trades": [
+      "12-furnishings"
+     ],
+     "psf": 7.7
+    }
+   ]
+  },
+  {
+   "name": "Office and mixed-use buildings over parking, new",
+   "place": "Portsmouth, New Hampshire",
+   "types": [
+    "office"
+   ],
+   "sf": 87445,
+   "date": "January 2023",
+   "stage": "50% schematic design",
+   "source": "City of Portsmouth, McIntyre project estimate",
+   "url": "https://portsmouthnh.gov/sites/default/files/2023-04/Cumming_Group-Construction_Cost_Estimates-McIntyre_Project_1-31-23.pdf",
+   "rows": [
+    {
+     "trades": [
+      "03-concrete",
+      "03-precast"
+     ],
+     "psf": 27.7
+    },
+    {
+     "trades": [
+      "04-masonry"
+     ],
+     "psf": 17.8
+    },
+    {
+     "trades": [
+      "05-metals"
+     ],
+     "psf": 63.4
+    },
+    {
+     "trades": [
+      "06-wood"
+     ],
+     "psf": 7.8
+    },
+    {
+     "trades": [
+      "07-roofing",
+      "07-waterproofing"
+     ],
+     "psf": 8.2
+    },
+    {
+     "trades": [
+      "07-fireproofing",
+      "07-sealants"
+     ],
+     "psf": 4.6
+    },
+    {
+     "trades": [
+      "08-openings"
+     ],
+     "psf": 4.2
+    },
+    {
+     "trades": [
+      "08-glazing"
+     ],
+     "psf": 14.3
+    },
+    {
+     "trades": [
+      "09-drywall"
+     ],
+     "psf": 19.9
+    },
+    {
+     "trades": [
+      "09-flooring"
+     ],
+     "psf": 9.5
+    },
+    {
+     "trades": [
+      "09-ceilings"
+     ],
+     "psf": 4.1
+    },
+    {
+     "trades": [
+      "09-painting"
+     ],
+     "psf": 5.0
+    },
+    {
+     "trades": [
+      "10-specialties"
+     ],
+     "psf": 1.9
+    },
+    {
+     "trades": [
+      "11-equipment"
+     ],
+     "psf": 2.4
+    },
+    {
+     "trades": [
+      "12-furnishings"
+     ],
+     "psf": 0.9
+    },
+    {
+     "trades": [
+      "14-conveying"
+     ],
+     "psf": 11.7
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 6.8
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 40.5
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 58.0
+    },
+    {
+     "trades": [
+      "26-electrical"
+     ],
+     "psf": 55.4
+    },
+    {
+     "trades": [
+      "27-communications"
+     ],
+     "psf": 2.0
+    },
+    {
+     "trades": [
+      "28-security"
+     ],
+     "psf": 6.0
+    }
+   ]
+  },
+  {
+   "name": "Federal office building made over for new use",
+   "place": "Portsmouth, New Hampshire",
+   "types": [
+    "interior"
+   ],
+   "sf": 80676,
+   "date": "January 2023",
+   "stage": "50% schematic design",
+   "source": "City of Portsmouth, McIntyre project estimate",
+   "url": "https://portsmouthnh.gov/sites/default/files/2023-04/Cumming_Group-Construction_Cost_Estimates-McIntyre_Project_1-31-23.pdf",
+   "rows": [
+    {
+     "trades": [
+      "06-wood"
+     ],
+     "psf": 2.0
+    },
+    {
+     "trades": [
+      "09-drywall"
+     ],
+     "psf": 9.9
+    },
+    {
+     "trades": [
+      "09-ceilings"
+     ],
+     "psf": 2.0
+    },
+    {
+     "trades": [
+      "09-painting"
+     ],
+     "psf": 2.7
+    },
+    {
+     "trades": [
+      "10-specialties"
+     ],
+     "psf": 2.2
+    },
+    {
+     "trades": [
+      "14-conveying"
+     ],
+     "psf": 5.3
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 6.7
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 28.8
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 54.3
+    },
+    {
+     "trades": [
+      "26-electrical"
+     ],
+     "psf": 54.4
+    },
+    {
+     "trades": [
+      "27-communications"
+     ],
+     "psf": 2.0
+    },
+    {
+     "trades": [
+      "28-security"
+     ],
+     "psf": 6.6
+    }
+   ]
+  },
+  {
+   "name": "Primary care medical office building, new",
+   "place": "Townshend, Vermont",
+   "types": [
+    "health"
+   ],
+   "sf": 21120,
+   "date": "November 2022",
+   "stage": "schematic design",
+   "source": "Green Mountain Care Board, Grace Cottage primary care building",
+   "url": "https://gmcboard.vermont.gov/sites/gmcb/files/documents/Binder1.pdf",
+   "rows": [
+    {
+     "trades": [
+      "03-concrete",
+      "03-precast"
+     ],
+     "psf": 31.79
+    },
+    {
+     "trades": [
+      "04-masonry"
+     ],
+     "psf": 5.93
+    },
+    {
+     "trades": [
+      "05-metals"
+     ],
+     "psf": 42.06
+    },
+    {
+     "trades": [
+      "06-wood",
+      "12-furnishings"
+     ],
+     "psf": 24.72
+    },
+    {
+     "trades": [
+      "07-waterproofing"
+     ],
+     "psf": 1.4
+    },
+    {
+     "trades": [
+      "07-roofing"
+     ],
+     "psf": 36.71
+    },
+    {
+     "trades": [
+      "07-cladding"
+     ],
+     "psf": 20.4
+    },
+    {
+     "trades": [
+      "07-sealants"
+     ],
+     "psf": 1.01
+    },
+    {
+     "trades": [
+      "08-openings"
+     ],
+     "psf": 16.03
+    },
+    {
+     "trades": [
+      "08-glazing"
+     ],
+     "psf": 14.18
+    },
+    {
+     "trades": [
+      "07-insulation",
+      "09-drywall"
+     ],
+     "psf": 46.89
+    },
+    {
+     "trades": [
+      "09-flooring"
+     ],
+     "psf": 10.42
+    },
+    {
+     "trades": [
+      "09-ceilings"
+     ],
+     "psf": 5.66
+    },
+    {
+     "trades": [
+      "09-painting"
+     ],
+     "psf": 5.36
+    },
+    {
+     "trades": [
+      "10-specialties"
+     ],
+     "psf": 2.46
+    },
+    {
+     "trades": [
+      "14-conveying"
+     ],
+     "psf": 5.26
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 7.23
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 28.6
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 78.5
+    },
+    {
+     "trades": [
+      "26-electrical",
+      "27-communications",
+      "28-security"
+     ],
+     "psf": 46.24
+    }
+   ]
+  },
+  {
+   "name": "County health crisis center, remodeled",
+   "place": "Linn County, Oregon",
+   "types": [
+    "health",
+    "interior"
+   ],
+   "sf": 5822,
+   "date": "November 2024",
+   "stage": "schematic design",
+   "source": "Linn County Health, 7th Street crisis center",
+   "url": "https://www.linncountyor.gov/sites/g/files/vyhlif14341/files/media/health-administration/file/41516/2024.11.22_2425.lcw_-_schematic_design_packet_1.pdf",
+   "rows": [
+    {
+     "trades": [
+      "09-drywall"
+     ],
+     "psf": 14.45
+    },
+    {
+     "trades": [
+      "09-ceilings"
+     ],
+     "psf": 8.65
+    },
+    {
+     "trades": [
+      "09-flooring"
+     ],
+     "psf": 9.16
+    },
+    {
+     "trades": [
+      "09-painting"
+     ],
+     "psf": 4.78
+    },
+    {
+     "trades": [
+      "10-specialties"
+     ],
+     "psf": 13.61
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 29.91
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 20.68
+    },
+    {
+     "trades": [
+      "26-electrical",
+      "27-communications",
+      "28-security"
+     ],
+     "psf": 39.7
+    }
+   ]
+  },
+  {
+   "name": "Northeast Middle School, new",
+   "place": "Bristol, Connecticut",
+   "types": [
+    "school"
+   ],
+   "sf": 130000,
+   "date": "November 2023",
+   "stage": "schematic design",
+   "source": "City of Bristol school building estimate",
+   "url": "https://www.bristolct.gov/DocumentCenter/View/44409",
+   "rows": [
+    {
+     "trades": [
+      "03-concrete",
+      "03-precast"
+     ],
+     "psf": 20.42
+    },
+    {
+     "trades": [
+      "04-masonry"
+     ],
+     "psf": 31.96
+    },
+    {
+     "trades": [
+      "05-metals"
+     ],
+     "psf": 57.55
+    },
+    {
+     "trades": [
+      "06-wood"
+     ],
+     "psf": 20.25
+    },
+    {
+     "trades": [
+      "07-waterproofing",
+      "07-insulation",
+      "07-cladding"
+     ],
+     "psf": 5.02
+    },
+    {
+     "trades": [
+      "07-roofing"
+     ],
+     "psf": 26.51
+    },
+    {
+     "trades": [
+      "07-fireproofing",
+      "07-sealants"
+     ],
+     "psf": 3.25
+    },
+    {
+     "trades": [
+      "08-openings"
+     ],
+     "psf": 4.74
+    },
+    {
+     "trades": [
+      "08-glazing"
+     ],
+     "psf": 28.87
+    },
+    {
+     "trades": [
+      "09-drywall"
+     ],
+     "psf": 31.68
+    },
+    {
+     "trades": [
+      "09-flooring"
+     ],
+     "psf": 22.64
+    },
+    {
+     "trades": [
+      "09-ceilings"
+     ],
+     "psf": 7.42
+    },
+    {
+     "trades": [
+      "09-painting"
+     ],
+     "psf": 4.68
+    },
+    {
+     "trades": [
+      "11-equipment"
+     ],
+     "psf": 9.41
+    },
+    {
+     "trades": [
+      "12-furnishings"
+     ],
+     "psf": 1.86
+    },
+    {
+     "trades": [
+      "14-conveying"
+     ],
+     "psf": 2.72
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 18.08
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 29.5
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 87.92
+    },
+    {
+     "trades": [
+      "26-electrical",
+      "27-communications",
+      "28-security"
+     ],
+     "psf": 81.92
+    }
+   ]
+  },
+  {
+   "name": "Two town libraries",
+   "place": "Bloomfield, Connecticut",
+   "types": [
+    "school"
+   ],
+   "sf": 39445,
+   "date": "November 2022",
+   "stage": "design development",
+   "source": "Town of Bloomfield library estimate",
+   "url": "https://bloomfieldct.gov/DocumentCenter/View/995/Design-Development-Phase-Estimate-PDF",
+   "rows": [
+    {
+     "trades": [
+      "03-concrete",
+      "03-precast"
+     ],
+     "psf": 31.96
+    },
+    {
+     "trades": [
+      "04-masonry"
+     ],
+     "psf": 18.93
+    },
+    {
+     "trades": [
+      "05-metals"
+     ],
+     "psf": 56.74
+    },
+    {
+     "trades": [
+      "06-wood"
+     ],
+     "psf": 31.6
+    },
+    {
+     "trades": [
+      "07-roofing"
+     ],
+     "psf": 26.64
+    },
+    {
+     "trades": [
+      "08-openings"
+     ],
+     "psf": 5.87
+    },
+    {
+     "trades": [
+      "08-glazing"
+     ],
+     "psf": 54.46
+    },
+    {
+     "trades": [
+      "09-drywall"
+     ],
+     "psf": 36.11
+    },
+    {
+     "trades": [
+      "09-flooring"
+     ],
+     "psf": 7.37
+    },
+    {
+     "trades": [
+      "09-ceilings"
+     ],
+     "psf": 10.0
+    },
+    {
+     "trades": [
+      "09-painting"
+     ],
+     "psf": 4.48
+    },
+    {
+     "trades": [
+      "10-specialties"
+     ],
+     "psf": 2.01
+    },
+    {
+     "trades": [
+      "14-conveying"
+     ],
+     "psf": 3.8
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 7.11
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 15.7
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 65.72
+    },
+    {
+     "trades": [
+      "26-electrical",
+      "27-communications",
+      "28-security"
+     ],
+     "psf": 65.26
+    }
+   ]
+  },
+  {
+   "name": "Jones Library, addition and renovation",
+   "place": "Amherst, Massachusetts",
+   "types": [
+    "school"
+   ],
+   "sf": 62662,
+   "date": "August 2022",
+   "stage": "schematic design",
+   "source": "Jones Library estimate",
+   "url": "https://www.amherstindy.org/wp-content/uploads/2022/09/Jones-Library-Cost-Estimate-RLB.pdf",
+   "rows": [
+    {
+     "trades": [
+      "03-concrete",
+      "03-precast"
+     ],
+     "psf": 13.46
+    },
+    {
+     "trades": [
+      "04-masonry"
+     ],
+     "psf": 11.32
+    },
+    {
+     "trades": [
+      "05-metals"
+     ],
+     "psf": 37.02
+    },
+    {
+     "trades": [
+      "06-wood"
+     ],
+     "psf": 43.8
+    },
+    {
+     "trades": [
+      "07-waterproofing",
+      "07-insulation",
+      "07-cladding",
+      "07-roofing",
+      "07-fireproofing",
+      "07-sealants"
+     ],
+     "psf": 32.68
+    },
+    {
+     "trades": [
+      "08-openings",
+      "08-glazing"
+     ],
+     "psf": 38.0
+    },
+    {
+     "trades": [
+      "09-drywall",
+      "09-ceilings",
+      "09-flooring",
+      "09-painting",
+      "09-finishes"
+     ],
+     "psf": 42.89
+    },
+    {
+     "trades": [
+      "10-specialties"
+     ],
+     "psf": 2.62
+    },
+    {
+     "trades": [
+      "14-conveying"
+     ],
+     "psf": 6.22
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 13.16
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 17.73
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 74.49
+    },
+    {
+     "trades": [
+      "26-electrical"
+     ],
+     "psf": 46.47
+    },
+    {
+     "trades": [
+      "27-communications"
+     ],
+     "psf": 4.24
+    },
+    {
+     "trades": [
+      "28-security"
+     ],
+     "psf": 10.0
+    }
+   ]
+  },
+  {
+   "name": "Middle school, new",
+   "place": "Somerset, Massachusetts",
+   "types": [
+    "school"
+   ],
+   "sf": 124200,
+   "date": "February 2022",
+   "stage": "60% construction documents",
+   "source": "Somerset middle school estimate",
+   "url": "https://www.somersetschools.org/documents/Building%20Committee/Somerset-Middle-School-60CD-Estimate-2.9.22.pdf",
+   "rows": [
+    {
+     "trades": [
+      "07-roofing"
+     ],
+     "psf": 17.58
+    },
+    {
+     "trades": [
+      "09-ceilings",
+      "09-flooring",
+      "09-painting",
+      "09-finishes"
+     ],
+     "psf": 33.99
+    },
+    {
+     "trades": [
+      "14-conveying"
+     ],
+     "psf": 1.8
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 5.95
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 18.57
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 54.45
+    },
+    {
+     "trades": [
+      "26-electrical",
+      "27-communications",
+      "28-security"
+     ],
+     "psf": 49.74
+    }
+   ]
+  },
+  {
+   "name": "Hardy Elementary School, new",
+   "place": "Wellesley, Massachusetts",
+   "types": [
+    "school"
+   ],
+   "sf": 79039,
+   "date": "May 2022",
+   "stage": "design development",
+   "source": "Hardy school estimate",
+   "url": "https://www.wellesleyma.gov/DocumentCenter/View/29550",
+   "rows": [
+    {
+     "trades": [
+      "03-concrete",
+      "03-precast"
+     ],
+     "psf": 23.07
+    },
+    {
+     "trades": [
+      "04-masonry"
+     ],
+     "psf": 26.71
+    },
+    {
+     "trades": [
+      "05-metals"
+     ],
+     "psf": 47.55
+    },
+    {
+     "trades": [
+      "06-wood"
+     ],
+     "psf": 11.9
+    },
+    {
+     "trades": [
+      "07-waterproofing",
+      "07-insulation",
+      "07-cladding"
+     ],
+     "psf": 15.51
+    },
+    {
+     "trades": [
+      "07-roofing"
+     ],
+     "psf": 25.28
+    },
+    {
+     "trades": [
+      "08-openings"
+     ],
+     "psf": 6.76
+    },
+    {
+     "trades": [
+      "08-glazing"
+     ],
+     "psf": 23.89
+    },
+    {
+     "trades": [
+      "09-drywall"
+     ],
+     "psf": 37.39
+    },
+    {
+     "trades": [
+      "09-flooring"
+     ],
+     "psf": 20.73
+    },
+    {
+     "trades": [
+      "09-ceilings"
+     ],
+     "psf": 6.62
+    },
+    {
+     "trades": [
+      "09-painting"
+     ],
+     "psf": 3.76
+    },
+    {
+     "trades": [
+      "12-furnishings"
+     ],
+     "psf": 14.11
+    },
+    {
+     "trades": [
+      "14-conveying"
+     ],
+     "psf": 1.94
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 5.83
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 20.74
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 53.73
+    },
+    {
+     "trades": [
+      "26-electrical",
+      "27-communications",
+      "28-security"
+     ],
+     "psf": 49.84
+    }
+   ]
+  },
+  {
+   "name": "Fort River Elementary School, new",
+   "place": "Amherst, Massachusetts",
+   "types": [
+    "school"
+   ],
+   "sf": 105750,
+   "date": "January 2023",
+   "stage": "schematic design",
+   "source": "Fort River school estimate; its solar panels ($18.72 a square foot) are left out of electrical",
+   "url": "https://www.amherstma.gov/DocumentCenter/View/66161",
+   "rows": [
+    {
+     "trades": [
+      "07-roofing"
+     ],
+     "psf": 15.56
+    },
+    {
+     "trades": [
+      "09-ceilings",
+      "09-flooring",
+      "09-painting",
+      "09-finishes"
+     ],
+     "psf": 35.29
+    },
+    {
+     "trades": [
+      "14-conveying"
+     ],
+     "psf": 2.5
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 7.74
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 23.21
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 106.52
+    },
+    {
+     "trades": [
+      "26-electrical",
+      "27-communications",
+      "28-security"
+     ],
+     "psf": 56.09
+    }
+   ]
+  },
+  {
+   "name": "Police station, new",
+   "place": "Caribou, Maine",
+   "types": [
+    "safety"
+   ],
+   "sf": 12200,
+   "date": "March 2025",
+   "stage": "design progress",
+   "source": "City of Caribou police station estimate",
+   "url": "https://www.cariboumaine.org/wp-content/uploads/2025/08/2025-03-19-email-attachment-29-013-Caribou-Police-Station-Progress-Estimate-3-19-25-002.pdf",
+   "rows": [
+    {
+     "trades": [
+      "03-concrete",
+      "03-precast"
+     ],
+     "psf": 76.19
+    },
+    {
+     "trades": [
+      "04-masonry"
+     ],
+     "psf": 85.93
+    },
+    {
+     "trades": [
+      "05-metals"
+     ],
+     "psf": 20.37
+    },
+    {
+     "trades": [
+      "06-wood",
+      "12-furnishings"
+     ],
+     "psf": 23.67
+    },
+    {
+     "trades": [
+      "07-waterproofing",
+      "07-insulation",
+      "07-cladding",
+      "07-roofing",
+      "07-fireproofing",
+      "07-sealants"
+     ],
+     "psf": 84.62
+    },
+    {
+     "trades": [
+      "08-openings",
+      "08-glazing"
+     ],
+     "psf": 36.91
+    },
+    {
+     "trades": [
+      "09-drywall",
+      "09-ceilings",
+      "09-flooring",
+      "09-painting",
+      "09-finishes"
+     ],
+     "psf": 31.76
+    },
+    {
+     "trades": [
+      "10-specialties"
+     ],
+     "psf": 10.53
+    },
+    {
+     "trades": [
+      "11-equipment"
+     ],
+     "psf": 3.01
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 18.02
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 25.59
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 89.52
+    },
+    {
+     "trades": [
+      "26-electrical",
+      "27-communications",
+      "28-security"
+     ],
+     "psf": 75.6
+    }
+   ]
+  },
+  {
+   "name": "Fire headquarters, new",
+   "place": "Milton, Massachusetts",
+   "types": [
+    "safety"
+   ],
+   "sf": 19922,
+   "date": "December 2019",
+   "stage": "construction budget",
+   "source": "Town of Milton fire station estimates",
+   "url": "https://www.miltonma.gov/DocumentCenter/View/7118/Construction-Phase-Budget-Estimates-20210217pdf",
+   "rows": [
+    {
+     "trades": [
+      "03-concrete",
+      "03-precast"
+     ],
+     "psf": 21.07
+    },
+    {
+     "trades": [
+      "04-masonry"
+     ],
+     "psf": 22.27
+    },
+    {
+     "trades": [
+      "05-metals"
+     ],
+     "psf": 33.27
+    },
+    {
+     "trades": [
+      "06-wood",
+      "12-furnishings"
+     ],
+     "psf": 40.5
+    },
+    {
+     "trades": [
+      "07-waterproofing",
+      "07-insulation",
+      "07-cladding",
+      "07-roofing",
+      "07-fireproofing",
+      "07-sealants"
+     ],
+     "psf": 56.85
+    },
+    {
+     "trades": [
+      "08-openings",
+      "08-glazing"
+     ],
+     "psf": 31.41
+    },
+    {
+     "trades": [
+      "09-drywall",
+      "09-ceilings",
+      "09-flooring",
+      "09-painting",
+      "09-finishes"
+     ],
+     "psf": 34.92
+    },
+    {
+     "trades": [
+      "10-specialties"
+     ],
+     "psf": 6.46
+    },
+    {
+     "trades": [
+      "11-equipment"
+     ],
+     "psf": 2.36
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 9.22
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 24.33
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 49.13
+    },
+    {
+     "trades": [
+      "26-electrical",
+      "27-communications",
+      "28-security"
+     ],
+     "psf": 47.33
+    }
+   ]
+  },
+  {
+   "name": "Public safety building, new",
+   "place": "Somerville, Massachusetts",
+   "types": [
+    "safety"
+   ],
+   "sf": 79120,
+   "date": "September 2021",
+   "stage": "schematic design",
+   "source": "Somerville public safety building estimate, without its garage",
+   "url": "https://s3.amazonaws.com/somervillema-live/s3fs-public/PMC%20SPSB%20SD%20Estimate%2009.08.21.pdf",
+   "rows": [
+    {
+     "trades": [
+      "03-concrete",
+      "03-precast"
+     ],
+     "psf": 15.72
+    },
+    {
+     "trades": [
+      "04-masonry"
+     ],
+     "psf": 26.53
+    },
+    {
+     "trades": [
+      "05-metals"
+     ],
+     "psf": 60.36
+    },
+    {
+     "trades": [
+      "07-roofing"
+     ],
+     "psf": 7.47
+    },
+    {
+     "trades": [
+      "08-openings",
+      "08-glazing"
+     ],
+     "psf": 50.82
+    },
+    {
+     "trades": [
+      "09-drywall"
+     ],
+     "psf": 27.3
+    },
+    {
+     "trades": [
+      "09-flooring"
+     ],
+     "psf": 13.37
+    },
+    {
+     "trades": [
+      "09-ceilings"
+     ],
+     "psf": 4.43
+    },
+    {
+     "trades": [
+      "09-painting"
+     ],
+     "psf": 4.6
+    },
+    {
+     "trades": [
+      "14-conveying"
+     ],
+     "psf": 7.08
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 5.96
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 13.98
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 48.2
+    },
+    {
+     "trades": [
+      "26-electrical",
+      "27-communications",
+      "28-security"
+     ],
+     "psf": 47.25
+    }
+   ]
+  },
+  {
+   "name": "Fire station, new",
+   "place": "Middleton, Massachusetts",
+   "types": [
+    "safety"
+   ],
+   "sf": 28770,
+   "date": "March 2020",
+   "stage": "early study",
+   "source": "Town of Middleton public safety estimate",
+   "url": "https://middletonma.gov/DocumentCenter/View/2867",
+   "rows": [
+    {
+     "trades": [
+      "07-roofing"
+     ],
+     "psf": 28.14
+    },
+    {
+     "trades": [
+      "09-ceilings",
+      "09-flooring",
+      "09-painting",
+      "09-finishes"
+     ],
+     "psf": 20.9
+    },
+    {
+     "trades": [
+      "14-conveying"
+     ],
+     "psf": 7.02
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 13.73
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 50.81
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 7.61
+    },
+    {
+     "trades": [
+      "26-electrical",
+      "27-communications",
+      "28-security"
+     ],
+     "psf": 33.12
+    }
+   ]
+  },
+  {
+   "name": "Police station, addition",
+   "place": "Middleton, Massachusetts",
+   "types": [
+    "safety"
+   ],
+   "sf": 12216,
+   "date": "March 2020",
+   "stage": "early study",
+   "source": "Town of Middleton public safety estimate",
+   "url": "https://middletonma.gov/DocumentCenter/View/2867",
+   "rows": [
+    {
+     "trades": [
+      "07-roofing"
+     ],
+     "psf": 24.54
+    },
+    {
+     "trades": [
+      "09-ceilings",
+      "09-flooring",
+      "09-painting",
+      "09-finishes"
+     ],
+     "psf": 22.38
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 19.12
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 53.05
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 7.0
+    },
+    {
+     "trades": [
+      "26-electrical",
+      "27-communications",
+      "28-security"
+     ],
+     "psf": 35.33
+    }
+   ]
+  },
+  {
+   "name": "Public works building, new",
+   "place": "Truro, Massachusetts",
+   "types": [
+    "garage"
+   ],
+   "sf": 21040,
+   "date": "October 2025",
+   "stage": "design development",
+   "source": "Town of Truro public works estimate",
+   "url": "https://www.truro-ma.gov/DocumentCenter/View/2688",
+   "rows": [
+    {
+     "trades": [
+      "09-ceilings",
+      "09-flooring",
+      "09-painting",
+      "09-finishes"
+     ],
+     "psf": 23.56
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 45.3
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 152.38
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 25.22
+    },
+    {
+     "trades": [
+      "26-electrical",
+      "27-communications",
+      "28-security"
+     ],
+     "psf": 89.17
+    },
+    {
+     "trades": [
+      "11-equipment"
+     ],
+     "psf": 41.88
+    }
+   ]
+  },
+  {
+   "name": "Public works building, new",
+   "place": "Acton, Massachusetts",
+   "types": [
+    "garage"
+   ],
+   "sf": 42530,
+   "date": "March 2025",
+   "stage": "40% design",
+   "source": "Town of Acton public works estimate",
+   "url": "https://www.actonma.gov/DocumentCenter/View/10552",
+   "rows": [
+    {
+     "trades": [
+      "09-ceilings",
+      "09-flooring",
+      "09-painting",
+      "09-finishes"
+     ],
+     "psf": 12.86
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 27.13
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 106.08
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 10.38
+    },
+    {
+     "trades": [
+      "26-electrical",
+      "27-communications",
+      "28-security"
+     ],
+     "psf": 43.85
+    },
+    {
+     "trades": [
+      "11-equipment"
+     ],
+     "psf": 19.95
+    }
+   ]
+  },
+  {
+   "name": "Fleet maintenance building, new",
+   "place": "Snohomish, Washington",
+   "types": [
+    "garage"
+   ],
+   "sf": 9300,
+   "date": "January 2025",
+   "stage": "schematic design",
+   "source": "City of Snohomish, City Services estimate",
+   "url": "https://snohomishwa.gov/DocumentCenter/View/9676/City-Services-Schematic-Design-Cost-Estimate-Jan-21-2025-PDF",
+   "rows": [
+    {
+     "trades": [
+      "09-ceilings",
+      "09-flooring",
+      "09-painting",
+      "09-finishes"
+     ],
+     "psf": 12.41
+    },
+    {
+     "trades": [
+      "07-roofing"
+     ],
+     "psf": 23.25
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 18.0
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 21.6
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 6.0
+    },
+    {
+     "trades": [
+      "26-electrical",
+      "27-communications",
+      "28-security"
+     ],
+     "psf": 40.0
+    },
+    {
+     "trades": [
+      "11-equipment"
+     ],
+     "psf": 5.91
+    }
+   ]
+  },
+  {
+   "name": "Community center gym, addition",
+   "place": "Madison, Wisconsin",
+   "types": [
+    "recreation"
+   ],
+   "sf": 13100,
+   "date": "April 2024",
+   "stage": "construction documents",
+   "source": "City of Madison, Warner Park estimate",
+   "url": "https://www.cityofmadison.com/Business/PW/contracts/documents/9502%20REF%20DOC%204%20-%20Cost%20estimate.pdf",
+   "rows": [
+    {
+     "trades": [
+      "03-concrete",
+      "03-precast"
+     ],
+     "psf": 31.73
+    },
+    {
+     "trades": [
+      "04-masonry"
+     ],
+     "psf": 49.36
+    },
+    {
+     "trades": [
+      "05-metals"
+     ],
+     "psf": 28.28
+    },
+    {
+     "trades": [
+      "06-wood"
+     ],
+     "psf": 2.03
+    },
+    {
+     "trades": [
+      "07-waterproofing",
+      "07-insulation",
+      "07-cladding",
+      "07-roofing",
+      "07-fireproofing",
+      "07-sealants"
+     ],
+     "psf": 37.34
+    },
+    {
+     "trades": [
+      "08-openings",
+      "08-glazing"
+     ],
+     "psf": 12.85
+    },
+    {
+     "trades": [
+      "09-drywall",
+      "09-ceilings",
+      "09-flooring",
+      "09-painting",
+      "09-finishes"
+     ],
+     "psf": 27.23
+    },
+    {
+     "trades": [
+      "10-specialties"
+     ],
+     "psf": 2.33
+    },
+    {
+     "trades": [
+      "11-equipment"
+     ],
+     "psf": 14.89
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 5.17
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 12.79
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 115.0
+    },
+    {
+     "trades": [
+      "26-electrical"
+     ],
+     "psf": 30.58
+    },
+    {
+     "trades": [
+      "27-communications"
+     ],
+     "psf": 1.94
+    },
+    {
+     "trades": [
+      "28-security"
+     ],
+     "psf": 18.43
+    }
+   ]
+  },
+  {
+   "name": "Senior center, new",
+   "place": "Norton, Massachusetts",
+   "types": [
+    "recreation"
+   ],
+   "sf": 10825,
+   "date": "February 2019",
+   "stage": "concept",
+   "source": "Norton senior center estimate; its security system is not in it",
+   "url": "https://www.nortonma.gov/DocumentCenter/View/758/Norton-Community-Center-Estimate-PDF",
+   "rows": [
+    {
+     "trades": [
+      "03-concrete",
+      "03-precast"
+     ],
+     "psf": 25.42
+    },
+    {
+     "trades": [
+      "04-masonry"
+     ],
+     "psf": 4.93
+    },
+    {
+     "trades": [
+      "05-metals"
+     ],
+     "psf": 11.96
+    },
+    {
+     "trades": [
+      "06-wood"
+     ],
+     "psf": 54.87
+    },
+    {
+     "trades": [
+      "07-waterproofing",
+      "07-insulation",
+      "07-cladding",
+      "07-roofing",
+      "07-fireproofing",
+      "07-sealants"
+     ],
+     "psf": 45.31
+    },
+    {
+     "trades": [
+      "08-openings",
+      "08-glazing"
+     ],
+     "psf": 25.97
+    },
+    {
+     "trades": [
+      "09-drywall",
+      "09-ceilings",
+      "09-flooring",
+      "09-painting",
+      "09-finishes"
+     ],
+     "psf": 33.99
+    },
+    {
+     "trades": [
+      "10-specialties"
+     ],
+     "psf": 8.39
+    },
+    {
+     "trades": [
+      "11-equipment"
+     ],
+     "psf": 7.37
+    },
+    {
+     "trades": [
+      "12-furnishings"
+     ],
+     "psf": 1.29
+    },
+    {
+     "trades": [
+      "21-fire"
+     ],
+     "psf": 7.15
+    },
+    {
+     "trades": [
+      "22-plumbing"
+     ],
+     "psf": 18.34
+    },
+    {
+     "trades": [
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 38.0
+    },
+    {
+     "trades": [
+      "26-electrical",
+      "27-communications"
+     ],
+     "psf": 25.28
+    }
+   ]
+  },
+  {
+   "name": "Recreation center, expansion",
+   "place": "Ketchikan, Alaska",
+   "types": [
+    "recreation"
+   ],
+   "sf": 12980,
+   "date": "March 2024",
+   "stage": "35% design",
+   "source": "Ketchikan Gateway Borough estimate",
+   "url": "https://www.kgbak.us/DocumentCenter/View/12840",
+   "rows": [
+    {
+     "trades": [
+      "07-roofing"
+     ],
+     "psf": 22.06
+    },
+    {
+     "trades": [
+      "21-fire",
+      "22-plumbing",
+      "23-hvac",
+      "25-automation"
+     ],
+     "psf": 122.5
+    },
+    {
+     "trades": [
+      "26-electrical",
+      "27-communications",
+      "28-security"
+     ],
+     "psf": 54.09
+    }
+   ]
+  }
+ ]
+}

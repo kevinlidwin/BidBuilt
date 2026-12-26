@@ -1,0 +1,78 @@
+// Items from the book round of Dec 25 2026: Del Pico, Estimating Building Costs, 3rd edition (BidLine's library notes EB01 to EB49).
+// The book showed which lines were missing. None of its hours, prices or wording is used: hours are BidLine's own task build-ups
+// and materials are 2026 starter assumptions to replace with quotes. Every quantity is typed: nothing here is added to a bid
+// until a quantity is entered.
+@ 02-demo
+// EB11, EB12
+* DEMO-SALVAGE   | 02 41 19 | EA  | CAR .5 LAB .5 | 1.5   | 0    | 8    | 0/0 | Selective demolition; item taken out with care for reuse or return to the owner, cleaned, tagged and stored | salvage;remove and reinstall;remove for reuse
+* HAZ-SURVEY     | 02 26 00 | EA  | -             | 0     | 0    | 3500 | 1/3 | Hazardous material assessment before demolition; sampling, laboratory tests and report, an allowance until a quote replaces it | asbestos survey;hazmat survey;lead survey
+* UST-REMOVE     | 02 65 00 | EA  | -             | 0     | 0    | 12000 | 2/6 | Underground storage tank removal; to about 2,000 gal, pumped, cleaned, lifted and hauled, with soil samples and closure report, a specialist's price | tank removal;ust;oil tank removal
++ Interior | DEMO-SALVAGE
++ Site | HAZ-SURVEY, UST-REMOVE
+n For hazardous materials, the assessment report, and whether the owner removes the material before the contract starts.
+
+@ 03-concrete
+// EB14, EB38
+* CONC-CORE      | 03 82 13 | EA  | LAB 1         | 1     | 22   | 4    | 0/0 | Core drilling in concrete; hole to 6 in through a slab or wall to 8 in, with water control and slurry clean-up | core drill;coring
+* SLAB-TRENCH    | 02 41 19 | LF  | LAB .6 CEM .4 | 0.9   | 3.5  | 14   | 0/0 | Trench through an existing slab for piping or conduit; sawn, lifted out, dug and backfilled, slab doweled and patched, about 2 ft wide | slab trench;trench in slab;cut and patch slab
++ Finishes, pumping and weather | CONC-CORE, SLAB-TRENCH
+
+@ 04-masonry
+// EB16, EB19
+* MAS-SETSTL     | 04 05 23 | EA  | BRK .5 LAB .5 | 0.5   | 0    | 2    | 0/0 | Masonry accessories; loose lintel or bearing plate furnished by the steel supplier, set by the mason, labor only | set lintel;set bearing plate
+* MAS-CUTUNIT    | 04 22 00 | EA  | BRK 1         | 0.08  | 0.15 | 0    | 0/0 | Masonry unit cut on site with a saw; where control joints or openings fall off the unit module | cut block;saw cut block
+* MAS-CAVINS     | 07 21 13 | SF  | BRK .5 LAB .5 | 0.012 | 0    | 1.35 | 0/1 | Board insulation; rigid board in a masonry cavity, fitted between ties, joints taped, placed by the mason | cavity insulation;cavity wall insulation
++ Veneer accessories and openings | MAS-SETSTL, MAS-CAVINS
++ Block walls | MAS-CUTUNIT
+n For lintels, plates and other items one firm furnishes and another sets: who furnishes, who installs and who connects.
+
+@ 05-metals
+// EB19
+* STL-BRGPLATE   | 05 50 00 | EA  | -             | 0     | 0    | 55   | 2/4 | Metal fabrications; bearing plate with anchors for a joist or beam on masonry, furnished only | bearing plate
+* STL-PIPECOL    | 05 50 00 | EA  | IRW .5 LAB .5 | 1.5   | 0    | 240  | 1/3 | Metal fabrications; pipe column, concrete filled, with cap and base plates, to 9 ft | lally column;pipe column
++ Miscellaneous metals | STL-BRGPLATE, STL-PIPECOL
+
+@ 26-electrical
+// EB37
+* EL-DIRBURY     | 26 05 43 | LF  | ELE .6 LAB .4 | 0.04  | 0.1  | 5.5  | 1/3 | Underground power; direct-buried cable with sand bedding, warning tape and route markers, trench priced apart | direct burial cable;urd cable
+* UT-HANDHOLE    | 33 71 19 | EA  | ELE .5 LAB .5 | 4     | 60   | 650  | 2/4 | Electrical underground structures; handhole, precast or polymer, set on stone with cover | handhole;pull box in ground
++ Feeders and raceway | EL-DIRBURY, UT-HANDHOLE
+
+@ 31-earthwork
+// EB38, EB39
+* TOPSOIL-SCREEN | 31 14 13 | CY  | OPE .6 LAB .4 | 0.06  | 3.5  | 0    | 0/0 | Topsoil screening; stockpiled soil screened on site, tailings loaded out | screen topsoil;screened loam
+* ROCK-BLAST     | 31 23 16 | CY  | -             | 0     | 0    | 95   | 2/4 | Rock removal by drilling and blasting; a specialist's unit price measured in place, pre-blast survey and monitoring priced apart | blasting;ledge removal;rock blasting
++ Mobilization, stripping and layout | TOPSOIL-SCREEN
++ Excavation | ROCK-BLAST
+
+@ 32-walls
+// EB42
+* WALL-STONE     | 32 32 53 | TON | BRK .5 LAB .3 OPE .2 | 5 | 45  | 110  | 1/3 | Stone retaining wall; laid stone by the ton, dry or in mortar, freight priced apart | fieldstone wall;dry laid stone wall
++ Other wall types | WALL-STONE
+n Whether excavation, backfill, drainage stone and shoring are in the wall price or in earthwork, and whether a sealed design is the contractor's duty.
+
+@ 32-landscape
+// EB43
+* LAND-ARBOR     | 32 01 90 | DAY | -             | 0     | 0    | 1400 | 0/1 | Tree care; arborist for root pruning and care of trees to remain, per day | arborist;root pruning
++ Trees and shrubs | LAND-ARBOR
+
+@ 33-utilities
+// EB44, EB45
+* UT-THRUST      | 33 14 16 | EA  | LAB .7 CEM .3 | 2     | 10   | 95   | 0/0 | Water mains; concrete thrust block at a bend, tee or dead end | thrust block;kicker
+* UT-PIPECUT     | 33 05 00 | EA  | LAB 1         | 0.75  | 18   | 6    | 0/0 | Field cut of large pipe; concrete, ductile iron or metal, 12 in and over | cut pipe;field cut
+* UT-JOINTMORT   | 33 41 00 | EA  | LAB .5 BRK .5 | 0.5   | 0    | 6    | 0/0 | Storm drainage pipe; joint of concrete pipe mortared all round, per joint | mortar joint;grouted pipe joint
+* MH-CHANNEL     | 33 05 61 | EA  | BRK .6 LAB .4 | 3     | 0    | 85   | 0/0 | Manhole; flow channel formed in brick and concrete in the base | manhole invert;bench and channel
+* MH-STEP        | 33 05 61 | EA  | LAB 1         | 0.25  | 0    | 22   | 0/1 | Manhole; step, set in the wall | manhole step;rung
+* UT-TANKSLAB    | 33 05 00 | EA  | CEM .5 LAB .5 | 10    | 60   | 1100 | 0/2 | Buried tank; anchoring slab and straps against flotation | hold down slab;deadman anchor;anti flotation
+* SEPTIC-TANK    | 33 34 13 | EA  | OPE .4 LAB .6 | 6     | 350  | 2400 | 1/3 | Septic system parts; precast tank, 1,500 gal, set on stone, with risers and covers | septic tank
+* SEPTIC-DBOX    | 33 34 00 | EA  | LAB 1         | 1.5   | 20   | 140  | 0/1 | Septic system parts; distribution box, precast, leveled | distribution box;d-box
+* SEPTIC-TRENCH  | 33 34 16 | LF  | OPE .4 LAB .6 | 0.12  | 2.5  | 9    | 0/1 | Septic system parts; leaching trench, perforated pipe on stone with fabric, per LF of trench | leach field;leaching trench;drain field
++ Water | UT-THRUST
++ Storm drainage | UT-JOINTMORT
++ Sanitary sewer | MH-CHANNEL, MH-STEP, SEPTIC-TANK, SEPTIC-DBOX, SEPTIC-TRENCH
++ Trench, bore and restoration | UT-PIPECUT, UT-TANKSLAB
+n Who carries the trench, bedding and backfill.
+
+@ 21-fire
+// EB33
+n Whether the site main, alarm wiring, and coring and firestopping are inside the sprinkler quote.

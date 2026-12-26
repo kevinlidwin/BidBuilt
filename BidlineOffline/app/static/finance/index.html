@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finance · Bidline</title>
+<link rel="stylesheet" href="/static/shell/shell.css">
+<link rel="stylesheet" href="/static/shell/report.css">
+<style>
+.fm-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:1100px){.fm-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fm-card{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none}
+.fm-card:hover{border-color:var(--pri)}
+.fm-card .gr{font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.fm-card h3{margin:0;font-size:15px}.fm-card p{margin:0;font-size:12.5px;color:var(--muted)}
+.fm-card b{font-size:22px;font-variant-numeric:tabular-nums;margin-top:6px}.fm-card small{color:var(--muted);font-size:12px}
+.fm-card .err{color:var(--bad);font-size:12.5px}
+.fm-notes p{margin:4px 0;font-size:13.5px}
+.fm-refs a{font-size:13px}
+.fm-err{border:1px solid var(--bad);border-radius:10px;padding:10px 14px;margin:0 0 14px;color:var(--bad)}
+.good{color:var(--good)}.bad{color:var(--bad)}
+.dm-g{padding:0}.dm-g>summary{cursor:pointer;list-style:none;padding:14px 18px;display:flex;align-items:center;gap:8px}
+.dm-g>summary::-webkit-details-marker{display:none}
+.dm-g>summary::before{content:'';width:7px;height:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(-45deg);transition:transform .15s}
+.dm-g[open]>summary::before{transform:rotate(45deg)}
+.dm-g>summary h2{margin:0;font-size:15px}.dm-g>.sh-form{padding:0 18px 16px}
+.dm-g+.dm-g,.dm-g+.card{margin-top:12px}
+.dm-inline{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.dm-inline input{width:64px!important;min-height:30px!important;padding:4px 8px!important}
+.dm-tiers{border-collapse:collapse;width:100%}.dm-tiers th{font-size:11.5px;color:var(--muted);text-align:left;font-weight:600;padding:0 6px 4px 0}
+.dm-tiers td{padding:0 6px 6px 0}.dm-tiers input{min-height:34px}
+.dm-warn{border:1px solid var(--warn);background:var(--warn-bg);border-radius:10px;padding:8px 14px;margin:0 0 14px}
+.dm-warn p{margin:4px 0;font-size:13.5px;color:var(--ink)}
+.dm-stale{color:var(--warn);font-weight:600;font-size:13px;margin:0 0 10px}
+.dm-h3{font-size:13.5px;margin:16px 0 6px}
+#dmKpis{margin-top:14px}#dmKpis .kpis{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1100px){#dmKpis .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.dm-g>.sh-form{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+.dm-foot{margin:0;padding:10px 18px 14px}
+#dmWide td:first-child,#dmOut td:first-child{white-space:nowrap}
+#dmWide .card+.card,#dmMC+.card{margin-top:16px}
+</style>
+</head>
+<body class="sh">
+<div class="sh-loading" id="loading">Loading Finance…</div>
+<div class="sh-app">
+  <aside class="sh-side" aria-label="Bidline">
+    <a class="sh-brand" href="/" title="Start screen and all projects"><svg width="26" height="26" viewBox="0 0 30 30" aria-hidden="true"><rect x="1.5" y="1.5" width="27" height="27" rx="6" fill="#2563EB"/><path d="M8 20.5h14M8 15h9M8 9.5h14" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><path d="M7 24c5-2.4 11-2.4 16.5-.6" stroke="#EB6834" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>Bidline</a>
+    <div class="sh-proj"><b id="projname">Finance</b><span id="projsub">Twelve finance modules</span></div>
+    <nav class="sh-nav" id="nav" aria-label="Screens"></nav>
+    <div class="sh-side-foot"><a href="/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>All projects</a></div>
+  </aside>
+  <div class="sh-main">
+    <header class="sh-top">
+      <div class="sh-title"><h1 id="screenTitle">Finance</h1><span id="projline"></span></div>
+      <div class="sh-total" aria-live="polite"><b id="bidtag">–</b><small id="bidsub"></small></div>
+      <div class="sh-acts">
+        <span class="sh-saved" id="savedState">Saved</span>
+        <div class="sh-menu"><button class="sh-btn" id="btnMore" type="button">More</button><div class="sh-pop" id="moreMenu"></div></div>
+        <div class="sh-menu"><button class="sh-btn primary" id="btnExport" type="button">Export</button><div class="sh-pop" id="exportMenu"></div></div>
+      </div>
+    </header>
+    <main class="sh-content" id="content">
+    </main>
+    <iframe id="frame" class="sh-frame" title="Project page" hidden></iframe>
+  </div>
+</div>
+<input type="file" id="fileIn" accept=".json" hidden>
+
+<script src="/static/shell/shell.js"></script>
+<script src="app.js"></script>
+<script src="devmodel.js"></script>
+</body>
+</html>

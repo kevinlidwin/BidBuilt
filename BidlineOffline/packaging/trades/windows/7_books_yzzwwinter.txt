@@ -1,0 +1,98 @@
+// Items from the cold region, building cost, green building and site risk round of Dec 26 2026 (list 300): free federal guidance,
+// BidLine's library notes. The notes give kinds of work, not hours or prices: hours are BidLine's own task build-ups and materials
+// are 2026 starter assumptions to replace with quotes (change list section 307). Every quantity is typed.
+@ 07-roofing
+* ROOF-GUTTERHEAT | 07 71 23 | LF | ELE .7 ROF .3 | 0.07 | 0 | 13 | 1/4 | Roof heating; cable in a gutter or downspout, with clips | gutter heat cable;downspout heat cable
+* ROOF-DRAINHEAT  | 22 14 26 | EA | ELE .8 ROF .2 | 4    | 0 | 330 | 1/4 | Roof heating; one roof drain and its first pipe, cable and thermostat | roof drain heat cable
+* ROOF-EAVEHEAT   | 07 71 23 | LF | ELE .6 ROF .4 | 0.16 | 0.3 | 30 | 1/4 | Roof heating; cable laid zigzag along an eave, clips on shingles or metal | ice dam cable
+# Roof heating | ROOF-GUTTERHEAT, ROOF-DRAINHEAT, ROOF-EAVEHEAT
+n Who runs the power to roof heating cable and who controls it: the roofer and the electrician each tend to leave it to the other.
+
+@ 08-openings
+* ENT-WINDSCREEN  | 08 41 13 | LF | GLZ 1         | 1.6  | 4 | 420 | 4/10 | Wind screen at an entrance; posts with glass panels, about 8 ft high | entrance wind screen
++ Doors and frames | ENT-WINDSCREEN
+* DOOR-SECTINSUL  | 08 36 13 | EA | CAR 1         | 24 | 150 | 6500 | 4/10 | Overhead door, sectional; insulated steel with thermal break and seals all round, about 12 x 12 ft | insulated sectional door
+* DOOR-SAFEEDGE   | 08 33 23 | EA | CAR .4 ELE .6 | 3    | 0 | 380  | 1/4 | Overhead door operator; safety edge that stops or reverses the door, wired | door safety edge
+* DOOR-HEATSTOP   | 23 09 13 | EA | ELE 1         | 4    | 0 | 130  | 1/2 | Control devices; switch on a large door that stops the unit heaters near it | door heater interlock
++ Overhead and specialty doors | DOOR-SECTINSUL, DOOR-SAFEEDGE, DOOR-HEATSTOP
+
+@ 12-furnishings
+* ENT-GRATE       | 12 48 16 | EA | CAR .6 LAB .4 | 9    | 0 | 1650 | 4/8 | Entrance floor grate; frame and pan in a recess, about 4 x 6 ft, drain apart | foot grille;walk-off grate
++ Mats and site furnishings | ENT-GRATE
+
+@ 22-plumbing
+* PL-FROSTHYD     | 22 11 19 | EA | PLU 1         | 2.6  | 0 | 340 | 1/3 | Domestic water specialties; frost-proof wall hydrant in a box with key, shutoff indoors | freezeless wall hydrant
+* PL-TRAPFREEZE   | 01 71 00 | EA | PLU 1         | 1.6  | 0 | 25  | 0/1 | Winter shutdown; plumbing drained and traps filled with safe antifreeze, per bathroom group | winterize plumbing
++ Valves, devices and identification | PL-FROSTHYD
+* PL-DOSETANK     | 22 13 29 | EA | PLU .8 LAB .2 | 14   | 60 | 2600 | 2/6 | Drains; small dose tank that sends waste in one gush so a cold line does not freeze | siphon dose tank
++ Waste, vent and storm | PL-DOSETANK
+* PL-CXSUP        | 22 08 00 | EA | PLU 1         | 4    | 0 | 0   | 0/1 | Plumbing startup, commissioning support; one system tested with the owner's agent | commissioning plumbing
++ Alterations, rigging and closeout | PL-TRAPFREEZE, PL-CXSUP
+* GAS-SUBMETER    | 22 11 19 | EA | PLU .8 ELE .2 | 9    | 0 | 1500 | 2/6 | Gas piping; building submeter with pulse output, wired | gas submeter
++ Gas and medical gas | GAS-SUBMETER
+
+@ 21-fire
+* FP-HEATLISTED   | 21 05 33 | LF | ELE .5 PLU .5 | 0.11 | 0 | 21  | 2/6 | Sprinkler freeze protection; heat cable listed for sprinkler pipe, with insulation, panel apart | sprinkler heat trace
+* FP-BALLDRIP     | 21 11 19 | EA | PLU 1         | 2    | 0 | 95  | 0/2 | Fire department connection; ball drip valve with pipe to an inside drain | ball drip
++ Service, risers and valves | FP-HEATLISTED, FP-BALLDRIP
+
+@ 28-security
+* FP-LOWTEMP      | 28 46 00 | EA | ELE 1         | 2.2  | 0 | 160 | 1/3 | Fire alarm devices; low temperature alarm near a riser or low point | low temperature supervisory
++ Fire alarm | FP-LOWTEMP
+
+@ 23-hvac
+* HV-PREHEAT      | 23 82 16 | EA | PLU .6 SHM .4 | 18   | 0 | 3300 | 4/10 | Air handler parts; preheat coil in the fresh air duct with its own small pump and valve, piped | preheat coil;frost coil
+* HV-FREEZESTAT   | 23 09 13 | EA | ELE 1         | 3    | 0 | 170 | 1/3 | Control devices; low limit sensor after a coil, stops fan and closes damper | freezestat;low limit
++ Air equipment | HV-PREHEAT
+* HV-GLYCOLFEED   | 23 21 13 | EA | PLU .85 ELE .15 | 12 | 0 | 6300 | 2/6 | Hydronic specialties; antifreeze feeder with tank and pump | glycol feeder;glycol make-up
+* HV-OILTANKOUT   | 23 13 23 | EA | PLU .7 OPE .3 | 26   | 450 | 7800 | 6/14 | Fuel oil storage; double-wall tank outdoors on a pad, 1,000 gal, with leak alarm, pad apart | outdoor oil tank
+* HV-ANTISIPHON   | 23 11 13 | EA | PLU 1         | 1.5  | 0 | 190 | 1/3 | Fuel oil piping; anti-siphon valve for a tank above the burner | anti-siphon valve
++ Heating and cooling plant | HV-GLYCOLFEED, HV-OILTANKOUT, HV-ANTISIPHON
++ Controls, balancing and startup | HV-FREEZESTAT
+
+@ 25-automation
+* HV-COLDALARM    | 25 35 00 | EA | ELE 1         | 3    | 0 | 220 | 1/3 | Control devices; low temperature alarm for an empty room or building, sent to a phone | freeze alarm
++ Points and devices | HV-COLDALARM
+
+@ 26-electrical
+* EL-ENGHEATOUT   | 26 27 26 | EA | ELE .8 LAB .2 | 9    | 40 | 620 | 2/5 | Site electrical; post with two outlets for engine heaters, base and buried pipe apart | block heater outlet;vehicle plug-in post
+* EL-HEATBOX      | 26 27 16 | EA | ELE 1         | 7    | 0 | 1400 | 2/6 | Electrical enclosures; heated weatherproof box for batteries, screens or controls | heated enclosure
+# Cold weather parts | EL-ENGHEATOUT, EL-HEATBOX
+* EL-GENCOLD      | 26 32 13 | EA | ELE 1         | 12   | 0 | 2100 | 3/8 | Generators; cold weather package, heaters for coolant, battery, fuel and housing, wired | generator block heater;cold weather kit
++ Generator extras | EL-GENCOLD
+* EL-SUBMETER     | 26 27 13 | EA | ELE 1         | 6 | 0 | 850 | 2/6 | Electric metering; submeter with current transformers, tied to the network | submeter;power meter
++ Service and distribution | EL-SUBMETER
+* EL-CXSUP        | 26 08 00 | EA | ELE 1         | 4    | 0 | 0   | 0/1 | Commissioning support, electrical; one system tested with the owner's agent | commissioning electrical
++ Temporary power, demolition, testing and permit | EL-CXSUP
+
+@ 32-landscape
+* PL-DEDUCTMETER  | 32 84 00 | EA | PLU .7 ELE .3 | 8    | 0 | 950 | 2/5 | Irrigation; own water meter for the planting, with wire to the network | irrigation meter;deduct meter
++ Irrigation | PL-DEDUCTMETER
+
+@ 31-earthwork
+* STEP-FILL       | 31 23 23 | CY | LAB .7 OPE .3 | 0.6  | 9 | 42  | 0/1 | Backfill; clean gravel under a step or landing against frost, small amounts | non frost fill;frost fill at a door
++ Fill, base and stabilization | STEP-FILL
+
+@ 01-general
+* GEN-SHUTDOWN    | 01 71 00 | EA | CAR .4 PLU .3 LAB .3 | 24 | 0 | 700 | 0/2 | Winter shutdown; openings sealed, heat set low, alarm for cold, small building | mothball a building
+* GEN-SNOW        | 01 57 00 | EA | OPE .5 LAB .5 | 5    | 260 | 60 | 0/0 | Snow clearing; yard and access, per storm, about 1/2 acre | snow removal
+* GEN-GROUNDTHAW  | 01 51 23 | SF | LAB .8 OPE .2 | 0.012 | 1.4 | 0.5 | 0/1 | Ground thawing; hoses and blankets on frozen ground before digging or concrete | ground heater;frost removal
+# Winter work | GEN-SNOW, GEN-GROUNDTHAW, GEN-SHUTDOWN
+* GEN-IAQPLAN     | 01 57 19 | EA | SUP .7 MGR .3 | 14   | 0 | 50  | 0/1 | Air quality during the work; plan, photos and reports | indoor air quality plan
+* GEN-DUCTCOVER   | 01 57 19 | EA | SHM 1         | 0.3  | 0 | 4   | 0/0 | Air quality during the work; one duct end or grille covered and uncovered | duct protection
+* GEN-TEMPFILTER  | 01 57 19 | EA | SHM 1         | 1.2  | 0 | 190 | 0/1 | Air quality during the work; set of filters for a unit that runs during the work, then replaced | temporary filters
+* GEN-FLUSHOUT    | 01 57 19 | EA | SHM 1         | 7    | 0 | 420 | 0/2 | Air quality during the work; building aired out before use, per air handler, power apart | building flush-out
+* GEN-AIRTEST     | 01 57 19 | EA | -             | 0    | 0 | 900 | 0/2 | Air quality during the work; air sample with lab report before use, per place | indoor air test
+# Air quality during the work | GEN-IAQPLAN, GEN-DUCTCOVER, GEN-TEMPFILTER, GEN-FLUSHOUT, GEN-AIRTEST
+* GEN-ENERGYMODEL | 01 81 13 | EA | -             | 0    | 0 | 6500 | 1/4 | Energy study; one design option modeled and priced over its life, an allowance until a quote replaces it | energy model;life cycle cost
+* GEN-ORIGIN      | 01 33 00 | EA | MGR 1         | 1.5  | 0 | 0   | 0/0 | Submittals; proof of origin collected for one product | buy american paperwork;domestic content
++ Layout, permits, testing and closeout | GEN-ENERGYMODEL, GEN-ORIGIN
+* GEN-QCMGR       | 01 45 00 | WK | SUP 1         | 40   | 0 | 60  | 0/0 | Field staff; quality manager with no second duty, per week | quality control manager
+* GEN-SAFEMGR     | 01 35 29 | WK | SUP 1         | 40   | 0 | 60  | 0/0 | Field staff; safety officer on site full time, per week | site safety officer
+* GEN-LODGING     | 01 31 00 | DAY | -            | 0    | 0 | 180 | 0/0 | Crew from outside; lodging and meals, one worker, per day | per diem;subsistence
++ Staff | GEN-QCMGR, GEN-SAFEMGR, GEN-LODGING
+* GEN-BADGE       | 01 35 53 | EA | LAB 1         | 3    | 0 | 45  | 0/1 | Site access; one worker's pass, papers and briefing | badging;base access pass
+* GEN-GATETIME    | 01 35 53 | DAY | LAB 1        | 3    | 0 | 0   | 0/0 | Site access; crew time lost at a guarded gate, crew of six, per day | gate delay
+* GEN-SHUTTLE     | 01 55 00 | DAY | LAB 1        | 3    | 190 | 0 | 0/0 | Site access; shuttle van from a far parking lot, per day | worker shuttle
+# Site access | GEN-BADGE, GEN-GATETIME, GEN-SHUTTLE
+n Whether the owner asks for a quality manager or a safety officer with no other duty: it adds a full salary for the whole job.

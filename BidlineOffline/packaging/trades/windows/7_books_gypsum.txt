@@ -1,0 +1,47 @@
+// Drywall, plaster, underlayment and ceiling items from the book round of Dec 24 2026: the Gypsum Construction Handbook, 7th edition
+// (BidLine's library notes GC01 to GC26). The handbook gives methods and materials but no hours and no prices.
+// Hours are BidLine's own task build-ups; materials are 2026 starter assumptions to replace with quotes. Every quantity is typed:
+// nothing here is added to a bid until a quantity is entered.
+@ 09-drywall
+// Trim and joints (GC02, GC05, GC09, GC23). Bead: one finisher sets and coats about 40 LF an hour over three passes.
+* DRY-BEAD     | 09 29 00 | LF | DRY 1         | 0.025 | 0    | 0.45 | 0/1 | Gypsum board trim; corner bead at an outside corner, set and three coats | corner bead;outside corner
+* DRY-TRIM     | 09 29 00 | LF | DRY 1         | 0.03  | 0    | 0.55 | 0/1 | Gypsum board trim; edge trim at an exposed board edge, J, L or reveal | j bead;l bead;casing bead;reveal trim
+* DRY-CJ       | 09 29 00 | LF | DRY 1         | 0.05  | 0    | 1.6  | 0/2 | Gypsum board trim; control joint, with board and framing broken behind it | control joint;expansion joint drywall
+* DRY-RC       | 09 22 16 | LF | DRY 1         | 0.012 | 0    | 0.55 | 0/1 | Metal framing accessories; resilient channel, screw attached | resilient channel;rc channel;sound channel
+// Board work the standard partition items do not cover (GC07, GC09, GC10, GC17)
+* DRY-CURVE    | 09 29 00 | SF | DRY 1         | 0.03  | 0    | 0.6  | 0/2 | Gypsum board adders; curved wall, bent runners, studs about 6 in apart, flexible or wetted board | curved wall;radius wall
+* DRY-L1       | 09 29 00 | SF | DRY 1         | 0.012 | 0    | 0.5  | 0/1 | Gypsum board, hung and fire-taped only; above ceilings or behind tile, finish level 1 or 2 | fire tape;level 1;level 2
+* DRY-TEXTURE  | 09 29 00 | SF | DRY 1         | 0.006 | 0.03 | 0.15 | 0/1 | Gypsum board finish; sprayed or rolled texture, with primer | texture;knockdown;orange peel
+* DRY-OVERLAY  | 09 29 00 | SF | DRY 1         | 0.028 | 0    | 0.55 | 0/1 | Gypsum board over old walls or ceilings; 1/4 or 3/8 in, finished, boxes and trim extended | overlay board;laminate over plaster
+* DRY-SEPWALL  | 09 21 16 | SF | DRY 1         | 0.06  | 0    | 4.2  | 1/3 | Area separation wall, 2 hour; two 1 in liner panels in H studs, with runners and breakaway clips | townhouse separation wall;area separation wall;shaft liner wall
+// Handling (GC21, GC25). Price these lines only when the hang rate above does not already carry stocking and scrap.
+* DRY-STOCK    | 09 29 00 | SF | LAB 1         | 0.002 | 0.03 | 0    | 0/0 | Gypsum board handling; stocking by hand, hoist or boom truck, per SF of board | stocking;board delivery
+* DRY-SCRAP    | 09 29 00 | SF | LAB 1         | 0.0015 | 0.02 | 0.04 | 0/0 | Gypsum board handling; scrap-out and haul of offcuts, per SF of board | scrap out;drywall scrap
+// Plaster (GC11, GC12, GC13). Plasterers are priced at the drywall craft wage until a plasterer's wage is entered.
+* PLAS-VEN1    | 09 26 13 | SF | DRY 1         | 0.03  | 0    | 0.95 | 0/2 | Veneer plaster; one coat, about 1/16 in, on veneer base, base included | veneer plaster;skim coat plaster;blueboard
+* PLAS-VEN2    | 09 26 13 | SF | DRY 1         | 0.042 | 0    | 1.15 | 0/2 | Veneer plaster; two coat, about 3/32 in or more, on veneer base, base included | two coat veneer
+* PLAS-GYP3    | 09 23 00 | SF | DRY .7 LAB .3 | 0.13  | 0.1  | 2.4  | 1/2 | Gypsum plaster; three coat on metal lath, with beads and casing | gypsum plaster;plaster on metal lath
+* PLAS-GYP2    | 09 23 00 | SF | DRY .7 LAB .3 | 0.085 | 0.1  | 1.5  | 1/2 | Gypsum plaster; two coat on gypsum lath or masonry | plaster on rock lath;two coat plaster
+d corners_n | Outside corners with bead | EA | 0 | Each one is priced for the partition height
+= DRY-BEAD | dry_bead + corners_n * part_ht
++ Metal stud partitions | DRY-RC, DRY-CURVE, DRY-SEPWALL
++ Board on wood framing | DRY-L1, DRY-OVERLAY
++ Exterior and plaster | PLAS-VEN1, PLAS-VEN2, PLAS-GYP3, PLAS-GYP2
++ Finish, patching and access | DRY-BEAD, DRY-TRIM, DRY-CJ, DRY-TEXTURE, DRY-STOCK, DRY-SCRAP
+x Heat and enclosure for joint finishing and plaster unless listed (say who provides them)
+n Stud gauge at doors: 20 gauge jambs for doors wider than about 2 ft 8 in or heavier than 100 lb, doubled at heavy doors.
+n The deflection limit by finish: tile and veneer plaster need a stiffer wall than paint, which changes the stud.
+n The finish level and tolerance standard, agreed before work starts.
+
+@ 09-flooring
+// Poured underlayment (GC25): placed by the manufacturer's licensed crew with a pump, so a quote should replace this line.
+* FLR-GYPUL    | 03 54 13 | SF | CEM .5 LAB .5 | 0.006 | 0.25 | 1.1  | 1/3 | Poured gypsum underlayment; about 3/4 in over wood subfloor, by a licensed crew | gypsum underlayment;gypcrete;floor underlayment poured
++ Preparation, testing and protection | FLR-GYPUL
+
+@ 09-ceilings
+// Ceilings (GC14, GC15)
+* CLG-EXT      | 09 51 00 | SF | DRY 1         | 0.03  | 0    | 5.5  | 2/5 | Acoustical ceiling; exterior or wet area, corrosion-resistant grid, compression posts and hold-down clips | exterior ceiling;soffit lay-in;wet area ceiling
+* CLG-HANGER   | 09 53 00 | EA | DRY 1         | 0.15  | 0    | 1.2  | 0/0 | Ceiling suspension; extra hanger wire at a light, diffuser or heavy item | hanger wire;fixture wire
+* CLG-FIRE     | 09 51 00 | SF | DRY 1         | 0.004 | 0    | 0.9  | 1/3 | Acoustical ceiling adders; fire-rated design, rated grid and tile, clips and fixture protection | fire rated ceiling;rated ceiling
++ Tile and grid | CLG-EXT, CLG-FIRE
++ Bracing | CLG-HANGER

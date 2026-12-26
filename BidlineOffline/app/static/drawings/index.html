@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make drawings · Bidline</title>
+<link rel="icon" href="/static/bidline.ico">
+<link rel="stylesheet" href="/static/shell/shell.css">
+<link rel="stylesheet" href="drawings.css">
+</head>
+<body class="sh">
+<div id="app">
+  <header class="top">
+    <a class="back" id="back" href="/" title="Back to the project"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg>BidLine</a>
+    <div class="nm"><b id="pname">Make drawings</b><span id="sub" role="status">Loading</span></div>
+    <button class="tb" id="model">Edit the building</button>
+    <a class="tb main" id="pdf" hidden>Download PDF</a>
+  </header>
+  <main>
+    <form class="left" id="brief" aria-label="What to draw"></form>
+    <section class="mid" aria-label="Drawing sheets">
+      <div class="tabs" id="tabs" role="tablist"></div>
+      <div class="view" id="view" tabindex="0" aria-label="Sheet"></div>
+      <div class="bar" id="bar"></div>
+    </section>
+    <aside class="right" id="right" aria-label="Checks, corrections and learning"></aside>
+  </main>
+</div>
+<dialog id="dlg"></dialog>
+<input type="file" id="file" accept=".pdf" hidden>
+<div id="toast" hidden role="alert"></div>
+<script src="app.js"></script>
+</body>
+</html>

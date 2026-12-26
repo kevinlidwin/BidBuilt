@@ -1,0 +1,708 @@
+{
+ "_note": "Starter union / prevailing rates. Import current determinations in the program (Labor rates).",
+ "determinations": [
+  {
+   "id": "BL-WALLS-NYC",
+   "title": "New York City (5 boroughs): union rates from the wall estimator",
+   "state": "NY",
+   "counties": [
+    "New York",
+    "Kings",
+    "Queens",
+    "Bronx",
+    "Richmond"
+   ],
+   "types": [
+    "Heavy",
+    "Highway"
+   ],
+   "effective": "2026-07-01",
+   "source": "SRC-BL-WALLS: Labor Rates, section B (knowledge records LR-NYC-*)",
+   "origin": "starter",
+   "note": "Union journeyworker wage + fringe for the wall estimator's trades, with the workbook's confidence on each row. Unverified: check against the current determination or CBA. All eight rates are cited to the NYC Comptroller's schedule for July 2026 to June 2027.",
+   "classes": [
+    {
+     "name": "Laborers Local 731 - Laborer, heavy & highway",
+     "base": 46.6,
+     "fringe": 57.77,
+     "crafts": [
+      "LAB"
+     ],
+     "confidence": "High",
+     "ref": "LR-NYC-LAB"
+    },
+    {
+     "name": "IUOE Local 14 - Operating Engineer II (backhoes/shovels)",
+     "base": 98.67,
+     "fringe": 40.4,
+     "crafts": [
+      "OPE"
+     ],
+     "confidence": "High",
+     "ref": "LR-NYC-OPX"
+    },
+    {
+     "name": "IUOE Local 14 - Operating Engineer, Concrete I (cranes)",
+     "base": 98.93,
+     "fringe": 40.4,
+     "crafts": [
+      "OPC"
+     ],
+     "confidence": "High",
+     "ref": "LR-NYC-OPC"
+    },
+    {
+     "name": "Carpenters - heavy construction work",
+     "base": 62.59,
+     "fringe": 57.84,
+     "crafts": [
+      "CAR"
+     ],
+     "confidence": "High",
+     "ref": "LR-NYC-CAR"
+    },
+    {
+     "name": "OPCMIA Local 780 - Cement Mason",
+     "base": 59.87,
+     "fringe": 34.76,
+     "crafts": [
+      "CEM"
+     ],
+     "confidence": "High",
+     "ref": "LR-NYC-CEM"
+    },
+    {
+     "name": "Metallic Lathers Local 46 - reinforcing",
+     "base": 47.85,
+     "fringe": 57.11,
+     "crafts": [
+      "IRW"
+     ],
+     "confidence": "High",
+     "ref": "LR-NYC-IRW"
+    },
+    {
+     "name": "Dockbuilders Local 1556 - dockbuilder / pile driver",
+     "base": 62.59,
+     "fringe": 57.84,
+     "crafts": [
+      "PDR"
+     ],
+     "confidence": "High",
+     "ref": "LR-NYC-PDR"
+    },
+    {
+     "name": "Teamsters Local 282 - dump truck",
+     "base": 47.07,
+     "fringe": 61.15,
+     "crafts": [
+      "TMS"
+     ],
+     "confidence": "High",
+     "ref": "LR-NYC-TMS"
+    }
+   ]
+  },
+  {
+   "id": "BL-WALLS-NNJ",
+   "title": "North New Jersey: union rates from the wall estimator",
+   "state": "NJ",
+   "counties": [],
+   "types": [
+    "Heavy",
+    "Highway"
+   ],
+   "effective": "2026-03-01",
+   "source": "SRC-BL-WALLS: Labor Rates, section B (knowledge records LR-NNJ-*)",
+   "origin": "starter",
+   "note": "Union journeyworker wage + fringe for the wall estimator's trades, with the workbook's confidence on each row. Unverified: check against the current determination or CBA. Counties are not set: add them, or pick this set on the project. Seven of the eight rates are from the unions' 2026 wage sheets; the cement mason rate is the January 2026 federal one.",
+   "classes": [
+    {
+     "name": "Laborers (basic rate) - Locals 172/472",
+     "base": 52.7,
+     "fringe": 40.63,
+     "crafts": [
+      "LAB"
+     ],
+     "confidence": "High",
+     "ref": "LR-NNJ-LAB"
+    },
+    {
+     "name": "IUOE Local 825 - Class A (excavators; smaller loaders and backhoes are Class B, $1.59 less)",
+     "base": 63.22,
+     "fringe": 42.45,
+     "crafts": [
+      "OPE"
+     ],
+     "confidence": "Medium",
+     "ref": "LR-NNJ-OPX"
+    },
+    {
+     "name": "IUOE Local 825 - Class A (cranes/drills)",
+     "base": 63.22,
+     "fringe": 42.45,
+     "crafts": [
+      "OPC"
+     ],
+     "confidence": "High",
+     "ref": "LR-NNJ-OPC"
+    },
+    {
+     "name": "Carpenters (EASRCC)",
+     "base": 58.52,
+     "fringe": 35.25,
+     "crafts": [
+      "CAR"
+     ],
+     "confidence": "High",
+     "ref": "LR-NNJ-CAR"
+    },
+    {
+     "name": "BAC - Cement Mason",
+     "base": 49.6,
+     "fringe": 37.96,
+     "crafts": [
+      "CEM"
+     ],
+     "confidence": "Medium",
+     "ref": "LR-NNJ-CEM"
+    },
+    {
+     "name": "Ironworkers Local 11 - reinforcing",
+     "base": 51.14,
+     "fringe": 53.17,
+     "crafts": [
+      "IRW"
+     ],
+     "confidence": "High",
+     "ref": "LR-NNJ-IRW"
+    },
+    {
+     "name": "Dock Builders & Piledrivermen - Local 1556",
+     "base": 55.23,
+     "fringe": 54.49,
+     "crafts": [
+      "PDR"
+     ],
+     "confidence": "High",
+     "ref": "LR-NNJ-PDR"
+    },
+    {
+     "name": "Teamsters Local 408 - winch trailer driver",
+     "base": 47.61,
+     "fringe": 47.16,
+     "crafts": [
+      "TMS"
+     ],
+     "confidence": "Medium",
+     "ref": "LR-NNJ-TMS"
+    }
+   ]
+  },
+  {
+   "id": "BL-WALLS-BOS",
+   "title": "Boston Metro (MA Zone 1): union rates from the wall estimator",
+   "state": "MA",
+   "counties": [],
+   "types": [
+    "Heavy",
+    "Highway"
+   ],
+   "effective": "2026-12-01",
+   "source": "SRC-BL-WALLS: Labor Rates, section B (knowledge records LR-BOS-*)",
+   "origin": "starter",
+   "note": "Union journeyworker wage + fringe for the wall estimator's trades, with the workbook's confidence on each row. Unverified: check against the current determination or CBA. Counties are not set: add them, or pick this set on the project. From the state schedule issued in July 2026, at the steps in force in December 2026. The federal ironworker rate is higher.",
+   "classes": [
+    {
+     "name": "Laborers Zone 1 - heavy & highway",
+     "base": 50.75,
+     "fringe": 30.3,
+     "crafts": [
+      "LAB"
+     ],
+     "confidence": "High",
+     "ref": "LR-BOS-LAB"
+    },
+    {
+     "name": "IUOE Local 4 - backhoe / front-end loader",
+     "base": 60.83,
+     "fringe": 33.65,
+     "crafts": [
+      "OPE"
+     ],
+     "confidence": "High",
+     "ref": "LR-BOS-OPX"
+    },
+    {
+     "name": "IUOE Local 4 - hoisting engineer / cranes",
+     "base": 60.83,
+     "fringe": 33.65,
+     "crafts": [
+      "OPC"
+     ],
+     "confidence": "High",
+     "ref": "LR-BOS-OPC"
+    },
+    {
+     "name": "Carpenters Zone 1 (Metro Boston)",
+     "base": 63.69,
+     "fringe": 30.55,
+     "crafts": [
+      "CAR"
+     ],
+     "confidence": "High",
+     "ref": "LR-BOS-CAR"
+    },
+    {
+     "name": "Cement Masonry/Plastering Local 534 Zone 1",
+     "base": 54.49,
+     "fringe": 39.36,
+     "crafts": [
+      "CEM"
+     ],
+     "confidence": "High",
+     "ref": "LR-BOS-CEM"
+    },
+    {
+     "name": "Ironworkers Local 7 (Boston area)",
+     "base": 58.65,
+     "fringe": 37.0,
+     "crafts": [
+      "IRW"
+     ],
+     "confidence": "Medium",
+     "ref": "LR-BOS-IRW"
+    },
+    {
+     "name": "Pile Drivers Local 56 Zone 1",
+     "base": 55.79,
+     "fringe": 34.37,
+     "crafts": [
+      "PDR"
+     ],
+     "confidence": "Medium",
+     "ref": "LR-BOS-PDR"
+    },
+    {
+     "name": "Teamsters JC 10 Zone A - 3-axle equipment driver",
+     "base": 43.12,
+     "fringe": 39.43,
+     "crafts": [
+      "TMS"
+     ],
+     "confidence": "High",
+     "ref": "LR-BOS-TMS"
+    }
+   ]
+  },
+  {
+   "id": "BL-WALLS-CHI",
+   "title": "Chicago (Cook County): union rates from the wall estimator",
+   "state": "IL",
+   "counties": [
+    "Cook"
+   ],
+   "types": [
+    "Heavy",
+    "Highway"
+   ],
+   "effective": "2026-11-18",
+   "source": "SRC-BL-WALLS: Labor Rates, section B (knowledge records LR-CHI-*)",
+   "origin": "starter",
+   "note": "Union journeyworker wage + fringe for the wall estimator's trades, with the workbook's confidence on each row. Unverified: check against the current determination or CBA. From the Illinois Department of Labor's Cook County list of November 18, 2026. Federal rates for laborers and ironworkers are lower.",
+   "classes": [
+    {
+     "name": "Laborers",
+     "base": 53.0,
+     "fringe": 39.11,
+     "crafts": [
+      "LAB"
+     ],
+     "confidence": "High",
+     "ref": "LR-CHI-LAB"
+    },
+    {
+     "name": "IUOE Local 150 - highway class 2",
+     "base": 66.45,
+     "fringe": 53.05,
+     "crafts": [
+      "OPE"
+     ],
+     "confidence": "High",
+     "ref": "LR-CHI-OPX"
+    },
+    {
+     "name": "IUOE Local 150 - highway class 1",
+     "base": 67.0,
+     "fringe": 53.05,
+     "crafts": [
+      "OPC"
+     ],
+     "confidence": "High",
+     "ref": "LR-CHI-OPC"
+    },
+    {
+     "name": "Carpenters",
+     "base": 58.51,
+     "fringe": 46.82,
+     "crafts": [
+      "CAR"
+     ],
+     "confidence": "High",
+     "ref": "LR-CHI-CAR"
+    },
+    {
+     "name": "Cement Mason / concrete finisher",
+     "base": 57.1,
+     "fringe": 43.75,
+     "crafts": [
+      "CEM"
+     ],
+     "confidence": "High",
+     "ref": "LR-CHI-CEM"
+    },
+    {
+     "name": "Ironworkers - structural & reinforcing",
+     "base": 64.19,
+     "fringe": 48.84,
+     "crafts": [
+      "IRW",
+      "IRS"
+     ],
+     "confidence": "High",
+     "ref": "LR-CHI-IRW"
+    },
+    {
+     "name": "Pile driver (carpenter classification)",
+     "base": 58.51,
+     "fringe": 46.82,
+     "crafts": [
+      "PDR"
+     ],
+     "confidence": "High",
+     "ref": "LR-CHI-PDR"
+    },
+    {
+     "name": "Truck driver - 2 or 3 axles",
+     "base": 47.55,
+     "fringe": 30.19,
+     "crafts": [
+      "TMS"
+     ],
+     "confidence": "High",
+     "ref": "LR-CHI-TMS"
+    }
+   ]
+  },
+  {
+   "id": "BL-WALLS-SEA",
+   "title": "Seattle (King County): union rates from the wall estimator",
+   "state": "WA",
+   "counties": [
+    "King"
+   ],
+   "types": [
+    "Heavy",
+    "Highway"
+   ],
+   "effective": "2026-06-01",
+   "source": "SRC-BL-WALLS: Labor Rates, section B (knowledge records LR-SEA-*)",
+   "origin": "starter",
+   "note": "Union journeyworker wage + fringe for the wall estimator's trades, with the workbook's confidence on each row. Unverified: check against the current determination or CBA. From the December 2026 federal rates for King County and the 2026 union and contractors' association wage sheets.",
+   "classes": [
+    {
+     "name": "Laborers Local 242 - general laborer (Zone 1, Gr 3)",
+     "base": 52.92,
+     "fringe": 16.7,
+     "crafts": [
+      "LAB"
+     ],
+     "confidence": "High",
+     "ref": "LR-SEA-LAB"
+    },
+    {
+     "name": "IUOE Local 302 - Group 1 (excavator 30-50 t)",
+     "base": 65.36,
+     "fringe": 30.2,
+     "crafts": [
+      "OPE"
+     ],
+     "confidence": "High",
+     "ref": "LR-SEA-OPX"
+    },
+    {
+     "name": "IUOE Local 302 - Group 1 (crane 45-99 t)",
+     "base": 65.36,
+     "fringe": 30.2,
+     "crafts": [
+      "OPC"
+     ],
+     "confidence": "High",
+     "ref": "LR-SEA-OPC"
+    },
+    {
+     "name": "Carpenters - King/Kitsap",
+     "base": 64.32,
+     "fringe": 20.63,
+     "crafts": [
+      "CAR"
+     ],
+     "confidence": "High",
+     "ref": "LR-SEA-CAR"
+    },
+    {
+     "name": "Cement Mason Local 528",
+     "base": 60.16,
+     "fringe": 24.52,
+     "crafts": [
+      "CEM"
+     ],
+     "confidence": "High",
+     "ref": "LR-SEA-CEM"
+    },
+    {
+     "name": "Ironworkers Local 86",
+     "base": 59.93,
+     "fringe": 34.89,
+     "crafts": [
+      "IRW"
+     ],
+     "confidence": "Medium",
+     "ref": "LR-SEA-IRW"
+    },
+    {
+     "name": "Piledriver (CARP0196)",
+     "base": 65.53,
+     "fringe": 19.13,
+     "crafts": [
+      "PDR"
+     ],
+     "confidence": "Medium",
+     "ref": "LR-SEA-PDR"
+    },
+    {
+     "name": "Teamsters Local 174 - dump <16 yd (Zone A Gr 2)",
+     "base": 57.59,
+     "fringe": 28.52,
+     "crafts": [
+      "TMS"
+     ],
+     "confidence": "Medium",
+     "ref": "LR-SEA-TMS"
+    }
+   ]
+  },
+  {
+   "id": "BL-BLDG-NNJ",
+   "title": "North New Jersey: building trades",
+   "state": "NJ",
+   "counties": [
+    "Bergen",
+    "Essex",
+    "Hudson",
+    "Passaic",
+    "Morris",
+    "Union"
+   ],
+   "types": [
+    "Building"
+   ],
+   "effective": "2026-01-30",
+   "source": "Federal wage determinations NJ20260002 and NJ20260035, published January 30 2026, read from a copy",
+   "origin": "starter",
+   "note": "Journeyworker wage + fringe for the building trades. Unverified. The glazier rate is from a New Jersey state sheet for Union County, effective May 2024, and may be a step behind. The electrician rate is the Bergen, Essex and Hudson group's; the plumber and sheet metal rates are from the Mercer County sheet. Check against your own union sheets, and edit the counties to suit. Other trades are priced as before. To price a project without these rates, switch prevailing-wage rates off on the project.",
+   "classes": [
+    {
+     "name": "Electrician",
+     "base": 62.9,
+     "fringe": 62.5,
+     "crafts": [
+      "ELE"
+     ],
+     "confidence": "Medium",
+     "ref": "NJ20260002"
+    },
+    {
+     "name": "Plumber and pipefitter",
+     "base": 59.57,
+     "fringe": 46.45,
+     "crafts": [
+      "PLU"
+     ],
+     "confidence": "Low",
+     "ref": "NJ20260035"
+    },
+    {
+     "name": "Sheet metal worker",
+     "base": 59.08,
+     "fringe": 47.06,
+     "crafts": [
+      "SHM"
+     ],
+     "confidence": "Low",
+     "ref": "NJ20260035"
+    },
+    {
+     "name": "Laborers (basic rate) - Locals 172/472",
+     "base": 52.7,
+     "fringe": 40.63,
+     "crafts": [
+      "LAB"
+     ],
+     "confidence": "High",
+     "ref": "LR-NNJ-LAB"
+    },
+    {
+     "name": "IUOE Local 825 - Class A (excavators; smaller loaders and backhoes are Class B, $1.59 less)",
+     "base": 63.22,
+     "fringe": 42.45,
+     "crafts": [
+      "OPE"
+     ],
+     "confidence": "Medium",
+     "ref": "LR-NNJ-OPX"
+    },
+    {
+     "name": "IUOE Local 825 - Class A (cranes/drills)",
+     "base": 63.22,
+     "fringe": 42.45,
+     "crafts": [
+      "OPC"
+     ],
+     "confidence": "High",
+     "ref": "LR-NNJ-OPC"
+    },
+    {
+     "name": "Carpenters (EASRCC)",
+     "base": 58.52,
+     "fringe": 35.25,
+     "crafts": [
+      "CAR"
+     ],
+     "confidence": "High",
+     "ref": "LR-NNJ-CAR"
+    },
+    {
+     "name": "BAC - Cement Mason",
+     "base": 49.6,
+     "fringe": 37.96,
+     "crafts": [
+      "CEM"
+     ],
+     "confidence": "Medium",
+     "ref": "LR-NNJ-CEM"
+    },
+    {
+     "name": "Ironworkers Local 11 - reinforcing",
+     "base": 51.14,
+     "fringe": 53.17,
+     "crafts": [
+      "IRW"
+     ],
+     "confidence": "High",
+     "ref": "LR-NNJ-IRW"
+    },
+    {
+     "name": "Teamsters Local 408 - winch trailer driver",
+     "base": 47.61,
+     "fringe": 47.16,
+     "crafts": [
+      "TMS"
+     ],
+     "confidence": "Medium",
+     "ref": "LR-NNJ-TMS"
+    },
+    {
+     "name": "Carpenter: drywall hanging and acoustical ceilings",
+     "base": 58.52,
+     "fringe": 35.25,
+     "crafts": [
+      "DRY"
+     ],
+     "confidence": "Medium",
+     "ref": "LR-NNJ-CAR"
+    },
+    {
+     "name": "Bricklayer",
+     "base": 49.6,
+     "fringe": 37.96,
+     "crafts": [
+      "BRK"
+     ],
+     "confidence": "Low",
+     "ref": "NJ20260002"
+    },
+    {
+     "name": "Painter",
+     "base": 45.55,
+     "fringe": 29.86,
+     "crafts": [
+      "PNT"
+     ],
+     "confidence": "Low",
+     "ref": "NJ20260002"
+    },
+    {
+     "name": "Ironworker, structural",
+     "base": 52.24,
+     "fringe": 50.32,
+     "crafts": [
+      "IRS"
+     ],
+     "confidence": "Low",
+     "ref": "NJ20260036"
+    },
+    {
+     "name": "Soft floor layer",
+     "base": 57.42,
+     "fringe": 34.02,
+     "crafts": [
+      "FLR"
+     ],
+     "confidence": "Low",
+     "ref": "NJ20260031"
+    },
+    {
+     "name": "Roofer",
+     "base": 44.52,
+     "fringe": 32.25,
+     "crafts": [
+      "ROF"
+     ],
+     "confidence": "Low",
+     "ref": "NJ20260036"
+    },
+    {
+     "name": "Insulator, mechanical systems",
+     "base": 51.74,
+     "fringe": 46.2,
+     "crafts": [
+      "INS"
+     ],
+     "confidence": "Low",
+     "ref": "NJ20260036"
+    },
+    {
+     "name": "Elevator mechanic",
+     "base": 71.85,
+     "fringe": 38.43,
+     "crafts": [
+      "ELV"
+     ],
+     "confidence": "Low",
+     "ref": "NJ20260035"
+    },
+    {
+     "name": "Glazier",
+     "base": 51.43,
+     "fringe": 31.74,
+     "crafts": [
+      "GLZ"
+     ],
+     "confidence": "Low",
+     "ref": "NJ-STATE-UNION-2025"
+    }
+   ]
+  }
+ ]
+}

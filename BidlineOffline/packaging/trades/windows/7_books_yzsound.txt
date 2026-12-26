@@ -1,0 +1,92 @@
+// Items from the telephone, data and noise round of Dec 25 2026: free federal building criteria and the federal noise and vibration
+// manual (BidLine's library notes UC, LN). The notes give kinds of work, not hours or prices: hours are BidLine's own task build-ups
+// and materials are 2026 starter assumptions to replace with quotes (change list section 291). Every quantity is typed.
+@ 01-general
+// LN13, LN15
+* HV-NOISETEST   | 01 45 00 | EA  | -             | 0     | 0    | 2200 | 1/3 | Noise reading of machines; by band, on and off, one visit with report | sound level test;equipment noise test
++ Layout, permits, testing and closeout | HV-NOISETEST
+
+@ 03-concrete
+// LN08
+* CONC-FLOATFLR  | 03 30 00 | SF  | CEM .4 LAB .4 CAR .2 | 0.12 | 0.4 | 13.5 | 4/8 | Floating floor; 4 in slab on soft blocks with a 2 in gap, edge strips and drains | floating slab;isolated floor
++ Slabs | CONC-FLOATFLR
+
+@ 08-openings
+// LN07
+* DOOR-SEALSND   | 08 71 00 | EA  | CAR 1         | 2.2   | 0    | 310  | 2/4 | Door hardware; sound seals on one door, tubes at the frame and half round sill | acoustic door seals
++ Hardware | DOOR-SEALSND
+
+@ 08-glazing
+// LN07
+* GLZ-SECOND     | 08 87 00 | SF  | GLZ 1         | 0.28  | 0    | 34   | 3/6 | Second window inside an old one; laminated pane, 2 in or more behind the glass | interior storm window;sound window
++ Perimeter, trim and glass | GLZ-SECOND
+
+@ 09-drywall
+// LN05, LN08
+* DRY-DBLSTUD    | 09 21 16 | SF  | DRY 1         | 0.2   | 0    | 6.6  | 1/2 | Sound wall; two rows of studs, two layers a side and a thick blanket | double stud wall;staggered stud wall
++ Metal stud partitions | DRY-DBLSTUD
+* CLG-ISOLHUNG   | 09 22 26 | SF  | DRY 1         | 0.17  | 0.15 | 7.8  | 2/5 | Sound ceiling; two layers of board on spring hangers, edges caulked | isolated ceiling;resilient hung ceiling
++ Ceilings and soffits | CLG-ISOLHUNG
+
+@ 09-ceilings
+// LN09
+* CLG-PLENBARR   | 09 53 00 | SF  | CAR 1         | 0.05  | 0    | 4.6  | 1/3 | Barrier above a ceiling; loaded sheet from the wall top to the deck | plenum barrier
++ Specialty ceilings | CLG-PLENBARR
+
+@ 23-hvac
+// LN11, LN12, LN17, LN20, LN21
+* HV-SCREEN      | 23 05 48 | SF  | IRS .7 LAB .3 | 0.12  | 1.2  | 29   | 6/12 | Noise screen at outdoor machines; steel posts and solid sound panels, footings priced apart | equipment sound wall;chiller screen
+* HV-LOUVERSND   | 23 33 00 | SF  | SHM 1         | 0.45  | 0.5  | 92   | 6/12 | Duct accessories; sound louver, thick blades with filling | acoustic louver
+* HV-LAG         | 23 07 13 | SF  | INS 1         | 0.09  | 0    | 6.8  | 1/3 | Duct wrapped against noise; 1 to 2 in of glass fiber and loaded sheet | duct lagging;acoustic lagging
+* HV-INERTIA     | 23 05 48 | EA  | PLU .6 CEM .4 | 9     | 40   | 1350 | 4/8 | Vibration isolation, HVAC; heavy base for a pump, frame with springs filled with concrete | inertia base
+* HV-PADS        | 23 05 48 | EA  | SHM 1         | 0.7   | 0    | 55   | 1/2 | Vibration isolation, HVAC; ribbed rubber pads under one unit, set of four | neoprene pads
+# Noise and vibration | HV-SCREEN, HV-LOUVERSND, HV-LAG, HV-INERTIA, HV-PADS
+n Whether the town limits noise at the lot line: outdoor machines may need a screen or a quieter unit.
+
+@ 26-electrical
+// LN25
+* EL-GENMUFF     | 26 32 13 | EA  | PLU .7 INS .3 | 9     | 0    | 2400 | 4/8 | Generators; better exhaust muffler, wrapped, with flexible piece, adder | critical grade silencer;generator silencer
++ Equipment, standby power and renewables | EL-GENMUFF
+
+@ 27-communications
+// UC02, UC03, UC04, UC05, UC06, UC28
+* COM-CABINET    | 27 11 00 | EA  | ELE 1         | 4     | 0    | 850  | 2/4 | Communications room; wall or floor cabinet with mesh door, for a small building | network cabinet
+* COM-VERTMGR    | 27 11 00 | EA  | ELE 1         | 1.6   | 0    | 420  | 2/4 | Communications room; vertical cable manager, 6 to 10 in wide, full height | vertical cable manager
+* COM-BACKBOARD  | 27 11 00 | EA  | CAR 1         | 1     | 0    | 78   | 0/1 | Communications room; fire treated plywood, one 4 x 8 ft sheet, painted with the stamp masked | telephone backboard
+* COM-PROTECT    | 27 11 00 | EA  | ELE 1         | 4     | 0    | 480  | 2/4 | Communications room; surge protector block for entering copper pairs, about 25 pair | building entrance protector
+* COM-PDU        | 27 11 00 | EA  | ELE 1         | 1     | 0    | 650  | 2/4 | Communications room; power strip for a rack, metered, set and plugged | rack power strip
+* COM-LEAKPAN    | 27 11 00 | EA  | PLU .7 ELE .3 | 4     | 0    | 330  | 1/3 | Communications room; drip pan under a pipe with drain and leak alarm | pipe drip pan
++ Closets and racks | COM-CABINET, COM-VERTMGR, COM-BACKBOARD, COM-PROTECT, COM-PDU, COM-LEAKPAN
+// UC08, UC11, UC22
+* COM-INNERDUCT  | 27 05 28 | LF  | ELE 1         | 0.015 | 0    | 0.95 | 1/2 | Communications pathways; 1 in inner duct pulled in a larger conduit | innerduct
+* COM-SPLITTER   | 27 13 23 | EA  | ELE 1         | 2.5   | 0    | 420  | 2/5 | Fiber backbone; optical splitter in a panel, tested | optical splitter
++ Backbone and pathways | COM-INNERDUCT, COM-SPLITTER
+// UC09, UC10
+* COM-ZONEBOX    | 27 15 00 | EA  | ELE 1         | 2.5   | 0    | 290  | 2/4 | Communications outlets; box above the ceiling or at a desk group, up to 12 users | consolidation point;zone enclosure
+* COM-WIFISURVEY | 27 21 33 | EA  | -             | 0     | 0    | 2400 | 1/2 | Wireless survey; signal check of one floor after the building is finished, with map | wifi survey
++ Outlets and wireless | COM-ZONEBOX, COM-WIFISURVEY
+// UC01, UC14
+* COM-RETEST     | 27 08 00 | EA  | ELE 1         | 0.2   | 0    | 1    | 0/0 | Communications testing; second test of a data run with the owner present | witness test data
+* COM-RCDD       | 27 05 00 | EA  | -             | 0     | 0    | 3200 | 2/4 | Communications records; test plan and report signed by a certified cabling designer | rcdd
++ Certification and records | COM-RETEST, COM-RCDD
+// UC17, UC18, UC21, UC25, UC26, UC27
+* COM-MH         | 33 81 26 | EA  | OPE .3 LAB .4 ELE .3 | 34 | 1700 | 9800 | 4/8 | Telephone manhole; precast, about 12 x 6 x 7 ft, set on gravel, with racks, sump, rod and cover | telecom vault;communications manhole
+* COM-OSPFIBER   | 33 82 23 | LF  | ELE 1         | 0.02  | 0.15 | 2.1  | 3/8 | Fiber cable outside; about 48 strands, pulled in duct | outside plant fiber
+* COM-OSPSPLICE  | 33 82 23 | EA  | ELE 1         | 14    | 60   | 720  | 2/4 | Fiber splice case outside; closure set and up to 48 strands fused and tested | fiber splice closure
+* COM-OSPCOPPER  | 33 82 13 | LF  | ELE 1         | 0.022 | 0.15 | 4.2  | 3/8 | Copper telephone cable outside; about 50 pair, filled, pulled in duct | outside plant copper
+* COM-AERIAL     | 33 82 23 | LF  | ELE 1         | 0.04  | 0.9  | 3    | 3/8 | Fiber cable on poles; lashed to a support wire, poles by others | aerial fiber
+* COM-POLEGUY    | 33 82 23 | EA  | ELE 1         | 3.5   | 90   | 240  | 1/3 | Pole guy and anchor; for a cable line at an end or corner | down guy
+# Outside cable and manholes | COM-MH, COM-OSPFIBER, COM-OSPSPLICE, COM-OSPCOPPER, COM-AERIAL, COM-POLEGUY
+n Who brings the telephone and fiber service to the building, and who owns the outside cable.
+
+@ 28-security
+// UC15
+* FA-ERCESTEST   | 28 46 00 | EA  | -             | 0     | 0    | 950  | 0/1 | Emergency radio test; one floor in 20 squares, with report | radio coverage test;bda test
++ Fire alarm | FA-ERCESTEST
+
+@ 33-utilities
+// UC19, UC22, UC24
+* UT-MANDREL     | 33 81 13 | EA  | ELE .5 LAB .5 | 2.4   | 0    | 28   | 0/1 | Duct proof test; plug pulled through one duct run, pull line left in and ends closed | mandrel test;duct mandrel
+* UT-POSTMARK    | 33 05 26 | EA  | LAB 1         | 0.5   | 0    | 38   | 0/1 | Route marker post; along a buried cable or pipe | pipeline marker;cable route marker
+* UT-GPR         | 02 32 19 | HR  | -             | 0     | 0    | 240  | 0/1 | Ground radar scan for buried lines; crew with report | utility locating;ground penetrating radar
++ Trench, bore and restoration | UT-MANDREL, UT-POSTMARK, UT-GPR

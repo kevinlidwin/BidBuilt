@@ -1,0 +1,241 @@
+// Items from the book round of Dec 25 2026: Walker's Building Estimator's Reference Book (BidLine's library notes WK01 to WK57).
+// The book showed which lines were missing. None of its hours, prices or wording is used: hours are BidLine's own task build-ups
+// and materials are 2026 starter assumptions to replace with quotes. Every quantity is typed: nothing here is added to a bid
+// until a quantity is entered.
+@ 01-general
+// WK18
+* GEN-HOIST     | 01 54 00 | MO  | -             | 0     | 3800 | 0    | 1/3 | Material hoist or tower; rented by the month, erected and dismantled, operator priced apart | material hoist;buck hoist;construction elevator
++ Site setup and temporary facilities | GEN-HOIST
+
+@ 02-demo
+// WK51
+* DEMO-PLASTER  | 02 41 19 | SF  | LAB 1         | 0.03  | 0.02 | 0.12 | 0/0 | Selective demolition; plaster and lath stripped to the framing or masonry, bagged and carried out | remove plaster;strip lath
+* DEMO-BRGOPEN  | 02 41 19 | EA  | CAR .5 LAB .5 | 24    | 60   | 180  | 0/1 | Opening cut in a bearing wall; needled and shored, wall removed, lintel set, jambs patched, lintel steel priced apart | bearing wall opening;new opening in wall
++ Interior | DEMO-PLASTER
++ Building and structure | DEMO-BRGOPEN
+n On remodeling work, say that what is found behind finishes is priced as an extra and that old work is matched by sample.
+
+@ 02-abatement
+// WK54
+* ABATE-ENCAP   | 02 82 00 | SF  | HAZ 1         | 0.015 | 0.1  | 0.45 | 1/3 | Asbestos encapsulation; sprayed sealer on material left in place, inside containment | encapsulate asbestos;encapsulation
++ Asbestos | ABATE-ENCAP
+
+@ 03-concrete
+// WK14 to WK20, WK33, WK53
+* FORM-BUCK     | 03 11 00 | EA  | CAR 1         | 2.5   | 0    | 45   | 0/1 | Formwork adders; opening box set in a wall form, door or window size | buck;blockout;boxout
+* FORM-REVEAL   | 03 11 00 | LF  | CAR 1         | 0.04  | 0    | 0.9  | 0/1 | Formwork adders; rustication, reveal or chamfer strip fixed in the form | rustication strip;chamfer strip;reveal strip
+* FORM-PAN      | 03 11 00 | SF  | CAR .7 LAB .3 | 0.09  | 0.15 | 2.2  | 2/4 | Formwork; pan-joist or waffle slab, pans on open centering with shores, per SF of floor | pan forms;waffle slab forms;joist pans
+* CONC-BUCKET   | 03 31 00 | CY  | LAB .8 CEM .2 | 0.55  | 1.5  | 0    | 0/0 | Concrete placing; by crane and bucket, crew and bucket only, crane time priced apart | crane and bucket;bucket pour
+* CONC-BUGGY    | 03 31 00 | CY  | LAB 1         | 0.9   | 4    | 1    | 0/0 | Concrete placing; by buggy on runways, with runways set and moved | buggy;wheeled concrete
+* CONC-ADMIX    | 03 31 00 | CY  | -             | 0     | 0    | 9    | 0/0 | Concrete adders; admixture or mix change, accelerator, high-early cement, water reducer, color or waterproofing | admixture;accelerator;high early
+* CONC-SHAKE    | 03 35 00 | SF  | CEM 1         | 0.008 | 0    | 0.55 | 0/2 | Concrete finishing; dry-shake hardener or color, broadcast and troweled in | dry shake;floor hardener
+* CONC-RUB      | 03 35 00 | SF  | CEM 1         | 0.03  | 0    | 0.08 | 0/0 | Concrete finishing; exposed walls and soffits, ties patched, fins ground, sack rubbed | rubbed finish;sack rub;patch ties
+* CONC-BOND     | 03 01 30 | SF  | LAB .5 CEM .5 | 0.012 | 0.05 | 0.4  | 0/1 | Bonding old to new concrete; surface roughened and cleaned, bonding agent applied | bonding agent;bond coat
+* CONC-BLAST    | 03 01 30 | SF  | LAB 1         | 0.012 | 0.25 | 0.1  | 0/1 | Concrete surface preparation; shot blast, abrasive blast or acid etch before a coating or topping | shot blast;acid etch;surface prep concrete
+* CONC-LWFILL   | 03 52 16 | SF  | CEM .5 LAB .5 | 0.008 | 0.3  | 1.9  | 1/3 | Lightweight insulating concrete fill on a roof deck; pumped and screeded to slope, about 3 in average | insulating concrete;lightweight roof fill
++ Forming, placing and finishing priced apart | FORM-BUCK, FORM-REVEAL, FORM-PAN, CONC-BUCKET, CONC-BUGGY
++ Finishes, pumping and weather | CONC-ADMIX, CONC-SHAKE, CONC-RUB, CONC-BOND, CONC-BLAST
++ Slabs | CONC-LWFILL
+n Who supplies winter heat and enclosure, the hoist or crane and the pump, and how many times the forms are reused.
+
+@ 04-masonry
+// WK21 to WK26, WK34, WK51
+* BRICK-BOND    | 04 21 13 | SF  | BRK 1         | 0.03  | 0    | 0.2  | 0/0 | Brick veneer adders; pattern bond, header courses, stack bond or a raked or struck joint | flemish bond;stack bond;raked joint
+* BRICK-ARCH    | 04 21 13 | LF  | BRK .7 LAB .3 | 1.2   | 0    | 14   | 0/2 | Brick arch or soldier head over an opening; centering, cut brick and added labor, per LF of opening | brick arch;soldier course head;jack arch
+* BRICK-STEP    | 04 21 13 | LF  | BRK .7 LAB .3 | 0.6   | 0    | 9    | 0/1 | Brick steps; treads and risers in mortar on a concrete base, per LF of tread | brick steps;brick stoop
+* MAS-COLOR     | 04 05 13 | SF  | -             | 0     | 0    | 0.12 | 0/1 | Masonry adders; colored mortar, per SF of wall | colored mortar;mortar color
+* MAS-FLUE      | 04 51 00 | VLF | BRK .6 LAB .4 | 1.6   | 2    | 34   | 0/2 | Chimney; brick or block with clay flue lining, one flue, per vertical foot | chimney;flue lining
+* MAS-FIREPL    | 04 57 00 | EA  | BRK .6 LAB .4 | 48    | 60   | 1500 | 1/3 | Masonry fireplace; firebox, damper, throat and hearth built in place, chimney priced by the foot | fireplace;firebox
+* MAS-CHIMREP   | 04 01 20 | VLF | BRK .6 LAB .4 | 3     | 8    | 40   | 0/1 | Masonry restoration; chimney taken down and rebuilt above the roof, with new cap | rebuild chimney;chimney repair
+* CMU-COREINS   | 04 22 00 | SF  | LAB 1         | 0.006 | 0    | 0.75 | 0/1 | Concrete block adders; loose or foamed insulation in the cores, per SF of wall | core insulation;block fill insulation
+* CMU-ARCH      | 04 22 00 | SF  | BRK 1         | 0.01  | 0    | 2.6  | 3/6 | Concrete block adders; split-face, ground-face, scored or glazed units in place of plain block | split face;ground face;architectural block
+* MAS-LINTEL-PC | 04 05 23 | LF  | BRK .5 LAB .5 | 0.15  | 0.5  | 16   | 2/4 | Precast concrete or masonry lintel; set in block or brick | precast lintel;block lintel
+* MAS-GFT       | 04 21 26 | SF  | BRK .65 LAB .35 | 0.2 | 0    | 14   | 6/10 | Structural glazed facing tile wall; shapes at base and corners counted apart | glazed tile;structural glazed tile
+* STONE-TRIM    | 04 43 00 | LF  | BRK .6 LAB .4 | 0.4   | 0.5  | 48   | 6/10 | Cut stone trim; natural stone sills, bands and copings, set with anchors and pointed | stone sill;stone coping;stone band
+* MAS-BLAST     | 04 01 20 | SF  | LAB 1         | 0.02  | 0.3  | 0.2  | 0/0 | Masonry restoration; abrasive or pressure-water cleaning of old walls, openings protected | sandblast masonry;pressure wash brick
++ Block walls | CMU-COREINS, CMU-ARCH
++ Brick and stone | BRICK-BOND, BRICK-ARCH, BRICK-STEP, MAS-FLUE, MAS-FIREPL, MAS-GFT, STONE-TRIM
++ Veneer accessories and openings | MAS-COLOR, MAS-LINTEL-PC
++ Repair, cleaning, scaffold and mock-up | MAS-CHIMREP, MAS-BLAST
+n The bond and joint, and whether scaffold above the first lift, mortar color, cleaning and winter protection are in.
+
+@ 05-metals
+// WK15, WK27, WK28, WK32
+* STL-WELD      | 05 12 00 | LF  | IRW 1         | 0.35  | 2.5  | 0.8  | 0/0 | Field welding; fillet weld to 5/16 in, per LF of weld, with welder, machine and rod | field weld;fillet weld
+* STL-PAINT     | 05 12 00 | TON | -             | 0     | 0    | 120  | 0/1 | Structural steel adders; shop finish coat or special primer in place of the standard shop primer | shop paint;special primer
+* STL-INSPECT   | 05 12 00 | DAY | -             | 0     | 0    | 950  | 0/1 | Steel inspection; shop or field visit for welds and bolts, per day | weld inspection;bolt inspection
+* STL-DECK-FORM | 05 31 00 | SF  | IRW 1         | 0.007 | 0.05 | 1.6  | 3/6 | Steel form deck; corrugated, permanent form under a slab on joists | form deck;centering deck
+* STL-DECK-CELL | 05 31 00 | SF  | IRW 1         | 0.014 | 0.15 | 7.5  | 6/10 | Steel deck; long-span or cellular floor deck | cellular deck;long span deck
+* STL-SPIRAL    | 05 71 00 | EA  | IRW 1         | 12    | 100  | 5200 | 5/9 | Spiral stair; shop built, per flight | spiral stair;circular stair
+* STL-WINGUARD  | 05 50 00 | SF  | IRW 1         | 0.2   | 0    | 28   | 3/6 | Metal fabrications; window guard or security grille, per SF of opening | window guard;security bars
++ Frame | STL-WELD, STL-PAINT, STL-INSPECT
++ Deck | STL-DECK-FORM, STL-DECK-CELL
++ Stairs, rails, ladders and platforms | STL-SPIRAL
++ Miscellaneous metals | STL-WINGUARD
+n Whether shop drawings, shop paint, inspection, field welding and the erection crane are in.
+
+@ 06-wood
+// WK29 to WK32, WK44, WK51
+* WD-BRIDGING   | 06 11 00 | LF  | CAR 1         | 0.03  | 0    | 0.6  | 0/0 | Bridging between joists; cross or solid, per LF of row | bridging;blocking between joists
+* WD-FURRING    | 06 11 00 | SF  | CAR 1         | 0.02  | 0    | 0.4  | 0/0 | Wood furring strips on masonry or concrete; pinned, shimmed true where called for | furring strips;strapping
+* WD-SLEEPER    | 06 11 00 | SF  | CAR 1         | 0.018 | 0    | 0.85 | 0/1 | Wood sleepers on a concrete slab; treated, shimmed or set in mastic, per SF of floor | sleepers;screeds wood
+* WD-TIMBER     | 06 13 00 | LF  | CAR .7 LAB .3 | 0.2   | 1    | 22   | 3/6 | Heavy timber posts and girders; set with connectors, about 8 x 8, per LF of member | heavy timber;timber post;timber girder
+* WD-PLANKDECK  | 06 15 00 | SF  | CAR 1         | 0.035 | 0    | 5.5  | 2/5 | Plank or laminated wood deck; tongue and groove, 2 to 4 in, floors or roofs | plank deck;laminated deck;timber decking
+* WD-FRT        | 06 05 73 | SF  | -             | 0     | 0    | 0.5  | 1/3 | Lumber adders; fire-retardant or preservative treatment, per SF of framed or sheathed area | fire retardant treated;frt lumber;pressure treated adder
+* WD-NAILS      | 06 05 23 | SF  | -             | 0     | 0    | 0.12 | 0/0 | Rough hardware allowance; nails, bolts, adhesive and powder fasteners, per SF of framed area | rough hardware;nails
+* WD-PORCH      | 06 20 00 | LF  | CAR 1         | 0.55  | 0    | 26   | 0/2 | Porch work; posts, rails and balusters, new or replaced, per LF of rail | porch rail;balusters
+* WD-ATTICSTAIR | 06 43 00 | EA  | CAR 1         | 4     | 0    | 260  | 0/2 | Folding attic stair; framed opening and unit set | attic stair;pull down stair
+* WD-DORMER     | 06 11 00 | EA  | CAR 1         | 36    | 40   | 900  | 0/2 | Dormer added to an existing roof; framing, sheathing and cut-in, roofing, siding and window priced apart | dormer
++ Wall framing | WD-FURRING, WD-FRT, WD-NAILS
++ Floor and roof framing | WD-BRIDGING, WD-SLEEPER, WD-TIMBER, WD-PLANKDECK, WD-DORMER
++ Trim, stairs and doors | WD-ATTICSTAIR
++ Exterior decks | WD-PORCH
+n Whether rough hardware, treated lumber and blocking for other trades are in.
+
+@ 07-roofing
+// WK29, WK35 to WK37
+* ROOF-BUR      | 07 51 00 | SF  | ROF 1         | 0.022 | 0.12 | 2.6  | 1/3 | Built-up roofing; four plies with flood coat and gravel or a cap sheet | built up roof;tar and gravel;bur
+* ROOF-ROLL     | 07 31 00 | SQ  | ROF 1         | 1.3   | 0    | 70   | 0/1 | Roll roofing; mineral surfaced, lapped and cemented | roll roofing;rolled roofing
+* ROOF-SHAKE    | 07 31 29 | SQ  | ROF 1         | 4.5   | 0    | 420  | 2/4 | Wood shingles or shakes; with starter, hips and ridge | cedar shakes;wood shingles
+* ROOF-SLATE    | 07 31 26 | SQ  | ROF 1         | 7     | 10   | 950  | 4/8 | Slate roofing; with felt, copper nails, starter and ridge | slate roof
+* ROOF-TILE     | 07 32 00 | SQ  | ROF 1         | 6     | 10   | 520  | 4/8 | Clay or concrete tile roofing; with battens, eave closure, hip and ridge pieces | clay tile roof;concrete tile roof
+* ROOF-MTLSHG   | 07 31 16 | SQ  | ROF .5 SHM .5 | 4.5   | 0    | 520  | 3/6 | Metal shingles; with trim | metal shingles
+* ROOF-CORR     | 07 41 13 | SF  | SHM .5 ROF .5 | 0.022 | 0    | 2.9  | 2/5 | Corrugated or ribbed metal roof panels on purlins; with closures and ridge | corrugated roofing;ribbed panel roof
+* ROOF-TRANSL   | 07 41 00 | SF  | SHM .5 ROF .5 | 0.03  | 0    | 4.5  | 2/5 | Translucent roof or wall panels; in a metal panel run | translucent panel;fiberglass panel;skylight panel
+* ROOF-FLATSEAM | 07 61 00 | SF  | SHM 1         | 0.12  | 0    | 14   | 3/6 | Sheet metal roofing; copper or coated steel, flat or batten seam | flat seam roof;batten seam;copper roof
+* ROOF-CANT     | 07 62 00 | LF  | ROF 1         | 0.012 | 0    | 0.7  | 0/0 | Cant strip; at walls and curbs | cant strip
++ Low-slope roof | ROOF-BUR, ROOF-CANT
++ Pitched roof | ROOF-ROLL, ROOF-SHAKE, ROOF-SLATE, ROOF-TILE, ROOF-MTLSHG, ROOF-CORR, ROOF-TRANSL, ROOF-FLATSEAM
+n That the deck is ready and dry, who cuts reglets, and whether tear-off and deck repair are in.
+
+@ 07-cladding
+// WK36
+* MTL-SIDING    | 07 46 00 | SF  | CAR 1         | 0.035 | 0    | 3.2  | 1/3 | Aluminum or steel lap siding on a house; with corners, starter and J trim | aluminum siding;steel siding
++ Siding | MTL-SIDING
+
+@ 07-insulation
+// WK34, WK51
+* INS-RADIANT   | 07 21 00 | SF  | INS 1         | 0.005 | 0    | 0.3  | 0/1 | Reflective insulation or radiant barrier; stapled to framing | radiant barrier;foil insulation
+* INS-DENSE     | 07 21 26 | SF  | INS .7 LAB .3 | 0.02  | 0.1  | 0.9  | 0/1 | Blown insulation in closed walls; holes drilled through the siding or plaster, filled and plugged | dense pack;blown in walls;drill and fill
++ Wall and attic insulation | INS-RADIANT, INS-DENSE
+
+@ 07-waterproofing
+// WK33
+* WP-REPEL      | 07 19 00 | SF  | PNT 1         | 0.005 | 0.02 | 0.35 | 0/1 | Clear water repellent on masonry or concrete; sprayed, two coats | water repellent;silane;sealer on masonry
++ Pits, interior and repair | WP-REPEL
+
+@ 08-openings
+// WK38, WK39, WK51, WK54
+* DOOR-TRANSOM  | 08 11 13 | EA  | CAR .6 GLZ .4 | 2.5   | 0    | 380  | 4/8 | Door adders; transom or sidelight frame, glazed | transom;sidelight
+* DOOR-POCKET   | 08 14 00 | EA  | CAR 1         | 4     | 0    | 420  | 1/3 | Pocket door; frame kit, door and hardware | pocket door
+* DOOR-BIFOLD   | 08 14 00 | EA  | CAR 1         | 1.5   | 0    | 210  | 0/2 | Closet door; bifold or bypass, with track and hardware | bifold;bypass door;closet door
+* DOOR-GRILLE   | 08 33 00 | EA  | IRW .7 ELE .3 | 12    | 60   | 4200 | 6/10 | Rolling grille; with guides, hood and operator | rolling grille;security grille
+* DOOR-SOUND    | 08 34 73 | EA  | CAR 1         | 6     | 0    | 3600 | 8/12 | Sound-rated door assembly; door, frame and seals as a tested unit | sound door;stc door;acoustic door
+* DOOR-REVOLVE  | 08 42 33 | EA  | -             | 0     | 0    | 65000 | 12/20 | Revolving door; set by a factory crew, a quote should replace this line | revolving door
+* DOOR-SWINGOP  | 08 71 13 | EA  | CAR .5 ELE .5 | 6     | 0    | 2600 | 3/6 | Low-energy swing door operator; with push plates, wired | door operator;ada operator;automatic door opener
+* WIN-WOOD      | 08 52 00 | EA  | CAR 1         | 2.5   | 0    | 780  | 4/8 | Wood or clad-wood window unit; set, shimmed, flashed and insulated at the perimeter | wood window;clad window
+* WIN-REPLACE   | 08 50 00 | EA  | CAR 1         | 2     | 0    | 520  | 3/6 | Replacement window in an existing frame; sash out, unit set, stops and sealant | replacement window;insert window
+* WIN-STORM     | 08 51 69 | EA  | CAR 1         | 0.75  | 0    | 160  | 2/4 | Storm window or panel; fitted to an existing opening | storm window;storm panel
+* WIN-WSTRIP    | 08 71 00 | EA  | CAR 1         | 0.8   | 0    | 14   | 0/0 | Weatherstripping an existing window or door; per opening | weatherstrip;weather stripping
++ Doors and frames | DOOR-TRANSOM, DOOR-SOUND
++ Residential doors | DOOR-POCKET, DOOR-BIFOLD
++ Overhead and specialty doors | DOOR-GRILLE, DOOR-REVOLVE
++ Hardware | DOOR-SWINGOP
+# Wood, replacement and storm windows | WIN-WOOD, WIN-REPLACE, WIN-STORM, WIN-WSTRIP
+
+@ 08-glazing
+// WK51, WK52
+* GLZ-FILM      | 08 87 00 | SF  | GLZ 1         | 0.03  | 0    | 3.2  | 0/2 | Glass film; solar or safety, applied to existing glass | window film;solar film;safety film
++ Perimeter, trim and glass | GLZ-FILM
+
+@ 09-drywall
+// WK40 to WK42. Plaster is priced at the drywall craft wage until a plasterer's wage is entered.
+* DRY-ZFURR     | 09 22 16 | SF  | DRY 1         | 0.018 | 0    | 1.5  | 0/2 | Z furring with rigid insulation on masonry or concrete; board priced apart | z furring;z channel
+* PLAS-CLG      | 09 23 00 | SF  | DRY .7 LAB .3 | 0.19  | 0.15 | 3.4  | 1/2 | Suspended lath and plaster ceiling; hangers, channels, metal lath and three coats | plaster ceiling;lath and plaster ceiling
+* PLAS-SOLID    | 09 23 00 | SF  | DRY .7 LAB .3 | 0.2   | 0.1  | 3.2  | 1/2 | Solid plaster partition; 2 in, studless or channel stud with lath | solid plaster partition;2 inch partition
+* PLAS-ACOUS    | 09 23 00 | SF  | DRY .7 LAB .3 | 0.05  | 0.1  | 1.4  | 1/3 | Acoustical plaster; sprayed or troweled on a base coat | acoustical plaster;acoustic plaster
+* PLAS-CORNICE  | 09 23 00 | LF  | DRY 1         | 0.6   | 0    | 3    | 0/1 | Plaster cornice or molding run in place; miters counted as added length | plaster cornice;run molding
+* PLAS-CEM      | 09 24 00 | SF  | DRY .7 LAB .3 | 0.12  | 0.1  | 1.9  | 0/1 | Interior portland cement plaster; on masonry or metal lath, wet rooms and wainscots | cement plaster interior;portland plaster
+* STUCCO-MAS    | 09 24 23 | SF  | DRY .6 LAB .4 | 0.09  | 0.15 | 1.3  | 0/1 | Portland cement plaster, two coat; direct on masonry or concrete | stucco on masonry;two coat stucco
++ Metal stud partitions | DRY-ZFURR
++ Exterior and plaster | PLAS-CLG, PLAS-SOLID, PLAS-ACOUS, PLAS-CORNICE, PLAS-CEM, STUCCO-MAS
+n For plaster, who gives heat, water and scaffold above a stated height.
+
+@ 09-flooring
+// WK43, WK44
+* FLR-MOSAIC    | 09 30 13 | SF  | FLR 1         | 0.11  | 0    | 6.5  | 1/3 | Ceramic mosaic tile; sheet mounted, floors or walls | mosaic tile;penny tile
+* FLR-QUARRY    | 09 30 16 | SF  | FLR 1         | 0.1   | 0    | 6    | 1/3 | Quarry tile; cove base counted apart | quarry tile
+* TILE-THRESH   | 09 30 33 | EA  | FLR 1         | 0.6   | 0    | 38   | 0/2 | Marble or stone threshold; at a door | marble threshold;saddle
+* FLR-TERR-CEM  | 09 66 13 | SF  | FLR .7 LAB .3 | 0.3   | 1    | 9    | 4/8 | Cement terrazzo; bonded or sand cushion, with divider strips, ground and polished | cement terrazzo;sand cushion terrazzo
+* BASE-TERR     | 09 66 13 | LF  | FLR 1         | 0.3   | 0.3  | 9    | 4/8 | Terrazzo cove base; poured or precast | terrazzo base
+* TERR-PRECAST  | 09 66 16 | LF  | FLR 1         | 0.35  | 0    | 48   | 6/10 | Precast terrazzo stair treads and risers; set in mortar | precast terrazzo;terrazzo treads
+* FLR-PARQUET   | 09 64 23 | SF  | FLR 1         | 0.05  | 0    | 6.5  | 2/4 | Wood parquet or block flooring; in mastic | parquet;wood block floor
+* FLR-CORK      | 09 65 00 | SF  | FLR 1         | 0.03  | 0    | 6    | 2/4 | Cork tile flooring; adhered | cork floor;cork tile
++ Tile and stone | FLR-MOSAIC, FLR-QUARRY, TILE-THRESH
++ Wood, laminate, resinous and terrazzo | FLR-TERR-CEM, FLR-PARQUET
++ Resilient and carpet | FLR-CORK
++ Base, stairs and transitions | BASE-TERR, TERR-PRECAST
+
+@ 09-ceilings
+// WK44
+* CLG-GLUE      | 09 51 00 | SF  | DRY 1         | 0.018 | 0    | 1.9  | 0/2 | Acoustical tile, 12 in; adhered or stapled to board or furring, no grid | glue up tile;stapled ceiling tile
++ Tile and grid | CLG-GLUE
+
+@ 09-painting
+// WK45, WK46, WK51
+* PNT-STRIP     | 09 91 00 | SF  | PNT 1         | 0.1   | 0.05 | 0.45 | 0/0 | Paint preparation; old paint removed by heat, chemical or scraping to bare wood, where lead is not present | strip paint;paint removal
+* PNT-STLPREP   | 09 97 00 | SF  | PNT 1         | 0.03  | 0.35 | 0.3  | 0/0 | Steel surface preparation; hand tool, power tool or abrasive blast to the grade named | blast steel;surface preparation steel;sspc
+* PNT-EXTSTAIN  | 09 93 00 | SF  | PNT 1         | 0.014 | 0    | 0.3  | 0/0 | Exterior stain; siding or shingles, two coats | exterior stain;stain siding
+* PNT-EXTTRIM   | 09 91 13 | LF  | PNT 1         | 0.03  | 0    | 0.22 | 0/0 | Exterior painting; trim, fascia, eaves and cornice, per LF | exterior trim paint;paint fascia
++ Doors, trim and wood | PNT-STRIP
++ Metal, pipe and floors | PNT-STLPREP
++ Exterior | PNT-EXTSTAIN, PNT-EXTTRIM
+n The surface preparation grade on steel.
+
+@ 10-specialties
+// WK47, WK54
+* SP-SAUNA      | 13 24 16 | EA  | CAR .6 ELE .4 | 20    | 0    | 7500 | 4/8 | Sauna room; prefabricated, with heater, wired | sauna
+* SP-COATRACK   | 10 57 00 | LF  | CAR 1         | 0.25  | 0    | 38   | 2/4 | Coat rack or hat shelf; wall mounted | coat rack;hat shelf
+* SP-SHWRSEAT   | 10 28 00 | EA  | CAR 1         | 1     | 0    | 260  | 1/3 | Toilet accessories; folding shower seat, with blocking | shower seat
++ Restrooms | SP-SHWRSEAT
++ Lockers, shelving and storage | SP-COATRACK
+# Prefabricated rooms | SP-SAUNA
+
+@ 23-hvac
+// WK49, WK50
+* HV-CONVECTOR  | 23 82 00 | EA  | PLU 1         | 4     | 0    | 780  | 3/6 | Convector or cabinet heater; hot water, with valve and connections | convector;cabinet heater
+* HV-ELFURN     | 23 54 00 | EA  | SHM .6 ELE .4 | 6     | 0    | 1300 | 1/3 | Furnace; electric, with disconnect, feeder priced with the electrical work | electric furnace
++ Heating and cooling plant | HV-CONVECTOR
++ Split, heat pump and residential | HV-ELFURN
+
+@ 26-electrical
+// WK50, WK51
+* EL-UFDUCT     | 26 05 00 | LF  | ELE 1         | 0.2   | 0    | 24   | 4/8 | Underfloor duct; with junction boxes and inserts, set before the slab | underfloor duct;floor duct
+* EL-REWIRE     | 26 05 00 | EA  | ELE 1         | 1.2   | 0    | 18   | 0/0 | Rewiring in existing conduit; old wire pulled, new wire and device, per outlet | rewire;pull new wire
++ Feeders and raceway | EL-UFDUCT
++ Devices | EL-REWIRE
+
+@ 31-earthwork
+// WK08, WK09, WK56
+* EXC-TRIM      | 31 23 00 | SF  | LAB 1         | 0.02  | 0    | 0    | 0/0 | Hand trim of footing and trench bottoms; to grade, per SF of bottom | hand trim;fine grade footing
+* SITE-TERMITE  | 31 31 16 | SF  | -             | 0     | 0    | 0.45 | 0/1 | Termite soil treatment; under slabs and along foundations, an applicator's price per SF of treated ground | termite treatment;soil poisoning
+* EARTH-HAULRD  | 31 23 00 | DAY | OPE 1         | 8     | 900  | 60   | 0/0 | Haul road upkeep; grader and water truck, per day of hauling | haul road;water truck
++ Excavation | EXC-TRIM
++ Fill, base and stabilization | SITE-TERMITE
++ Haul and disposal | EARTH-HAULRD
+
+@ 32-paving
+// WK13, WK55
+* PAVE-PRIME    | 32 12 13 | SY  | LAB .5 OPE .5 | 0.004 | 0.12 | 0.6  | 0/0 | Prime coat; on an aggregate base | prime coat
+* PAVE-LEVEL    | 32 12 16 | TON | OPE .5 LAB .5 | 0.12  | 6    | 88   | 0/0 | Asphalt leveling course or asphalt-treated base; per ton in place | leveling course;asphalt treated base
+* PAVE-SHOULDER | 32 11 00 | SY  | OPE .5 LAB .5 | 0.02  | 0.6  | 4.5  | 0/0 | Aggregate shoulder; placed, shaped and compacted | gravel shoulder;shoulder stone
+* CONC-VGUTTER  | 32 16 00 | LF  | CEM .6 LAB .4 | 0.16  | 0.8  | 13   | 0/1 | Concrete valley gutter or curb and gutter; formed or machine placed | valley gutter;curb and gutter
+* PAVE-JACK     | 32 01 00 | SF  | LAB .5 CEM .5 | 0.03  | 0.6  | 2.8  | 0/1 | Slab lifting; holes drilled and grout or foam pumped under a settled slab, per SF lifted | slab jacking;mudjacking;foam lifting
++ Asphalt | PAVE-PRIME, PAVE-LEVEL, PAVE-SHOULDER
++ Concrete flatwork and curb | CONC-VGUTTER
++ Upkeep | PAVE-JACK
+
+@ 33-utilities
+// WK12
+* UT-WELL       | 33 11 13 | VLF | -             | 0     | 0    | 45   | 2/5 | Water well; drilled and cased, a driller's price per vertical foot, pump and test priced apart | water well;drilled well
++ Water | UT-WELL

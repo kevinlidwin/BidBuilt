@@ -1,0 +1,7229 @@
+{
+ "types": [
+  {
+   "id": "W-WOOD6-FC",
+   "kind": "wall",
+   "name": "Exterior wood 2x6, fiber-cement siding",
+   "color": "#C9B79C",
+   "cost": [
+    [
+     "WD-WALL-2X6",
+     "area",
+     1
+    ],
+    [
+     "WD-SHEATH-WALL",
+     "area",
+     1
+    ],
+    [
+     "WRB",
+     "area",
+     1
+    ],
+    [
+     "FC-SIDING",
+     "area",
+     1
+    ],
+    [
+     "INS-BATT",
+     "area",
+     1
+    ],
+    [
+     "PART-FURR",
+     "area",
+     1
+    ],
+    [
+     "PNT-EXT",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Fiber-cement lap siding",
+     "t": 0.3125
+    },
+    {
+     "name": "Building wrap",
+     "t": 0
+    },
+    {
+     "name": "OSB sheathing",
+     "t": 0.4375
+    },
+    {
+     "name": "2x6 studs with batts",
+     "t": 5.5
+    },
+    {
+     "name": "Gypsum board",
+     "t": 0.5
+    }
+   ],
+   "thick": 6.75,
+   "ext": true
+  },
+  {
+   "id": "W-WOOD6-VINYL",
+   "kind": "wall",
+   "name": "Exterior wood 2x6, vinyl siding",
+   "color": "#D5CFC2",
+   "cost": [
+    [
+     "WD-WALL-2X6",
+     "area",
+     1
+    ],
+    [
+     "WD-SHEATH-WALL",
+     "area",
+     1
+    ],
+    [
+     "WRB",
+     "area",
+     1
+    ],
+    [
+     "VINYL-SIDING",
+     "area",
+     1
+    ],
+    [
+     "INS-BATT",
+     "area",
+     1
+    ],
+    [
+     "PART-FURR",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Vinyl siding",
+     "t": 0.5
+    },
+    {
+     "name": "Building wrap",
+     "t": 0
+    },
+    {
+     "name": "OSB sheathing",
+     "t": 0.4375
+    },
+    {
+     "name": "2x6 studs with batts",
+     "t": 5.5
+    },
+    {
+     "name": "Gypsum board",
+     "t": 0.5
+    }
+   ],
+   "thick": 6.9375,
+   "ext": true
+  },
+  {
+   "id": "W-BRICK-WOOD",
+   "kind": "wall",
+   "name": "Brick veneer on 2x6 wood studs",
+   "color": "#A85C44",
+   "cost": [
+    [
+     "BRICK-VEN",
+     "area",
+     1
+    ],
+    [
+     "WRB",
+     "area",
+     1
+    ],
+    [
+     "WD-SHEATH-WALL",
+     "area",
+     1
+    ],
+    [
+     "WD-WALL-2X6",
+     "area",
+     1
+    ],
+    [
+     "INS-BATT",
+     "area",
+     1
+    ],
+    [
+     "PART-FURR",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Brick veneer",
+     "t": 3.625
+    },
+    {
+     "name": "Air space",
+     "t": 1
+    },
+    {
+     "name": "Building wrap",
+     "t": 0
+    },
+    {
+     "name": "OSB sheathing",
+     "t": 0.4375
+    },
+    {
+     "name": "2x6 studs with batts",
+     "t": 5.5
+    },
+    {
+     "name": "Gypsum board",
+     "t": 0.5
+    }
+   ],
+   "thick": 11.0625,
+   "ext": true
+  },
+  {
+   "id": "W-MTL-STUD",
+   "kind": "wall",
+   "name": "Metal panel on 6 in steel studs",
+   "color": "#8C9BA5",
+   "cost": [
+    [
+     "MTL-PANEL",
+     "area",
+     1
+    ],
+    [
+     "INS-MW-CI",
+     "area",
+     1
+    ],
+    [
+     "AIR-BARRIER",
+     "area",
+     1
+    ],
+    [
+     "CFMF-WALL",
+     "area",
+     1
+    ],
+    [
+     "PART-FURR",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Metal wall panel",
+     "t": 1.5
+    },
+    {
+     "name": "Mineral wool insulation",
+     "t": 2
+    },
+    {
+     "name": "Air and water barrier",
+     "t": 0
+    },
+    {
+     "name": "6 in steel studs",
+     "t": 6
+    },
+    {
+     "name": "Gypsum board",
+     "t": 0.625
+    }
+   ],
+   "thick": 10.125,
+   "ext": true
+  },
+  {
+   "id": "W-BRICK-CMU",
+   "kind": "wall",
+   "name": "Brick veneer on 8 in block",
+   "color": "#9C5540",
+   "cost": [
+    [
+     "BRICK-VEN",
+     "area",
+     1
+    ],
+    [
+     "INS-RIGID",
+     "area",
+     1
+    ],
+    [
+     "AIR-BARRIER",
+     "area",
+     1
+    ],
+    [
+     "CMU-8",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Brick veneer",
+     "t": 3.625
+    },
+    {
+     "name": "Air space",
+     "t": 1
+    },
+    {
+     "name": "Rigid insulation",
+     "t": 2
+    },
+    {
+     "name": "Air and water barrier",
+     "t": 0
+    },
+    {
+     "name": "8 in concrete block",
+     "t": 7.625
+    }
+   ],
+   "thick": 14.25,
+   "ext": true
+  },
+  {
+   "id": "W-CMU8",
+   "kind": "wall",
+   "name": "Concrete block, 8 in",
+   "color": "#A9AAA5",
+   "cost": [
+    [
+     "CMU-8",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "8 in concrete block",
+     "t": 7.625
+    }
+   ],
+   "thick": 7.625,
+   "ext": true
+  },
+  {
+   "id": "W-CMU12",
+   "kind": "wall",
+   "name": "Concrete block, 12 in",
+   "color": "#9C9D98",
+   "cost": [
+    [
+     "CMU-12",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "12 in concrete block",
+     "t": 11.625
+    }
+   ],
+   "thick": 11.625,
+   "ext": true
+  },
+  {
+   "id": "W-CONC8",
+   "kind": "wall",
+   "name": "Cast-in-place concrete, 8 in",
+   "color": "#B9BCBB",
+   "cost": [
+    [
+     "CONC-WALL",
+     "volume",
+     0.037037037037037035
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Concrete",
+     "t": 8
+    }
+   ],
+   "thick": 8,
+   "ext": true,
+   "use": "both"
+  },
+  {
+   "id": "W-CONC10",
+   "kind": "wall",
+   "name": "Foundation wall, 10 in concrete, dampproofed",
+   "color": "#ABAFAE",
+   "cost": [
+    [
+     "CONC-WALL",
+     "volume",
+     0.037037037037037035
+    ],
+    [
+     "DAMPPROOF",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Dampproofing",
+     "t": 0
+    },
+    {
+     "name": "Concrete",
+     "t": 10
+    }
+   ],
+   "thick": 10,
+   "ext": true,
+   "use": "both"
+  },
+  {
+   "id": "W-TILTUP",
+   "kind": "wall",
+   "name": "Tilt-up concrete panel, 7-1/4 in",
+   "color": "#C3C4BE",
+   "cost": [
+    [
+     "PC-TILTUP",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Tilt-up panel",
+     "t": 7.25
+    }
+   ],
+   "thick": 7.25,
+   "ext": true
+  },
+  {
+   "id": "W-STOREFRONT",
+   "kind": "wall",
+   "name": "Aluminum storefront",
+   "color": "#7FB2CF",
+   "cost": [
+    [
+     "SF-ALUM",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Storefront framing and glass",
+     "t": 4.5
+    }
+   ],
+   "thick": 4.5,
+   "ext": true,
+   "glass": true,
+   "grid": {
+    "w": 0.17,
+    "v": 5,
+    "h": 0
+   }
+  },
+  {
+   "id": "W-CURTAIN",
+   "kind": "wall",
+   "name": "Glazed curtain wall",
+   "color": "#6EA6C8",
+   "cost": [
+    [
+     "CURTAIN-WALL",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Curtain wall framing and glass",
+     "t": 7.5
+    }
+   ],
+   "thick": 7.5,
+   "ext": true,
+   "glass": true,
+   "grid": {
+    "w": 0.21,
+    "v": 5,
+    "h": 6
+   }
+  },
+  {
+   "id": "W-WOOD4",
+   "kind": "wall",
+   "name": "Interior wood 2x4 partition",
+   "color": "#E3DDD0",
+   "cost": [
+    [
+     "WD-WALL-2X4",
+     "area",
+     1
+    ],
+    [
+     "PART-FURR",
+     "area",
+     2
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Gypsum board",
+     "t": 0.5
+    },
+    {
+     "name": "2x4 studs",
+     "t": 3.5
+    },
+    {
+     "name": "Gypsum board",
+     "t": 0.5
+    }
+   ],
+   "thick": 4.5
+  },
+  {
+   "id": "W-STUD4",
+   "kind": "wall",
+   "name": "Interior metal stud partition, 3-5/8 in",
+   "color": "#DADCDD",
+   "cost": [
+    [
+     "PART-362-2S",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Gypsum board",
+     "t": 0.625
+    },
+    {
+     "name": "3-5/8 in steel studs, insulated",
+     "t": 3.625
+    },
+    {
+     "name": "Gypsum board",
+     "t": 0.625
+    }
+   ],
+   "thick": 4.875
+  },
+  {
+   "id": "W-STUD6",
+   "kind": "wall",
+   "name": "Interior metal stud partition, 6 in",
+   "color": "#D0D3D5",
+   "cost": [
+    [
+     "PART-600-2S",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Gypsum board",
+     "t": 0.625
+    },
+    {
+     "name": "6 in steel studs, insulated",
+     "t": 6
+    },
+    {
+     "name": "Gypsum board",
+     "t": 0.625
+    }
+   ],
+   "thick": 7.25
+  },
+  {
+   "id": "W-SHAFT",
+   "kind": "wall",
+   "name": "Shaft wall, 2 hour",
+   "color": "#C9C2D2",
+   "cost": [
+    [
+     "PART-SHAFT",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Shaft wall assembly",
+     "t": 4.5
+    }
+   ],
+   "thick": 4.5
+  },
+  {
+   "id": "F-SOG6",
+   "kind": "floor",
+   "name": "Concrete slab on grade, 6 in",
+   "color": "#BFC1BD",
+   "cost": [
+    [
+     "CONC-SOG",
+     "area",
+     1
+    ],
+    [
+     "CONC-CURE",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Concrete",
+     "t": 6
+    }
+   ],
+   "thick": 6
+  },
+  {
+   "id": "F-COMP",
+   "kind": "floor",
+   "name": "Concrete on composite steel deck",
+   "color": "#B4B7B5",
+   "cost": [
+    [
+     "STL-DECK-COMP",
+     "area",
+     1
+    ],
+    [
+     "CONC-SLAB-DECK",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Concrete fill",
+     "t": 3.5
+    },
+    {
+     "name": "Composite deck",
+     "t": 2
+    }
+   ],
+   "thick": 5.5
+  },
+  {
+   "id": "F-WOOD",
+   "kind": "floor",
+   "name": "Wood I-joist floor",
+   "color": "#C7A878",
+   "cost": [
+    [
+     "WD-IJOIST",
+     "area",
+     1
+    ],
+    [
+     "WD-SUBFLOOR",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Subfloor",
+     "t": 0.71875
+    },
+    {
+     "name": "I-joists",
+     "t": 11.875
+    }
+   ],
+   "thick": 12.5938,
+   "use": "both"
+  },
+  {
+   "id": "F-HOLLOW",
+   "kind": "floor",
+   "name": "Hollow-core plank, 2 in topping",
+   "color": "#B0B3B1",
+   "cost": [
+    [
+     "PC-HOLLOWCORE",
+     "area",
+     1
+    ],
+    [
+     "CONC-TOPPING",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Topping",
+     "t": 2
+    },
+    {
+     "name": "Hollow-core plank",
+     "t": 8
+    }
+   ],
+   "thick": 10
+  },
+  {
+   "id": "F-DECK",
+   "kind": "floor",
+   "name": "Wood deck, composite boards",
+   "color": "#A98C6B",
+   "cost": [
+    [
+     "WD-DECK",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Deck boards and framing",
+     "t": 9
+    }
+   ],
+   "thick": 9,
+   "use": "both"
+  },
+  {
+   "id": "R-SHINGLE",
+   "kind": "roof",
+   "name": "Asphalt shingles on wood trusses",
+   "color": "#5B5A5C",
+   "cost": [
+    [
+     "WD-TRUSS",
+     "plan",
+     1
+    ],
+    [
+     "WD-SHEATH-ROOF",
+     "area",
+     1
+    ],
+    [
+     "ROOF-UNDERLAY",
+     "area",
+     0.01
+    ],
+    [
+     "ROOF-SHINGLE",
+     "area",
+     0.01
+    ],
+    [
+     "INS-BLOWN",
+     "plan",
+     1
+    ],
+    [
+     "GUTTER",
+     "eave",
+     1
+    ],
+    [
+     "FLASH-SM",
+     "rake",
+     1
+    ],
+    [
+     "FLASH-SM",
+     "valley",
+     1
+    ],
+    [
+     "FLASH-SM",
+     "step",
+     1
+    ],
+    [
+     "WD-WALL-2X6",
+     "dormer_wall",
+     1
+    ],
+    [
+     "WD-SHEATH-WALL",
+     "dormer_wall",
+     1
+    ],
+    [
+     "WRB",
+     "dormer_wall",
+     1
+    ],
+    [
+     "FC-SIDING",
+     "dormer_wall",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Shingles and underlayment",
+     "t": 0.375
+    },
+    {
+     "name": "Roof sheathing",
+     "t": 0.625
+    },
+    {
+     "name": "Truss top chord",
+     "t": 3.5
+    }
+   ],
+   "thick": 4.5,
+   "shape": "gable",
+   "pitch": 6,
+   "use": "both"
+  },
+  {
+   "id": "R-SHINGLE-G",
+   "kind": "roof",
+   "name": "Asphalt shingles on wood trusses, no insulation, for a garage",
+   "color": "#5B5A5C",
+   "cost": [
+    [
+     "WD-TRUSS",
+     "plan",
+     1
+    ],
+    [
+     "WD-SHEATH-ROOF",
+     "area",
+     1
+    ],
+    [
+     "ROOF-UNDERLAY",
+     "area",
+     0.01
+    ],
+    [
+     "ROOF-SHINGLE",
+     "area",
+     0.01
+    ],
+    [
+     "GUTTER",
+     "eave",
+     1
+    ],
+    [
+     "FLASH-SM",
+     "rake",
+     1
+    ],
+    [
+     "FLASH-SM",
+     "valley",
+     1
+    ],
+    [
+     "FLASH-SM",
+     "step",
+     1
+    ],
+    [
+     "WD-WALL-2X6",
+     "dormer_wall",
+     1
+    ],
+    [
+     "WD-SHEATH-WALL",
+     "dormer_wall",
+     1
+    ],
+    [
+     "WRB",
+     "dormer_wall",
+     1
+    ],
+    [
+     "FC-SIDING",
+     "dormer_wall",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Shingles and underlayment",
+     "t": 0.375
+    },
+    {
+     "name": "Roof sheathing",
+     "t": 0.625
+    },
+    {
+     "name": "Truss top chord",
+     "t": 3.5
+    }
+   ],
+   "thick": 4.5,
+   "shape": "gable",
+   "pitch": 6,
+   "use": "both"
+  },
+  {
+   "id": "R-METAL",
+   "kind": "roof",
+   "name": "Standing seam metal on wood trusses",
+   "color": "#4F6B78",
+   "cost": [
+    [
+     "WD-TRUSS",
+     "plan",
+     1
+    ],
+    [
+     "WD-SHEATH-ROOF",
+     "area",
+     1
+    ],
+    [
+     "ROOF-METAL",
+     "area",
+     1
+    ],
+    [
+     "INS-BLOWN",
+     "plan",
+     1
+    ],
+    [
+     "GUTTER",
+     "eave",
+     1
+    ],
+    [
+     "FLASH-SM",
+     "rake",
+     1
+    ],
+    [
+     "FLASH-SM",
+     "valley",
+     1
+    ],
+    [
+     "FLASH-SM",
+     "step",
+     1
+    ],
+    [
+     "WD-WALL-2X6",
+     "dormer_wall",
+     1
+    ],
+    [
+     "WD-SHEATH-WALL",
+     "dormer_wall",
+     1
+    ],
+    [
+     "WRB",
+     "dormer_wall",
+     1
+    ],
+    [
+     "FC-SIDING",
+     "dormer_wall",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Standing seam panels",
+     "t": 1
+    },
+    {
+     "name": "Roof sheathing",
+     "t": 0.625
+    },
+    {
+     "name": "Truss top chord",
+     "t": 3.5
+    }
+   ],
+   "thick": 5.125,
+   "shape": "gable",
+   "pitch": 6,
+   "use": "both"
+  },
+  {
+   "id": "R-PORCH",
+   "kind": "roof",
+   "name": "Porch roof, shingles on rafters, panel ceiling",
+   "color": "#5B5A5C",
+   "cost": [
+    [
+     "WD-RAFTER",
+     "plan",
+     1
+    ],
+    [
+     "WD-SHEATH-ROOF",
+     "area",
+     1
+    ],
+    [
+     "ROOF-UNDERLAY",
+     "area",
+     0.01
+    ],
+    [
+     "ROOF-SHINGLE",
+     "area",
+     0.01
+    ],
+    [
+     "SOFFIT",
+     "plan",
+     1
+    ],
+    [
+     "GUTTER",
+     "eave",
+     1
+    ],
+    [
+     "FLASH-SM",
+     "rake",
+     1
+    ],
+    [
+     "FLASH-SM",
+     "valley",
+     1
+    ],
+    [
+     "FLASH-SM",
+     "step",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Shingles and underlayment",
+     "t": 0.375
+    },
+    {
+     "name": "Roof sheathing",
+     "t": 0.625
+    },
+    {
+     "name": "Rafters",
+     "t": 5.5
+    }
+   ],
+   "thick": 6.5,
+   "shape": "slope",
+   "pitch": 3,
+   "use": "both"
+  },
+  {
+   "id": "R-TPO",
+   "kind": "roof",
+   "name": "TPO membrane on steel deck",
+   "color": "#D9DCDE",
+   "cost": [
+    [
+     "STL-DECK",
+     "area",
+     1
+    ],
+    [
+     "ROOF-INS",
+     "area",
+     1
+    ],
+    [
+     "ROOF-COVER",
+     "area",
+     1
+    ],
+    [
+     "ROOF-TPO",
+     "area",
+     1
+    ],
+    [
+     "COPING",
+     "perimeter",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "TPO and cover board",
+     "t": 0.6
+    },
+    {
+     "name": "Polyiso insulation",
+     "t": 4
+    },
+    {
+     "name": "Steel deck",
+     "t": 1.5
+    }
+   ],
+   "thick": 6.1,
+   "shape": "flat",
+   "pitch": 0
+  },
+  {
+   "id": "R-EPDM",
+   "kind": "roof",
+   "name": "EPDM membrane on wood framing",
+   "color": "#3E4144",
+   "cost": [
+    [
+     "WD-IJOIST",
+     "area",
+     1
+    ],
+    [
+     "WD-SHEATH-ROOF",
+     "area",
+     1
+    ],
+    [
+     "ROOF-INS",
+     "area",
+     1
+    ],
+    [
+     "ROOF-COVER",
+     "area",
+     1
+    ],
+    [
+     "ROOF-EPDM",
+     "area",
+     1
+    ],
+    [
+     "COPING",
+     "perimeter",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "EPDM and cover board",
+     "t": 0.56
+    },
+    {
+     "name": "Polyiso insulation",
+     "t": 4
+    },
+    {
+     "name": "Sheathing and I-joists",
+     "t": 12.5
+    }
+   ],
+   "thick": 17.06,
+   "shape": "flat",
+   "pitch": 0
+  },
+  {
+   "id": "R-CANOPY",
+   "kind": "roof",
+   "name": "Canopy roof, metal, open below, for a drive-through or a walk; its columns are drawn apart",
+   "color": "#8A959C",
+   "cost": [
+    [
+     "PEMB-CANOPY",
+     "plan",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Metal panel",
+     "t": 1.25
+    },
+    {
+     "name": "Framing",
+     "t": 8
+    }
+   ],
+   "thick": 9.25,
+   "shape": "flat",
+   "pitch": 0
+  },
+  {
+   "id": "D-HM-3070",
+   "kind": "door",
+   "name": "Hollow metal door, 3'-0\" x 7'-0\"",
+   "color": "#7D8790",
+   "cost": [
+    [
+     "DOOR-HM",
+     "count",
+     1
+    ],
+    [
+     "PNT-DOOR",
+     "count",
+     1
+    ]
+   ],
+   "w": 3,
+   "h": 7,
+   "leaf": 1
+  },
+  {
+   "id": "D-HM-6070",
+   "kind": "door",
+   "name": "Hollow metal pair, 6'-0\" x 7'-0\"",
+   "color": "#7D8790",
+   "cost": [
+    [
+     "DOOR-HM",
+     "count",
+     2
+    ],
+    [
+     "PNT-DOOR",
+     "count",
+     2
+    ]
+   ],
+   "w": 6,
+   "h": 7,
+   "leaf": 2
+  },
+  {
+   "id": "D-WD-3070",
+   "kind": "door",
+   "name": "Wood door in metal frame, 3'-0\" x 7'-0\"",
+   "color": "#A97C50",
+   "cost": [
+    [
+     "DOOR-WD",
+     "count",
+     1
+    ]
+   ],
+   "w": 3,
+   "h": 7,
+   "leaf": 1
+  },
+  {
+   "id": "D-WD-2868",
+   "kind": "door",
+   "name": "Wood door, 2'-8\" x 6'-8\"",
+   "color": "#A97C50",
+   "cost": [
+    [
+     "DOOR-WD",
+     "count",
+     1
+    ],
+    [
+     "WD-CASING",
+     "trim2",
+     1
+    ]
+   ],
+   "w": 2.6667,
+   "h": 6.6667,
+   "leaf": 1
+  },
+  {
+   "id": "D-AL-3070",
+   "kind": "door",
+   "name": "Aluminum entrance door, 3'-0\" x 7'-0\"",
+   "color": "#6EA6C8",
+   "cost": [
+    [
+     "DOOR-ALUM",
+     "count",
+     1
+    ]
+   ],
+   "w": 3,
+   "h": 7,
+   "leaf": 1,
+   "glass": true
+  },
+  {
+   "id": "D-OH-1010",
+   "kind": "door",
+   "name": "Overhead sectional door, 10' x 10'",
+   "color": "#9AA3AA",
+   "cost": [
+    [
+     "DOOR-OH-SECT",
+     "count",
+     1
+    ]
+   ],
+   "w": 10,
+   "h": 10,
+   "leaf": 0
+  },
+  {
+   "id": "D-OH-1212",
+   "kind": "door",
+   "name": "Overhead sectional door, 12' x 12'",
+   "color": "#9AA3AA",
+   "cost": [
+    [
+     "DOOR-OH-SECT",
+     "area",
+     0.01
+    ]
+   ],
+   "w": 12,
+   "h": 12,
+   "leaf": 0
+  },
+  {
+   "id": "D-OH-1414",
+   "kind": "door",
+   "name": "Overhead sectional door, 14' x 14'",
+   "color": "#9AA3AA",
+   "cost": [
+    [
+     "DOOR-OH-SECT",
+     "area",
+     0.01
+    ]
+   ],
+   "w": 14,
+   "h": 14,
+   "leaf": 0
+  },
+  {
+   "id": "D-OPEN-3070",
+   "kind": "door",
+   "name": "Opening in a wall, no door, 3'-0\" x 7'-0\"",
+   "color": "#B0B5B9",
+   "cost": [],
+   "w": 3,
+   "h": 7,
+   "leaf": 0,
+   "open": true
+  },
+  {
+   "id": "D-LIFT",
+   "kind": "door",
+   "name": "Elevator door, 3'-6\" x 7'-0\", in the elevator's price",
+   "color": "#9AA3AA",
+   "cost": [],
+   "w": 3.5,
+   "h": 7,
+   "leaf": 0
+  },
+  {
+   "id": "N-VINYL-3050",
+   "kind": "window",
+   "name": "Vinyl window, 3'-0\" x 5'-0\"",
+   "color": "#8FC1DD",
+   "cost": [
+    [
+     "WIN-VINYL",
+     "area",
+     0.06666666666666667
+    ]
+   ],
+   "w": 3,
+   "h": 5,
+   "sill": 2.6667,
+   "glass": true
+  },
+  {
+   "id": "N-VINYL-4040",
+   "kind": "window",
+   "name": "Vinyl window, 4'-0\" x 4'-0\"",
+   "color": "#8FC1DD",
+   "cost": [
+    [
+     "WIN-VINYL",
+     "area",
+     0.06666666666666667
+    ]
+   ],
+   "w": 4,
+   "h": 4,
+   "sill": 3,
+   "glass": true
+  },
+  {
+   "id": "N-ALUM-5050",
+   "kind": "window",
+   "name": "Aluminum window, 5'-0\" x 5'-0\"",
+   "color": "#7FB2CF",
+   "cost": [
+    [
+     "WIN-ALUM",
+     "area",
+     1
+    ],
+    [
+     "SEAL-EXT",
+     "trim",
+     1
+    ]
+   ],
+   "w": 5,
+   "h": 5,
+   "sill": 3,
+   "glass": true
+  },
+  {
+   "id": "N-SF-8070",
+   "kind": "window",
+   "name": "Storefront window, 8'-0\" x 7'-0\"",
+   "color": "#7FB2CF",
+   "cost": [
+    [
+     "SF-ALUM",
+     "area",
+     1
+    ],
+    [
+     "SEAL-EXT",
+     "trim",
+     1
+    ]
+   ],
+   "w": 8,
+   "h": 7,
+   "sill": 0.5,
+   "glass": true
+  },
+  {
+   "id": "C-W10X33",
+   "kind": "column",
+   "name": "Steel column W10x33",
+   "color": "#8A5A44",
+   "cost": [
+    [
+     "STL-STRUCT",
+     "length",
+     0.0165
+    ],
+    [
+     "GROUT-PLATE",
+     "count",
+     1
+    ],
+    [
+     "ANCHOR-BOLT",
+     "count",
+     4
+    ]
+   ],
+   "w": 8,
+   "d": 9.75,
+   "plf": 33
+  },
+  {
+   "id": "C-W12X65",
+   "kind": "column",
+   "name": "Steel column W12x65",
+   "color": "#8A5A44",
+   "cost": [
+    [
+     "STL-STRUCT",
+     "length",
+     0.0325
+    ],
+    [
+     "GROUT-PLATE",
+     "count",
+     1
+    ],
+    [
+     "ANCHOR-BOLT",
+     "count",
+     4
+    ]
+   ],
+   "w": 12,
+   "d": 12.125,
+   "plf": 65
+  },
+  {
+   "id": "C-CONC16",
+   "kind": "column",
+   "name": "Concrete column, 16 x 16 in",
+   "color": "#B5B8B6",
+   "cost": [
+    [
+     "CONC-COL",
+     "volume",
+     0.037037037037037035
+    ]
+   ],
+   "w": 16,
+   "d": 16
+  },
+  {
+   "id": "C-CONC20R",
+   "kind": "column",
+   "name": "Round concrete column, 20 in",
+   "color": "#B5B8B6",
+   "cost": [
+    [
+     "CONC-COL",
+     "volume",
+     0.037037037037037035
+    ]
+   ],
+   "w": 20,
+   "d": 20,
+   "round": true
+  },
+  {
+   "id": "C-WOOD66",
+   "kind": "column",
+   "name": "Wood post, 6 x 6 in",
+   "color": "#A98C6B",
+   "cost": [
+    [
+     "WD-POST",
+     "count",
+     1
+    ]
+   ],
+   "w": 5.5,
+   "d": 5.5,
+   "use": "both"
+  },
+  {
+   "id": "B-W12X26",
+   "kind": "beam",
+   "name": "Steel beam W12x26",
+   "color": "#8A5A44",
+   "cost": [
+    [
+     "STL-STRUCT",
+     "length",
+     0.013
+    ]
+   ],
+   "w": 6.5,
+   "d": 12.25,
+   "plf": 26
+  },
+  {
+   "id": "B-W18X35",
+   "kind": "beam",
+   "name": "Steel beam W18x35",
+   "color": "#8A5A44",
+   "cost": [
+    [
+     "STL-STRUCT",
+     "length",
+     0.0175
+    ]
+   ],
+   "w": 6,
+   "d": 17.75,
+   "plf": 35
+  },
+  {
+   "id": "B-LVL",
+   "kind": "beam",
+   "name": "LVL beam, 3-1/2 x 11-7/8 in",
+   "color": "#C09A62",
+   "cost": [
+    [
+     "WD-LVL",
+     "length",
+     1
+    ]
+   ],
+   "w": 3.5,
+   "d": 11.875,
+   "use": "both"
+  },
+  {
+   "id": "B-GLULAM",
+   "kind": "beam",
+   "name": "Glulam beam, 5-1/8 x 18 in",
+   "color": "#C09A62",
+   "cost": [
+    [
+     "WD-GLULAM",
+     "length",
+     1
+    ]
+   ],
+   "w": 5.125,
+   "d": 18
+  },
+  {
+   "id": "B-CONC",
+   "kind": "beam",
+   "name": "Concrete grade beam, 12 x 24 in",
+   "color": "#B5B8B6",
+   "cost": [
+    [
+     "CONC-GRBEAM",
+     "volume",
+     0.037037037037037035
+    ]
+   ],
+   "w": 12,
+   "d": 24
+  },
+  {
+   "id": "G-STRIP24",
+   "kind": "footing",
+   "name": "Strip footing, 24 x 12 in",
+   "color": "#A6A9A7",
+   "cost": [
+    [
+     "CONC-FTG",
+     "volume",
+     0.037037037037037035
+    ],
+    [
+     "EXC-STRUC",
+     "dig",
+     0.037037037037037035
+    ]
+   ],
+   "w": 24,
+   "d": 12,
+   "strip": true,
+   "use": "both"
+  },
+  {
+   "id": "G-STRIP36",
+   "kind": "footing",
+   "name": "Strip footing, 36 x 12 in",
+   "color": "#A6A9A7",
+   "cost": [
+    [
+     "CONC-FTG",
+     "volume",
+     0.037037037037037035
+    ],
+    [
+     "EXC-STRUC",
+     "dig",
+     0.037037037037037035
+    ]
+   ],
+   "w": 36,
+   "d": 12,
+   "strip": true
+  },
+  {
+   "id": "G-PAD4",
+   "kind": "footing",
+   "name": "Pad footing, 4 x 4 ft x 18 in",
+   "color": "#A6A9A7",
+   "cost": [
+    [
+     "CONC-FTG",
+     "volume",
+     0.037037037037037035
+    ],
+    [
+     "EXC-STRUC",
+     "dig",
+     0.037037037037037035
+    ]
+   ],
+   "w": 48,
+   "d": 18,
+   "strip": false
+  },
+  {
+   "id": "G-PAD6",
+   "kind": "footing",
+   "name": "Pad footing, 6 x 6 ft x 24 in",
+   "color": "#A6A9A7",
+   "cost": [
+    [
+     "CONC-FTG",
+     "volume",
+     0.037037037037037035
+    ],
+    [
+     "EXC-STRUC",
+     "dig",
+     0.037037037037037035
+    ]
+   ],
+   "w": 72,
+   "d": 24,
+   "strip": false
+  },
+  {
+   "id": "G-PIER12",
+   "kind": "footing",
+   "name": "Round concrete pier under a post, 12 in x 3 ft 6 in deep",
+   "color": "#A6A9A7",
+   "cost": [
+    [
+     "CONC-FTG",
+     "volume",
+     0.037037037037037035
+    ],
+    [
+     "EXC-STRUC",
+     "dig",
+     0.037037037037037035
+    ]
+   ],
+   "w": 12,
+   "d": 42,
+   "strip": false,
+   "round": true,
+   "use": "both"
+  },
+  {
+   "id": "S-WOOD",
+   "kind": "stair",
+   "name": "Wood stair",
+   "color": "#B48E5E",
+   "cost": [
+    [
+     "WD-STAIR",
+     "risers",
+     1
+    ],
+    [
+     "WD-IJOIST",
+     "landing",
+     1
+    ],
+    [
+     "WD-SUBFLOOR",
+     "landing",
+     1
+    ]
+   ],
+   "w": 3.5,
+   "build": "closed",
+   "rmax": 7.5,
+   "tread": 11,
+   "use": "both"
+  },
+  {
+   "id": "S-WOOD-OPEN",
+   "kind": "stair",
+   "name": "Wood stair, open risers",
+   "color": "#B48E5E",
+   "cost": [
+    [
+     "WD-STAIR",
+     "risers",
+     1
+    ],
+    [
+     "WD-IJOIST",
+     "landing",
+     1
+    ],
+    [
+     "WD-SUBFLOOR",
+     "landing",
+     1
+    ]
+   ],
+   "w": 3.5,
+   "build": "open",
+   "rmax": 7.5,
+   "tread": 11,
+   "use": "both"
+  },
+  {
+   "id": "S-STEEL",
+   "kind": "stair",
+   "name": "Steel pan stair with guardrails",
+   "color": "#7C868E",
+   "cost": [
+    [
+     "STL-STAIR",
+     "risers",
+     1
+    ],
+    [
+     "CONC-STAIR",
+     "risers",
+     1
+    ],
+    [
+     "STL-GUARD",
+     "guard",
+     1
+    ],
+    [
+     "STL-DECK-COMP",
+     "landing",
+     1
+    ],
+    [
+     "CONC-SLAB-DECK",
+     "landing",
+     1
+    ]
+   ],
+   "w": 4,
+   "build": "pan",
+   "rmax": 7,
+   "tread": 11
+  },
+  {
+   "id": "S-MONO",
+   "kind": "stair",
+   "name": "Steel stair on a middle stringer",
+   "color": "#6C757B",
+   "cost": [
+    [
+     "STL-STAIR",
+     "risers",
+     1
+    ],
+    [
+     "STL-GUARD",
+     "guard",
+     1
+    ],
+    [
+     "STL-DECK-COMP",
+     "landing",
+     1
+    ],
+    [
+     "CONC-SLAB-DECK",
+     "landing",
+     1
+    ]
+   ],
+   "w": 4,
+   "build": "mono",
+   "rmax": 7,
+   "tread": 11
+  },
+  {
+   "id": "S-PRECAST",
+   "kind": "stair",
+   "name": "Precast concrete stair with guardrails",
+   "color": "#B4B7B5",
+   "cost": [
+    [
+     "PC-STAIR",
+     "flights",
+     1
+    ],
+    [
+     "PC-HOLLOWCORE",
+     "landing",
+     1
+    ],
+    [
+     "STL-GUARD",
+     "guard",
+     1
+    ]
+   ],
+   "w": 4,
+   "build": "solid",
+   "rmax": 7,
+   "tread": 11,
+   "waist": 6
+  },
+  {
+   "id": "S-SPIRAL",
+   "kind": "stair",
+   "name": "Steel spiral stair",
+   "color": "#6C757B",
+   "cost": [
+    [
+     "STL-STAIR",
+     "risers",
+     1
+    ],
+    [
+     "STL-GUARD",
+     "guard",
+     1
+    ]
+   ],
+   "w": 2.5,
+   "build": "open",
+   "shape": "spiral",
+   "rmax": 7,
+   "tread": 11
+  },
+  {
+   "id": "W-SHELL",
+   "kind": "wall",
+   "name": "Metal building wall, panel on girts, insulated",
+   "color": "#8FA3AD",
+   "cost": [
+    [
+     "PEMB-INSUL",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Ribbed metal panel",
+     "t": 1.25
+    },
+    {
+     "name": "Girts with insulation between",
+     "t": 8
+    }
+   ],
+   "thick": 9.25,
+   "ext": true,
+   "shell": "wall"
+  },
+  {
+   "id": "R-SHELL",
+   "kind": "roof",
+   "name": "Metal building roof, panel on purlins, insulated, with the price of the whole shell",
+   "color": "#5F7480",
+   "cost": [
+    [
+     "PEMB",
+     "plan",
+     1
+    ],
+    [
+     "PEMB-INSUL",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Ribbed metal panel",
+     "t": 1.25
+    },
+    {
+     "name": "Purlins with insulation between",
+     "t": 8
+    }
+   ],
+   "thick": 9.25,
+   "shape": "gable",
+   "pitch": 1,
+   "shell": "roof"
+  },
+  {
+   "id": "C-SHELL",
+   "kind": "column",
+   "name": "Metal building column",
+   "color": "#8A5A44",
+   "cost": [],
+   "w": 8,
+   "d": 18,
+   "plf": 40,
+   "shell": "column"
+  },
+  {
+   "id": "B-SHELL",
+   "kind": "beam",
+   "name": "Metal building rafter",
+   "color": "#8A5A44",
+   "cost": [],
+   "w": 8,
+   "d": 20,
+   "plf": 40,
+   "shell": "rafter"
+  },
+  {
+   "id": "G-SHELL",
+   "kind": "footing",
+   "name": "Pier and footing under a metal building column",
+   "color": "#A6A9A7",
+   "cost": [
+    [
+     "PEMB-FDN",
+     "count",
+     1
+    ]
+   ],
+   "w": 30,
+   "d": 36,
+   "strip": false
+  },
+  {
+   "id": "H-PICKET",
+   "kind": "railing",
+   "name": "Steel guardrail with pickets, 42 in",
+   "color": "#4B545A",
+   "cost": [
+    [
+     "STL-GUARD",
+     "length",
+     1
+    ]
+   ],
+   "h": 3.5,
+   "fill": "balusters",
+   "gap": 4.5,
+   "bal_w": 0.625,
+   "rail_w": 1.5,
+   "rail_d": 1.5,
+   "post_w": 1.5,
+   "post_s": 5
+  },
+  {
+   "id": "H-PIPE",
+   "kind": "railing",
+   "name": "Pipe guardrail, 42 in",
+   "color": "#8E979D",
+   "cost": [
+    [
+     "RAIL-PIPE",
+     "length",
+     1
+    ]
+   ],
+   "h": 3.5,
+   "fill": "rails",
+   "rails": 1,
+   "rail_w": 1.66,
+   "rail_d": 1.66,
+   "post_w": 1.66,
+   "post_s": 6,
+   "round": true
+  },
+  {
+   "id": "H-HAND",
+   "kind": "railing",
+   "name": "Pipe handrail on a wall, 34 in",
+   "color": "#8E979D",
+   "cost": [
+    [
+     "RAIL-PIPE",
+     "length",
+     1
+    ]
+   ],
+   "h": 2.8333,
+   "fill": "none",
+   "rail_w": 1.5,
+   "rail_d": 1.5,
+   "post_s": 0,
+   "post_w": 1.5,
+   "round": true
+  },
+  {
+   "id": "H-WOOD",
+   "kind": "railing",
+   "name": "Wood railing with balusters, 36 in",
+   "color": "#A9794A",
+   "cost": [
+    [
+     "WD-RAIL",
+     "length",
+     1
+    ]
+   ],
+   "h": 3,
+   "fill": "balusters",
+   "gap": 4.5,
+   "bal_w": 1.25,
+   "rail_w": 2.5,
+   "rail_d": 2,
+   "post_w": 3.5,
+   "post_s": 6,
+   "caps": true,
+   "use": "both"
+  },
+  {
+   "id": "H-WOOD42",
+   "kind": "railing",
+   "name": "Wood railing with balusters, 42 in",
+   "color": "#A9794A",
+   "cost": [
+    [
+     "WD-RAIL",
+     "length",
+     1
+    ]
+   ],
+   "h": 3.5,
+   "fill": "balusters",
+   "gap": 4.5,
+   "bal_w": 1.25,
+   "rail_w": 2.5,
+   "rail_d": 2,
+   "post_w": 3.5,
+   "post_s": 6,
+   "caps": true
+  },
+  {
+   "id": "H-GLASS",
+   "kind": "railing",
+   "name": "Glass panel guardrail, 42 in",
+   "color": "#7F8A91",
+   "cost": [
+    [
+     "GLZ-RAIL",
+     "length",
+     1
+    ]
+   ],
+   "h": 3.5,
+   "fill": "glass",
+   "rail_w": 2,
+   "rail_d": 1,
+   "post_w": 2,
+   "post_s": 5
+  },
+  {
+   "id": "H-CABLE",
+   "kind": "railing",
+   "name": "Cable guardrail, 42 in",
+   "color": "#7F8A91",
+   "cost": [
+    [
+     "STL-CABLE",
+     "length",
+     1
+    ]
+   ],
+   "h": 3.5,
+   "fill": "rails",
+   "rails": 11,
+   "rail_w": 2,
+   "rail_d": 1,
+   "post_w": 2,
+   "post_s": 4
+  },
+  {
+   "id": "M-DUCT-2414",
+   "kind": "duct",
+   "name": "Supply duct, 24 x 14 in, insulated",
+   "color": "#4C9BD6",
+   "cost": [
+    [
+     "HV-DUCT",
+     "lb",
+     1
+    ],
+    [
+     "HV-DUCT-INS",
+     "surface",
+     1
+    ]
+   ],
+   "w": 24,
+   "d": 14,
+   "sys": "Supply air"
+  },
+  {
+   "id": "M-DUCT-1210",
+   "kind": "duct",
+   "name": "Supply duct, 12 x 10 in, insulated",
+   "color": "#4C9BD6",
+   "cost": [
+    [
+     "HV-DUCT",
+     "lb",
+     1
+    ],
+    [
+     "HV-DUCT-INS",
+     "surface",
+     1
+    ]
+   ],
+   "w": 12,
+   "d": 10,
+   "sys": "Supply air"
+  },
+  {
+   "id": "M-SPIRAL-SA",
+   "kind": "duct",
+   "name": "Supply duct, spiral round",
+   "color": "#4C9BD6",
+   "cost": [
+    [
+     "HV-SPIRAL14",
+     "length",
+     1
+    ],
+    [
+     "HV-SPIRALFTG",
+     "fittings",
+     1
+    ],
+    [
+     "HV-DUCT-INS",
+     "surface",
+     1
+    ]
+   ],
+   "dia": 14,
+   "sys": "Supply air",
+   "sizes": [
+    {
+     "n": "6 in",
+     "dia": 6,
+     "cost": [
+      [
+       "HV-SPIRAL6",
+       "length",
+       1
+      ],
+      [
+       "HV-SPIRALFTG",
+       "fittings",
+       1
+      ],
+      [
+       "HV-DUCT-INS",
+       "surface",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "10 in",
+     "dia": 10,
+     "cost": [
+      [
+       "HV-SPIRAL10",
+       "length",
+       1
+      ],
+      [
+       "HV-SPIRALFTG",
+       "fittings",
+       1
+      ],
+      [
+       "HV-DUCT-INS",
+       "surface",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "14 in",
+     "dia": 14,
+     "cost": [
+      [
+       "HV-SPIRAL14",
+       "length",
+       1
+      ],
+      [
+       "HV-SPIRALFTG",
+       "fittings",
+       1
+      ],
+      [
+       "HV-DUCT-INS",
+       "surface",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "20 in",
+     "dia": 20,
+     "cost": [
+      [
+       "HV-SPIRAL20",
+       "length",
+       1
+      ],
+      [
+       "HV-SPIRALFTG",
+       "fittings",
+       1
+      ],
+      [
+       "HV-DUCT-INS",
+       "surface",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "30 in",
+     "dia": 30,
+     "cost": [
+      [
+       "HV-SPIRAL30",
+       "length",
+       1
+      ],
+      [
+       "HV-SPIRALFTG",
+       "fittings",
+       1
+      ],
+      [
+       "HV-DUCT-INS",
+       "surface",
+       1
+      ]
+     ]
+    }
+   ],
+   "size": "14 in"
+  },
+  {
+   "id": "M-FLEX",
+   "kind": "duct",
+   "name": "Flexible supply duct, insulated",
+   "color": "#7FB9E6",
+   "cost": [
+    [
+     "HV-FLEX8",
+     "length",
+     1
+    ]
+   ],
+   "dia": 8,
+   "sys": "Supply air",
+   "sizes": [
+    {
+     "n": "6 in",
+     "dia": 6,
+     "cost": [
+      [
+       "HV-FLEX6",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "8 in",
+     "dia": 8,
+     "cost": [
+      [
+       "HV-FLEX8",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "12 in",
+     "dia": 12,
+     "cost": [
+      [
+       "HV-FLEX12",
+       "length",
+       1
+      ]
+     ]
+    }
+   ],
+   "size": "8 in",
+   "flex": true,
+   "use": "both"
+  },
+  {
+   "id": "M-DUCT-RA",
+   "kind": "duct",
+   "name": "Return duct, 24 x 16 in",
+   "color": "#E08A3C",
+   "cost": [
+    [
+     "HV-DUCT",
+     "lb",
+     1
+    ]
+   ],
+   "w": 24,
+   "d": 16,
+   "sys": "Return air"
+  },
+  {
+   "id": "M-DUCT-EA",
+   "kind": "duct",
+   "name": "Exhaust duct, 12 x 12 in",
+   "color": "#8FA35A",
+   "cost": [
+    [
+     "HV-DUCT",
+     "lb",
+     1
+    ]
+   ],
+   "w": 12,
+   "d": 12,
+   "sys": "Exhaust air"
+  },
+  {
+   "id": "M-DUCT-OA",
+   "kind": "duct",
+   "name": "Outside air duct, 18 x 14 in, insulated",
+   "color": "#59B28C",
+   "cost": [
+    [
+     "HV-DUCT",
+     "lb",
+     1
+    ],
+    [
+     "HV-DUCT-INS",
+     "surface",
+     1
+    ]
+   ],
+   "w": 18,
+   "d": 14,
+   "sys": "Outside air"
+  },
+  {
+   "id": "P-CW",
+   "kind": "pipe",
+   "name": "Domestic water pipe, 1 in, insulated",
+   "color": "#2E7DD1",
+   "cost": [
+    [
+     "PL-DW",
+     "length",
+     1
+    ],
+    [
+     "PL-INSUL",
+     "length",
+     1
+    ]
+   ],
+   "dia": 1.125,
+   "sys": "Domestic water"
+  },
+  {
+   "id": "P-CU-CW",
+   "kind": "pipe",
+   "name": "Cold water, copper, insulated",
+   "color": "#2E7DD1",
+   "cost": [
+    [
+     "PL-CU34",
+     "length",
+     1
+    ],
+    [
+     "PL-INSUL",
+     "length",
+     1
+    ]
+   ],
+   "dia": 0.875,
+   "sys": "Cold water",
+   "sizes": [
+    {
+     "n": "1/2 in",
+     "dia": 0.625,
+     "cost": [
+      [
+       "PL-CU12",
+       "length",
+       1
+      ],
+      [
+       "PL-INSUL",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "3/4 in",
+     "dia": 0.875,
+     "cost": [
+      [
+       "PL-CU34",
+       "length",
+       1
+      ],
+      [
+       "PL-INSUL",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "1 in",
+     "dia": 1.125,
+     "cost": [
+      [
+       "PL-CU1",
+       "length",
+       1
+      ],
+      [
+       "PL-INSUL",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "1-1/2 in",
+     "dia": 1.625,
+     "cost": [
+      [
+       "PL-CU112",
+       "length",
+       1
+      ],
+      [
+       "PL-INSUL",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "2 in",
+     "dia": 2.125,
+     "cost": [
+      [
+       "PL-CU2",
+       "length",
+       1
+      ],
+      [
+       "PL-INSUL",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "3 in",
+     "dia": 3.125,
+     "cost": [
+      [
+       "PL-CU3",
+       "length",
+       1
+      ],
+      [
+       "PL-INSUL",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "4 in",
+     "dia": 4.125,
+     "cost": [
+      [
+       "PL-CU4",
+       "length",
+       1
+      ],
+      [
+       "PL-INSUL",
+       "length",
+       1
+      ]
+     ]
+    }
+   ],
+   "size": "3/4 in"
+  },
+  {
+   "id": "P-CU-HW",
+   "kind": "pipe",
+   "name": "Hot water, copper, insulated",
+   "color": "#D1483A",
+   "cost": [
+    [
+     "PL-CU34",
+     "length",
+     1
+    ],
+    [
+     "PL-INSUL",
+     "length",
+     1
+    ]
+   ],
+   "dia": 0.875,
+   "sys": "Hot water",
+   "sizes": [
+    {
+     "n": "1/2 in",
+     "dia": 0.625,
+     "cost": [
+      [
+       "PL-CU12",
+       "length",
+       1
+      ],
+      [
+       "PL-INSUL",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "3/4 in",
+     "dia": 0.875,
+     "cost": [
+      [
+       "PL-CU34",
+       "length",
+       1
+      ],
+      [
+       "PL-INSUL",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "1 in",
+     "dia": 1.125,
+     "cost": [
+      [
+       "PL-CU1",
+       "length",
+       1
+      ],
+      [
+       "PL-INSUL",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "1-1/2 in",
+     "dia": 1.625,
+     "cost": [
+      [
+       "PL-CU112",
+       "length",
+       1
+      ],
+      [
+       "PL-INSUL",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "2 in",
+     "dia": 2.125,
+     "cost": [
+      [
+       "PL-CU2",
+       "length",
+       1
+      ],
+      [
+       "PL-INSUL",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "3 in",
+     "dia": 3.125,
+     "cost": [
+      [
+       "PL-CU3",
+       "length",
+       1
+      ],
+      [
+       "PL-INSUL",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "4 in",
+     "dia": 4.125,
+     "cost": [
+      [
+       "PL-CU4",
+       "length",
+       1
+      ],
+      [
+       "PL-INSUL",
+       "length",
+       1
+      ]
+     ]
+    }
+   ],
+   "size": "3/4 in"
+  },
+  {
+   "id": "P-PEX-CW",
+   "kind": "pipe",
+   "name": "Cold water, PEX, 1/2 to 1 in",
+   "color": "#5B9BE0",
+   "cost": [
+    [
+     "PL-PEX",
+     "length",
+     1
+    ]
+   ],
+   "dia": 0.875,
+   "sys": "Cold water",
+   "sizes": [
+    {
+     "n": "3/4 in",
+     "dia": 0.875,
+     "cost": [
+      [
+       "PL-PEX",
+       "length",
+       1
+      ]
+     ]
+    }
+   ],
+   "size": "3/4 in",
+   "use": "both"
+  },
+  {
+   "id": "P-PEX-HW",
+   "kind": "pipe",
+   "name": "Hot water, PEX, 1/2 to 1 in",
+   "color": "#E07366",
+   "cost": [
+    [
+     "PL-PEX",
+     "length",
+     1
+    ]
+   ],
+   "dia": 0.875,
+   "sys": "Hot water",
+   "sizes": [
+    {
+     "n": "3/4 in",
+     "dia": 0.875,
+     "cost": [
+      [
+       "PL-PEX",
+       "length",
+       1
+      ]
+     ]
+    }
+   ],
+   "size": "3/4 in",
+   "use": "both"
+  },
+  {
+   "id": "P-SAN",
+   "kind": "pipe",
+   "name": "Sanitary pipe, 4 in",
+   "color": "#4F8A4B",
+   "cost": [
+    [
+     "PL-SAN",
+     "length",
+     1
+    ]
+   ],
+   "dia": 4.5,
+   "sys": "Sanitary"
+  },
+  {
+   "id": "P-SAN-PVC",
+   "kind": "pipe",
+   "name": "Sanitary waste, PVC",
+   "color": "#4F8A4B",
+   "cost": [
+    [
+     "PL-PVC4",
+     "length",
+     1
+    ]
+   ],
+   "dia": 4.5,
+   "sys": "Sanitary",
+   "sizes": [
+    {
+     "n": "2 in",
+     "dia": 2.375,
+     "cost": [
+      [
+       "PL-PVC2",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "3 in",
+     "dia": 3.5,
+     "cost": [
+      [
+       "PL-PVC3",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "4 in",
+     "dia": 4.5,
+     "cost": [
+      [
+       "PL-PVC4",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "6 in",
+     "dia": 6.625,
+     "cost": [
+      [
+       "PL-PVC6",
+       "length",
+       1
+      ]
+     ]
+    }
+   ],
+   "size": "4 in",
+   "use": "both"
+  },
+  {
+   "id": "P-SAN-CI",
+   "kind": "pipe",
+   "name": "Sanitary waste, cast iron",
+   "color": "#3E5F3B",
+   "cost": [
+    [
+     "PL-CI4",
+     "length",
+     1
+    ]
+   ],
+   "dia": 4.5,
+   "sys": "Sanitary",
+   "sizes": [
+    {
+     "n": "2 in",
+     "dia": 2.375,
+     "cost": [
+      [
+       "PL-CI2",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "3 in",
+     "dia": 3.5,
+     "cost": [
+      [
+       "PL-CI3",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "4 in",
+     "dia": 4.5,
+     "cost": [
+      [
+       "PL-CI4",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "6 in",
+     "dia": 6.625,
+     "cost": [
+      [
+       "PL-CI6",
+       "length",
+       1
+      ]
+     ]
+    }
+   ],
+   "size": "4 in"
+  },
+  {
+   "id": "P-VENT-PVC",
+   "kind": "pipe",
+   "name": "Plumbing vent, PVC",
+   "color": "#93B78F",
+   "cost": [
+    [
+     "PL-PVC2",
+     "length",
+     1
+    ]
+   ],
+   "dia": 2.375,
+   "sys": "Vent",
+   "sizes": [
+    {
+     "n": "2 in",
+     "dia": 2.375,
+     "cost": [
+      [
+       "PL-PVC2",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "3 in",
+     "dia": 3.5,
+     "cost": [
+      [
+       "PL-PVC3",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "4 in",
+     "dia": 4.5,
+     "cost": [
+      [
+       "PL-PVC4",
+       "length",
+       1
+      ]
+     ]
+    }
+   ],
+   "size": "2 in",
+   "use": "both"
+  },
+  {
+   "id": "P-STORM",
+   "kind": "pipe",
+   "name": "Storm drain pipe, 6 in",
+   "color": "#3C6F63",
+   "cost": [
+    [
+     "PL-STORM",
+     "length",
+     1
+    ]
+   ],
+   "dia": 6.625,
+   "sys": "Storm"
+  },
+  {
+   "id": "P-GAS",
+   "kind": "pipe",
+   "name": "Natural gas pipe, black steel",
+   "color": "#D9B32E",
+   "cost": [
+    [
+     "PL-GAS",
+     "length",
+     1
+    ]
+   ],
+   "dia": 1.315,
+   "sys": "Gas",
+   "sizes": [
+    {
+     "n": "1 in",
+     "dia": 1.315,
+     "cost": [
+      [
+       "PL-GAS",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "2 in",
+     "dia": 2.375,
+     "cost": [
+      [
+       "PL-GAS2",
+       "length",
+       1
+      ]
+     ]
+    }
+   ],
+   "size": "1 in",
+   "use": "both"
+  },
+  {
+   "id": "P-FUEL",
+   "kind": "pipe",
+   "name": "Fuel pipe, double wall, its trench apart",
+   "color": "#A8552E",
+   "cost": [
+    [
+     "FUEL-PIPE",
+     "length",
+     1
+    ]
+   ],
+   "dia": 2.375,
+   "sys": "Fuel",
+   "sizes": [
+    {
+     "n": "2 in",
+     "dia": 2.375,
+     "cost": [
+      [
+       "FUEL-PIPE",
+       "length",
+       1
+      ]
+     ]
+    }
+   ],
+   "size": "2 in"
+  },
+  {
+   "id": "P-HYD",
+   "kind": "pipe",
+   "name": "Hydronic pipe, 2 in, insulated",
+   "color": "#B85FC0",
+   "cost": [
+    [
+     "HV-PIPE",
+     "length",
+     1
+    ]
+   ],
+   "dia": 2.375,
+   "sys": "Hydronic"
+  },
+  {
+   "id": "P-HWS",
+   "kind": "pipe",
+   "name": "Heating or chilled water supply",
+   "color": "#B85FC0",
+   "cost": [
+    [
+     "HV-STL2",
+     "length",
+     1
+    ],
+    [
+     "HV-PIPEINS",
+     "length",
+     1
+    ]
+   ],
+   "dia": 2.375,
+   "sys": "Hydronic supply",
+   "sizes": [
+    {
+     "n": "1 in",
+     "dia": 1.125,
+     "cost": [
+      [
+       "HV-CU1",
+       "length",
+       1
+      ],
+      [
+       "HV-PIPEINS",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "2 in",
+     "dia": 2.375,
+     "cost": [
+      [
+       "HV-STL2",
+       "length",
+       1
+      ],
+      [
+       "HV-PIPEINS",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "4 in",
+     "dia": 4.5,
+     "cost": [
+      [
+       "HV-STL4",
+       "length",
+       1
+      ],
+      [
+       "HV-PIPEINS4",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "6 in",
+     "dia": 6.625,
+     "cost": [
+      [
+       "HV-STL6",
+       "length",
+       1
+      ],
+      [
+       "HV-PIPEINS8",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "8 in",
+     "dia": 8.625,
+     "cost": [
+      [
+       "HV-STL8",
+       "length",
+       1
+      ],
+      [
+       "HV-PIPEINS8",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "10 in",
+     "dia": 10.75,
+     "cost": [
+      [
+       "HV-STL10",
+       "length",
+       1
+      ],
+      [
+       "HV-PIPEINS12",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "12 in",
+     "dia": 12.75,
+     "cost": [
+      [
+       "HV-STL12",
+       "length",
+       1
+      ],
+      [
+       "HV-PIPEINS12",
+       "length",
+       1
+      ]
+     ]
+    }
+   ],
+   "size": "2 in"
+  },
+  {
+   "id": "P-HWR",
+   "kind": "pipe",
+   "name": "Heating or chilled water return",
+   "color": "#8D6AC7",
+   "cost": [
+    [
+     "HV-STL2",
+     "length",
+     1
+    ],
+    [
+     "HV-PIPEINS",
+     "length",
+     1
+    ]
+   ],
+   "dia": 2.375,
+   "sys": "Hydronic return",
+   "sizes": [
+    {
+     "n": "1 in",
+     "dia": 1.125,
+     "cost": [
+      [
+       "HV-CU1",
+       "length",
+       1
+      ],
+      [
+       "HV-PIPEINS",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "2 in",
+     "dia": 2.375,
+     "cost": [
+      [
+       "HV-STL2",
+       "length",
+       1
+      ],
+      [
+       "HV-PIPEINS",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "4 in",
+     "dia": 4.5,
+     "cost": [
+      [
+       "HV-STL4",
+       "length",
+       1
+      ],
+      [
+       "HV-PIPEINS4",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "6 in",
+     "dia": 6.625,
+     "cost": [
+      [
+       "HV-STL6",
+       "length",
+       1
+      ],
+      [
+       "HV-PIPEINS8",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "8 in",
+     "dia": 8.625,
+     "cost": [
+      [
+       "HV-STL8",
+       "length",
+       1
+      ],
+      [
+       "HV-PIPEINS8",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "10 in",
+     "dia": 10.75,
+     "cost": [
+      [
+       "HV-STL10",
+       "length",
+       1
+      ],
+      [
+       "HV-PIPEINS12",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "12 in",
+     "dia": 12.75,
+     "cost": [
+      [
+       "HV-STL12",
+       "length",
+       1
+      ],
+      [
+       "HV-PIPEINS12",
+       "length",
+       1
+      ]
+     ]
+    }
+   ],
+   "size": "2 in"
+  },
+  {
+   "id": "P-REFRIG",
+   "kind": "pipe",
+   "name": "Refrigerant lines, insulated",
+   "color": "#5FA8A0",
+   "cost": [
+    [
+     "HV-REFRIG",
+     "length",
+     1
+    ]
+   ],
+   "dia": 1.5,
+   "sys": "Refrigerant"
+  },
+  {
+   "id": "P-COND",
+   "kind": "pipe",
+   "name": "Condensate drain",
+   "color": "#7D93A6",
+   "cost": [
+    [
+     "HV-COND",
+     "length",
+     1
+    ]
+   ],
+   "dia": 1.05,
+   "sys": "Condensate"
+  },
+  {
+   "id": "P-SPR",
+   "kind": "pipe",
+   "name": "Sprinkler pipe, steel",
+   "color": "#D0342C",
+   "cost": [
+    [
+     "FP-SCH40-1",
+     "length",
+     1
+    ]
+   ],
+   "dia": 1.315,
+   "sys": "Fire protection",
+   "sizes": [
+    {
+     "n": "1 in",
+     "dia": 1.315,
+     "cost": [
+      [
+       "FP-SCH40-1",
+       "length",
+       1
+      ]
+     ],
+     "feeds": 1
+    },
+    {
+     "n": "1-1/2 in",
+     "dia": 1.9,
+     "cost": [
+      [
+       "FP-SCH40-15",
+       "length",
+       1
+      ]
+     ],
+     "feeds": 1.5
+    },
+    {
+     "n": "2 in",
+     "dia": 2.375,
+     "cost": [
+      [
+       "FP-SCH10-2",
+       "length",
+       1
+      ]
+     ],
+     "feeds": 2
+    },
+    {
+     "n": "2-1/2 in",
+     "dia": 2.875,
+     "cost": [
+      [
+       "FP-SCH10-25",
+       "length",
+       1
+      ]
+     ],
+     "feeds": 2.5
+    },
+    {
+     "n": "3 in",
+     "dia": 3.5,
+     "cost": [
+      [
+       "FP-SCH10-3",
+       "length",
+       1
+      ]
+     ],
+     "feeds": 3
+    },
+    {
+     "n": "4 in",
+     "dia": 4.5,
+     "cost": [
+      [
+       "FP-MAIN",
+       "length",
+       1
+      ]
+     ],
+     "feeds": 4
+    },
+    {
+     "n": "6 in",
+     "dia": 6.625,
+     "cost": [
+      [
+       "FP-SCH10-6",
+       "length",
+       1
+      ]
+     ],
+     "feeds": 6
+    },
+    {
+     "n": "8 in",
+     "dia": 8.625,
+     "cost": [
+      [
+       "FP-SCH10-8",
+       "length",
+       1
+      ]
+     ],
+     "feeds": 8
+    }
+   ],
+   "size": "1 in"
+  },
+  {
+   "id": "P-SPR-CPVC",
+   "kind": "pipe",
+   "name": "Sprinkler pipe, CPVC, light hazard",
+   "color": "#E0752F",
+   "cost": [
+    [
+     "FP-CPVC1",
+     "length",
+     1
+    ]
+   ],
+   "dia": 1.315,
+   "sys": "Fire protection",
+   "sizes": [
+    {
+     "n": "1 in",
+     "dia": 1.315,
+     "cost": [
+      [
+       "FP-CPVC1",
+       "length",
+       1
+      ]
+     ],
+     "feeds": 1
+    }
+   ],
+   "size": "1 in"
+  },
+  {
+   "id": "P-FIRE",
+   "kind": "pipe",
+   "name": "Sprinkler main, 4 in",
+   "color": "#D0342C",
+   "cost": [
+    [
+     "FP-MAIN",
+     "length",
+     1
+    ]
+   ],
+   "dia": 4.5,
+   "sys": "Fire protection"
+  },
+  {
+   "id": "P-STANDPIPE",
+   "kind": "pipe",
+   "name": "Standpipe, 6 in",
+   "color": "#A3211B",
+   "cost": [
+    [
+     "FP-STANDPIPE",
+     "length",
+     1
+    ]
+   ],
+   "dia": 6.625,
+   "sys": "Standpipe",
+   "sizes": [
+    {
+     "n": "6 in",
+     "dia": 6.625,
+     "cost": [
+      [
+       "FP-STANDPIPE",
+       "length",
+       1
+      ]
+     ]
+    }
+   ],
+   "size": "6 in"
+  },
+  {
+   "id": "E-EMT",
+   "kind": "pipe",
+   "name": "Conduit with wire, 3/4 in EMT",
+   "color": "#8E8E93",
+   "cost": [
+    [
+     "EL-EMT",
+     "length",
+     1
+    ]
+   ],
+   "dia": 0.922,
+   "sys": "Power",
+   "use": "both"
+  },
+  {
+   "id": "E-EMT-E",
+   "kind": "pipe",
+   "name": "Conduit, EMT, empty",
+   "color": "#A5A5AA",
+   "cost": [
+    [
+     "EL-EMT1",
+     "length",
+     1
+    ]
+   ],
+   "dia": 1.163,
+   "sys": "Power",
+   "sizes": [
+    {
+     "n": "1/2 in",
+     "dia": 0.706,
+     "cost": [
+      [
+       "EL-EMT12",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "1 in",
+     "dia": 1.163,
+     "cost": [
+      [
+       "EL-EMT1",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "2 in",
+     "dia": 2.197,
+     "cost": [
+      [
+       "EL-EMT2",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "4 in",
+     "dia": 4.5,
+     "cost": [
+      [
+       "EL-EMT4",
+       "length",
+       1
+      ]
+     ]
+    }
+   ],
+   "size": "1 in"
+  },
+  {
+   "id": "E-FEED",
+   "kind": "pipe",
+   "name": "Feeder, conduit and wire",
+   "color": "#6E6E78",
+   "cost": [
+    [
+     "EL-FEEDER",
+     "length",
+     1
+    ]
+   ],
+   "dia": 1.74,
+   "sys": "Power",
+   "sizes": [
+    {
+     "n": "100 A",
+     "dia": 1.74,
+     "cost": [
+      [
+       "EL-FEEDER",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "200 A",
+     "dia": 2.375,
+     "cost": [
+      [
+       "EL-FEED200",
+       "length",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "400 A",
+     "dia": 4,
+     "cost": [
+      [
+       "EL-FEED400",
+       "length",
+       1
+      ]
+     ]
+    }
+   ],
+   "size": "100 A"
+  },
+  {
+   "id": "E-TRAY",
+   "kind": "duct",
+   "name": "Cable tray, 12 in",
+   "color": "#B9A24A",
+   "cost": [
+    [
+     "EL-TRAY",
+     "length",
+     1
+    ]
+   ],
+   "w": 12,
+   "d": 4,
+   "sys": "Power",
+   "tray": true
+  },
+  {
+   "id": "E-TRAY-L",
+   "kind": "duct",
+   "name": "Cable tray, ladder",
+   "color": "#B9A24A",
+   "cost": [
+    [
+     "EL-TRAY24",
+     "length",
+     1
+    ],
+    [
+     "EL-TRAYFTG",
+     "fittings",
+     1
+    ]
+   ],
+   "w": 24,
+   "d": 4,
+   "sys": "Power",
+   "tray": true,
+   "size": "24 in",
+   "sizes": [
+    {
+     "n": "6 in",
+     "w": 6,
+     "d": 4,
+     "cost": [
+      [
+       "EL-TRAY6",
+       "length",
+       1
+      ],
+      [
+       "EL-TRAYFTG",
+       "fittings",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "24 in",
+     "w": 24,
+     "d": 4,
+     "cost": [
+      [
+       "EL-TRAY24",
+       "length",
+       1
+      ],
+      [
+       "EL-TRAYFTG",
+       "fittings",
+       1
+      ]
+     ]
+    },
+    {
+     "n": "36 in",
+     "w": 36,
+     "d": 4,
+     "cost": [
+      [
+       "EL-TRAY36",
+       "length",
+       1
+      ],
+      [
+       "EL-TRAYFTG",
+       "fittings",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "I-WC",
+   "kind": "item",
+   "name": "Water closet",
+   "color": "#F4F6F7",
+   "cost": [
+    [
+     "PL-WC",
+     "count",
+     1
+    ]
+   ],
+   "w": 1.5,
+   "d": 2.4,
+   "h": 2.4,
+   "z": 0,
+   "sys": "Plumbing",
+   "back": true,
+   "fig": "wc"
+  },
+  {
+   "id": "I-LAV",
+   "kind": "item",
+   "name": "Lavatory",
+   "color": "#F4F6F7",
+   "cost": [
+    [
+     "PL-LAV",
+     "count",
+     1
+    ]
+   ],
+   "w": 1.75,
+   "d": 1.5,
+   "h": 0.6,
+   "z": 2.25,
+   "sys": "Plumbing",
+   "back": true,
+   "fig": "lav"
+  },
+  {
+   "id": "I-SINK",
+   "kind": "item",
+   "name": "Sink",
+   "color": "#E8ECEE",
+   "cost": [
+    [
+     "PL-SINK",
+     "count",
+     1
+    ]
+   ],
+   "w": 2,
+   "d": 1.75,
+   "h": 0.7,
+   "z": 2.3,
+   "sys": "Plumbing",
+   "back": true,
+   "fig": "sink2"
+  },
+  {
+   "id": "I-SHOWER",
+   "kind": "item",
+   "name": "Shower",
+   "color": "#EAF1F4",
+   "cost": [
+    [
+     "PL-SHOWER",
+     "count",
+     1
+    ]
+   ],
+   "w": 3,
+   "d": 3,
+   "h": 6.8,
+   "z": 0,
+   "sys": "Plumbing",
+   "back": true,
+   "fig": "shower"
+  },
+  {
+   "id": "I-WH",
+   "kind": "item",
+   "name": "Water heater",
+   "color": "#C9CED2",
+   "cost": [
+    [
+     "PL-WH",
+     "count",
+     1
+    ]
+   ],
+   "w": 2,
+   "d": 2,
+   "h": 5,
+   "z": 0,
+   "sys": "Plumbing",
+   "back": true,
+   "fig": "tank"
+  },
+  {
+   "id": "I-FD",
+   "kind": "item",
+   "name": "Floor drain",
+   "color": "#6F787E",
+   "cost": [
+    [
+     "PL-FD",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.6,
+   "d": 0.6,
+   "h": 0.1,
+   "z": 0,
+   "sys": "Plumbing",
+   "fig": "drain"
+  },
+  {
+   "id": "I-RTU",
+   "kind": "item",
+   "name": "Rooftop unit, 5 ton",
+   "color": "#AEB7BD",
+   "cost": [
+    [
+     "HV-RTU",
+     "count",
+     1
+    ]
+   ],
+   "w": 7,
+   "d": 4.5,
+   "h": 3.8,
+   "z": 0,
+   "sys": "HVAC",
+   "fig": "rooftop"
+  },
+  {
+   "id": "I-DIFF",
+   "kind": "item",
+   "name": "Supply diffuser",
+   "color": "#4C9BD6",
+   "cost": [
+    [
+     "HV-DIFF",
+     "count",
+     1
+    ]
+   ],
+   "w": 2,
+   "d": 2,
+   "h": 0.3,
+   "z": 8.7,
+   "sys": "HVAC",
+   "feed": {
+    "kind": "duct",
+    "sys": "Supply air",
+    "reach": 12,
+    "dia": 8
+   },
+   "use": "both"
+  },
+  {
+   "id": "I-GRILLE",
+   "kind": "item",
+   "name": "Return grille",
+   "color": "#E08A3C",
+   "cost": [
+    [
+     "HV-GRILLE",
+     "count",
+     1
+    ]
+   ],
+   "w": 2,
+   "d": 2,
+   "h": 0.3,
+   "z": 8.7,
+   "sys": "HVAC",
+   "use": "both"
+  },
+  {
+   "id": "I-EXH",
+   "kind": "item",
+   "name": "Exhaust grille",
+   "color": "#8FA35A",
+   "cost": [
+    [
+     "HV-GRILLE",
+     "count",
+     1
+    ]
+   ],
+   "w": 1,
+   "d": 1,
+   "h": 0.3,
+   "z": 8.7,
+   "sys": "HVAC",
+   "use": "both"
+  },
+  {
+   "id": "I-TROFFER",
+   "kind": "item",
+   "name": "LED troffer, 2 x 4",
+   "color": "#FFF1B8",
+   "cost": [
+    [
+     "LT-TROFFER",
+     "count",
+     1
+    ]
+   ],
+   "w": 2,
+   "d": 4,
+   "h": 0.3,
+   "z": 8.7,
+   "sys": "Electrical"
+  },
+  {
+   "id": "I-HIGHBAY",
+   "kind": "item",
+   "name": "LED high-bay light",
+   "color": "#FFF1B8",
+   "cost": [
+    [
+     "LT-HIGHBAY",
+     "count",
+     1
+    ]
+   ],
+   "w": 1.4,
+   "d": 1.4,
+   "h": 0.8,
+   "z": 12,
+   "sys": "Electrical",
+   "fig": "round"
+  },
+  {
+   "id": "I-UH",
+   "kind": "item",
+   "name": "Gas unit heater, about 100 MBH, hung and vented",
+   "color": "#AEB7BD",
+   "cost": [
+    [
+     "HV-UH-GAS",
+     "count",
+     1
+    ]
+   ],
+   "w": 2.5,
+   "d": 2,
+   "h": 2.2,
+   "z": 10,
+   "sys": "HVAC"
+  },
+  {
+   "id": "I-DOWN",
+   "kind": "item",
+   "name": "LED downlight",
+   "color": "#FFF1B8",
+   "cost": [
+    [
+     "LT-DOWN",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.5,
+   "d": 0.5,
+   "h": 0.4,
+   "z": 8.6,
+   "sys": "Electrical",
+   "fig": "round"
+  },
+  {
+   "id": "I-RECEP",
+   "kind": "item",
+   "name": "Receptacle",
+   "color": "#D0A92B",
+   "cost": [
+    [
+     "EL-RECEP",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.3,
+   "d": 0.2,
+   "h": 0.4,
+   "z": 1.3,
+   "sys": "Electrical",
+   "back": true,
+   "use": "both"
+  },
+  {
+   "id": "I-SWITCH",
+   "kind": "item",
+   "name": "Switch",
+   "color": "#D0A92B",
+   "cost": [
+    [
+     "EL-SWITCH",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.3,
+   "d": 0.2,
+   "h": 0.4,
+   "z": 3.8,
+   "sys": "Electrical",
+   "back": true,
+   "use": "both"
+  },
+  {
+   "id": "I-PANEL",
+   "kind": "item",
+   "name": "Panelboard, 225 A",
+   "color": "#7F868B",
+   "cost": [
+    [
+     "EL-PANEL",
+     "count",
+     1
+    ]
+   ],
+   "w": 1.75,
+   "d": 0.5,
+   "h": 4,
+   "z": 2,
+   "sys": "Electrical",
+   "back": true
+  },
+  {
+   "id": "I-HEAD",
+   "kind": "item",
+   "name": "Sprinkler head",
+   "color": "#D0342C",
+   "cost": [
+    [
+     "FP-HEAD",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.3,
+   "d": 0.3,
+   "h": 0.3,
+   "z": 8.7,
+   "sys": "Fire protection",
+   "head": true,
+   "cover": 225,
+   "space": 15,
+   "feed": {
+    "kind": "pipe",
+    "sys": "Fire protection",
+    "reach": 8,
+    "dia": 1
+   }
+  },
+  {
+   "id": "I-FADEV",
+   "kind": "item",
+   "name": "Fire alarm device",
+   "color": "#C5392F",
+   "cost": [
+    [
+     "FA-DEV",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.4,
+   "d": 0.3,
+   "h": 0.5,
+   "z": 6.7,
+   "sys": "Fire alarm"
+  },
+  {
+   "id": "I-ELEV",
+   "kind": "item",
+   "name": "Hydraulic elevator, 2 stops",
+   "color": "#9AA3AA",
+   "cost": [
+    [
+     "ELEV-HYD",
+     "count",
+     1
+    ]
+   ],
+   "w": 7,
+   "d": 6,
+   "h": 8,
+   "z": 0,
+   "sys": "Conveying",
+   "fig": "lift"
+  },
+  {
+   "id": "I-SKYLIGHT",
+   "kind": "item",
+   "name": "Skylight, 4 x 4 ft",
+   "color": "#BFD9EA",
+   "cost": [
+    [
+     "SKYLIGHT",
+     "count",
+     1
+    ]
+   ],
+   "w": 4,
+   "d": 4,
+   "h": 0.8,
+   "z": 0,
+   "sys": "Roof openings",
+   "roofcut": true
+  },
+  {
+   "id": "I-SKYLIGHT-2",
+   "kind": "item",
+   "name": "Skylight, 2 x 4 ft",
+   "color": "#BFD9EA",
+   "cost": [
+    [
+     "SKYLIGHT",
+     "count",
+     1
+    ]
+   ],
+   "w": 2,
+   "d": 4,
+   "h": 0.8,
+   "z": 0,
+   "sys": "Roof openings",
+   "roofcut": true
+  },
+  {
+   "id": "I-HATCH",
+   "kind": "item",
+   "name": "Roof hatch, 3 x 2.5 ft",
+   "color": "#9AA3AA",
+   "cost": [
+    [
+     "ROOF-HATCH",
+     "count",
+     1
+    ]
+   ],
+   "w": 3,
+   "d": 2.5,
+   "h": 1,
+   "z": 0,
+   "sys": "Roof openings",
+   "roofcut": true
+  },
+  {
+   "id": "I-TOILACC",
+   "kind": "item",
+   "name": "Restroom accessories, one set: grab bars, mirror, paper and soap holders",
+   "color": "#B9C0C4",
+   "cost": [
+    [
+     "SP-TA",
+     "count",
+     1
+    ]
+   ],
+   "w": 3,
+   "d": 0.25,
+   "h": 0.2,
+   "z": 2.75,
+   "sys": "Restroom",
+   "back": true,
+   "fig": "bar"
+  },
+  {
+   "id": "I-URINAL",
+   "kind": "item",
+   "name": "Urinal with flush valve",
+   "color": "#F4F6F7",
+   "cost": [
+    [
+     "PL-URINAL",
+     "count",
+     1
+    ]
+   ],
+   "w": 1.4,
+   "d": 1.2,
+   "h": 2.2,
+   "z": 1.4,
+   "sys": "Plumbing",
+   "back": true,
+   "fig": "urinal"
+  },
+  {
+   "id": "I-WCSTALL",
+   "kind": "item",
+   "name": "Toilet compartment, steel, 3 x 5 ft",
+   "color": "#A9B7BE",
+   "cost": [
+    [
+     "TOILET-PART",
+     "count",
+     1
+    ]
+   ],
+   "w": 3,
+   "d": 5,
+   "h": 5.8,
+   "z": 0,
+   "sys": "Restroom",
+   "back": true,
+   "fig": "stall"
+  },
+  {
+   "id": "I-WCSTALL-ACC",
+   "kind": "item",
+   "name": "Toilet compartment, steel, accessible, 5 x 5 ft",
+   "color": "#A9B7BE",
+   "cost": [
+    [
+     "TOILET-PART",
+     "count",
+     1
+    ]
+   ],
+   "w": 5,
+   "d": 5,
+   "h": 5.8,
+   "z": 0,
+   "sys": "Restroom",
+   "back": true,
+   "fig": "stall"
+  },
+  {
+   "id": "I-PTAC",
+   "kind": "item",
+   "name": "Through-the-wall heating and cooling unit",
+   "color": "#D9DDD8",
+   "cost": [
+    [
+     "HV-PTAC",
+     "count",
+     1
+    ]
+   ],
+   "w": 3.5,
+   "d": 1.2,
+   "h": 1.35,
+   "z": 0.35,
+   "sys": "HVAC",
+   "back": true
+  },
+  {
+   "id": "I-ROOFDRAIN",
+   "kind": "item",
+   "name": "Roof drain with overflow",
+   "color": "#6E777C",
+   "cost": [
+    [
+     "PL-RD",
+     "count",
+     1
+    ]
+   ],
+   "w": 1.3,
+   "d": 1.3,
+   "h": 0.3,
+   "z": 0.55,
+   "sys": "Plumbing",
+   "onroof": true,
+   "fig": "drain"
+  },
+  {
+   "id": "I-CANOPY",
+   "kind": "item",
+   "name": "Metal canopy over an entrance, 4 ft deep",
+   "color": "#5F6B73",
+   "cost": [
+    [
+     "CANOPY",
+     "width",
+     4
+    ]
+   ],
+   "w": 8,
+   "d": 4,
+   "h": 0.7,
+   "z": 8.5,
+   "sys": "Entrances",
+   "back": true,
+   "long": true
+  },
+  {
+   "id": "I-AWNING",
+   "kind": "item",
+   "name": "Fabric awning, 3 ft deep",
+   "color": "#7C8FA3",
+   "cost": [
+    [
+     "SP-AWNING",
+     "width",
+     3
+    ]
+   ],
+   "w": 8,
+   "d": 3,
+   "h": 2,
+   "z": 7.5,
+   "sys": "Entrances",
+   "back": true,
+   "long": true,
+   "fig": "awning"
+  },
+  {
+   "id": "I-HEAD-P",
+   "kind": "item",
+   "name": "Sprinkler head, pendent, quick response",
+   "color": "#D0342C",
+   "cost": [
+    [
+     "FP-PEND-QR",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.3,
+   "d": 0.3,
+   "h": 0.3,
+   "z": 8.7,
+   "sys": "Fire protection",
+   "head": true,
+   "cover": 225,
+   "space": 15,
+   "feed": {
+    "kind": "pipe",
+    "sys": "Fire protection",
+    "reach": 8,
+    "dia": 1
+   }
+  },
+  {
+   "id": "I-HEAD-C",
+   "kind": "item",
+   "name": "Sprinkler head, concealed",
+   "color": "#D0342C",
+   "cost": [
+    [
+     "FP-CONCEAL",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.3,
+   "d": 0.3,
+   "h": 0.3,
+   "z": 8.8,
+   "sys": "Fire protection",
+   "head": true,
+   "cover": 225,
+   "space": 15,
+   "feed": {
+    "kind": "pipe",
+    "sys": "Fire protection",
+    "reach": 8,
+    "dia": 1
+   }
+  },
+  {
+   "id": "I-HEAD-U",
+   "kind": "item",
+   "name": "Sprinkler head, upright",
+   "color": "#D0342C",
+   "cost": [
+    [
+     "FP-UPRIGHT",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.3,
+   "d": 0.3,
+   "h": 0.3,
+   "z": 9.3,
+   "sys": "Fire protection",
+   "head": true,
+   "cover": 225,
+   "space": 15,
+   "feed": {
+    "kind": "pipe",
+    "sys": "Fire protection",
+    "reach": 8,
+    "dia": 1
+   }
+  },
+  {
+   "id": "I-HEAD-S",
+   "kind": "item",
+   "name": "Sprinkler head, sidewall",
+   "color": "#D0342C",
+   "cost": [
+    [
+     "FP-SIDEWALL",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.3,
+   "d": 0.3,
+   "h": 0.3,
+   "z": 8.3,
+   "sys": "Fire protection",
+   "head": true,
+   "cover": 196,
+   "space": 14,
+   "feed": {
+    "kind": "pipe",
+    "sys": "Fire protection",
+    "reach": 8,
+    "dia": 1
+   }
+  },
+  {
+   "id": "I-HEAD-X",
+   "kind": "item",
+   "name": "Sprinkler head, extended coverage",
+   "color": "#D0342C",
+   "cost": [
+    [
+     "FP-EXTCOV",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.3,
+   "d": 0.3,
+   "h": 0.3,
+   "z": 8.7,
+   "sys": "Fire protection",
+   "head": true,
+   "cover": 400,
+   "space": 20,
+   "feed": {
+    "kind": "pipe",
+    "sys": "Fire protection",
+    "reach": 8,
+    "dia": 1
+   }
+  },
+  {
+   "id": "I-HEAD-R",
+   "kind": "item",
+   "name": "Sprinkler head, residential",
+   "color": "#D0342C",
+   "cost": [
+    [
+     "FP-RESHEAD",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.3,
+   "d": 0.3,
+   "h": 0.3,
+   "z": 8.7,
+   "sys": "Fire protection",
+   "head": true,
+   "cover": 144,
+   "space": 12,
+   "feed": {
+    "kind": "pipe",
+    "sys": "Fire protection",
+    "reach": 8,
+    "dia": 1
+   }
+  },
+  {
+   "id": "I-HEAD-D",
+   "kind": "item",
+   "name": "Sprinkler head, dry pendent",
+   "color": "#D0342C",
+   "cost": [
+    [
+     "FP-DRYPEND",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.3,
+   "d": 0.3,
+   "h": 0.3,
+   "z": 8.7,
+   "sys": "Fire protection",
+   "head": true,
+   "cover": 225,
+   "space": 15,
+   "feed": {
+    "kind": "pipe",
+    "sys": "Fire protection",
+    "reach": 8,
+    "dia": 1
+   }
+  },
+  {
+   "id": "I-CASE",
+   "kind": "item",
+   "name": "Base cabinets with solid surface top",
+   "color": "#B98F62",
+   "cost": [
+    [
+     "CW-PLAM",
+     "width",
+     1
+    ],
+    [
+     "CW-CTOP",
+     "width",
+     1
+    ]
+   ],
+   "w": 6,
+   "d": 2.1,
+   "h": 3,
+   "z": 0,
+   "sys": "Casework",
+   "back": true,
+   "fig": "counter"
+  },
+  {
+   "id": "L-ACT22",
+   "kind": "ceiling",
+   "name": "Acoustical tile ceiling, 2 x 2 ft",
+   "color": "#E9EAE4",
+   "cost": [
+    [
+     "CLG-ACT",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Tile on a suspended grid",
+     "t": 1.5
+    }
+   ],
+   "thick": 1.5,
+   "z": 9,
+   "tile": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "L-ACT24",
+   "kind": "ceiling",
+   "name": "Acoustical tile ceiling, 2 x 4 ft",
+   "color": "#E6E7E1",
+   "cost": [
+    [
+     "CLG-ACT",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Tile on a suspended grid",
+     "t": 1.5
+    }
+   ],
+   "thick": 1.5,
+   "z": 9,
+   "tile": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "L-ACT-HI",
+   "kind": "ceiling",
+   "name": "Acoustical tile ceiling, premium tile",
+   "color": "#EFEFEA",
+   "cost": [
+    [
+     "CLG-ACT-HI",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Tile on a suspended grid",
+     "t": 1.5
+    }
+   ],
+   "thick": 1.5,
+   "z": 9,
+   "tile": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "L-VINYL",
+   "kind": "ceiling",
+   "name": "Washable vinyl-faced tile ceiling",
+   "color": "#EDEEF0",
+   "cost": [
+    [
+     "CLG-VINYL",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Tile on a suspended grid",
+     "t": 1.5
+    }
+   ],
+   "thick": 1.5,
+   "z": 9,
+   "tile": [
+    2,
+    4
+   ]
+  },
+  {
+   "id": "L-GWB",
+   "kind": "ceiling",
+   "name": "Gypsum board ceiling on furring, painted",
+   "color": "#F1EEE8",
+   "cost": [
+    [
+     "CLG-GWB",
+     "area",
+     1
+    ],
+    [
+     "PNT-CLG",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Gypsum board",
+     "t": 0.625
+    },
+    {
+     "name": "Furring channels",
+     "t": 0.875
+    }
+   ],
+   "thick": 1.5,
+   "z": 9
+  },
+  {
+   "id": "L-WOOD",
+   "kind": "ceiling",
+   "name": "Wood panel ceiling",
+   "color": "#B98F62",
+   "cost": [
+    [
+     "CLG-WOOD",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Wood panels on a grid",
+     "t": 2
+    }
+   ],
+   "thick": 2,
+   "z": 9
+  },
+  {
+   "id": "L-METAL",
+   "kind": "ceiling",
+   "name": "Metal pan ceiling",
+   "color": "#C6CDD2",
+   "cost": [
+    [
+     "CLG-METAL",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Metal pans on a grid",
+     "t": 2
+    }
+   ],
+   "thick": 2,
+   "z": 9,
+   "tile": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": "W-H-FC",
+   "kind": "wall",
+   "name": "House wall, 2x6, fiber-cement siding",
+   "color": "#C9B79C",
+   "cost": [
+    [
+     "WD-WALL-2X6",
+     "area",
+     1
+    ],
+    [
+     "WD-SHEATH-WALL",
+     "area",
+     1
+    ],
+    [
+     "WRB",
+     "area",
+     1
+    ],
+    [
+     "FC-SIDING",
+     "area",
+     1
+    ],
+    [
+     "INS-BATT",
+     "area",
+     1
+    ],
+    [
+     "DRY-WOOD",
+     "area",
+     1
+    ],
+    [
+     "PNT-EXT",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Fiber-cement siding",
+     "t": 0.3125
+    },
+    {
+     "name": "Building wrap",
+     "t": 0
+    },
+    {
+     "name": "OSB sheathing",
+     "t": 0.4375
+    },
+    {
+     "name": "2x6 studs with batts",
+     "t": 5.5
+    },
+    {
+     "name": "Gypsum board",
+     "t": 0.5
+    }
+   ],
+   "thick": 6.75,
+   "ext": true,
+   "use": "house"
+  },
+  {
+   "id": "W-H-VINYL",
+   "kind": "wall",
+   "name": "House wall, 2x6, vinyl siding",
+   "color": "#D9D4C5",
+   "cost": [
+    [
+     "WD-WALL-2X6",
+     "area",
+     1
+    ],
+    [
+     "WD-SHEATH-WALL",
+     "area",
+     1
+    ],
+    [
+     "WRB",
+     "area",
+     1
+    ],
+    [
+     "VINYL-SIDING",
+     "area",
+     1
+    ],
+    [
+     "INS-BATT",
+     "area",
+     1
+    ],
+    [
+     "DRY-WOOD",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Vinyl siding",
+     "t": 0.5
+    },
+    {
+     "name": "Building wrap",
+     "t": 0
+    },
+    {
+     "name": "OSB sheathing",
+     "t": 0.4375
+    },
+    {
+     "name": "2x6 studs with batts",
+     "t": 5.5
+    },
+    {
+     "name": "Gypsum board",
+     "t": 0.5
+    }
+   ],
+   "thick": 6.9375,
+   "ext": true,
+   "use": "house"
+  },
+  {
+   "id": "W-H-BRICK",
+   "kind": "wall",
+   "name": "House wall, 2x6, brick veneer",
+   "color": "#A85C44",
+   "cost": [
+    [
+     "BRICK-VEN",
+     "area",
+     1
+    ],
+    [
+     "WD-WALL-2X6",
+     "area",
+     1
+    ],
+    [
+     "WD-SHEATH-WALL",
+     "area",
+     1
+    ],
+    [
+     "WRB",
+     "area",
+     1
+    ],
+    [
+     "INS-BATT",
+     "area",
+     1
+    ],
+    [
+     "DRY-WOOD",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Brick veneer",
+     "t": 3.625
+    },
+    {
+     "name": "Air space",
+     "t": 1
+    },
+    {
+     "name": "Building wrap",
+     "t": 0
+    },
+    {
+     "name": "OSB sheathing",
+     "t": 0.4375
+    },
+    {
+     "name": "2x6 studs with batts",
+     "t": 5.5
+    },
+    {
+     "name": "Gypsum board",
+     "t": 0.5
+    }
+   ],
+   "thick": 11.0625,
+   "ext": true,
+   "use": "house"
+  },
+  {
+   "id": "W-H-GARAGE",
+   "kind": "wall",
+   "name": "Garage wall, 2x6, fiber-cement siding, board inside",
+   "color": "#CDBFA8",
+   "cost": [
+    [
+     "WD-WALL-2X6",
+     "area",
+     1
+    ],
+    [
+     "WD-SHEATH-WALL",
+     "area",
+     1
+    ],
+    [
+     "WRB",
+     "area",
+     1
+    ],
+    [
+     "FC-SIDING",
+     "area",
+     1
+    ],
+    [
+     "DRY-WOOD",
+     "area",
+     1
+    ],
+    [
+     "PNT-EXT",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Fiber-cement siding",
+     "t": 0.3125
+    },
+    {
+     "name": "Building wrap",
+     "t": 0
+    },
+    {
+     "name": "OSB sheathing",
+     "t": 0.4375
+    },
+    {
+     "name": "2x6 studs",
+     "t": 5.5
+    },
+    {
+     "name": "Gypsum board",
+     "t": 0.5
+    }
+   ],
+   "thick": 6.75,
+   "ext": true,
+   "use": "house"
+  },
+  {
+   "id": "W-H-PART",
+   "kind": "wall",
+   "name": "House partition, 2x4",
+   "color": "#E3DDD0",
+   "cost": [
+    [
+     "WD-WALL-2X4",
+     "area",
+     1
+    ],
+    [
+     "DRY-WOOD",
+     "area",
+     2
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Gypsum board",
+     "t": 0.5
+    },
+    {
+     "name": "2x4 studs",
+     "t": 3.5
+    },
+    {
+     "name": "Gypsum board",
+     "t": 0.5
+    }
+   ],
+   "thick": 4.5,
+   "use": "house"
+  },
+  {
+   "id": "W-H-PART6",
+   "kind": "wall",
+   "name": "House partition, 2x6, for plumbing",
+   "color": "#DDD5C6",
+   "cost": [
+    [
+     "WD-WALL-2X6",
+     "area",
+     1
+    ],
+    [
+     "DRY-WOOD",
+     "area",
+     2
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Gypsum board",
+     "t": 0.5
+    },
+    {
+     "name": "2x6 studs",
+     "t": 5.5
+    },
+    {
+     "name": "Gypsum board",
+     "t": 0.5
+    }
+   ],
+   "thick": 6.5,
+   "use": "house"
+  },
+  {
+   "id": "W-A-PARTY",
+   "kind": "wall",
+   "name": "Wall between apartments, two rows of 2x4 studs, insulated, one layer each side",
+   "color": "#CBBBD6",
+   "cost": [
+    [
+     "WD-WALL-2X4",
+     "area",
+     2
+    ],
+    [
+     "INS-SOUND",
+     "area",
+     2
+    ],
+    [
+     "DRY-WOOD",
+     "area",
+     2
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Gypsum board",
+     "t": 0.625
+    },
+    {
+     "name": "2x4 studs, insulated",
+     "t": 3.5
+    },
+    {
+     "name": "Air space",
+     "t": 1
+    },
+    {
+     "name": "2x4 studs, insulated",
+     "t": 3.5
+    },
+    {
+     "name": "Gypsum board",
+     "t": 0.625
+    }
+   ],
+   "thick": 9.25
+  },
+  {
+   "id": "W-A-PARTY2",
+   "kind": "wall",
+   "name": "Wall between apartments, two rows of 2x4 studs, insulated, two layers each side",
+   "color": "#BBA6CB",
+   "cost": [
+    [
+     "WD-WALL-2X4",
+     "area",
+     2
+    ],
+    [
+     "INS-SOUND",
+     "area",
+     2
+    ],
+    [
+     "DRY-WOOD",
+     "area",
+     2
+    ],
+    [
+     "DRY-2LAYER",
+     "area",
+     2
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Gypsum board, two layers",
+     "t": 1.25
+    },
+    {
+     "name": "2x4 studs, insulated",
+     "t": 3.5
+    },
+    {
+     "name": "Air space",
+     "t": 1
+    },
+    {
+     "name": "2x4 studs, insulated",
+     "t": 3.5
+    },
+    {
+     "name": "Gypsum board, two layers",
+     "t": 1.25
+    }
+   ],
+   "thick": 10.5
+  },
+  {
+   "id": "W-A-CORR",
+   "kind": "wall",
+   "name": "Corridor wall, 2x6 studs, insulated, resilient channel on one side",
+   "color": "#D5C8DD",
+   "cost": [
+    [
+     "WD-WALL-2X6",
+     "area",
+     1
+    ],
+    [
+     "INS-SOUND",
+     "area",
+     1
+    ],
+    [
+     "DRY-RC",
+     "area",
+     0.5
+    ],
+    [
+     "DRY-WOOD",
+     "area",
+     2
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Gypsum board",
+     "t": 0.625
+    },
+    {
+     "name": "2x6 studs, insulated",
+     "t": 5.5
+    },
+    {
+     "name": "Resilient channel",
+     "t": 0.5
+    },
+    {
+     "name": "Gypsum board",
+     "t": 0.625
+    }
+   ],
+   "thick": 7.25
+  },
+  {
+   "id": "W-A-PARTY-M",
+   "kind": "wall",
+   "name": "Wall between apartments, 6 in steel studs, insulated, two layers each side",
+   "color": "#C3B4CF",
+   "cost": [
+    [
+     "PART-600-2S",
+     "area",
+     1
+    ],
+    [
+     "DRY-2LAYER",
+     "area",
+     2
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Gypsum board, two layers",
+     "t": 1.25
+    },
+    {
+     "name": "6 in steel studs, insulated",
+     "t": 6
+    },
+    {
+     "name": "Gypsum board, two layers",
+     "t": 1.25
+    }
+   ],
+   "thick": 8.5
+  },
+  {
+   "id": "F-A-WOOD",
+   "kind": "floor",
+   "name": "Floor between apartments, wood I-joists, insulation, poured gypsum topping",
+   "color": "#C9AE86",
+   "cost": [
+    [
+     "WD-IJOIST",
+     "area",
+     1
+    ],
+    [
+     "WD-SUBFLOOR",
+     "area",
+     1
+    ],
+    [
+     "INS-SOUND",
+     "area",
+     1
+    ],
+    [
+     "DRY-RC",
+     "area",
+     0.75
+    ],
+    [
+     "FLR-GYPUL",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Poured gypsum topping",
+     "t": 0.75
+    },
+    {
+     "name": "Subfloor",
+     "t": 0.71875
+    },
+    {
+     "name": "I-joists, insulated",
+     "t": 11.875
+    }
+   ],
+   "thick": 13.3438
+  },
+  {
+   "id": "F-H-SLAB",
+   "kind": "floor",
+   "name": "House slab, 4 in, on vapor retarder and stone",
+   "color": "#BFC1BD",
+   "cost": [
+    [
+     "CONC-SOG4",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Concrete",
+     "t": 4
+    }
+   ],
+   "thick": 4,
+   "use": "house"
+  },
+  {
+   "id": "D-H-ENTRY",
+   "kind": "door",
+   "name": "House entry door, 3'-0\" x 6'-8\"",
+   "color": "#8C4F3A",
+   "cost": [
+    [
+     "DOOR-RES-EXT",
+     "count",
+     1
+    ],
+    [
+     "WD-HEADER",
+     "count",
+     1
+    ],
+    [
+     "PNT-DOOR",
+     "count",
+     1
+    ]
+   ],
+   "w": 3,
+   "h": 6.6667,
+   "leaf": 1,
+   "use": "house"
+  },
+  {
+   "id": "D-H-IN28",
+   "kind": "door",
+   "name": "House inside door, 2'-8\" x 6'-8\"",
+   "color": "#E9E4DA",
+   "cost": [
+    [
+     "DOOR-RES",
+     "count",
+     1
+    ],
+    [
+     "WD-HEADER",
+     "count",
+     1
+    ],
+    [
+     "WD-CASING",
+     "trim2",
+     1
+    ],
+    [
+     "PNT-DOOR",
+     "count",
+     1
+    ]
+   ],
+   "w": 2.6667,
+   "h": 6.6667,
+   "leaf": 1,
+   "use": "house"
+  },
+  {
+   "id": "D-H-IN24",
+   "kind": "door",
+   "name": "House inside door, 2'-4\" x 6'-8\"",
+   "color": "#E9E4DA",
+   "cost": [
+    [
+     "DOOR-RES",
+     "count",
+     1
+    ],
+    [
+     "WD-HEADER",
+     "count",
+     1
+    ],
+    [
+     "WD-CASING",
+     "trim2",
+     1
+    ],
+    [
+     "PNT-DOOR",
+     "count",
+     1
+    ]
+   ],
+   "w": 2.3333,
+   "h": 6.6667,
+   "leaf": 1,
+   "use": "house"
+  },
+  {
+   "id": "D-H-PAIR",
+   "kind": "door",
+   "name": "House inside pair of doors, 5'-0\" x 6'-8\"",
+   "color": "#E9E4DA",
+   "cost": [
+    [
+     "DOOR-RES",
+     "count",
+     2
+    ],
+    [
+     "WD-HEADER",
+     "count",
+     1
+    ],
+    [
+     "WD-CASING",
+     "trim2",
+     1
+    ],
+    [
+     "PNT-DOOR",
+     "count",
+     2
+    ]
+   ],
+   "w": 5,
+   "h": 6.6667,
+   "leaf": 2,
+   "use": "house"
+  },
+  {
+   "id": "D-H-PATIO",
+   "kind": "door",
+   "name": "Sliding glass door, 6'-0\" x 6'-8\"",
+   "color": "#6EA6C8",
+   "cost": [
+    [
+     "DOOR-PATIO",
+     "count",
+     1
+    ],
+    [
+     "WD-HEADER",
+     "count",
+     1
+    ]
+   ],
+   "w": 6,
+   "h": 6.6667,
+   "leaf": 0,
+   "glass": true,
+   "use": "house"
+  },
+  {
+   "id": "D-H-GAR9",
+   "kind": "door",
+   "name": "Garage door, 9' x 7'",
+   "color": "#E4E6E6",
+   "cost": [
+    [
+     "DOOR-GARAGE",
+     "count",
+     1
+    ],
+    [
+     "WD-HEADER",
+     "count",
+     1
+    ]
+   ],
+   "w": 9,
+   "h": 7,
+   "leaf": 0,
+   "use": "house"
+  },
+  {
+   "id": "D-H-GAR16",
+   "kind": "door",
+   "name": "Garage door, 16' x 7'",
+   "color": "#E4E6E6",
+   "cost": [
+    [
+     "DOOR-GARAGE",
+     "count",
+     1
+    ],
+    [
+     "WD-HEADER",
+     "count",
+     1
+    ]
+   ],
+   "w": 16,
+   "h": 7,
+   "leaf": 0,
+   "use": "house"
+  },
+  {
+   "id": "N-H-3050",
+   "kind": "window",
+   "name": "House window, vinyl, 3'-0\" x 5'-0\"",
+   "color": "#8FC1DD",
+   "cost": [
+    [
+     "WIN-VINYL",
+     "area",
+     0.06666666666666667
+    ],
+    [
+     "WD-HEADER",
+     "count",
+     1
+    ],
+    [
+     "WD-WINTRIM",
+     "count",
+     1
+    ]
+   ],
+   "w": 3,
+   "h": 5,
+   "sill": 1.6667,
+   "glass": true,
+   "use": "house"
+  },
+  {
+   "id": "N-H-6050",
+   "kind": "window",
+   "name": "House window, vinyl, 6'-0\" x 5'-0\", two side by side",
+   "color": "#8FC1DD",
+   "cost": [
+    [
+     "WIN-VINYL",
+     "area",
+     0.06666666666666667
+    ],
+    [
+     "WD-HEADER",
+     "count",
+     1
+    ],
+    [
+     "WD-WINTRIM",
+     "count",
+     1
+    ]
+   ],
+   "w": 6,
+   "h": 5,
+   "sill": 1.6667,
+   "glass": true,
+   "use": "house"
+  },
+  {
+   "id": "N-H-4040",
+   "kind": "window",
+   "name": "House window, vinyl, 4'-0\" x 4'-0\"",
+   "color": "#8FC1DD",
+   "cost": [
+    [
+     "WIN-VINYL",
+     "area",
+     0.06666666666666667
+    ],
+    [
+     "WD-HEADER",
+     "count",
+     1
+    ],
+    [
+     "WD-WINTRIM",
+     "count",
+     1
+    ]
+   ],
+   "w": 4,
+   "h": 4,
+   "sill": 2.6667,
+   "glass": true,
+   "use": "house"
+  },
+  {
+   "id": "N-H-3030",
+   "kind": "window",
+   "name": "House window, vinyl, 3'-0\" x 3'-0\", over a counter",
+   "color": "#8FC1DD",
+   "cost": [
+    [
+     "WIN-VINYL",
+     "area",
+     0.06666666666666667
+    ],
+    [
+     "WD-HEADER",
+     "count",
+     1
+    ],
+    [
+     "WD-WINTRIM",
+     "count",
+     1
+    ]
+   ],
+   "w": 3,
+   "h": 3,
+   "sill": 3.6667,
+   "glass": true,
+   "use": "house"
+  },
+  {
+   "id": "N-H-2030",
+   "kind": "window",
+   "name": "House window, vinyl, 2'-0\" x 3'-0\", bath",
+   "color": "#8FC1DD",
+   "cost": [
+    [
+     "WIN-VINYL",
+     "area",
+     0.06666666666666667
+    ],
+    [
+     "WD-HEADER",
+     "count",
+     1
+    ],
+    [
+     "WD-WINTRIM",
+     "count",
+     1
+    ]
+   ],
+   "w": 2,
+   "h": 3,
+   "sill": 3.6667,
+   "glass": true,
+   "use": "house"
+  },
+  {
+   "id": "L-H-GWB",
+   "kind": "ceiling",
+   "name": "Gypsum board ceiling on joists, painted",
+   "color": "#F1EEE8",
+   "cost": [
+    [
+     "DRY-WOOD",
+     "area",
+     1
+    ],
+    [
+     "PNT-CLG",
+     "area",
+     1
+    ]
+   ],
+   "layers": [
+    {
+     "name": "Gypsum board",
+     "t": 0.5
+    }
+   ],
+   "thick": 0.5,
+   "z": 8,
+   "use": "house"
+  },
+  {
+   "id": "I-H-WC",
+   "kind": "item",
+   "name": "Toilet",
+   "color": "#F4F6F7",
+   "cost": [
+    [
+     "PL-WC-TANK",
+     "count",
+     1
+    ]
+   ],
+   "w": 1.6,
+   "d": 2.4,
+   "h": 2.5,
+   "z": 0,
+   "sys": "Plumbing",
+   "use": "house",
+   "back": true,
+   "fig": "wctank"
+  },
+  {
+   "id": "I-H-VANITY",
+   "kind": "item",
+   "name": "Bath vanity with sink",
+   "color": "#EDE7DC",
+   "cost": [
+    [
+     "PL-LAV-RES",
+     "count",
+     1
+    ],
+    [
+     "WD-CAB",
+     "width",
+     1
+    ],
+    [
+     "CTOP-QUARTZ",
+     "width",
+     2.1
+    ]
+   ],
+   "w": 3,
+   "d": 1.8,
+   "h": 2.8,
+   "z": 0,
+   "sys": "Plumbing",
+   "use": "house",
+   "back": true,
+   "fig": "vanity"
+  },
+  {
+   "id": "I-H-TUB",
+   "kind": "item",
+   "name": "Bathtub with shower",
+   "color": "#F4F6F7",
+   "cost": [
+    [
+     "PL-TUB",
+     "count",
+     1
+    ]
+   ],
+   "w": 5,
+   "d": 2.5,
+   "h": 1.7,
+   "z": 0,
+   "sys": "Plumbing",
+   "use": "house",
+   "back": true,
+   "fig": "tub"
+  },
+  {
+   "id": "I-H-SHOWER",
+   "kind": "item",
+   "name": "Shower stall, one piece",
+   "color": "#EAF1F4",
+   "cost": [
+    [
+     "PL-SHWR-RES",
+     "count",
+     1
+    ]
+   ],
+   "w": 4,
+   "d": 3,
+   "h": 6.7,
+   "z": 0,
+   "sys": "Plumbing",
+   "use": "house",
+   "back": true,
+   "fig": "shower"
+  },
+  {
+   "id": "I-H-KSINK",
+   "kind": "item",
+   "name": "Kitchen sink with disposer and dishwasher hookup",
+   "color": "#DADFE2",
+   "cost": [
+    [
+     "PL-KSINK",
+     "count",
+     1
+    ]
+   ],
+   "w": 2.75,
+   "d": 1.8,
+   "h": 0.7,
+   "z": 2.35,
+   "sys": "Plumbing",
+   "use": "house",
+   "back": true,
+   "fig": "sink2"
+  },
+  {
+   "id": "I-H-WASH",
+   "kind": "item",
+   "name": "Washer box, water and drain",
+   "color": "#E8ECEE",
+   "cost": [
+    [
+     "PL-WASHBOX",
+     "count",
+     1
+    ]
+   ],
+   "w": 2.25,
+   "d": 2.4,
+   "h": 3.2,
+   "z": 0,
+   "sys": "Plumbing",
+   "use": "house",
+   "back": true,
+   "fig": "washer"
+  },
+  {
+   "id": "I-H-WH",
+   "kind": "item",
+   "name": "Water heater, tank",
+   "color": "#C9CED2",
+   "cost": [
+    [
+     "PL-WH",
+     "count",
+     1
+    ]
+   ],
+   "w": 1.8,
+   "d": 1.8,
+   "h": 5,
+   "z": 0,
+   "sys": "Plumbing",
+   "use": "house",
+   "back": true,
+   "fig": "tank"
+  },
+  {
+   "id": "I-H-BASE",
+   "kind": "item",
+   "name": "Kitchen base cabinets with quartz top",
+   "color": "#B98F62",
+   "cost": [
+    [
+     "WD-CAB",
+     "width",
+     1
+    ],
+    [
+     "CTOP-QUARTZ",
+     "width",
+     2.1
+    ]
+   ],
+   "w": 6,
+   "d": 2.1,
+   "h": 3,
+   "z": 0,
+   "sys": "Casework",
+   "use": "house",
+   "back": true,
+   "fig": "counter"
+  },
+  {
+   "id": "I-H-WALL",
+   "kind": "item",
+   "name": "Kitchen wall cabinets",
+   "color": "#C49C70",
+   "cost": [
+    [
+     "WD-CAB",
+     "width",
+     1
+    ]
+   ],
+   "w": 6,
+   "d": 1,
+   "h": 2.5,
+   "z": 4.5,
+   "sys": "Casework",
+   "use": "house",
+   "back": true,
+   "fig": "wallcab"
+  },
+  {
+   "id": "I-H-APPL",
+   "kind": "item",
+   "name": "Kitchen appliances, one set, shown as the range",
+   "color": "#8D959B",
+   "cost": [
+    [
+     "APPL-RES",
+     "count",
+     1
+    ]
+   ],
+   "w": 2.5,
+   "d": 2.2,
+   "h": 3.1,
+   "z": 0,
+   "sys": "Equipment",
+   "use": "house",
+   "back": true,
+   "fig": "range"
+  },
+  {
+   "id": "I-H-TILESHWR",
+   "kind": "item",
+   "name": "Tiled shower with a glass enclosure, valve and drain",
+   "color": "#DCE7EA",
+   "cost": [
+    [
+     "TILE-SHOWER",
+     "count",
+     1
+    ],
+    [
+     "GLZ-SHOWER",
+     "count",
+     1
+    ],
+    [
+     "PL-SHOWER",
+     "count",
+     1
+    ]
+   ],
+   "w": 5,
+   "d": 3,
+   "h": 7,
+   "z": 0,
+   "sys": "Plumbing",
+   "use": "house",
+   "back": true,
+   "fig": "showerglass"
+  },
+  {
+   "id": "I-H-TUBTILE",
+   "kind": "item",
+   "name": "Tile walls around a tub, 60 SF",
+   "color": "#DCE7EA",
+   "cost": [
+    [
+     "WT-CER",
+     "count",
+     60
+    ],
+    [
+     "DRY-BACKER",
+     "count",
+     60
+    ]
+   ],
+   "w": 5,
+   "d": 2.5,
+   "h": 5,
+   "z": 1.7,
+   "sys": "Bath",
+   "use": "house",
+   "back": true
+  },
+  {
+   "id": "I-H-MIRROR",
+   "kind": "item",
+   "name": "Bath mirror, framed",
+   "color": "#C6D8E0",
+   "cost": [
+    [
+     "SP-MIRROR",
+     "count",
+     1
+    ]
+   ],
+   "w": 2,
+   "d": 0.1,
+   "h": 3,
+   "z": 3.5,
+   "sys": "Bath",
+   "use": "house",
+   "back": true
+  },
+  {
+   "id": "I-H-SPLASH",
+   "kind": "item",
+   "name": "Tile backsplash behind the counter, 18 in high",
+   "color": "#E3DCCF",
+   "cost": [
+    [
+     "WT-CER",
+     "width",
+     1.5
+    ]
+   ],
+   "w": 6,
+   "d": 0.1,
+   "h": 1.5,
+   "z": 3,
+   "sys": "Casework",
+   "use": "house",
+   "back": true
+  },
+  {
+   "id": "I-H-FAN",
+   "kind": "item",
+   "name": "Bath fan with a duct to outside",
+   "color": "#EEF1F2",
+   "cost": [
+    [
+     "HV-EF-CEIL",
+     "count",
+     1
+    ]
+   ],
+   "w": 1,
+   "d": 1,
+   "h": 0.4,
+   "z": 7.6,
+   "sys": "HVAC",
+   "use": "house"
+  },
+  {
+   "id": "I-H-HOODDUCT",
+   "kind": "item",
+   "name": "Range hood duct to outside, with its cap",
+   "color": "#AEB7BD",
+   "cost": [
+    [
+     "HV-RANGEVENT",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.7,
+   "d": 0.7,
+   "h": 2,
+   "z": 6,
+   "sys": "HVAC",
+   "use": "house",
+   "back": true
+  },
+  {
+   "id": "I-H-WELL",
+   "kind": "item",
+   "name": "Window well at an escape window, with a drain",
+   "color": "#C9CED1",
+   "cost": [
+    [
+     "SITE-WINWELL",
+     "count",
+     1
+    ]
+   ],
+   "w": 4.5,
+   "d": 3,
+   "h": 4,
+   "z": -1,
+   "sys": "On the lot",
+   "use": "house",
+   "back": true
+  },
+  {
+   "id": "I-H-TRENCH",
+   "kind": "item",
+   "name": "Trench through the floor slab for new drains, patched",
+   "color": "#C9B79C",
+   "cost": [
+    [
+     "SLAB-TRENCH",
+     "width",
+     1
+    ]
+   ],
+   "w": 10,
+   "d": 1.5,
+   "h": 0.1,
+   "z": 0,
+   "sys": "Plumbing",
+   "use": "house"
+  },
+  {
+   "id": "I-H-FURN",
+   "kind": "item",
+   "name": "Gas furnace",
+   "color": "#AEB7BD",
+   "cost": [
+    [
+     "HV-FURNACE",
+     "count",
+     1
+    ]
+   ],
+   "w": 1.8,
+   "d": 2.4,
+   "h": 4,
+   "z": 0,
+   "sys": "HVAC",
+   "use": "house",
+   "back": true,
+   "fig": "furnace"
+  },
+  {
+   "id": "I-H-HP",
+   "kind": "item",
+   "name": "Heat pump, 3 ton, split",
+   "color": "#AEB7BD",
+   "cost": [
+    [
+     "HV-HEATPUMP",
+     "count",
+     1
+    ]
+   ],
+   "w": 1.8,
+   "d": 2.4,
+   "h": 4.5,
+   "z": 0,
+   "sys": "HVAC",
+   "use": "house",
+   "fig": "condenser"
+  },
+  {
+   "id": "I-H-MINI",
+   "kind": "item",
+   "name": "Ductless heat pump, one zone",
+   "color": "#EEF1F2",
+   "cost": [
+    [
+     "HV-MINISPLIT",
+     "count",
+     1
+    ]
+   ],
+   "w": 2.8,
+   "d": 0.8,
+   "h": 1,
+   "z": 6.5,
+   "sys": "HVAC",
+   "use": "house",
+   "back": true
+  },
+  {
+   "id": "I-H-SERV",
+   "kind": "item",
+   "name": "House service, 200 A, meter and panel",
+   "color": "#7F868B",
+   "cost": [
+    [
+     "EL-SERV-RES",
+     "count",
+     1
+    ]
+   ],
+   "w": 1.2,
+   "d": 0.4,
+   "h": 3,
+   "z": 3,
+   "sys": "Electrical",
+   "use": "house",
+   "back": true
+  },
+  {
+   "id": "I-H-LIGHT",
+   "kind": "item",
+   "name": "House ceiling light",
+   "color": "#FFF1B8",
+   "cost": [
+    [
+     "LT-RES",
+     "count",
+     1
+    ]
+   ],
+   "w": 1,
+   "d": 1,
+   "h": 0.3,
+   "z": 7.7,
+   "sys": "Electrical",
+   "use": "house",
+   "fig": "round"
+  },
+  {
+   "id": "I-H-GFCI",
+   "kind": "item",
+   "name": "GFCI receptacle",
+   "color": "#D0A92B",
+   "cost": [
+    [
+     "EL-GFCI",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.3,
+   "d": 0.2,
+   "h": 0.4,
+   "z": 3.5,
+   "sys": "Electrical",
+   "use": "house",
+   "back": true
+  },
+  {
+   "id": "I-H-240",
+   "kind": "item",
+   "name": "240 V outlet, range or dryer",
+   "color": "#B78F1F",
+   "cost": [
+    [
+     "EL-240",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.4,
+   "d": 0.2,
+   "h": 0.4,
+   "z": 0.5,
+   "sys": "Electrical",
+   "use": "house",
+   "back": true
+  },
+  {
+   "id": "I-H-SMOKE",
+   "kind": "item",
+   "name": "Smoke and CO alarm",
+   "color": "#F2F2F0",
+   "cost": [
+    [
+     "EL-SMOKE",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.5,
+   "d": 0.5,
+   "h": 0.2,
+   "z": 7.8,
+   "sys": "Electrical",
+   "use": "house",
+   "fig": "round"
+  },
+  {
+   "id": "RS-T4",
+   "kind": "item",
+   "name": "Table with four chairs",
+   "color": "#CDB89A",
+   "cost": [],
+   "w": 6,
+   "d": 4,
+   "h": 2.5,
+   "z": 0,
+   "sys": "Furniture",
+   "fig": "table4"
+  },
+  {
+   "id": "RS-T2",
+   "kind": "item",
+   "name": "Table with two chairs",
+   "color": "#CDB89A",
+   "cost": [],
+   "w": 5.5,
+   "d": 2.5,
+   "h": 2.5,
+   "z": 0,
+   "sys": "Furniture",
+   "fig": "table2"
+  },
+  {
+   "id": "RS-BOOTH",
+   "kind": "item",
+   "name": "Booth, four seats",
+   "color": "#A98A6A",
+   "cost": [],
+   "w": 6,
+   "d": 4,
+   "h": 3.6,
+   "z": 0,
+   "sys": "Furniture",
+   "back": true,
+   "fig": "booth"
+  },
+  {
+   "id": "RS-HOST",
+   "kind": "item",
+   "name": "Host stand",
+   "color": "#B98F62",
+   "cost": [],
+   "w": 2.2,
+   "d": 1.5,
+   "h": 3.5,
+   "z": 0,
+   "sys": "Furniture"
+  },
+  {
+   "id": "RS-RANGE",
+   "kind": "item",
+   "name": "Gas range, six burners with oven",
+   "color": "#C9CED1",
+   "cost": [
+    [
+     "FS-ITEM",
+     "count",
+     1
+    ]
+   ],
+   "w": 3,
+   "d": 2.7,
+   "h": 3,
+   "z": 0,
+   "sys": "Kitchen",
+   "cook": true,
+   "line": true,
+   "back": true,
+   "fig": "range6"
+  },
+  {
+   "id": "RS-GRID",
+   "kind": "item",
+   "name": "Gas griddle on a stand",
+   "color": "#C9CED1",
+   "cost": [
+    [
+     "FS-ITEM",
+     "count",
+     1
+    ]
+   ],
+   "w": 3,
+   "d": 2.6,
+   "h": 3,
+   "z": 0,
+   "sys": "Kitchen",
+   "cook": true,
+   "line": true,
+   "back": true,
+   "fig": "griddle"
+  },
+  {
+   "id": "RS-CHAR",
+   "kind": "item",
+   "name": "Gas charbroiler on a stand",
+   "color": "#C9CED1",
+   "cost": [
+    [
+     "FS-ITEM",
+     "count",
+     1
+    ]
+   ],
+   "w": 3,
+   "d": 2.6,
+   "h": 3,
+   "z": 0,
+   "sys": "Kitchen",
+   "cook": true,
+   "line": true,
+   "back": true,
+   "fig": "char"
+  },
+  {
+   "id": "RS-FRY",
+   "kind": "item",
+   "name": "Gas fryer, 40 lb",
+   "color": "#C9CED1",
+   "cost": [
+    [
+     "FS-ITEM",
+     "count",
+     1
+    ]
+   ],
+   "w": 1.3,
+   "d": 2.55,
+   "h": 3.7,
+   "z": 0,
+   "sys": "Kitchen",
+   "cook": true,
+   "line": true,
+   "back": true,
+   "fig": "fry"
+  },
+  {
+   "id": "RS-TABLE",
+   "kind": "item",
+   "name": "Stainless work table",
+   "color": "#DDE1E3",
+   "cost": [
+    [
+     "FS-COUNTER",
+     "width",
+     1
+    ]
+   ],
+   "w": 6,
+   "d": 2.5,
+   "h": 3,
+   "z": 0,
+   "sys": "Kitchen",
+   "line": true,
+   "back": true,
+   "long": true,
+   "fig": "worktable"
+  },
+  {
+   "id": "RS-DTABLE",
+   "kind": "item",
+   "name": "Stainless dish table",
+   "color": "#DDE1E3",
+   "cost": [
+    [
+     "FS-COUNTER",
+     "width",
+     1
+    ]
+   ],
+   "w": 2.5,
+   "d": 2.5,
+   "h": 3,
+   "z": 0,
+   "sys": "Kitchen",
+   "line": true,
+   "back": true,
+   "long": true,
+   "fig": "worktable"
+  },
+  {
+   "id": "RS-HAND",
+   "kind": "item",
+   "name": "Hand sink",
+   "color": "#F4F6F7",
+   "cost": [
+    [
+     "PL-LAV",
+     "count",
+     1
+    ]
+   ],
+   "w": 1.3,
+   "d": 1.4,
+   "h": 1,
+   "z": 2,
+   "sys": "Plumbing",
+   "back": true,
+   "fig": "sink"
+  },
+  {
+   "id": "RS-3C",
+   "kind": "item",
+   "name": "Three-compartment sink with drainboards",
+   "color": "#F4F6F7",
+   "cost": [
+    [
+     "FS-SINK",
+     "count",
+     1
+    ]
+   ],
+   "w": 6.5,
+   "d": 2.5,
+   "h": 3.4,
+   "z": 0,
+   "sys": "Plumbing",
+   "line": true,
+   "back": true,
+   "fig": "sink3leg"
+  },
+  {
+   "id": "RS-PREP",
+   "kind": "item",
+   "name": "Prep sink",
+   "color": "#F4F6F7",
+   "cost": [
+    [
+     "FS-SINK",
+     "count",
+     1
+    ]
+   ],
+   "w": 2.5,
+   "d": 2.5,
+   "h": 3.4,
+   "z": 0,
+   "sys": "Plumbing",
+   "line": true,
+   "back": true,
+   "fig": "sink1leg"
+  },
+  {
+   "id": "RS-DISH",
+   "kind": "item",
+   "name": "Dishwasher, door type",
+   "color": "#DDE1E3",
+   "cost": [
+    [
+     "FS-DISH",
+     "count",
+     1
+    ]
+   ],
+   "w": 2.1,
+   "d": 2.3,
+   "h": 5.6,
+   "z": 0,
+   "sys": "Plumbing",
+   "line": true,
+   "back": true
+  },
+  {
+   "id": "RS-ICE",
+   "kind": "item",
+   "name": "Ice machine with bin",
+   "color": "#DDE1E3",
+   "cost": [
+    [
+     "FS-ITEM",
+     "count",
+     1
+    ]
+   ],
+   "w": 2.5,
+   "d": 2.6,
+   "h": 5.8,
+   "z": 0,
+   "sys": "Kitchen",
+   "line": true,
+   "back": true,
+   "fig": "fridge"
+  },
+  {
+   "id": "RS-REACH2",
+   "kind": "item",
+   "name": "Reach-in refrigerator, two doors",
+   "color": "#DDE1E3",
+   "cost": [
+    [
+     "FS-ITEM",
+     "count",
+     1
+    ]
+   ],
+   "w": 4.5,
+   "d": 2.7,
+   "h": 6.8,
+   "z": 0,
+   "sys": "Kitchen",
+   "line": true,
+   "back": true,
+   "fig": "fridge2"
+  },
+  {
+   "id": "RS-REACH1",
+   "kind": "item",
+   "name": "Reach-in refrigerator, one door",
+   "color": "#DDE1E3",
+   "cost": [
+    [
+     "FS-ITEM",
+     "count",
+     1
+    ]
+   ],
+   "w": 2.3,
+   "d": 2.7,
+   "h": 6.8,
+   "z": 0,
+   "sys": "Kitchen",
+   "line": true,
+   "back": true,
+   "fig": "fridge"
+  },
+  {
+   "id": "RS-WALK6",
+   "kind": "item",
+   "name": "Walk-in cooler, 6 x 8 ft",
+   "color": "#E4E9EB",
+   "cost": [
+    [
+     "FS-WALKIN",
+     "count",
+     48
+    ]
+   ],
+   "w": 6,
+   "d": 8,
+   "h": 7.6,
+   "z": 0,
+   "sys": "Kitchen",
+   "line": true,
+   "back": true
+  },
+  {
+   "id": "RS-WALK8",
+   "kind": "item",
+   "name": "Walk-in cooler, 8 x 8 ft",
+   "color": "#E4E9EB",
+   "cost": [
+    [
+     "FS-WALKIN",
+     "count",
+     64
+    ]
+   ],
+   "w": 8,
+   "d": 8,
+   "h": 7.6,
+   "z": 0,
+   "sys": "Kitchen",
+   "line": true,
+   "back": true
+  },
+  {
+   "id": "RS-WALK10",
+   "kind": "item",
+   "name": "Walk-in cooler, 10 x 8 ft",
+   "color": "#E4E9EB",
+   "cost": [
+    [
+     "FS-WALKIN",
+     "count",
+     80
+    ]
+   ],
+   "w": 10,
+   "d": 8,
+   "h": 7.6,
+   "z": 0,
+   "sys": "Kitchen",
+   "line": true,
+   "back": true
+  },
+  {
+   "id": "RS-HOOD",
+   "kind": "item",
+   "name": "Exhaust hood, grease type, with fire suppression",
+   "color": "#C9CED1",
+   "cost": [
+    [
+     "HV-HOOD",
+     "width",
+     1
+    ],
+    [
+     "FS-HOODFIRE",
+     "count",
+     1
+    ]
+   ],
+   "w": 8,
+   "d": 4,
+   "h": 2,
+   "z": 6.7,
+   "sys": "Kitchen exhaust",
+   "back": true,
+   "long": true
+  },
+  {
+   "id": "RS-EF",
+   "kind": "item",
+   "name": "Exhaust fan on the roof, grease type, on a curb",
+   "color": "#C9CED1",
+   "cost": [
+    [
+     "HV-EF-ROOF",
+     "count",
+     1
+    ]
+   ],
+   "w": 2.4,
+   "d": 2.4,
+   "h": 2.4,
+   "z": 1.2,
+   "sys": "Kitchen exhaust",
+   "fig": "fan"
+  },
+  {
+   "id": "RS-MAU",
+   "kind": "item",
+   "name": "Makeup air unit on the roof",
+   "color": "#C9CED1",
+   "cost": [
+    [
+     "HV-MAU",
+     "count",
+     4000
+    ]
+   ],
+   "w": 6.5,
+   "d": 3.2,
+   "h": 3.2,
+   "z": 0.8,
+   "sys": "Kitchen exhaust",
+   "fig": "rooftop"
+  },
+  {
+   "id": "RS-GREASE",
+   "kind": "duct",
+   "name": "Grease duct, black steel, welded, with fire wrap",
+   "color": "#6B6B6B",
+   "cost": [
+    [
+     "HV-GREASEDUCT",
+     "length",
+     1
+    ],
+    [
+     "HV-GREASEWRAP",
+     "surface",
+     1
+    ]
+   ],
+   "w": 16,
+   "d": 16,
+   "sys": "Kitchen exhaust"
+  },
+  {
+   "id": "RS-MADUCT",
+   "kind": "duct",
+   "name": "Makeup air duct",
+   "color": "#8FB5A0",
+   "cost": [
+    [
+     "HV-DUCT",
+     "lb",
+     1
+    ]
+   ],
+   "w": 20,
+   "d": 14,
+   "sys": "Makeup air",
+   "sizes": [
+    {
+     "n": "14 x 12 in",
+     "w": 14,
+     "d": 12
+    },
+    {
+     "n": "18 x 12 in",
+     "w": 18,
+     "d": 12
+    },
+    {
+     "n": "20 x 14 in",
+     "w": 20,
+     "d": 14
+    },
+    {
+     "n": "24 x 14 in",
+     "w": 24,
+     "d": 14
+    },
+    {
+     "n": "28 x 14 in",
+     "w": 28,
+     "d": 14
+    },
+    {
+     "n": "30 x 16 in",
+     "w": 30,
+     "d": 16
+    }
+   ]
+  },
+  {
+   "id": "RS-FS",
+   "kind": "item",
+   "name": "Floor sink with grate",
+   "color": "#4F6E8A",
+   "cost": [
+    [
+     "PL-FLRSINK",
+     "count",
+     1
+    ]
+   ],
+   "w": 1,
+   "d": 1,
+   "h": 0.05,
+   "z": 0,
+   "sys": "Plumbing",
+   "fig": "drain"
+  },
+  {
+   "id": "RS-GI",
+   "kind": "item",
+   "name": "Grease interceptor, set in the floor",
+   "color": "#6E5B3C",
+   "cost": [
+    [
+     "PL-GREASE-HM",
+     "count",
+     1
+    ]
+   ],
+   "w": 2.5,
+   "d": 1.6,
+   "h": 2,
+   "z": 0,
+   "sys": "Plumbing"
+  },
+  {
+   "id": "RS-WH",
+   "kind": "item",
+   "name": "Water heater, gas, 100 gal",
+   "color": "#C9CED2",
+   "cost": [
+    [
+     "PL-WH-COMM",
+     "count",
+     1
+    ]
+   ],
+   "w": 2.3,
+   "d": 2.3,
+   "h": 6.2,
+   "z": 0,
+   "sys": "Plumbing",
+   "back": true,
+   "fig": "tank"
+  },
+  {
+   "id": "RS-FEK",
+   "kind": "item",
+   "name": "Class K extinguisher for cooking oil",
+   "color": "#D65745",
+   "cost": [],
+   "w": 0.5,
+   "d": 0.5,
+   "h": 1.6,
+   "z": 2.4,
+   "sys": "Life safety",
+   "back": true
+  },
+  {
+   "id": "RS-PASS",
+   "kind": "window",
+   "name": "Pass opening with stainless shelf",
+   "color": "#DDE1E3",
+   "cost": [
+    [
+     "FS-COUNTER",
+     "width",
+     1
+    ]
+   ],
+   "w": 3,
+   "h": 2.2,
+   "sill": 3.6,
+   "sys": "Furniture"
+  },
+  {
+   "id": "FT-GONDOLA",
+   "kind": "item",
+   "name": "Floor shelving, two sided",
+   "color": "#D8CDB8",
+   "cost": [],
+   "w": 12,
+   "d": 3,
+   "h": 4.5,
+   "z": 0,
+   "sys": "Furniture",
+   "fig": "gondola"
+  },
+  {
+   "id": "FT-WALLSH",
+   "kind": "item",
+   "name": "Wall shelving",
+   "color": "#D8CDB8",
+   "cost": [],
+   "w": 12,
+   "d": 1.5,
+   "h": 7,
+   "z": 0,
+   "sys": "Furniture",
+   "back": true,
+   "fig": "shelves"
+  },
+  {
+   "id": "FT-CASH",
+   "kind": "item",
+   "name": "Checkout counter with 36 in low section",
+   "color": "#B98F62",
+   "cost": [
+    [
+     "CW-PLAM",
+     "width",
+     1
+    ],
+    [
+     "CW-CTOP",
+     "width",
+     1
+    ]
+   ],
+   "w": 8,
+   "d": 2.5,
+   "h": 3,
+   "z": 0,
+   "sys": "Furniture",
+   "long": true,
+   "fig": "checkout"
+  },
+  {
+   "id": "FT-STOCK",
+   "kind": "item",
+   "name": "Stock shelving",
+   "color": "#C9CED1",
+   "cost": [],
+   "w": 8,
+   "d": 1.5,
+   "h": 7,
+   "z": 0,
+   "sys": "Furniture",
+   "back": true,
+   "fig": "shelves"
+  },
+  {
+   "id": "FT-DESK",
+   "kind": "item",
+   "name": "Desk and chair",
+   "color": "#CDB89A",
+   "cost": [],
+   "w": 5.5,
+   "d": 2.5,
+   "h": 2.5,
+   "z": 0,
+   "sys": "Furniture",
+   "fig": "desk"
+  },
+  {
+   "id": "FT-WS",
+   "kind": "item",
+   "name": "Workstations, two people",
+   "color": "#CDB89A",
+   "cost": [],
+   "w": 6,
+   "d": 5,
+   "h": 3.5,
+   "z": 0,
+   "sys": "Furniture",
+   "fig": "stations"
+  },
+  {
+   "id": "FT-CONF",
+   "kind": "item",
+   "name": "Conference table",
+   "color": "#CDB89A",
+   "cost": [],
+   "w": 8,
+   "d": 4,
+   "h": 2.5,
+   "z": 0,
+   "sys": "Furniture",
+   "fig": "table"
+  },
+  {
+   "id": "FT-LUNCH",
+   "kind": "item",
+   "name": "Lunch table",
+   "color": "#CDB89A",
+   "cost": [],
+   "w": 3,
+   "d": 3,
+   "h": 2.5,
+   "z": 0,
+   "sys": "Furniture",
+   "fig": "table"
+  },
+  {
+   "id": "FT-SOFA",
+   "kind": "item",
+   "name": "Waiting chairs",
+   "color": "#9FB4C0",
+   "cost": [],
+   "w": 6,
+   "d": 2.3,
+   "h": 2.7,
+   "z": 0,
+   "sys": "Furniture",
+   "fig": "waiting"
+  },
+  {
+   "id": "FT-REF",
+   "kind": "item",
+   "name": "Refrigerator, 36 in",
+   "color": "#DDE1E3",
+   "cost": [],
+   "w": 3,
+   "d": 2.6,
+   "h": 5.8,
+   "z": 0,
+   "sys": "Furniture",
+   "back": true,
+   "fig": "fridge"
+  },
+  {
+   "id": "FT-MOP",
+   "kind": "item",
+   "name": "Service sink, 24 x 24 in",
+   "color": "#F4F6F7",
+   "cost": [
+    [
+     "PL-MOP",
+     "count",
+     1
+    ]
+   ],
+   "w": 2,
+   "d": 2,
+   "h": 1,
+   "z": 0,
+   "sys": "Plumbing",
+   "back": true,
+   "fig": "mop"
+  },
+  {
+   "id": "FT-DF",
+   "kind": "item",
+   "name": "Drinking fountain, high and low",
+   "color": "#F4F6F7",
+   "cost": [
+    [
+     "PL-DF",
+     "count",
+     1
+    ]
+   ],
+   "w": 3,
+   "d": 1.5,
+   "h": 1,
+   "z": 2.3,
+   "sys": "Plumbing",
+   "back": true,
+   "fig": "fountain"
+  },
+  {
+   "id": "FT-EXIT",
+   "kind": "item",
+   "name": "Exit sign with battery",
+   "color": "#E98A8A",
+   "cost": [
+    [
+     "LT-EXIT",
+     "count",
+     1
+    ]
+   ],
+   "w": 1,
+   "d": 0.2,
+   "h": 0.7,
+   "z": 7.6,
+   "sys": "Life safety",
+   "back": true
+  },
+  {
+   "id": "FT-EM",
+   "kind": "item",
+   "name": "Emergency light with battery",
+   "color": "#E98A8A",
+   "cost": [
+    [
+     "LT-EM",
+     "count",
+     1
+    ]
+   ],
+   "w": 1,
+   "d": 0.35,
+   "h": 0.5,
+   "z": 7.6,
+   "sys": "Life safety",
+   "back": true
+  },
+  {
+   "id": "FT-FE",
+   "kind": "item",
+   "name": "Fire extinguisher on a bracket",
+   "color": "#D65745",
+   "cost": [],
+   "w": 0.5,
+   "d": 0.5,
+   "h": 1.6,
+   "z": 2.4,
+   "sys": "Life safety",
+   "back": true
+  },
+  {
+   "id": "FT-DATA",
+   "kind": "item",
+   "name": "Data outlet, two jacks",
+   "color": "#7FA7D8",
+   "cost": [
+    [
+     "DATA-DROP",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.3,
+   "d": 0.2,
+   "h": 0.4,
+   "z": 1.3,
+   "sys": "Power",
+   "back": true
+  },
+  {
+   "id": "FT-JBOX",
+   "kind": "item",
+   "name": "Junction box for a sign, furniture or equipment",
+   "color": "#F0B95B",
+   "cost": [
+    [
+     "EL-EQUIP-CONN",
+     "count",
+     1
+    ]
+   ],
+   "w": 0.4,
+   "d": 0.4,
+   "h": 0.4,
+   "z": 0,
+   "sys": "Power"
+  }
+ ],
+ "finishes": {
+  "floor": [
+   [
+    "",
+    "None"
+   ],
+   [
+    "FLR-LVT",
+    "Luxury vinyl tile"
+   ],
+   [
+    "FLR-PT",
+    "Porcelain tile"
+   ],
+   [
+    "FLR-CPT",
+    "Carpet tile"
+   ],
+   [
+    "FLR-WOOD",
+    "Wood"
+   ],
+   [
+    "FLR-VCT",
+    "Vinyl composition tile"
+   ],
+   [
+    "FLR-SEAL",
+    "Sealed concrete"
+   ],
+   [
+    "FLR-EPOXY",
+    "Epoxy"
+   ]
+  ],
+  "ceiling": [
+   [
+    "",
+    "None (open)"
+   ],
+   [
+    "CLG-ACT",
+    "Acoustical tile"
+   ],
+   [
+    "CLG-GWB",
+    "Gypsum board"
+   ]
+  ],
+  "base": [
+   [
+    "",
+    "None"
+   ],
+   [
+    "BASE-RB",
+    "Rubber base"
+   ],
+   [
+    "WD-BASE",
+    "Painted wood base"
+   ],
+   [
+    "BASE-TILE",
+    "Tile base"
+   ]
+  ],
+  "walls": [
+   [
+    "",
+    "None"
+   ],
+   [
+    "PNT-WALL",
+    "Paint"
+   ],
+   [
+    "WT-CER",
+    "Ceramic tile"
+   ],
+   [
+    "WALLCOVER",
+    "Vinyl wall covering"
+   ]
+  ]
+ }
+}

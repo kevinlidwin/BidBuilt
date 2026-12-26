@@ -1,0 +1,87 @@
+// HVAC items from the trade book round (Dec 23 2026): SMACNA HVAC Duct Construction Standards (1995 edition) and the MCAA productivity bulletin, checked against current references.
+// Hours are BidLine's own task build-ups (duct per LB includes shop work, hanging, joining and sealing; pipe per foot includes fittings and hangers).
+// Materials are 2026 starter assumptions to replace with quotes. Duct construction follows the edition of the duct standard the specification names.
+@ 23-hvac
+* HV-DUCT-HP    | 23 31 13 | LB | SHM 1         | 0.11 | 0.02 | 1.7  | 2/4 | Metal ductwork, galvanized rectangular; 3 to 10 in. pressure class, sealed at joints, seams and penetrations | high pressure duct;medium pressure duct
+* HV-DUCT-SS    | 23 31 13 | LB | SHM 1         | 0.16 | 0.05 | 6.5  | 3/6 | Metal ductwork, stainless steel; welded or sealed, for wet or corrosive exhaust | stainless duct
+* HV-DUCT-AL    | 23 31 13 | LB | SHM 1         | 0.12 | 0.02 | 4.5  | 3/6 | Metal ductwork, aluminum; shower, pool or moist exhaust | aluminum duct
+* HV-GREASEDUCT | 23 31 13 | LF | SHM 1         | 1.4  | 3    | 42   | 3/6 | Metal ductwork, kitchen grease duct; black steel welded, about 16 x 16 in, with cleanouts | grease duct
+* HV-SPIRAL6    | 23 31 13 | LF | SHM 1         | 0.12 | 0    | 7    | 1/3 | Metal ductwork, spiral round; 6 in, with couplings and hangers | spiral 6
+* HV-SPIRAL10   | 23 31 13 | LF | SHM 1         | 0.16 | 0    | 11   | 1/3 | Metal ductwork, spiral round; 10 in, with couplings and hangers | spiral 10
+* HV-SPIRAL14   | 23 31 13 | LF | SHM 1         | 0.22 | 0    | 17   | 1/3 | Metal ductwork, spiral round; 14 in, with couplings and hangers | spiral 14
+* HV-SPIRAL20   | 23 31 13 | LF | SHM 1         | 0.32 | 0.2  | 28   | 2/4 | Metal ductwork, spiral round; 20 in, with couplings and hangers | spiral 20
+* HV-SPIRAL30   | 23 31 13 | LF | SHM 1         | 0.5  | 0.5  | 52   | 2/4 | Metal ductwork, spiral round; 30 in, with couplings and hangers | spiral 30
+* HV-SPIRALFTG  | 23 31 13 | EA | SHM 1         | 0.8  | 0    | 45   | 1/3 | Metal ductwork, spiral fitting; elbow, tee or reducer, about 12 in | spiral fitting;round elbow
+* HV-DRYERVENT  | 23 31 13 | EA | SHM 1         | 1.5  | 0    | 45   | 0/1 | Metal ductwork, dryer vent; 4 in, with wall cap | dryer vent
+* HV-RANGEVENT  | 23 31 13 | EA | SHM 1         | 2.5  | 0    | 110  | 0/1 | Metal ductwork, range hood duct; residential, to outside with cap | range hood duct
+* HV-DUCTSEAL   | 23 31 13 | LF | SHM 1         | 0.015 | 0   | 0.3  | 0/1 | Metal ductwork, sealing; mastic or tape at joints and seams, per LF of joint | duct sealing;mastic
+* HV-FLEX6      | 23 33 46 | LF | SHM 1         | 0.07 | 0    | 3.5  | 0/1 | Flexible ducts, insulated; 6 in, with clamps and straps | flex duct 6
+* HV-FLEX8      | 23 33 46 | LF | SHM 1         | 0.09 | 0    | 4.5  | 0/1 | Flexible ducts, insulated; 8 in, with clamps and straps | flex duct 8
+* HV-FLEX12     | 23 33 46 | LF | SHM 1         | 0.12 | 0    | 7    | 0/1 | Flexible ducts, insulated; 12 in, with clamps and straps | flex duct 12
+* HV-VANES      | 23 33 00 | SF | SHM 1         | 0.15 | 0    | 9    | 1/2 | Duct accessories; turning vanes, per SF of elbow face | turning vanes
+* HV-MOTDAMP    | 23 33 00 | EA | SHM 1         | 2    | 0    | 420  | 3/6 | Duct accessories; motorized control damper, about 24 x 24 in | motorized damper
+* HV-BDD        | 23 33 00 | EA | SHM 1         | 1    | 0    | 110  | 1/3 | Duct accessories; backdraft damper | backdraft damper
+* HV-FSD        | 23 33 00 | EA | SHM .8 ELE .2 | 3.5  | 0    | 1150 | 4/8 | Duct accessories; combination fire and smoke damper, with actuator | fire smoke damper;fsd
+* HV-ACCDOOR    | 23 33 00 | EA | SHM 1         | 0.8  | 0    | 75   | 1/2 | Duct accessories; duct access door, about 12 x 12 in | duct access door
+* HV-FLEXCONN   | 23 33 00 | EA | SHM 1         | 1    | 0    | 60   | 1/2 | Duct accessories; flexible connector at fan or unit | flex connector
+* HV-SOUNDATT   | 23 33 00 | EA | SHM 1         | 3    | 0    | 1100 | 4/8 | Duct accessories; sound attenuator, about 24 x 24 in by 5 ft | sound attenuator;silencer
+* HV-LINER      | 23 07 13 | SF | SHM 1         | 0.04 | 0    | 2.8  | 1/2 | Duct insulation, duct liner; 1 in, with adhesive, pins and nosings | duct liner
+* HV-DUCTBOARD  | 23 07 13 | SF | INS 1         | 0.06 | 0    | 3.8  | 1/2 | Duct insulation, rigid board; 1-1/2 in, exposed duct | duct board insulation
+* HV-DUCTJKT    | 23 07 13 | SF | INS 1         | 0.09 | 0    | 7    | 1/3 | Duct insulation, outdoor; insulation with weatherproof jacket | outdoor duct insulation
+* HV-GREASEWRAP | 23 07 13 | SF | INS 1         | 0.12 | 0    | 9    | 2/4 | Duct insulation, grease duct fire wrap; two layers | grease duct wrap
+* HV-HANGER     | 23 05 29 | EA | SHM 1         | 0.5  | 0    | 22   | 0/1 | Hangers and supports, HVAC; duct hanger pair, rods or straps with angle | duct hanger
+* HV-RISERSUP   | 23 05 29 | EA | SHM 1         | 1.5  | 0    | 65   | 0/1 | Hangers and supports, HVAC; riser support angles, per floor | riser support
+* HV-ROOFSUP    | 23 05 29 | EA | SHM 1         | 0.5  | 0    | 45   | 0/1 | Hangers and supports, HVAC; rooftop duct or pipe support | roof support
+* HV-UNITHANG   | 23 05 29 | EA | SHM 1         | 2.5  | 0    | 180  | 1/2 | Hangers and supports, HVAC; hung unit with rods and isolators | hung unit
+* HV-ISOL       | 23 05 48 | EA | SHM 1         | 1.5  | 0    | 260  | 2/4 | Vibration isolation, HVAC; spring isolators or hangers, per set | spring isolators
+* HV-LINEAR     | 23 37 13 | LF | SHM 1         | 0.4  | 0    | 65   | 2/4 | Air outlets and inlets, linear slot diffuser; two slot, with plenum | linear diffuser;slot diffuser
+* HV-REGISTER   | 23 37 13 | EA | SHM 1         | 0.6  | 0    | 55   | 1/2 | Air outlets and inlets, sidewall register; with damper | sidewall register
+* HV-RESREG     | 23 37 13 | EA | SHM 1         | 0.5  | 0    | 25   | 0/1 | Air outlets and inlets, floor or ceiling register; residential | floor register
+* HV-ROOFHOOD   | 23 37 13 | EA | SHM 1         | 2    | 0    | 350  | 1/3 | Air outlets and inlets, roof hood; intake or relief | gooseneck;roof hood
+* HV-EF-CEIL    | 23 34 00 | EA | SHM 1         | 2.5  | 0    | 260  | 1/2 | Fans, ceiling exhaust fan; with duct to outside | bath fan;ceiling fan exhaust
+* HV-EF-INLINE  | 23 34 00 | EA | SHM 1         | 4    | 0    | 900  | 2/4 | Fans, inline fan; duct mounted | inline fan
+* HV-EF-UTIL    | 23 34 00 | EA | SHM 1         | 8    | 50   | 3800 | 4/8 | Fans, utility set; belt drive | utility set
+* HV-RTU3       | 23 74 13 | EA | SHM .7 PLU .3 | 24   | 0    | 7200 | 3/8 | Rooftop units, packaged; 3 ton, set and connected | rtu 3 ton
+* HV-RTU10      | 23 74 13 | EA | SHM .7 PLU .3 | 40   | 0    | 21000 | 6/12 | Rooftop units, packaged; 10 ton, set and connected | rtu 10 ton
+* HV-RTU25      | 23 74 13 | EA | SHM .7 PLU .3 | 64   | 0    | 52000 | 10/18 | Rooftop units, packaged; 25 ton, set and connected | rtu 25 ton
+* HV-CURB       | 23 74 13 | EA | SHM 1         | 4    | 0    | 1100 | 3/8 | Rooftop units, roof curb; prefabricated, set and leveled | roof curb
+* HV-FPVAV      | 23 36 00 | EA | SHM 1         | 5    | 0    | 2600 | 4/8 | Air terminal units, fan-powered box; series or parallel | fan powered box;fpb
+* HV-VAVRH      | 23 36 00 | EA | SHM .6 PLU .4 | 6    | 0    | 2000 | 4/8 | Air terminal units, VAV box; with hot water reheat coil | vav reheat
+* HV-HUMID      | 23 84 13 | EA | SHM .5 PLU .3 ELE .2 | 12 | 0 | 4200 | 4/8 | Humidifiers, steam; duct mounted, with dispersion tube | humidifier
+* HV-STL2       | 23 21 13 | LF | PLU 1         | 0.35 | 0    | 24   | 1/2 | Hydronic piping, black steel; 2 in, with fittings and hangers | hydronic steel 2
+* HV-STL4       | 23 21 13 | LF | PLU 1         | 0.55 | 0.5  | 52   | 1/3 | Hydronic piping, black steel; 4 in, with fittings and hangers | hydronic steel 4
+* HV-STL6       | 23 21 13 | LF | PLU 1         | 0.85 | 1.5  | 88   | 2/4 | Hydronic piping, black steel; 6 in, with fittings and hangers | hydronic steel 6
+* HV-STL8       | 23 21 13 | LF | PLU 1         | 1.1  | 2.5  | 132  | 2/4 | Hydronic piping, black steel; 8 in, with fittings and hangers | hydronic steel 8
+* HV-STL10      | 23 21 13 | LF | PLU 1         | 1.4  | 3.5  | 190  | 3/6 | Hydronic piping, black steel; 10 in, with fittings and hangers | hydronic steel 10
+* HV-STL12      | 23 21 13 | LF | PLU 1         | 1.7  | 5    | 235  | 3/6 | Hydronic piping, black steel; 12 in, with fittings and hangers | hydronic steel 12
+* HV-CU1        | 23 21 13 | LF | PLU 1         | 0.24 | 0    | 15   | 0/1 | Hydronic piping, copper type L; 1 in, with fittings and hangers | hydronic copper 1
+* HV-PIPEINS    | 23 07 19 | LF | INS 1         | 0.06 | 0    | 5    | 1/2 | HVAC piping insulation, fiberglass; 1 in, pipe up to 2 in | pipe insulation hvac
+* HV-PIPEINS4   | 23 07 19 | LF | INS 1         | 0.08 | 0    | 8    | 1/2 | HVAC piping insulation, fiberglass; 1-1/2 in, pipe over 2 to 4 in | pipe insulation hvac 4
+* HV-PIPEINS8   | 23 07 19 | LF | INS 1         | 0.14 | 0    | 13   | 1/2 | HVAC piping insulation, fiberglass; 2 in, pipe over 4 to 8 in | pipe insulation hvac 8
+* HV-PIPEINS12  | 23 07 19 | LF | INS 1         | 0.2  | 0    | 19   | 1/2 | HVAC piping insulation, fiberglass; 2 in, pipe over 8 to 12 in | pipe insulation hvac 12
+* HV-AIRSEP     | 23 21 16 | EA | PLU 1         | 4    | 0    | 1200 | 3/6 | Hydronic specialties, air separator; 3 to 4 in, with strainer | air separator
+* HV-EXPTANK    | 23 21 16 | EA | PLU 1         | 3    | 0    | 1600 | 3/6 | Hydronic specialties, expansion tank; bladder type | hydronic expansion tank
+* HV-POTFEED    | 23 21 16 | EA | PLU 1         | 3    | 0    | 650  | 2/4 | Hydronic specialties, chemical pot feeder; 5 gal | pot feeder
+* HV-BALVLV     | 23 05 23 | EA | PLU 1         | 1    | 0    | 180  | 1/3 | HVAC valves, balancing valve; 1 in | circuit setter;balancing valve hvac
+* HV-BFLY4      | 23 05 23 | EA | PLU 1         | 3    | 0    | 650  | 2/4 | HVAC valves, butterfly; 4 in, grooved or lug | butterfly hvac
+* HV-GAUGE      | 23 05 19 | EA | PLU 1         | 0.5  | 0    | 60   | 0/2 | Meters and gauges, HVAC; thermometer or pressure gauge | thermometer;pressure gauge
+* HV-LEAKTEST   | 23 05 93 | EA | SHM 1         | 6    | 60   | 0    | 0/1 | Duct leakage testing; per test section, with test rig | duct leakage test
+* HV-CXSUP      | 23 08 00 | EA | SHM .5 PLU .5 | 3    | 0    | 0    | 0/1 | HVAC startup, commissioning support; functional test per unit | commissioning hvac
+* HV-DUCTDEMO   | 23 01 00 | LB | SHM 1         | 0.03 | 0    | 0.05 | 0/1 | HVAC alterations, duct removal; per LB, with disposal | duct demo
+* HV-UNITDEMO   | 23 01 00 | EA | SHM .7 PLU .3 | 12   | 0    | 150  | 0/1 | HVAC alterations, equipment removal; rooftop unit, disconnected and removed | rtu removal
+* HV-SHOPDWG    | 23 05 00 | EA | MGR 1         | 16   | 0    | 150  | 0/2 | Shop and coordination drawings; HVAC duct, per floor | duct shop drawings
+* HV-CLOSEOUT   | 23 05 00 | EA | SHM .5 MGR .5 | 12   | 0    | 100  | 0/1 | Closeout; HVAC as-built drawings, manuals, training and warranty | hvac as builts
++ Air equipment | HV-RTU3, HV-RTU10, HV-RTU25, HV-CURB, HV-EF-CEIL, HV-EF-INLINE, HV-EF-UTIL, HV-HUMID
++ Heating and cooling plant | HV-STL2, HV-STL4, HV-STL6, HV-STL8, HV-STL10, HV-STL12, HV-CU1, HV-PIPEINS, HV-PIPEINS4, HV-PIPEINS8, HV-PIPEINS12, HV-AIRSEP, HV-EXPTANK, HV-POTFEED, HV-BALVLV, HV-BFLY4, HV-GAUGE
++ Duct and air distribution | HV-LINEAR, HV-REGISTER, HV-RESREG, HV-ROOFHOOD, HV-FPVAV, HV-VAVRH, HV-MOTDAMP, HV-BDD, HV-FSD, HV-ACCDOOR, HV-FLEXCONN, HV-SOUNDATT, HV-VANES
++ Controls, balancing and startup | HV-LEAKTEST, HV-CXSUP
+# Duct by type and size | HV-DUCT-HP, HV-DUCT-SS, HV-DUCT-AL, HV-GREASEDUCT, HV-SPIRAL6, HV-SPIRAL10, HV-SPIRAL14, HV-SPIRAL20, HV-SPIRAL30, HV-SPIRALFTG, HV-FLEX6, HV-FLEX8, HV-FLEX12, HV-DRYERVENT, HV-RANGEVENT, HV-DUCTSEAL
+# Duct liner, insulation and supports | HV-LINER, HV-DUCTBOARD, HV-DUCTJKT, HV-GREASEWRAP, HV-HANGER, HV-RISERSUP, HV-ROOFSUP, HV-UNITHANG, HV-ISOL
+# Alterations, coordination and closeout | HV-DUCTDEMO, HV-UNITDEMO, HV-SHOPDWG, HV-CLOSEOUT
+i Duct construction, sealing and hangers to the pressure classes on the drawings, under the edition of the duct standard the specification names
+i Volume dampers, access doors and fire dampers only where the drawings show them
+i Shop drawings, start-up, closeout documents and the one-year warranty
+x Duct leakage testing unless the specification calls for it (then use the leakage test line)
+x Roof flashing at curbs and duct penetrations, and structural framing for curbs and openings
+x Seismic bracing of duct and equipment unless listed
+n Duct by type and size already includes hangers and sealing, and it replaces the duct per SF of floor. Rooftop unit sizes beyond these: price from the equipment quote.

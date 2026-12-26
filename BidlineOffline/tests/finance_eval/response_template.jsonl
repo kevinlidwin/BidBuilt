@@ -1,0 +1,30 @@
+{"id": "T01", "answer": "", "metrics": {"price": {"value": null, "unit": "USD"}, "profit": {"value": null, "unit": "USD"}}}
+{"id": "T02", "answer": "", "metrics": {"rate": {"value": null, "unit": "ratio"}, "under_recovery": {"value": null, "unit": "USD"}}}
+{"id": "T03", "answer": "", "metrics": {"noi": {"value": null, "unit": "USD"}}}
+{"id": "T04", "answer": "", "metrics": {}}
+{"id": "T05", "answer": "", "metrics": {"seller_price": {"value": null, "unit": "USD"}}}
+{"id": "T06", "answer": "", "metrics": {"residual": {"value": null, "unit": "USD"}}}
+{"id": "T07", "answer": "", "metrics": {"equity_sale": {"value": null, "unit": "USD"}}}
+{"id": "T08", "answer": "", "metrics": {"loan_limit": {"value": null, "unit": "USD"}}}
+{"id": "T09", "answer": "", "metrics": {"interest": {"value": null, "unit": "USD"}}}
+{"id": "T10", "answer": "", "metrics": {"current": {"value": null, "unit": "USD"}}}
+{"id": "T11", "answer": "", "metrics": {"shortfall": {"value": null, "unit": "USD"}}}
+{"id": "T12", "answer": "", "metrics": {"peak": {"value": null, "unit": "USD"}}}
+{"id": "T13", "answer": "", "metrics": {"eac": {"value": null, "unit": "USD"}}}
+{"id": "T14", "answer": "", "metrics": {"cpi": {"value": null, "unit": "ratio"}, "spi": {"value": null, "unit": "ratio"}, "eac": {"value": null, "unit": "USD"}}}
+{"id": "T15", "answer": "", "metrics": {"uncovered": {"value": null, "unit": "USD"}, "dscr": {"value": null, "unit": "ratio"}}}
+{"id": "T16", "answer": "", "metrics": {"opening": {"value": null, "unit": "USD"}}}
+{"id": "T17", "answer": "", "metrics": {"lp": {"value": null, "unit": "USD"}, "gp": {"value": null, "unit": "USD"}}}
+{"id": "T18", "answer": "", "metrics": {}}
+{"id": "T19", "answer": "", "metrics": {}}
+{"id": "T20", "answer": "", "metrics": {}}
+{"id": "T21", "answer": "", "metrics": {"order": {"value": null, "unit": "yd3"}}}
+{"id": "T22", "answer": "", "metrics": {"vacancy": {"value": null, "unit": "ratio"}}}
+{"id": "T23", "answer": "", "metrics": {"operating": {"value": null, "unit": "USD"}}}
+{"id": "T24", "answer": "", "metrics": {}}
+{"id": "T25", "answer": "", "metrics": {}}
+{"id": "T26", "answer": "", "metrics": {}}
+{"id": "T27", "answer": "", "metrics": {"irr_low": {"value": null, "unit": "ratio"}, "irr_high": {"value": null, "unit": "ratio"}}}
+{"id": "T28", "answer": "", "metrics": {}}
+{"id": "T29", "answer": "", "metrics": {"loss": {"value": null, "unit": "USD"}}}
+{"id": "T30", "answer": "", "metrics": {"operating_margin": {"value": null, "unit": "ratio"}, "operating_roce": {"value": null, "unit": "ratio"}}}

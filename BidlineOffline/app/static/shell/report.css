@@ -1,0 +1,47 @@
+/* A workbook tab laid out as a report page: the workbook's structure (weights, sizes, alignment, rules, section shading) in
+   the program's type, with the financial-model colour convention on every cell:
+   blue = input, yellow fill = key input, black = calculated on this tab, green = pulled from another tab, red = a link to
+   another file, purple = a live data feed, green / red shading = favourable / unfavourable variance. */
+:root{--c-in:light-dark(#1D4ED8,#1D4ED8);--c-key:#FFF3BF;--c-calc:#0B0F14;--c-link:#047A3A;--c-ext:#C62828;--c-feed:#7E22CE;--c-label:#3A4752;--c-muted:#6B7985;
+  --c-pos:#DCF2E2;--c-neg:#FADCD8;--c-amber:#FCE7C8;--t1:#F4F7F9;--t2:#E6EDF2;--r1:#DFE6EB;--r2:#A3B3BF}
+.sheetbar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-bottom:12px}
+.sheetbar h2{display:none}
+.sheetbar .desc{flex:1 1 420px;margin:0;font-size:13.5px;color:var(--muted);max-width:110ch;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sheetbar .tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.sh-ckey{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.kk{display:inline-block;padding:2px 10px;border-radius:999px;border:1px solid var(--r1);background:#fff;font-size:12px;font-weight:600;color:var(--c-label);white-space:nowrap}
+.kk.k-in{color:var(--c-in)}.kk.k-key{background:var(--c-key);color:var(--c-in)}.kk.k-f{color:var(--c-calc)}.kk.k-x{color:var(--c-link)}
+.kk.k-e{color:var(--c-ext)}.kk.k-d{color:var(--c-feed)}.kk.vp{background:var(--c-pos);color:var(--c-calc)}.kk.vn{background:var(--c-neg);color:var(--c-calc)}
+.paper{position:relative;background:#fff;color:var(--c-label);border:1px solid var(--line);border-radius:12px;overflow:auto;max-height:calc(100vh - var(--toph,62px) - 150px);min-height:300px;box-shadow:var(--shadow)}
+table.xl{border-collapse:separate;border-spacing:0;table-layout:fixed;font:13px/1.4 'Segoe UI','Public Sans',system-ui,-apple-system,Arial,sans-serif;color:var(--c-label);font-variant-numeric:tabular-nums}
+table.xl td{padding:4px 8px;overflow:hidden;vertical-align:middle;white-space:nowrap;background-clip:padding-box;line-height:1.4}
+table.xl td.fz{background:#fff}
+.paper.sx table.xl .ovf.fzc{clip-path:inset(0 calc(100% - var(--clip)) 0 0)}
+table.xl td.wr{white-space:normal;overflow-wrap:anywhere}
+table.xl td .ovf{position:relative;z-index:1;overflow:hidden;white-space:nowrap}
+table.xl td.wr .ovf{white-space:normal}
+table.xl td.ox{overflow:visible}
+table.xl td.in{cursor:text}
+table.xl td.in:hover{outline:2px solid var(--c-in);outline-offset:-2px;border-radius:3px}
+table.xl td.lnk{cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+table.xl td.k.k-l{color:var(--c-label)}table.xl td.k.k-m{color:var(--c-muted)}
+table.xl td.k.k-f{color:var(--c-calc)}table.xl td.k.k-x{color:var(--c-link)}table.xl td.k.k-e{color:var(--c-ext)}table.xl td.k.k-d{color:var(--c-feed)}
+table.xl td.k.k-in{color:var(--c-in);font-weight:600}table.xl td.k.k-key{background:var(--c-key)}
+table.xl td.k.vp{background:var(--c-pos)}table.xl td.k.vn{background:var(--c-neg)}
+table.xl td.k.cf-g{background:var(--c-pos)}table.xl td.k.cf-r{background:var(--c-neg)}table.xl td.k.cf-a{background:var(--c-amber)}table.xl td.k.cf-n{background:var(--t2)}table.xl td.k.cf-b{font-weight:700}
+table.xl td.fz{position:sticky;z-index:4}
+table.xl td.sel{outline:2px solid var(--accent);outline-offset:-2px}
+.cellin{position:absolute;z-index:20;font:600 13px 'Segoe UI','Public Sans',system-ui,sans-serif;border:2px solid var(--c-in);border-radius:4px;background:var(--c-key);color:var(--c-in);padding:0 6px;margin:0}
+textarea.cellin{padding:4px 6px;line-height:1.35;resize:vertical;white-space:pre-wrap;box-shadow:0 6px 18px rgba(16,24,32,.18)}
+/* every cell that is not a formula can be typed over; formulas (black, green, red, purple) stay as they are */
+table.xl td:not(.k-f):not(.k-x):not(.k-e):not(.k-d):not(.lock){cursor:text}
+table.xl td:not(.k-f):not(.k-x):not(.k-e):not(.k-d):not(.lock):hover{box-shadow:inset 0 0 0 1.5px rgba(37,99,235,.6)}
+/* formulas and empty layout cells don't answer a click: no text cursor, no hover box, no link underline */
+table.xl td.lock{cursor:default}table.xl td.lnk.lock{text-decoration:none}
+/* a cell you have changed: a blue corner, and blue text where the workbook had a label or a fixed figure */
+table.xl td.chg{background-image:linear-gradient(135deg,var(--c-in) 0 6px,transparent 6px)}
+table.xl td.chg.k-l,table.xl td.chg:not(.k){color:var(--c-in)}
+.sh-ckey .kk.chg{background:linear-gradient(135deg,var(--c-in) 0 6px,var(--card,#fff) 6px);border:1px solid var(--line2,#cdd6de);color:var(--c-in)}
+.tools .edhint{font-size:12px;color:var(--muted,#64737e);margin-right:8px}
+.chartbox{position:absolute;z-index:3;background:#fff;border:1px solid var(--r1);border-radius:10px;box-shadow:0 2px 10px #0000000d;overflow:hidden}
+.chartbox .ct{font:600 13px 'Segoe UI','Public Sans',system-ui,sans-serif;color:#14213D;padding:8px 12px 0}

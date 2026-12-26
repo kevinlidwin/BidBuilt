@@ -1,0 +1,337 @@
+@ 21-fire
+* FP-BRANCH    | 21 13 13 | LF | PLU 1         | 0.12 | 0   | 6.5 | 1/3 | Sprinkler piping; branch line, 1 to 2 in, with hangers | branch line
+* FP-FLEXDROP  | 21 13 13 | EA | PLU 1         | 0.35 | 0   | 38  | 1/3 | Sprinkler piping; flexible drop | flex drop
+* FP-ESFR      | 21 13 13 | EA | PLU 1         | 2.2  | 2   | 95  | 2/4 | Sprinkler heads; ESFR or storage type, with branch pipe | storage sprinkler
+* FP-STANDPIPE | 21 12 13 | VLF | PLU 1        | 0.9  | 1   | 62  | 1/3 | Standpipe; riser, 6 in | standpipe
+* FP-SEISMIC   | 21 05 48 | EA | PLU 1         | 1.5  | 0   | 75  | 1/3 | Seismic restraint, fire piping; brace or coupling | sway brace
+* FP-PREACT    | 21 13 19 | EA | PLU .8 ELE .2 | 32   | 0   | 6800 | 5/10 | Preaction valve; with releasing panel | preaction
+* FP-CLEAN     | 21 22 00 | LB | PLU 1         | 0.04 | 0   | 34  | 6/12 | Clean agent system; per LB of agent | clean agent
+* FP-RELOCATE  | 21 01 10 | EA | PLU 1         | 1.5  | 0   | 32  | 0/1 | Sprinkler alterations; relocate a head | relocate head
+* FP-DRAIN     | 21 01 10 | EA | PLU 1         | 4    | 0   | 0   | 0/0 | Sprinkler alterations; drain down and refill | shutdown
+* FP-TEST      | 21 13 13 | EA | PLU 1         | 8    | 0   | 120 | 0/1 | Sprinkler tests; hydrostatic or acceptance | hydro test
+* FP-UNDERGRND | 21 11 00 | LF | PLU .5 OPE .3 LAB .2 | 0.35 | 5 | 42 | 1/3 | Fire service, underground; 6 in, with trench | fire main
+* FP-TANK      | 21 41 00 | EA | PLU .6 OPE .4 | 160  | 2500 | 62000 | 12/22 | Fire water storage tank; 30,000 gal | water tank
+d esfr_sf | Storage area with ESFR heads | SF | 0 |
+d esfr_cov | Area per ESFR head | SF | 100 | Check the listing and NFPA 13
+d branch_x | Added branch line per head | LF | 0 | The head price already carries some branch pipe
+d drop_pct | Heads in tile ceilings on flexible drops | % | 0 |
+d stand_n | Standpipes | EA | 0 |
+d stand_ht | Standpipe height | FT | 40 |
+d stand_fl | Hose outlets on each | EA | 4 |
+d tests_n | Tests | EA | 0 |
+~ fp_hose_valve | stand_n * stand_fl
+= FP-ESFR | fp_esfr + (ceil(esfr_sf / esfr_cov) if esfr_sf > 0 else 0)
+= FP-BRANCH | fp_branch + (ceil(area_sf / coverage) * branch_x if area_sf > 0 else 0)
+= FP-FLEXDROP | fp_flexdrop + (ceil(ceil(area_sf / coverage) * drop_pct / 100) if area_sf > 0 else 0)
+= FP-STANDPIPE | fp_standpipe + stand_n * stand_ht
+= FP-DESIGN | area_sf + esfr_sf
+= FP-TEST | fp_test + tests_n
+# Heads and piping | FP-HEAD, FP-ESFR, FP-MAIN, FP-BRANCH, FP-FLEXDROP, FP-RELOCATE, FP-SEISMIC
+# Service, risers and valves | FP-UNDERGRND, FP-BFP, FP-RISER, FP-FDC, FP-DRY-VALVE, FP-PREACT
+# Standpipes, pump and storage | FP-STANDPIPE, FP-HOSE-VALVE, FP-PUMP, FP-TANK
+# Special systems | FP-CLEAN
+# Design, tests and shutdowns | FP-DESIGN, FP-TEST, FP-DRAIN
+i Hangers, tests and shutdowns as listed
+i Ceiling escutcheons and head guards where shown
+x Water supply flow test fees
+x Painting and labeling of pipe
+x Cutting and patching
+t office,health,school,multifamily | coverage=170, drop_pct=60
+t industrial | coverage=100
+t datacenter | coverage=120
+n NFPA 13 for spacing by hazard, fabricated pipe quotes, and a sprinkler estimating manual to replace the assumed hours.
+
+@ 22-plumbing
+* PL-CARRIER   | 22 42 00 | EA | PLU 1         | 2.5  | 0   | 260 | 1/3 | Fixture support; wall carrier | carrier
+* PL-TUB       | 22 41 00 | EA | PLU 1         | 9    | 0   | 850 | 2/5 | Residential fixtures; bathtub with shower valve and trim | tub
+* PL-KSINK     | 22 41 00 | EA | PLU 1         | 5    | 0   | 520 | 1/4 | Residential fixtures; kitchen sink, faucet, disposer and dishwasher hookup | kitchen sink
+* PL-WASHBOX   | 22 41 00 | EA | PLU 1         | 2.5  | 0   | 85  | 0/2 | Residential fixtures; washer or ice maker box, connected | washer box
+* PL-PEX       | 22 11 16 | LF | PLU 1         | 0.07 | 0   | 1.3 | 0/1 | Water distribution piping; PEX, 1/2 to 1 in | pex
+* PL-UGSAN     | 22 13 16 | LF | PLU .6 LAB .4 | 0.3  | 1.5 | 13  | 0/1 | Sanitary waste piping; under slab, with trench | underslab waste
+* PL-VALVE     | 22 05 23 | EA | PLU 1         | 1    | 0   | 85  | 0/2 | Valves, plumbing; isolation, 1 in average | ball valve
+* PL-MIXVALVE  | 22 11 19 | EA | PLU 1         | 4    | 0   | 1700| 1/4 | Valves, plumbing; thermostatic mixing | mixing valve
+* PL-RECIRC    | 22 11 23 | EA | PLU .8 ELE .2 | 6    | 0   | 780 | 1/4 | Domestic water pumps; hot water recirculation | recirc pump
+* PL-BOOSTER   | 22 11 23 | EA | PLU .8 ELE .2 | 32   | 200 | 19500 | 8/14 | Domestic water pumps; booster package | booster pump
+* PL-TRENCHDR  | 22 13 19 | LF | PLU 1         | 0.7  | 0   | 95  | 2/5 | Drains; trench drain | trench drain
+* PL-MEDGAS    | 22 63 00 | EA | PLU 1         | 14   | 0   | 580 | 3/7 | Medical gas outlet; with piping and certification | med gas
+* PL-TANKLESS  | 22 34 00 | EA | PLU .8 ELE .2 | 8    | 0   | 1500 | 1/4 | Water heaters; tankless, gas | instant hot water
+* PL-EQCONN    | 22 05 00 | EA | PLU 1         | 3    | 0   | 95  | 0/1 | Plumbing connections; to equipment by others | equipment hookup
+* PL-TEST      | 22 05 00 | EA | PLU 1         | 8    | 0   | 80  | 0/0 | Plumbing tests; pressure test, flush and disinfect | chlorination
+* PL-PERMIT    | 22 05 00 | EA | -             | 0    | 0   | 650 | 1/4 | Plumbing permit; allowance | permit
+d baths | Full baths (toilet, sink and tub) | EA | 0 |
+d half | Half baths or single restrooms | EA | 0 |
+d kitchens | Kitchens | EA | 0 |
+d laundry | Laundry hookups | EA | 0 |
+d pex | Water piping in PEX (1 = yes, 0 = copper) |  | 0 |
+d valve_per | Fixtures per isolation valve | EA | 0 | 0 leaves them out
+~ pl_wc | baths + half
+~ pl_lav | baths + half
+= PL-TUB | pl_tub + baths
+= PL-KSINK | pl_ksink + kitchens
+= PL-WASHBOX | pl_washbox + laundry
+= PL-DW | 0 if (pl_cu12 + pl_cu34 + pl_cu1 + pl_cu112 + pl_cu2 + pl_cu3 + pl_cu4) > 0 else (1 - pex) * (pl_wc + pl_urinal + pl_lav + pl_sink + pl_mop + pl_shower + pl_df + pl_tub + pl_ksink + pl_washbox + baths + kitchens + laundry + pl_wc_wall + pl_wc_tank + pl_lav_ctr + pl_sink2 + pl_laundry + pl_clinsink + pl_washftn + pl_eyewash + pl_emshower) * dw_per
+= PL-PEX | pl_pex + (0 if (pl_cu12 + pl_cu34 + pl_cu1 + pl_cu112 + pl_cu2 + pl_cu3 + pl_cu4) > 0 else pex * 2 * (pl_wc + pl_urinal + pl_lav + pl_sink + pl_mop + pl_shower + pl_df + pl_tub + pl_ksink + pl_washbox + baths + kitchens + laundry + pl_wc_wall + pl_wc_tank + pl_lav_ctr + pl_sink2 + pl_laundry + pl_clinsink + pl_washftn + pl_eyewash + pl_emshower) * dw_per)
+= PL-SAN | 0 if (pl_ci2 + pl_ci3 + pl_ci4 + pl_ci6 + pl_pvc2 + pl_pvc3 + pl_pvc4 + pl_pvc6) > 0 else (pl_wc + pl_urinal + pl_lav + pl_sink + pl_mop + pl_shower + pl_df + pl_tub + pl_ksink + pl_washbox + baths + kitchens + laundry + pl_wc_wall + pl_wc_tank + pl_lav_ctr + pl_sink2 + pl_laundry + pl_clinsink + pl_washftn + pl_eyewash + pl_emshower) * san_per
+= PL-INSUL | ((pl_cu12 + pl_cu34 + pl_cu1 + pl_cu112 + pl_cu2 + pl_cu3 + pl_cu4) if (pl_cu12 + pl_cu34 + pl_cu1 + pl_cu112 + pl_cu2 + pl_cu3 + pl_cu4) > 0 else (1 - pex) * (pl_wc + pl_urinal + pl_lav + pl_sink + pl_mop + pl_shower + pl_df + pl_tub + pl_ksink + pl_washbox + baths + kitchens + laundry + pl_wc_wall + pl_wc_tank + pl_lav_ctr + pl_sink2 + pl_laundry + pl_clinsink + pl_washftn + pl_eyewash + pl_emshower) * dw_per) * insul_pct / 100
+= PL-VALVE | pl_valve + (ceil((pl_wc + pl_urinal + pl_lav + pl_sink + pl_mop + pl_shower + pl_df + pl_tub + pl_ksink + pl_washbox + baths + kitchens + laundry + pl_wc_wall + pl_wc_tank + pl_lav_ctr + pl_sink2 + pl_laundry + pl_clinsink + pl_washftn + pl_eyewash + pl_emshower) / valve_per) if valve_per > 0 else 0)
+# Fixtures | PL-WC, PL-URINAL, PL-LAV, PL-SINK, PL-KSINK, PL-MOP, PL-SHOWER, PL-TUB, PL-DF, PL-WASHBOX, PL-CARRIER
+# Water piping and heating | PL-DW, PL-PEX, PL-INSUL, PL-VALVE, PL-WH, PL-WH-COMM, PL-TANKLESS, PL-MIXVALVE, PL-RECIRC, PL-BOOSTER, PL-BFP, PL-HB
+# Waste, vent and storm | PL-SAN, PL-UGSAN, PL-FD, PL-TRENCHDR, PL-CO, PL-RD, PL-STORM, PL-SUMP, PL-GREASE
+# Gas and medical gas | PL-GAS, PL-MEDGAS
+# Connections, tests and permit | PL-EQCONN, PL-TEST, PL-PERMIT
+i Rough-in, trim, tests and disinfection
+i Water heaters, valves and insulation as listed
+x Site water, sewer and gas outside 5 ft of the building
+x Cutting, patching and fire stopping unless listed
+x Controls and line-voltage power
+t house | pex=1, dw_per=20, san_per=15, insul_pct=0
+t multifamily | pex=1, valve_per=4
+t health | valve_per=3, dw_per=30
+n Fixture schedule quotes, and labor units for pipe by size and material (PHCC or MCAA type). The LF per fixture is an assumption.
+
+@ 23-hvac
+* HV-FURNACE   | 23 54 00 | EA | SHM .6 PLU .4 | 10   | 0   | 1900 | 1/4 | Furnace; gas, with venting, 80 MBH | furnace
+* HV-HEATPUMP  | 23 81 40 | EA | SHM .4 PLU .6 | 16   | 0   | 5200 | 2/5 | Heat pump; air source, split, 3 ton | heat pump
+* HV-FCU       | 23 82 19 | EA | PLU .7 SHM .3 | 10   | 0   | 1900 | 6/10 | Fan coil unit; four pipe, 2 ton | fan coil
+* HV-VRF       | 23 81 29 | TON | PLU .7 SHM .3 | 16  | 5   | 5000 | 8/14 | Variable refrigerant system; with indoor units, per ton | vrf;vrv
+* HV-TOWER     | 23 65 00 | TON | PLU .7 SHM .3 | 0.7 | 5   | 190 | 10/18 | Cooling tower; per ton | cooling tower
+* HV-PUMP      | 23 21 23 | EA | PLU .8 ELE .2 | 14   | 30  | 4600 | 6/12 | Hydronic pump; base mounted, with trim | circulator
+* HV-MAU       | 23 73 00 | CFM | SHM .6 PLU .4 | 0.006 | 0.08 | 3.2 | 8/14 | Makeup air unit; per CFM | makeup air
+* HV-FIREDAMP  | 23 33 00 | EA | SHM 1         | 2    | 0   | 240 | 2/5 | Duct accessories; fire or smoke damper | fire damper
+* HV-VOLDAMP   | 23 33 00 | EA | SHM 1         | 0.6  | 0   | 34  | 1/3 | Duct accessories; volume damper | balancing damper
+* HV-LOUVER    | 23 33 00 | SF | SHM 1         | 0.4  | 0   | 48  | 4/8 | Duct accessories; intake or relief louver | louver
+* HV-COND      | 23 21 00 | LF | PLU 1         | 0.18 | 0   | 8   | 0/1 | Hydronic piping; condensate drain | condensate
+* HV-TSTAT     | 23 09 00 | EA | ELE 1         | 2    | 0   | 160 | 0/2 | HVAC controls; thermostat with wiring | thermostat
+* HV-DDC       | 23 09 23 | EA | ELE 1         | 14   | 0   | 1300 | 3/7 | HVAC controls, digital; per piece of equipment, when not in Division 25 | ddc
+* HV-CRANE     | 01 54 19 | DAY | OPC 1        | 10   | 1300 | 0  | 0/1 | Equipment rental, HVAC; crane with operator, per day | crane pick
+* HV-STARTUP   | 23 08 00 | EA | PLU .5 SHM .5 | 4    | 0   | 60  | 0/1 | HVAC startup; per unit | startup
+* HV-RELOC     | 23 01 00 | EA | SHM 1         | 1.5  | 0   | 35  | 0/0 | HVAC alterations; relocate a diffuser with new flex | relocate diffuser
+* HV-PERMIT    | 23 05 00 | EA | -             | 0    | 0   | 750 | 1/4 | Mechanical permit; allowance | permit
+d zones | Thermostats or zones | EA | 0 |
+d units_n | Equipment pieces to start up | EA | 0 |
+d crane_n | Crane days for units | DAY | 0 |
+d damp_n | Rated walls crossed by duct | EA | 0 |
+d hp_n | Residential systems, furnace with cooling | EA | 0 |
+d hp_ton | Cooling per residential system | TON | 3 |
+= HV-SPLIT | hv_split + hp_n * hp_ton + area_sf / sf_per_ton * (100 - rtu_pct) / 100 * (100 - other_pct) / 100
+= HV-FURNACE | hv_furnace + hp_n
+= HV-TSTAT | hv_tstat + zones + hp_n
+= HV-STARTUP | hv_startup + units_n + hp_n
+= HV-CRANE | hv_crane + crane_n
+= HV-FIREDAMP | hv_firedamp + damp_n
+# Air equipment | HV-RTU, HV-AHU, HV-ERV, HV-MAU, HV-EF, HV-HOOD, HV-CRAC
+# Split, heat pump and residential | HV-SPLIT, HV-HEATPUMP, HV-MINISPLIT, HV-VRF, HV-FURNACE, HV-REFRIG
+# Heating and cooling plant | HV-BOILER, HV-CHILLER, HV-TOWER, HV-PUMP, HV-PIPE, HV-FCU, HV-UH
+# Duct and air distribution | HV-DUCT, HV-DUCT-INS, HV-DIFF, HV-GRILLE, HV-VAV, HV-FIREDAMP, HV-VOLDAMP, HV-LOUVER, HV-RELOC, HV-COND
+# Controls, balancing and startup | HV-TSTAT, HV-DDC, HV-TAB, HV-STARTUP, HV-CRANE, HV-PERMIT
+i Startup, crane picks and condensate piping as listed
+i Duct insulation and fire dampers as listed
+x Line-voltage power and disconnects
+x Roof patching and structural supports
+x Smoke control testing unless listed
+t house | sf_per_ton=600, rtu_pct=0, duct_psf=0.5
+t multifamily | sf_per_ton=500, rtu_pct=0, duct_psf=0.5
+t office,school | sf_per_ton=350, duct_psf=1.1
+t retail | sf_per_ton=300, duct_psf=0.7
+t restaurant | sf_per_ton=150, duct_psf=0.9
+t health | sf_per_ton=250, duct_psf=1.6
+t industrial | sf_per_ton=1200, duct_psf=0.3, diff_sf=800
+n A load calculation or the equipment schedule instead of SF per ton, equipment quotes, and duct and pipe labor units (SMACNA or MCAA type).
+
+@ 25-automation
+* BAS-VALVE    | 25 35 00 | EA | PLU .5 ELE .5 | 3    | 0   | 420 | 3/7 | Control devices; valve with actuator | control valve
+* BAS-DAMPER   | 25 35 00 | EA | ELE 1         | 2    | 0   | 230 | 3/7 | Control devices; damper actuator | actuator
+* BAS-WIRE     | 25 35 00 | LF | ELE 1         | 0.02 | 0   | 0.55 | 0/2 | Control wiring; cable, plenum rated | control wire
+* BAS-CONDUIT  | 25 35 00 | LF | ELE 1         | 0.08 | 0   | 2.4 | 0/2 | Control wiring; conduit, where exposed | control conduit
+* BAS-PANEL    | 25 14 00 | EA | ELE 1         | 12   | 0   | 1900 | 4/8 | Control panel; built and wired | control panel
+* BAS-GATEWAY  | 25 11 00 | EA | ELE 1         | 12   | 0   | 2400 | 4/8 | Network devices, controls; integration gateway | bacnet gateway
+* BAS-VFD      | 25 35 00 | EA | ELE 1         | 8    | 0   | 2800 | 6/12 | Variable frequency drive; 10 hp, set and wired | vfd
+* BAS-METER    | 25 35 00 | EA | ELE .6 PLU .4 | 6    | 0   | 1500 | 4/8 | Control devices; energy or flow meter | btu meter
+* BAS-CX       | 25 08 00 | HR | ELE 1         | 1    | 0   | 0   | 0/0 | Controls commissioning; point-to-point checkout | checkout
+* BAS-TRAIN    | 25 05 00 | HR | MGR 1         | 1    | 0   | 0   | 0/0 | Controls services; owner training | training
+* BAS-DWG      | 25 05 00 | HR | MGR 1         | 1    | 0   | 0   | 2/5 | Controls services; drawings and submittals | control submittal
+d ahu_n | Air handlers or rooftop units | EA | 0 |
+d ahu_pts | Points on each air handler | EA | 14 |
+d vav_n | VAV boxes or fan coils | EA | 0 |
+d vav_pts | Points on each box | EA | 5 |
+d plant_n | Boilers, chillers, pumps and towers | EA | 0 |
+d plant_pts | Points on each piece of plant | EA | 8 |
+d misc_n | Exhaust fans, heaters and monitored items | EA | 0 |
+d misc_pts | Points on each of those | EA | 2 |
+d wire_pt | Cable per point | LF | 0 | 0 leaves it out; the point price carries a normal run
+d cx_pt | Checkout time per point | HR | 0.25 |
+d dwg_pt | Drawing time per point | HR | 0.2 |
+~ bas_point | ahu_n * ahu_pts + vav_n * vav_pts + plant_n * plant_pts + misc_n * misc_pts
+~ bas_sensor | vav_n
+= BAS-WIRE | bas_wire + bas_point * wire_pt
+= BAS-CX | bas_cx + bas_point * cx_pt
+= BAS-DWG | bas_dwg + bas_point * dwg_pt
+= BAS-DAMPER | bas_damper + ahu_n * 2
+# Points and devices | BAS-POINT, BAS-SENSOR, BAS-VALVE, BAS-DAMPER, BAS-METER, BAS-VFD
+# Controllers, panels and network | BAS-CTRL, BAS-PANEL, BAS-GATEWAY, BAS-HEAD
+# Wiring | BAS-WIRE, BAS-CONDUIT
+# Programming, checkout and training | BAS-DWG, BAS-PROG, BAS-CX, BAS-TRAIN
+i Control drawings, point checkout and owner training
+i Integration with equipment controllers as listed
+x Control valves and dampers installed in pipe or duct by the mechanical trade
+x Owner's network and remote access
+t datacenter | ahu_pts=20, plant_pts=16
+t health | ahu_pts=20, vav_pts=8
+n The points list and sequence of operations, and a controls vendor's price per point. The library has no controls labor source.
+
+@ 26-electrical
+* EL-GFCI      | 26 27 26 | EA | ELE 1         | 1    | 0   | 42  | 0/1 | Wiring devices; GFCI or weatherproof receptacle, wired | gfci
+* EL-240       | 26 27 26 | EA | ELE 1         | 3    | 0   | 95  | 0/1 | Wiring devices; 240 V outlet with circuit, range or dryer | 240v circuit
+* EL-FLOORBOX  | 26 05 33 | EA | ELE 1         | 4    | 0   | 380 | 2/5 | Boxes; floor box, power and data | floor box
+* EL-DIMMER    | 26 09 23 | EA | ELE 1         | 1    | 0   | 48  | 0/2 | Lighting controls; dimmer | dimming
+* LT-CTRL      | 26 09 43 | EA | ELE 1         | 6    | 0   | 780 | 4/8 | Lighting controls, networked; panel or room controller | lighting panel
+* LT-HIGHBAY   | 26 51 00 | EA | ELE 1         | 2.5  | 6   | 240 | 2/5 | Interior lighting, LED; high-bay, wired | high bay
+* LT-WALLPACK  | 26 56 00 | EA | ELE 1         | 2    | 3   | 210 | 2/5 | Exterior lighting, LED; wall mounted, wired | wall pack
+* LT-RES       | 26 51 00 | EA | ELE 1         | 1    | 0   | 65  | 0/2 | Interior lighting, LED; residential fixture, wired | light fixture
+* EL-FEED200   | 26 05 19 | LF | ELE 1         | 0.28 | 0   | 24  | 1/3 | Feeder, conduit and wire; 200 A | 200 amp feeder
+* EL-FEED400   | 26 05 19 | LF | ELE 1         | 0.5  | 0   | 58  | 1/4 | Feeder, conduit and wire; 400 A | 400 amp feeder
+* EL-SERV-RES  | 26 24 16 | EA | ELE 1         | 18   | 0   | 1550 | 1/4 | Residential service; 200 A, meter and panel | 200 amp service
+* EL-METER     | 26 27 13 | EA | ELE 1         | 6    | 0   | 780 | 4/10 | Electric metering; socket or meter center, per meter | meter bank
+* EL-SPD       | 26 43 13 | EA | ELE 1         | 3    | 0   | 720 | 2/5 | Surge protection; panel mounted | surge protection
+* EL-MOTOR     | 26 29 13 | EA | ELE 1         | 6    | 0   | 620 | 3/7 | Motor starter; with connection | starter
+* EL-EV        | 26 27 00 | EA | ELE 1         | 14   | 60  | 4200 | 4/9 | Vehicle charger; level 2, with circuit | ev charger
+* EL-LIGHTNING | 26 41 00 | LF | ELE 1         | 0.12 | 0   | 6   | 2/5 | Lightning protection; conductor and terminals | lightning protection
+* EL-SOLAR     | 26 31 00 | KW | ELE .7 ROF .3 | 14   | 30  | 1150 | 6/14 | Solar electric; rooftop, per kW | photovoltaic
+* EL-SMOKE     | 28 46 00 | EA | ELE 1         | 0.9  | 0   | 38  | 0/1 | Smoke or CO alarm, residential; interconnected | smoke detector
+* EL-TESTING   | 26 01 26 | EA | ELE 1         | 24   | 300 | 900 | 1/4 | Electrical testing; acceptance tests and power studies | arc flash study
+* EL-DEMO      | 26 01 00 | HR | ELE 1         | 1    | 0   | 0   | 0/0 | Electrical demolition; remove and make safe, per hour | electrical demo
+* EL-PERMIT    | 26 05 00 | EA | -             | 0    | 0   | 700 | 1/4 | Electrical permit; allowance | permit
+d troffer_pct | Share of the area lit by troffers | % | 100 | The rest gets high-bay lights
+d hibay_sf | Floor area per high-bay light | SF | 400 |
+d panel_sf | Floor area per panelboard | SF | 0 | 0 leaves panels to the typed count
+d svc_wsf | Service size: load per SF | W/SF | 0 | 0 leaves the switchboard to the typed amps
+d svc_volt | Service voltage, three phase | V | 480 |
+d house_n | Houses or units, each with a service | EA | 0 |
+d house_dev | Receptacles and switches in each | EA | 60 |
+d house_lt | Lights in each | EA | 22 |
+~ el_panel | (ceil(area_sf / panel_sf) if panel_sf > 0 else 0)
+~ el_swbd | (ceil(area_sf * svc_wsf / (svc_volt * 1.732)) if svc_wsf > 0 and svc_volt > 0 else 0)
+= LT-TROFFER | lt_troffer + (ceil(area_sf * troffer_pct / 100 / troffer_sf) if area_sf > 0 else 0)
+= LT-HIGHBAY | lt_highbay + (ceil(area_sf * (100 - troffer_pct) / 100 / hibay_sf) if area_sf > 0 else 0)
+= LT-RES | lt_res + house_n * house_lt
+= EL-RES-OUTLET | el_res_outlet + house_n * house_dev
+= EL-SERV-RES | el_serv_res + house_n
+= EL-240 | el_240 + house_n * 3
+= EL-SMOKE | el_smoke + house_n * 6
+# Devices | EL-RECEP, EL-GFCI, EL-240, EL-FLOORBOX, EL-SWITCH, EL-DIMMER, EL-OCC, EL-SMOKE
+# Lighting | LT-TROFFER, LT-DOWN, LT-LINEAR, LT-TRACK, LT-HIGHBAY, LT-RES, LT-EXIT, LT-EM, LT-WALLPACK, LT-POLE, LT-CTRL
+# Service and distribution | EL-SERV-RES, EL-SWBD, EL-METER, EL-PANEL, EL-XFMR, EL-DISC, EL-SPD, EL-GROUND
+# Feeders and raceway | EL-FEEDER, EL-FEED200, EL-FEED400, EL-BUSWAY, EL-EMT, EL-TRAY
+# Equipment, standby power and renewables | EL-EQUIP-CONN, EL-MOTOR, EL-GEN, EL-ATS, EL-UPS, EL-EV, EL-SOLAR, EL-LIGHTNING
+# Temporary power, demolition, testing and permit | EL-TEMP, EL-DEMO, EL-TESTING, EL-PERMIT
+i Panels, feeders and equipment connections as listed
+i Grounding, labeling and testing
+x Low-voltage, fire alarm and data cabling unless listed
+x Trenching, concrete pads and pole bases unless listed
+x Patching and painting
+t office | recept_sf=150, troffer_sf=80, panel_sf=5000
+t retail | recept_sf=250, troffer_sf=70, panel_sf=6000
+t restaurant | recept_sf=80, troffer_sf=70, panel_sf=2500
+t health | recept_sf=60, troffer_sf=64, panel_sf=3000
+t school | recept_sf=150, troffer_sf=75, panel_sf=6000
+t industrial | recept_sf=1000, switch_sf=4000, troffer_pct=10, panel_sf=15000
+t datacenter | recept_sf=200, troffer_sf=90, panel_sf=1500
+n Labor units by device, conduit and wire size (NECA type), fixture and gear quotes, and a panel schedule for feeders.
+
+@ 27-communications
+* COM-PANEL    | 27 11 00 | EA | ELE 1         | 4    | 0   | 260 | 1/3 | Communications room; patch panel, 48 port, terminated | patch panel
+* COM-LADDER   | 27 11 00 | LF | ELE 1         | 0.2  | 0   | 16  | 1/3 | Communications room; ladder rack | cable runway
+* COM-GROUND   | 27 05 26 | EA | ELE 1         | 6    | 0   | 280 | 1/3 | Communications grounding; bus bar and bonding | telecom ground
+* COM-SLEEVE   | 27 05 28 | EA | ELE 1         | 1    | 0   | 65  | 0/2 | Communications pathways; rated sleeve | rated sleeve
+* COM-CONDUIT  | 27 05 28 | EA | ELE 1         | 1    | 0   | 24  | 0/1 | Communications pathways; outlet box with conduit stub | rough-in
+* COM-FIBTERM  | 27 13 23 | EA | ELE 1         | 0.5  | 0   | 24  | 0/2 | Fiber backbone; strand termination and test | fusion splice
+* COM-ENTRANCE | 27 11 00 | EA | ELE 1         | 16   | 0   | 1200 | 2/5 | Communications room; service entrance and backboard | demarc
+* COM-DAS      | 27 53 19 | SF | ELE 1         | 0.004 | 0  | 0.75 | 6/12 | In-building radio coverage; cellular, per SF | das
+* COM-INTERCOM | 27 51 23 | EA | ELE 1         | 3    | 0   | 420 | 3/7 | Intercom; station | intercom
+* COM-NURSE    | 27 52 23 | EA | ELE 1         | 8    | 0   | 950 | 6/12 | Nurse call; station with cable | nurse call
+* AV-PROJ      | 27 41 16 | EA | ELE 1         | 8    | 0   | 2600 | 4/8 | Audio-video; projector with mount and cables | projector
+* AV-ROOM      | 27 41 16 | EA | ELE 1         | 24   | 0   | 9500 | 6/12 | Audio-video; conference room system | conference av
+* COM-CLOCK    | 27 53 13 | EA | ELE 1         | 1.5  | 0   | 210 | 3/7 | Clock system; synchronized clock | clock system
+* COM-TV       | 27 15 00 | EA | ELE 1         | 1.5  | 0   | 34  | 0/1 | Communications outlets; coax or TV | cable tv
+* COM-DWG      | 27 05 00 | EA | -             | 0    | 0   | 1500 | 1/3 | Communications records; labels, test reports and drawings | certification
+d area_sf | Floor area served | SF | 0 |
+d drop_sf | Floor area per data drop | SF | 100 |
+d wap_sf | Floor area per wireless access point | SF | 2500 |
+d rack_drops | Drops served by each rack | EA | 240 |
+d jh_drop | J-hook pathway per drop | LF | 6 | Shared by several cables; an assumption
+d fiber_run | Backbone fiber per closet | LF | 0 |
+d closets | Telecom closets | EA | 0 |
+~ data_drop | (ceil(area_sf / drop_sf) if area_sf > 0 else 0)
+~ data_wap | (ceil(area_sf / wap_sf) if area_sf > 0 else 0)
+~ data_rack | (ceil(area_sf / drop_sf / rack_drops) if area_sf > 0 else 0)
+~ data_fiber | closets * fiber_run
+~ data_jhook | (ceil(area_sf / drop_sf) * jh_drop if area_sf > 0 else 0)
+= COM-GROUND | com_ground + closets
+= COM-LADDER | com_ladder + closets * 20
+# Outlets and wireless | DATA-DROP, DATA-WAP, COM-TV, COM-CONDUIT
+# Closets and racks | DATA-RACK, COM-PANEL, COM-LADDER, COM-GROUND, COM-ENTRANCE
+# Backbone and pathways | DATA-FIBER, COM-FIBTERM, DATA-COPPER, DATA-JHOOK, COM-SLEEVE
+# Audio, video and paging | AV-DISPLAY, AV-PROJ, AV-ROOM, PA-SPEAKER, COM-INTERCOM, COM-CLOCK
+# Special systems | COM-NURSE, COM-DAS
+# Certification and records | COM-DWG
+i Labels, test reports and record drawings
+i Racks, grounding and pathways as listed
+x Conduit, boxes and power unless listed
+x Service provider fees and equipment
+x Firestopping of sleeves unless listed
+t office | drop_sf=75
+t retail | drop_sf=400, wap_sf=4000
+t restaurant | drop_sf=300
+t industrial | drop_sf=2500, wap_sf=8000
+t health | drop_sf=70, wap_sf=1500
+t school | drop_sf=200, wap_sf=1000
+t house,multifamily | drop_sf=300, wap_sf=1500
+n Cable and hardware quotes, and labor units (BICSI or NECA type). The library has no low-voltage labor source.
+
+@ 28-security
+* FA-DUCT      | 28 46 00 | EA | ELE 1         | 4    | 0   | 260 | 1/4 | Fire alarm devices; duct smoke detector with remote test | duct detector
+* FA-MODULE    | 28 46 00 | EA | ELE 1         | 2    | 0   | 120 | 1/4 | Fire alarm devices; monitor or control module | relay module
+* FA-ANNUN     | 28 46 00 | EA | ELE 1         | 6    | 0   | 780 | 2/6 | Fire alarm panels; remote annunciator | annunciator
+* FA-TESTING   | 28 08 00 | EA | ELE 1         | 0.35 | 0   | 0   | 0/0 | Fire alarm testing; pretest and acceptance, per device | acceptance test
+* FA-DESIGN    | 28 46 00 | EA | -             | 0    | 0   | 2600 | 2/6 | Fire alarm design; drawings, calculations and permit | shop drawings
+* FA-MONITOR   | 28 46 00 | MO | -             | 0    | 0   | 55  | 0/1 | Fire alarm monitoring; central station, per month | monitoring
+* FA-ERCES     | 28 46 00 | SF | ELE 1         | 0.004 | 0  | 0.8 | 6/14 | Emergency responder radio coverage; per SF | erces;bda
+* SEC-PANEL    | 28 13 00 | EA | ELE 1         | 12   | 0   | 1700 | 3/7 | Access control; panel, 4 door, with power supply | door controller
+* SEC-NVR      | 28 23 00 | EA | ELE 1         | 8    | 0   | 3200 | 3/8 | Video surveillance; recorder with storage and licenses | nvr
+* SEC-HEAD     | 28 13 00 | EA | ELE 1         | 16   | 0   | 3600 | 3/8 | Access control; server, software and workstation | access software
+* SEC-GATE     | 28 13 00 | EA | ELE 1         | 14   | 0   | 2300 | 3/7 | Access control; vehicle gate reader or pedestal | gate entry
+* SEC-INTPANEL | 28 31 00 | EA | ELE 1         | 8    | 0   | 720 | 2/5 | Intrusion detection; panel with keypad | burglar panel
+* SEC-PROG     | 28 05 00 | HR | ELE 1         | 1    | 0   | 0   | 0/0 | Security services; programming, badging and training | programming
+* SEC-PANIC    | 28 31 00 | EA | ELE 1         | 1.5  | 0   | 65  | 0/2 | Intrusion detection; duress button | panic button
+* SEC-EXTCAM   | 28 23 00 | EA | ELE 1         | 8    | 25  | 1250 | 3/7 | Video surveillance; exterior or pole camera | ptz camera
+d exits | Exits with a pull station | EA | 0 |
+d duct_n | Air units over 2,000 CFM | EA | 0 |
+d doors_n | Doors with card access | EA | 0 |
+d cams_n | Interior cameras | EA | 0 |
+d cam_nvr | Cameras per recorder | EA | 32 |
+d monitor | Months of monitoring | MO | 0 |
+~ fa_dev | exits
+~ access_door | doors_n
+~ cctv_cam | cams_n
+= FA-DUCT | fa_duct + duct_n
+= FA-TESTING | fa_testing + fa_dev + (ceil(area_sf / fa_sf) if area_sf > 0 else 0) + duct_n
+= FA-MONITOR | fa_monitor + monitor
+= SEC-PANEL | sec_panel + ceil(doors_n / 4)
+= SEC-NVR | sec_nvr + ceil(cams_n / cam_nvr)
+= SEC-PROG | sec_prog + doors_n * 1.5 + cams_n * 0.5
+# Fire alarm | FA-DEV, FA-DUCT, FA-MODULE, FA-PANEL, FA-ANNUN, FA-NAC, FA-ERCES
+# Fire alarm design, test and monitoring | FA-DESIGN, FA-TESTING, FA-MONITOR
+# Access control | ACCESS-DOOR, SEC-PANEL, SEC-GATE, SEC-HEAD
+# Video | CCTV-CAM, SEC-EXTCAM, SEC-NVR
+# Intrusion | INTRUSION, SEC-INTPANEL, SEC-PANIC
+# Programming | SEC-PROG
+i Fire alarm drawings, calculations and acceptance test as listed
+i Programming, badging setup and owner training
+x Electrified door hardware furnished by the door trade
+x Elevator, smoke control and sprinkler device wiring unless listed
+x Monitoring fees beyond the months listed
+t office,retail | fa_sf=400
+t health | fa_sf=200
+t school,multifamily | fa_sf=300
+t industrial | fa_sf=1500
+n Device counts from the drawings, NFPA 72 spacing, and a vendor's panel and license quotes. The library has no fire alarm labor source.

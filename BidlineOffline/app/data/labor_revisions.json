@@ -1,0 +1,241 @@
+{
+ "_note": "Labor hours changed after estimates may already have used them. The old hours stay here, so a project can go back to them (hourfix.py). \"new\" is hours per unit; \"tasks\" is how they add up. \"other\" is the equipment $ per unit, \"old_other\" what it was if that changed too.",
+ "id": "2026-12-25-hours",
+ "why": "The old hours did not fit the work when it was built up task by task.",
+ "items": {
+  "EL-PANEL": {
+   "old": 54.44852626896373,
+   "new": 16.0,
+   "tasks": "Mount 4, feeder 3, branch terminations 7, label and test 2"
+  },
+  "EL-XFMR": {
+   "old": 44.54879422006124,
+   "new": 16.0,
+   "tasks": "Set and level 5, primary and secondary 7, ground 2, test 2"
+  },
+  "EL-RECEP": {
+   "old": 2.722426313448187,
+   "new": 1.6,
+   "tasks": "Box 0.35, 30 ft of cable 0.75, device and plate 0.35, test 0.15"
+  },
+  "LT-DOWN": {
+   "old": 2.5986796628369055,
+   "new": 1.8,
+   "tasks": "Mount 0.65, 20 ft of cable 0.5, box and connection 0.45, trim and aim 0.2"
+  },
+  "LT-TRACK": {
+   "old": 0.7424799036676873,
+   "new": 0.3,
+   "tasks": "Mount track 0.15, feed 0.05, heads and aiming 0.1"
+  },
+  "EL-FEEDER": {
+   "old": 0.18,
+   "new": 0.13
+  },
+  "EL-EQUIP-CONN": {
+   "old": 3.0,
+   "new": 2.0
+  },
+  "EL-GROUND": {
+   "old": 24.0,
+   "new": 14.0
+  },
+  "DOOR-HM": {
+   "old": 10.842557036367742,
+   "new": 5.75,
+   "tasks": "Frame 1.5 with anchors, grout and plumb 0.75, hang door 1.25, hardware set 1.75, adjust 0.5"
+  },
+  "DOOR-WD": {
+   "old": 9.80993255671367,
+   "new": 5.25,
+   "tasks": "Frame 1.5 with anchors, hang door 1.25, hardware set 2.0, adjust 0.5"
+  },
+  "SF-ALUM": {
+   "old": 0.8219570144427983,
+   "new": 0.5,
+   "tasks": "Cut and assemble frame 0.17, set and anchor 0.15, glaze 0.13, seal 0.05"
+  },
+  "CW-PLAM": {
+   "old": 2.1943270192649003,
+   "new": 1.0,
+   "tasks": "Set and level base 0.45, hang uppers 0.4, scribe, fillers and hardware 0.15"
+  },
+  "CW-CTOP": {
+   "old": 1.0326244796540707,
+   "new": 0.5,
+   "tasks": "Template 0.1, set and seam 0.3, scribe and seal 0.1"
+  },
+  "MISC-BLOCK": {
+   "old": 0.10842557036367742,
+   "new": 0.04,
+   "tasks": "Cut 0.015, fasten between studs 0.025"
+  },
+  "SP-FE": {
+   "old": 2.323405079221659,
+   "new": 1.2,
+   "tasks": "Frame the opening 0.4, set cabinet 0.6, hang extinguisher and tag 0.2"
+  },
+  "LT-EXIT": {
+   "old": 2.9699196146707494,
+   "new": 1.6,
+   "tasks": "Box 0.35, 25 ft of cable 0.65, mount and connect 0.6"
+  },
+  "LT-EM": {
+   "old": 2.722426313448187,
+   "new": 1.6,
+   "tasks": "Box 0.35, 25 ft of cable 0.65, mount, connect and test 0.6"
+  },
+  "HV-DIFF": {
+   "old": 3.289782101282521,
+   "new": 1.3,
+   "tasks": "Set diffuser 0.45, tap and collar 0.35, 8 ft of flex with hangers 0.5"
+  },
+  "HV-RTU": {
+   "old": 105.57287351467104,
+   "new": 32.0,
+   "tasks": "Curb 4, rig and set 4, duct connections 8, power 4, gas and condensate 5, controls 3, start-up 4; crane carried as equipment",
+   "other": 450.0,
+   "old_other": 0.0
+  },
+  "HV-EF": {
+   "old": 13.070927197054509,
+   "new": 7.0,
+   "tasks": "Curb or mount 1.5, set 2, duct connection 1.5, power 1.5, start-up 0.5"
+  },
+  "HV-DUCT": {
+   "old": 0.18979512122783776,
+   "new": 0.12,
+   "tasks": "Shop 0.03, hang and join 0.075, seal and test 0.015"
+  },
+  "PL-WC": {
+   "old": 17.15887176300029,
+   "new": 4.5,
+   "tasks": "Set on flange or carrier and seal 1.5, flush valve, stop and supply 1.5, seat, caulk and test 1.0, unload and protect 0.5; pipe is its own item"
+  },
+  "PL-LAV": {
+   "old": 14.70760436828596,
+   "new": 4.0,
+   "tasks": "Hang on bracket or set in top 1.25, faucet 1.0, trap, stops, supplies and insulation kit 1.0, caulk and test 0.75; pipe is its own item"
+  },
+  "PL-MOP": {
+   "old": 18.384505460357452,
+   "new": 4.5,
+   "tasks": "Set basin and grout 2.0, faucet and brace 1.25, drain 0.75, caulk and test 0.5; pipe is its own item"
+  },
+  "PL-WH": {
+   "old": 14.70760436828596,
+   "new": 5.5,
+   "tasks": "Place and level 1.25, water and relief piping 2.25, gas or power and vent 1.25, fill, test and start 0.75"
+  },
+  "PL-DW": {
+   "old": 0.637329522625725,
+   "new": 0.22,
+   "tasks": "Run pipe 0.10, fittings and joints 0.06, hangers 0.04, test 0.02"
+  },
+  "PL-SAN": {
+   "old": 0.7844055663085846,
+   "new": 0.42,
+   "tasks": "Run pipe 0.16, fittings and joints 0.13, hangers and sleeves 0.08, test 0.05"
+  },
+  "PL-URINAL": {
+   "old": 8.0,
+   "new": 4.5,
+   "tasks": "Hang on carrier 1.75, flush valve 1.25, waste connection 0.75, caulk and test 0.75"
+  },
+  "PL-SINK": {
+   "old": 7.0,
+   "new": 4.5,
+   "tasks": "Set in counter 1.5, faucet 1.0, trap, stops and supplies 1.25, caulk and test 0.75"
+  },
+  "PL-DF": {
+   "old": 8.0,
+   "new": 5.0,
+   "tasks": "Bracket and hang 2.0, water and waste connections 1.75, filter, power plug and test 1.25"
+  },
+  "PL-GAS": {
+   "old": 0.25,
+   "new": 0.3,
+   "tasks": "Run threaded pipe 0.14, fittings and joints 0.08, hangers 0.05, test 0.03"
+  },
+  "PL-STORM": {
+   "old": 0.3,
+   "new": 0.4,
+   "tasks": "Run pipe 0.18, fittings and joints 0.11, hangers 0.08, test 0.03"
+  },
+  "FA-DEV": {
+   "old": 4.702372723228686,
+   "new": 2.1,
+   "tasks": "Box 0.35, 40 ft of cable 0.8, mount and connect 0.55, program and test 0.4"
+  },
+  "SITE-CLEAR": {
+   "old": 0.005150254025979323,
+   "new": 0.0022,
+   "tasks": "Per acre: cut and chip 50, grub stumps 25, load and haul 20",
+   "other": 0.175
+  },
+  "EXC-BULK": {
+   "old": 0.10664820941655698,
+   "new": 0.03,
+   "tasks": "Three people moving 100 CY an hour",
+   "other": 5.7
+  },
+  "CONC-SOG": {
+   "old": 0.1038204345297006,
+   "new": 0.04,
+   "tasks": "Place and screed 0.014, finish 0.016, cure, joints and edge forms 0.01"
+  },
+  "FORM-LINER": {
+   "old": 0.11617025396108295,
+   "new": 0.06,
+   "tasks": "Fit and fasten 0.035, strip, clean and patch 0.025"
+  },
+  "CMU-8": {
+   "old": 0.33532785564297934,
+   "new": 0.22,
+   "tasks": "Lay block 0.153, rebar 0.012, grout 0.034, scaffold and cleaning 0.021"
+  },
+  "CMU-12": {
+   "old": 0.4023934267715752,
+   "new": 0.28,
+   "tasks": "Lay block 0.191, rebar 0.017, grout 0.047, scaffold and cleaning 0.025"
+  },
+  "STL-STRUCT": {
+   "old": 27.67793050950471,
+   "new": 12.0,
+   "tasks": "Unload and sort 1.5, erect 5, bolt or weld 3, plumb 1, crane operator 1.5",
+   "other": 362.5
+  },
+  "STL-DECK": {
+   "old": 0.040417664014627964,
+   "new": 0.015,
+   "tasks": "Spread sheets 0.005, align and fasten 0.008, edges and openings 0.002"
+  },
+  "RAIL-PIPE": {
+   "old": 0.959919520347414,
+   "new": 0.35,
+   "tasks": "Lay out and set posts 0.15, fit rails 0.1, weld or bolt and touch up 0.1"
+  },
+  "PILE-H": {
+   "old": 0.49856264389764304,
+   "new": 0.18,
+   "tasks": "Six people driving 330 LF a day 0.145, splices and cutoffs 0.035",
+   "other": 19.0
+  },
+  "FENCE-CL": {
+   "old": 0.46903908197794714,
+   "new": 0.2,
+   "tasks": "Dig and set posts 0.1, rails and fabric 0.08, ties and tension 0.02"
+  },
+  "CMU-6": {
+   "old": 0.3,
+   "new": 0.2,
+   "tasks": "Lay block 0.145, rebar 0.01, grout 0.026, scaffold and cleaning 0.019",
+   "other": 0.2
+  },
+  "CLG-ACT-HI": {
+   "old": 0.022,
+   "new": 0.05,
+   "tasks": "Wall angle, hangers and grid 0.026, tile and border cuts 0.018, cleanup 0.006; the same work as the standard tile ceiling"
+  }
+ }
+}

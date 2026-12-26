@@ -1,0 +1,103 @@
+// Items from the site and paving round of Dec 25 2026: free federal criteria for site work, stormwater, asphalt, soil treatment and
+// concrete paving (BidLine's library notes CV01 to CV12, PT01 to PT16, ZS01 to ZS13, CP01 to CP20, RP01 to RP18). The notes give kinds
+// of work, not hours or prices: hours are BidLine's own task build-ups and materials are 2026 starter assumptions to replace with
+// quotes. Many were set beside public unit prices (change list section 251). Every quantity is typed.
+@ 32-paving
+// PT03 to PT06, PT14, PT16
+* PAVE-PMA        | 32 12 16 | TON | -             | 0     | 0    | 14   | 0/1 | Asphalt adder; stiffer or polymer binder, per ton of mix | polymer asphalt
+* PAVE-MTV        | 32 12 16 | DAY | OPE 1         | 10    | 2600 | 0    | 0/1 | Asphalt adder; material transfer machine with operator, per day | material transfer vehicle
+* PAVE-GROUTASPH  | 32 12 16 | SY  | LAB .7 OPE .3 | 0.25  | 4    | 34   | 1/3 | Asphalt with grouted voids; open 2 in layer filled with resin cement grout and cured | resin modified pavement
+* PAVE-DRAINLAYER | 32 11 26 | SY  | OPE .5 LAB .5 | 0.04  | 1.6  | 24   | 0/1 | Pavement drain layer; open stone treated with asphalt, 4 in | permeable base
+* PAVE-EDGEDRAIN  | 33 41 00 | LF  | OPE .4 LAB .6 | 0.11  | 2.6  | 11.5 | 0/1 | Pavement edge drain; pipe in a stone trench wrapped in fabric | edge drain
+* PAVE-DRAINOUT   | 33 41 00 | EA  | LAB .7 OPE .3 | 4.5   | 60   | 340  | 0/1 | Pavement edge drain; outlet with solid pipe, small headwall and rodent screen | drain outlet
+* PAVE-DRAINCLEAN | 33 41 00 | EA  | LAB 1         | 2.5   | 90   | 110  | 0/1 | Pavement edge drain; clean-out set, or one old run flushed | drain flushing
++ Asphalt | PAVE-PMA, PAVE-MTV, PAVE-GROUTASPH, PAVE-DRAINLAYER, PAVE-EDGEDRAIN, PAVE-DRAINOUT, PAVE-DRAINCLEAN
+// PT09 to PT11
+* PAVE-FOG        | 32 01 13 | SY  | OPE .5 LAB .5 | 0.0015| 0.12 | 0.55 | 0/1 | Asphalt surface treatment; fog seal, thinned emulsion | fog seal
+* PAVE-REJUV      | 32 01 13 | SY  | OPE .5 LAB .5 | 0.002 | 0.15 | 1    | 0/1 | Asphalt surface treatment; rejuvenator with sand cover | asphalt rejuvenator
+* PAVE-CHIP       | 32 01 13 | SY  | OPE .6 LAB .4 | 0.006 | 0.5  | 2.9  | 0/1 | Asphalt surface treatment; chip seal, one layer, swept | chip seal
+* PAVE-CHIP2      | 32 01 13 | SY  | OPE .6 LAB .4 | 0.011 | 0.9  | 5.3  | 0/1 | Asphalt surface treatment; chip seal, two layers, swept | double chip seal
+* PAVE-SLURRY     | 32 01 13 | SY  | OPE .5 LAB .5 | 0.005 | 0.45 | 2.2  | 0/1 | Asphalt surface treatment; slurry seal | slurry seal
+* PAVE-MICRO      | 32 01 13 | SY  | OPE .5 LAB .5 | 0.006 | 0.55 | 2.7  | 0/1 | Asphalt surface treatment; micro-surfacing, one course | microsurfacing
+* PAVE-RUTFILL    | 32 01 13 | TON | OPE .5 LAB .5 | 0.35  | 18   | 165  | 0/1 | Asphalt surface treatment; ruts filled with micro-surfacing mix before the course | rut filling
+* PAVE-FUELSEAL   | 32 01 13 | SY  | LAB 1         | 0.006 | 0.3  | 2.3  | 0/1 | Asphalt surface treatment; fuel-resistant sealer, two coats, check local bans on coal tar | fuel resistant sealer
+# Asphalt surface treatments | PAVE-FOG, PAVE-REJUV, PAVE-CHIP, PAVE-CHIP2, PAVE-SLURRY, PAVE-MICRO, PAVE-RUTFILL, PAVE-FUELSEAL
+// PT13, RP03, RP04
+* PAVE-COLDPATCH  | 32 01 17 | TON | LAB .8 OPE .2 | 2.2   | 25   | 175  | 0/0 | Paving repair; cold mix patch, placed and tamped | cold patch
+* PAVE-CRACKROUT  | 32 01 17 | LF  | LAB .8 OPE .2 | 0.018 | 0.25 | 0.5  | 0/1 | Paving repair; asphalt crack routed, blown clean and sealed hot | routed crack seal
+* PAVE-CRACKWIDE  | 32 01 17 | LF  | LAB 1         | 0.045 | 0.5  | 3    | 0/1 | Paving repair; asphalt crack over 1.5 in wide filled with mastic or sand mix | mastic crack filler
++ Upkeep | PAVE-COLDPATCH, PAVE-CRACKROUT, PAVE-CRACKWIDE
+// CV01, CP09 to CP20
+* PAVE-DUMPPAD    | 32 13 13 | SF  | CEM .5 CAR .2 LAB .3 | 0.065 | 0.5 | 8.5 | 0/1 | Concrete paving; dumpster pad with apron, 8 in, reinforced | dumpster pad
++ Concrete flatwork and curb | PAVE-DUMPPAD
+* PAVE-CONC8      | 32 13 13 | SY  | CEM .3 OPE .4 LAB .3 | 0.11 | 5   | 50   | 0/1 | Concrete paving, machine laid; 8 in, joints and steel apart | pcc pavement 8 in
+* PAVE-CONC10     | 32 13 13 | SY  | CEM .3 OPE .4 LAB .3 | 0.125| 5.6 | 61   | 0/1 | Concrete paving, machine laid; 10 in, joints and steel apart | pcc pavement 10 in
+* PAVE-CONCHAND   | 32 13 13 | SY  | CEM .5 LAB .5 | 0.22  | 1.2  | 3    | 0/0 | Concrete paving, machine laid; adder for hand-laid fill-ins and odd panels | hand placed pavement
+* PAVE-SLIPMOB    | 01 71 13 | EA  | OPE .6 TMS .4 | 60    | 14000| 0    | 0/2 | Mobilization, paving; slipform paver moved in, set up and taken away, with string line | slipform paver mobilization
+* PAVE-BASKET     | 32 13 13 | LF  | LAB 1         | 0.04  | 0.2  | 13.5 | 1/3 | Concrete paving, machine laid; dowel basket pinned to the base, per LF of joint | dowel basket
+* PAVE-ODDSTEEL   | 32 13 13 | LB  | IRW 1         | 0.012 | 0    | 0.95 | 0/1 | Concrete paving, machine laid; light bars or mesh in odd-shaped panels | pavement mesh
+* PAVE-THICKEDGE  | 32 13 13 | LF  | CEM .4 LAB .6 | 0.12  | 1.2  | 9.5  | 0/0 | Concrete paving, machine laid; thickened edge or butt end, dug and filled | thickened edge
+* PAVE-FIXTURE    | 32 13 13 | EA  | CEM .4 CAR .3 LAB .3 | 4.5 | 20 | 95   | 0/0 | Concrete paving, machine laid; box-out around an inlet, manhole or pole base, filled later | pavement box-out
+* PAVE-RAINKIT    | 32 13 13 | SY  | -             | 0     | 0    | 0.35 | 0/0 | Concrete paving, machine laid; sheets and edge boards kept ready for rain | rain protection
+* PAVE-RCC        | 32 13 15 | SY  | OPE .6 LAB .4 | 0.07  | 4    | 36   | 0/1 | Roller-compacted concrete paving; 7 in, one layer, cured | rcc pavement
+* PAVE-RCCJOINT   | 32 13 15 | LF  | LAB .6 OPE .4 | 0.05  | 0.7  | 0.3  | 0/0 | Roller-compacted concrete paving; cold joint sawn back to a sound face | rcc cold joint
+# Concrete paving, machine laid | PAVE-CONC8, PAVE-CONC10, PAVE-CONCHAND, PAVE-SLIPMOB, PAVE-BASKET, PAVE-ODDSTEEL, PAVE-THICKEDGE, PAVE-FIXTURE, PAVE-RAINKIT, PAVE-RCC, PAVE-RCCJOINT
+// RP05 to RP18, CP15 (lifting a slab with grout is the existing PAVE-JACK)
+* PAVE-RESEAL     | 32 01 29 | LF  | LAB 1         | 0.028 | 0.5  | 1.3  | 0/1 | Concrete paving repair; joint resealed, old sealant out, faces cleaned, rod and new sealant | joint resealing
+* PAVE-JTCOMP     | 32 13 73 | LF  | CEM .5 LAB .5 | 0.045 | 0.3  | 4.8  | 1/3 | Concrete pavement joint; preformed compression seal | compression seal
+* PAVE-SPALL      | 32 01 29 | SF  | CEM .5 LAB .5 | 0.42  | 3.5  | 16   | 0/1 | Concrete paving repair; shallow patch, sawn, chipped and filled with fast mix | spall repair;partial depth repair
+* PAVE-FULLDEPTH  | 32 01 29 | SY  | CEM .3 LAB .4 OPE .3 | 1.1 | 28 | 92   | 0/1 | Concrete paving repair; full-depth panel sawn, lifted out, base trimmed, doweled and poured | full depth concrete repair
+* PAVE-FASTMIX    | 32 01 29 | CY  | -             | 0     | 0    | 75   | 0/1 | Concrete paving repair; adder for fast concrete that opens in hours | high early strength
+* PAVE-DOWELDRILL | 32 01 29 | EA  | LAB 1         | 0.12  | 1.2  | 6    | 0/1 | Concrete paving repair; dowel or tie bar set in epoxy, hole made by a gang drill | drilled dowel
+* PAVE-SLABFOAM   | 32 01 29 | LB  | LAB 1         | 0.035 | 1.2  | 4    | 0/2 | Slab lifting; foam, per pound in place | polyurethane slab jacking
+* PAVE-SUBSEAL    | 32 01 29 | EA  | LAB .7 OPE .3 | 0.5   | 12   | 22   | 0/1 | Concrete paving repair; hollow under a slab filled with grout without lifting, per hole | slab undersealing
+* PAVE-GRIND      | 32 01 29 | SY  | OPE .7 LAB .3 | 0.022 | 3    | 0.5  | 0/2 | Concrete paving repair; diamond grinding, slurry taken away | diamond grinding
+* PAVE-GRINDSPOT  | 32 01 29 | EA  | LAB 1         | 1     | 25   | 8    | 0/0 | Concrete paving repair; one stepped joint or trip hazard ground down | trip hazard grinding
+* PAVE-DOWELSLOT  | 32 01 29 | EA  | CEM .5 LAB .5 | 0.55  | 9    | 17   | 0/1 | Concrete paving repair; dowel set in a slot across a worn joint | dowel bar retrofit
+* CONC-SILICATE   | 03 35 00 | SF  | LAB 1         | 0.012 | 0.02 | 0.38 | 0/1 | Concrete paving repair; old outdoor slab sealed with silicate, three coats | silicate sealer
+# Concrete paving repair | PAVE-RESEAL, PAVE-JTCOMP, PAVE-SPALL, PAVE-FULLDEPTH, PAVE-FASTMIX, PAVE-DOWELDRILL, PAVE-SLABFOAM, PAVE-SUBSEAL, PAVE-GRIND, PAVE-GRINDSPOT, PAVE-DOWELSLOT, CONC-SILICATE
+// PT05, PT06, CP02, CP03, CP07, CP17
+* PAVE-CORETEST   | 01 45 29 | EA  | -             | 0     | 0    | 140  | 0/1 | Paving tests; asphalt core for density and thickness, hole patched | pavement core
+* PAVE-MIXDESIGN  | 01 45 29 | EA  | -             | 0     | 0    | 4200 | 2/4 | Paving tests; asphalt or treated soil mix design by a laboratory | asphalt mix design
+* PAVE-CONCDESIGN | 01 45 29 | EA  | -             | 0     | 0    | 4800 | 4/6 | Paving tests; paving concrete mix design, with beams and stone tests | concrete mix design
+* PAVE-BEAMTEST   | 01 45 29 | EA  | -             | 0     | 0    | 210  | 1/4 | Paving tests; set of bending beams made, cured and broken | flexural beam test
+* PAVE-PROFILE    | 01 45 29 | LF  | -             | 0     | 0    | 0.55 | 0/1 | Paving tests; smoothness run with a profile machine, per LF of lane | profilograph
+* PAVE-TRIAL      | 01 43 39 | EA  | CEM .3 OPE .4 LAB .3 | 60 | 6000| 9000 | 1/3 | Paving tests; trial strip of concrete paving, cored, taken out if refused | test strip
+# Paving tests and mix designs | PAVE-CORETEST, PAVE-MIXDESIGN, PAVE-CONCDESIGN, PAVE-BEAMTEST, PAVE-PROFILE, PAVE-TRIAL
+n Paving tests: who pays for the mix design, the cores and the trial strip.
+
+@ 31-earthwork
+// ZS01 to ZS13
+* SOIL-QUICKLIME  | 31 32 13 | SY  | OPE .6 LAB .4 | 0.03  | 2.2  | 6.2  | 0/1 | Soil treatment; wet ground dried with quicklime, 12 in mixed and rolled | quicklime drying
+* SOIL-LIMESLURRY | 31 32 13 | SY  | OPE .6 LAB .4 | 0.034 | 2.6  | 7    | 0/1 | Soil treatment; lime as a slurry, 12 in mixed and rolled, for places where dust is a problem | lime slurry
+* SOIL-LIME2ND    | 31 32 13 | SY  | OPE .7 LAB .3 | 0.014 | 1.5  | 0    | 0/1 | Soil treatment; second mixing and rolling after a rest, heavy clay | lime remixing
+* SOIL-CURECOAT   | 31 32 13 | SY  | OPE .5 LAB .5 | 0.003 | 0.15 | 0.75 | 0/0 | Soil treatment; emulsion curing coat with sand | curing seal
+* SOIL-FIBER      | 31 32 13 | SY  | LAB 1         | 0.004 | 0.2  | 4    | 1/3 | Soil treatment; fibers mixed in, adder to cement treatment | soil fibers
+* SOIL-LIMEINJ    | 31 32 23 | LF  | OPE .5 LAB .5 | 0.05  | 1.6  | 1.8  | 0/2 | Soil treatment; lime slurry injected, per LF of rod | lime injection
+* SOIL-SULFATE    | 01 45 29 | EA  | -             | 0     | 0    | 140  | 1/2 | Soil treatment; sulfate and organic matter tests, per set | sulfate test
+* SOIL-MIXMOB     | 01 71 13 | EA  | OPE .5 TMS .5 | 24    | 5000 | 0    | 0/2 | Mobilization, earthwork; soil mixing machines moved in and out | stabilization mobilization
+* PAVE-FDR        | 32 01 16 | SY  | OPE .6 LAB .4 | 0.025 | 3.2  | 4.2  | 0/1 | Full-depth reclamation; old asphalt and base ground up, mixed with cement or asphalt, shaped and rolled | full depth reclamation
+# Soil treatment and reclamation | SOIL-QUICKLIME, SOIL-LIMESLURRY, SOIL-LIME2ND, SOIL-CURECOAT, SOIL-FIBER, SOIL-LIMEINJ, SOIL-SULFATE, SOIL-MIXMOB, PAVE-FDR
+
+@ 33-utilities
+// CV05 to CV07 (the outlet control structure is the existing STORM-OCS)
+* STORM-INFTRENCH | 33 46 00 | LF  | OPE .4 LAB .6 | 0.4   | 9    | 34   | 0/1 | Stormwater infiltration; trench about 3 ft wide and 4 ft deep, stone, fabric and pipe | infiltration trench
+* STORM-RAINTANK  | 33 16 00 | EA  | OPE .4 LAB .4 PLU .2 | 40 | 1400| 11500| 4/8 | Rain water tank; below ground, about 5,000 gal, with overflow, pump apart | cistern
++ Storm drainage | STORM-INFTRENCH, STORM-RAINTANK
+
+@ 32-landscape
+// CV06
+* LAND-RAINOVER   | 33 46 00 | EA  | LAB .7 OPE .3 | 7     | 180  | 780  | 1/3 | Rain garden; overflow riser with domed grate, tied to the storm line | domed overflow
+* SITE-SOAKTEST   | 01 45 29 | EA  | -             | 0     | 0    | 1400 | 1/2 | Rain garden; soak test of the soil, with a report | infiltration test;percolation test
++ Soil and lawn | LAND-RAINOVER, SITE-SOAKTEST
+
+@ 32-fence
+// CV02
+* SITE-ORDERPOINT | 11 12 00 | EA  | ELE .5 LAB .5 | 14    | 150  | 900  | 1/3 | Drive-through; order point base, post and conduit, equipment by the owner | order point
+* SITE-CLEARBAR   | 32 17 00 | EA  | LAB .7 IRS .3 | 8     | 120  | 1900 | 3/6 | Drive-through; height clearance bar with footing | clearance bar
++ Site improvements | SITE-ORDERPOINT, SITE-CLEARBAR
+
+@ 22-plumbing
+// CV07
+* PL-RAINUSE      | 22 13 00 | EA  | PLU .8 ELE .2 | 60    | 150  | 16500| 6/12| Rain water use; pump, filter, controls and make-up water with an air gap | rainwater harvesting
++ Water piping and heating | PL-RAINUSE

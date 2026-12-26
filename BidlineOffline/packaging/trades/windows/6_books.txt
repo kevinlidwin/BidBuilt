@@ -1,0 +1,67 @@
+// Added from the electrical books round (Dec 23 2026): kinds of work the electrical window lacked, in BidLine's own words.
+// Hours are BidLine's own task build-ups and materials are starter assumptions (2026), to be replaced by quotes or the user's records.
+@ 26-electrical
+* EL-EMT12      | 26 05 33 | LF | ELE 1 | 0.045 | 0   | 1.3   | 0/1   | Conduit, EMT; 1/2 in, empty, with couplings, supports and terminations | emt 1/2;half inch conduit
+* EL-EMT1       | 26 05 33 | LF | ELE 1 | 0.065 | 0   | 2.9   | 0/1   | Conduit, EMT; 1 in, empty, with couplings, supports and terminations | emt 1 in;1 inch conduit
+* EL-EMT2       | 26 05 33 | LF | ELE 1 | 0.11  | 0   | 7.2   | 0/2   | Conduit, EMT; 2 in, empty, with couplings, supports and terminations | emt 2 in;2 inch conduit
+* EL-EMT4       | 26 05 33 | LF | ELE 1 | 0.2   | 0   | 21    | 1/3   | Conduit, EMT; 4 in, empty, with couplings, supports and terminations | emt 4 in;4 inch conduit
+* EL-PVC2       | 26 05 33 | LF | ELE 1 | 0.05  | 0   | 2.6   | 0/1   | Conduit, PVC schedule 40; 2 in, in slab or trench, trench separate | pvc conduit;underground conduit
+* EL-RGS2       | 26 05 33 | LF | ELE 1 | 0.17  | 0   | 15    | 1/3   | Conduit, rigid steel; 2 in, exposed, threaded | rigid conduit;grc;rmc
+* EL-MC         | 26 05 19 | LF | ELE 1 | 0.03  | 0   | 1.4   | 0/2   | Cable, MC; 12/2 or 12/3 branch, with supports | mc cable;metal clad cable
+* EL-WIRE12     | 26 05 19 | LF | ELE 1 | 0.006 | 0   | 0.22  | 0/1   | Wire, THHN copper; #12, pulled in conduit, per conductor foot | thhn;building wire
+* EL-WHIP       | 26 05 19 | EA | ELE 1 | 0.3   | 0   | 22    | 0/1   | Fixture whip; 6 ft flexible with wire, connected at both ends | fixture whip;flex whip
+* EL-SURFACE    | 26 05 33 | LF | ELE 1 | 0.09  | 0   | 6.5   | 1/3   | Surface raceway; metal, two piece, with fittings | wiremold;surface raceway
+* EL-WIREWAY    | 26 05 33 | LF | ELE 1 | 0.22  | 0   | 30    | 1/3   | Wireway; 6 x 6 in, with fittings and supports | wireway;gutter
+* EL-PULLBOX    | 26 05 33 | EA | ELE 1 | 1     | 0   | 70    | 0/2   | Boxes; pull box, NEMA 1, 12 x 12 x 6 in | pull box
+* EL-JBOX       | 26 05 33 | EA | ELE 1 | 0.35  | 0   | 9     | 0/1   | Boxes; junction box, 4 in square, with cover | junction box
+* EL-TRAPEZE    | 26 05 29 | EA | ELE 1 | 1     | 0   | 48    | 0/1   | Hangers and supports; trapeze of strut, rods and clamps, to 4 ft wide | trapeze;unistrut rack
+* EL-CORE       | 26 05 00 | EA | ELE 1 | 1.5   | 35  | 5     | 0/0   | Penetrations, electrical; core drill, 4 in through 8 in of concrete | core drill;sleeve
+* EL-PANEL100   | 26 24 16 | EA | ELE 1 | 8     | 0   | 1150  | 4/12  | Panelboards; 100 A, 120/208 V, 24 circuits, with breakers, set and terminated | 100 amp panel
+* EL-PANEL400   | 26 24 16 | EA | ELE 1 | 22    | 0   | 7200  | 8/20  | Panelboards; 400 A distribution, with feeder breakers, set and terminated | distribution panel;400 amp panel
+* EL-BREAKER    | 26 24 16 | EA | ELE 1 | 0.5   | 0   | 30    | 0/2   | Circuit breakers; 20 A one pole, added to an existing panel | breaker
+* EL-XFMR15     | 26 22 13 | EA | ELE 1 | 8     | 0   | 2600  | 8/20  | Transformers; dry type, 15 kVA, set and terminated | 15 kva transformer
+* EL-XFMR75     | 26 22 13 | EA | ELE 1 | 18    | 0   | 9800  | 12/30 | Transformers; dry type, 75 kVA, set and terminated | 75 kva transformer
+* EL-XFMR112    | 26 22 13 | EA | ELE 1 | 21    | 0   | 13500 | 12/30 | Transformers; dry type, 112.5 kVA, set and terminated | 112.5 kva transformer
+* EL-DISC30     | 26 28 16 | EA | ELE 1 | 2     | 0   | 260   | 1/4   | Safety switches; 30 A heavy duty, fusible, three pole | 30 amp disconnect
+* EL-DISC100    | 26 28 16 | EA | ELE 1 | 4.5   | 0   | 620   | 2/6   | Safety switches; 100 A heavy duty, fusible, three pole | 100 amp disconnect
+* EL-DISC200    | 26 28 16 | EA | ELE 1 | 7.5   | 0   | 1150  | 2/8   | Safety switches; 200 A heavy duty, fusible, three pole | 200 amp disconnect
+* EL-FUSE       | 26 28 13 | EA | ELE 1 | 0.3   | 0   | 60    | 0/2   | Fuses; set of three, to 100 A | fuses
+* EL-MCC        | 26 24 19 | EA | ELE 1 | 14    | 0   | 12000 | 12/30 | Motor control centers; per vertical section, set, leveled and power terminated | mcc;motor control center
+* EL-BUSPLUG    | 26 25 00 | EA | ELE 1 | 3     | 0   | 1600  | 4/12  | Busway; plug-in unit, fusible, 100 A | bus plug
+* EL-CAPACITOR  | 26 35 33 | EA | ELE 1 | 4     | 0   | 1400  | 4/12  | Power factor capacitors; low voltage, 25 kVAR, set and connected | capacitor;power factor
+* EL-CONN-SM    | 26 05 19 | EA | ELE 1 | 1.5   | 0   | 60    | 0/1   | Equipment connections; motor to 7.5 hp, flex, fittings and terminations | small motor connection
+* EL-CONN-MD    | 26 05 19 | EA | ELE 1 | 3     | 0   | 140   | 0/2   | Equipment connections; motor 10 to 30 hp, flex, fittings and terminations | motor connection 20 hp
+* EL-CONN-LG    | 26 05 19 | EA | ELE 1 | 6     | 0   | 380   | 1/3   | Equipment connections; motor 40 to 100 hp, flex, fittings and terminations | large motor connection
+* EL-GRROD      | 26 05 26 | EA | ELE 1 | 1.5   | 0   | 45    | 0/1   | Grounding; ground rod, 3/4 in x 10 ft, with clamp | ground rod
+* EL-GRWELD     | 26 05 26 | EA | ELE 1 | 0.5   | 0   | 30    | 0/1   | Grounding; exothermic connection, with mold share | cadweld;exothermic weld
+* EL-GRBAR      | 26 05 26 | EA | ELE 1 | 3     | 0   | 260   | 0/2   | Grounding; ground bar with bonding conductor to the electrode system | ground bar;tmgb
+* LT-STRIP      | 26 51 00 | EA | ELE 1 | 1.6   | 0   | 95    | 2/5   | Interior lighting, LED; strip, 4 ft, wired | strip light
+* LT-VAPOR      | 26 51 00 | EA | ELE 1 | 2     | 0   | 140   | 2/5   | Interior lighting, LED; vaportight, 4 ft, wired | vapor tight;wet location fixture
+* LT-BOLLARD    | 26 56 00 | EA | ELE 1 | 4     | 0   | 900   | 4/8   | Exterior lighting, LED; bollard, with small base, wired | bollard light
+* LT-POLEBASE   | 26 56 00 | EA | ELE .5 LAB .3 OPE .2 | 6 | 180 | 650 | 2/4 | Exterior lighting; pole base, precast, set in an augered hole | light pole base
+* LT-EMINV      | 26 52 00 | EA | ELE 1 | 6     | 0   | 2800  | 4/10  | Emergency lighting; central inverter, small, wall mounted | emergency inverter
+* EL-HEATTRACE  | 22 05 33 | LF | ELE 1 | 0.06  | 0   | 14    | 2/6   | Heat trace; self-regulating cable on pipe, with kit share | heat trace;heat tape
+* EL-BASEBOARD  | 23 82 33 | EA | ELE 1 | 2     | 0   | 140   | 1/3   | Electric heat; baseboard, 4 ft, wired, with thermostat share | baseboard heater
+* EL-UNITHTR    | 23 82 39 | EA | ELE 1 | 4     | 0   | 650   | 2/6   | Electric heat; unit heater, 5 kW, hung and wired | electric unit heater
+* EL-DOORBELL   | 27 51 23 | EA | ELE 1 | 2     | 0   | 90    | 0/1   | Doorbell; transformer, button and chime, wired | doorbell;chime
+* EL-RES-OUTLET | 26 27 26 | EA | ELE 1 | 0.6   | 0   | 22    | 0/1   | Residential wiring; outlet or switch, NM cable, box, device and plate | romex outlet;house outlet
+* EL-RES-APPL   | 26 27 26 | EA | ELE 1 | 1.5   | 0   | 60    | 0/1   | Residential wiring; 120 V appliance circuit, dishwasher, disposal or fan | appliance circuit
+* EL-HOMERUN    | 26 05 19 | EA | ELE 1 | 3.5   | 0   | 150   | 0/1   | Branch circuits; dedicated 20 A home run to equipment, about 75 ft | dedicated circuit;home run
+* EL-CLOSEOUT   | 01 78 00 | EA | ELE 1 | 16    | 0   | 250   | 0/0   | Electrical closeout; manuals, record drawings and training, per project | closeout;o&m manuals
+* EL-LIFT       | 01 54 00 | WK | -     | 0     | 450 | 0     | 0/1   | Equipment rental, electrical; scissor lift, per week | scissor lift;lift rental
++ Devices | EL-RES-OUTLET, EL-RES-APPL, EL-HOMERUN, EL-DOORBELL
++ Lighting | LT-STRIP, LT-VAPOR, LT-BOLLARD, LT-POLEBASE, LT-EMINV, EL-WHIP
++ Service and distribution | EL-PANEL100, EL-PANEL400, EL-BREAKER, EL-XFMR15, EL-XFMR75, EL-XFMR112, EL-DISC30, EL-DISC100, EL-DISC200, EL-FUSE, EL-MCC, EL-BUSPLUG, EL-CAPACITOR, EL-GRROD, EL-GRWELD, EL-GRBAR
++ Feeders and raceway | EL-EMT12, EL-EMT1, EL-EMT2, EL-EMT4, EL-PVC2, EL-RGS2, EL-MC, EL-WIRE12, EL-SURFACE, EL-WIREWAY, EL-PULLBOX, EL-JBOX, EL-TRAPEZE, EL-CORE
++ Equipment, standby power and renewables | EL-CONN-SM, EL-CONN-MD, EL-CONN-LG, EL-HEATTRACE, EL-BASEBOARD, EL-UNITHTR
++ Temporary power, demolition, testing and permit | EL-CLOSEOUT, EL-LIFT
+i Fixture, device and gear lines include setting, terminating, lamps where the fixture uses them, and testing
+i Conduit lines carry couplings, supports, two elbows and two terminations per 100 ft; more fittings are added as counted
+i Panelboards include their breakers, feeder termination, lacing, typed directory and testing
+x Gear, generator, UPS and fixture prices are budget figures until a supplier quote is carried
+x Rigging and cranes for large gear unless listed
+x Starters and drives furnished with mechanical equipment, and setting of motors
+x Generator fuel piping, exhaust and fuel tanks
+x Pipe insulation over heat trace
+x Utility company charges unless listed
+n Work above about 15 ft gets labor adders by height band, and many identical units in one area get a deduction (BidLine formulas, the estimator's own percents); count fittings beyond the conduit allowance separately.

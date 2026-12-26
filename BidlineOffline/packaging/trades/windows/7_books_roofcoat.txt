@@ -1,0 +1,63 @@
+// Items from the roofing and coating round of Dec 25 2026: free federal criteria for roofing, coatings, building envelope, pavement
+// management and early budgets (BidLine's library notes OT, CX, XA, PQ and PJ). The notes give kinds of work, not hours or prices:
+// hours are BidLine's own task build-ups and materials are 2026 starter assumptions to replace with quotes. Some were set beside
+// public figures (change list section 267). Every quantity is typed.
+@ 07-roofing
+// OT03, OT04, OT11
+* ROOF-COATING    | 07 01 50 | SF  | ROF 1         | 0.028 | 0.1  | 2.1  | 1/2 | Roof restoration; liquid coating over an old roof, reinforced, washed first | silicone roof coating;acrylic roof coating
+* ROOF-SPF        | 07 57 13 | SF  | ROF 1         | 0.03  | 0.35 | 4.4  | 1/3 | Sprayed foam roof; about 2 in, with coating and granules | spf roof
+* ROOF-EPDM90     | 07 53 23 | SF  | ROF 1         | 0.04  | 0.1  | 4    | 2/4 | EPDM membrane; 90 mil, glued, wide seam tape and cover strip | 90 mil epdm
+* ROOF-BALLAST    | 07 53 23 | SF  | ROF .7 LAB .3 | 0.009 | 0.15 | 0.55 | 0/1 | Stone ballast; lifted and spread over a loose-laid sheet | river stone ballast
+* ROOF-TEMP       | 07 05 00 | SF  | ROF 1         | 0.018 | 0.05 | 1    | 0/1 | Temporary roof; sheet kept watertight while walls and drains are changed | temporary roof
++ Low-slope roof | ROOF-COATING, ROOF-SPF, ROOF-EPDM90, ROOF-BALLAST, ROOF-TEMP
+// OT07, OT09, OT10, OT13
+* ROOF-OVERBUILD  | 07 41 13 | SF  | IRS .6 LAB .4 | 0.07  | 0.6  | 7.2  | 4/8 | Sloped metal over an old flat roof; light steel framing, panels apart | retrofit roof framing
+* ROOF-MTLUNDER   | 07 30 00 | SF  | ROF 1         | 0.007 | 0    | 1.15 | 0/2 | Metal roof underlayment; high-temperature sticky membrane over the whole roof | high temp underlayment
+* ROOF-ROLLFORM   | 07 41 13 | DAY | SHM 1         | 10    | 900  | 0    | 1/3 | Metal roof panels; roll former and operator on the site, per day | roll former
+* ROOF-SEAMCLAMP  | 07 72 53 | EA  | ROF .5 SHM .5 | 0.12  | 0    | 13   | 1/3 | Metal roof clamp; on a standing seam for rails or pipes, no holes | seam clamp
+* ROOF-TILEREPL   | 07 32 00 | EA  | ROF 1         | 0.6   | 0.5  | 14   | 1/4 | Tile or slate repair; one broken piece replaced | replace slate
++ Pitched roof | ROOF-OVERBUILD, ROOF-MTLUNDER, ROOF-ROLLFORM, ROOF-SEAMCLAMP, ROOF-TILEREPL
+// OT03, OT11, OT12, OT14, OT15
+* ROOF-INTPROT    | 01 56 00 | SF  | LAB .6 CAR .4 | 0.02  | 0    | 0.45 | 0/0 | Protection below a roof; rooms and goods covered while a deck is taken off | protect interior below roof
+* ROOF-FIREWATCH  | 01 35 00 | HR  | LAB 1         | 1     | 0    | 0    | 0/0 | Fire watch; after torch or welding work, per hour | hot work watch
+* ROOF-LEAKMAP    | 07 01 50 | SF  | -             | 0     | 0    | 0.45 | 0/1 | Roof leak search; new membrane tested by electric current before it is covered | electronic leak detection
+* ROOF-LEAKSENSE  | 07 33 63 | SF  | ROF .5 ELE .5 | 0.008 | 0    | 1.6  | 2/4 | Roof leak sensors; below the membrane of a planted roof | leak sensors
+* ROOF-GREENCARE  | 32 01 90 | YR  | LAB 1         | 60    | 200  | 900  | 0/0 | Planted roof care; first season, water, weeds and replanting, per year | green roof maintenance
+* ROOF-ANCHOR     | 11 24 23 | EA  | IRS .6 ROF .4 | 5     | 5    | 620  | 3/6 | Roof fall protection; anchor fixed to the structure, flashed and tested | fall arrest anchor;tie-off anchor
+* ROOF-RTULIFT    | 23 05 00 | EA  | SHM .5 PLU .2 ELE .1 OPE .2 | 20 | 650 | 220 | 1/2 | Rooftop unit lifted for a new roof; taken off its curb and set back, hookups included | lift and reset rtu
+* ROOF-MFRVISIT   | 01 45 00 | EA  | -             | 0     | 0    | 850  | 0/1 | Roof maker's inspection visit; during the work, each | manufacturer inspection
+# Protection, fall safety and tests | ROOF-INTPROT, ROOF-FIREWATCH, ROOF-LEAKMAP, ROOF-LEAKSENSE, ROOF-GREENCARE, ROOF-ANCHOR, ROOF-RTULIFT, ROOF-MFRVISIT
+
+@ 08-glazing
+// XA03, XA08 (the field water test is the existing GLZ-TEST, the wet slab coating FLR-MOIST, the sound door DOOR-SOUND)
+* WIN-SILLPAN     | 07 62 00 | EA  | CAR 1         | 0.5   | 0    | 38   | 0/2 | Window flashing; sill pan at an opening in a framed wall, ends turned up | sill pan
+* WALL-MOCKUP     | 01 43 39 | EA  | CAR .4 GLZ .3 LAB .3 | 60 | 400 | 6500 | 3/6 | Sample of outer wall; with a window, built, tested and taken down | exterior wall mockup
++ Engineering, testing and access | WIN-SILLPAN, WALL-MOCKUP
+
+@ 09-painting
+// CX02, CX04 to CX08
+* PNT-ELASTO      | 09 91 13 | SF  | PNT 1         | 0.02  | 0.05 | 0.65 | 0/2 | Outside wall coating; stretchy coating on stucco, block or concrete, cracks filled | elastomeric coating
++ Exterior | PNT-ELASTO
+* PNT-GALV        | 09 91 00 | SF  | PNT 1         | 0.026 | 0.05 | 0.6  | 0/2 | Galvanized steel painted; washed, primed, two coats | paint galvanized
+* PNT-HOTSTEEL    | 09 96 00 | SF  | PNT 1         | 0.045 | 0.2  | 1.6  | 1/3 | Hot steel coated; stack or hot pipe, heat-resistant | high heat paint
+* PNT-TANKOUT     | 09 97 13 | SF  | PNT 1         | 0.075 | 1.8  | 2.2  | 2/4 | Steel tank coating; outside, blasted, three coats | paint water tank outside
+* PNT-TANKLINE    | 09 97 13 | SF  | PNT 1         | 0.11  | 2.6  | 3.4  | 2/4 | Steel tank coating; inside lining for drinking water, blasted, with air and a watcher | tank lining
+* PNT-BLASTENC    | 09 97 00 | SF  | PNT .5 LAB .5 | 0.03  | 0.9  | 0.9  | 1/3 | Blasting enclosure; sheets and fans round a tank, bridge or wall, per SF of sheeting | containment;blast containment
+* PNT-BLASTWASTE  | 02 83 00 | TON | LAB 1         | 3     | 60   | 480  | 0/1 | Blasting waste; used abrasive and old paint tested, loaded and dumped | spent abrasive disposal
+# Steel tanks, blasting and special coatings | PNT-GALV, PNT-HOTSTEEL, PNT-TANKOUT, PNT-TANKLINE, PNT-BLASTENC, PNT-BLASTWASTE
+* PNT-LEADTEST    | 02 83 00 | EA  | -             | 0     | 0    | 65   | 0/1 | Paint tests; one sample tested for lead, with report | lead paint test
+* PNT-INSPECT     | 01 45 00 | DAY | -             | 0     | 0    | 1050 | 0/1 | Paint tests; outside coating inspector for surface, weather, thickness and cure, per day | coating inspector
+* PNT-CONDSURV    | 01 45 00 | DAY | -             | 0     | 0    | 1300 | 1/2 | Paint tests; survey of an old coating for grip, thickness and life left, per day | coating survey
+# Coating tests and inspection | PNT-LEADTEST, PNT-INSPECT, PNT-CONDSURV
+
+@ 32-paving
+// PQ01, PQ08
+* PAVE-SURVEY     | 32 01 11 | DAY | -             | 0     | 0    | 1500 | 1/3 | Paving tests; condition survey with score and map, per day | pavement condition index
+* PAVE-FWD        | 32 01 11 | DAY | -             | 0     | 0    | 4200 | 2/4 | Paving tests; falling weight test of an old pavement with report, per day | falling weight deflectometer
++ Paving tests and mix designs | PAVE-SURVEY, PAVE-FWD
+
+@ 01-general
+// XA06, PJ06
+* NOISE-STUDY     | 01 41 00 | EA  | -             | 0     | 0    | 4500 | 1/3 | Site noise study; outside noise measured for three days, with report | noise survey
+* GEN-OFFHOURS    | 01 14 00 | HR  | -             | 0     | 0    | 34   | 0/0 | Extra pay for night, weekend or shift work; allowance per labor hour | shift premium;overtime premium
++ Layout, permits, testing and closeout | NOISE-STUDY, GEN-OFFHOURS

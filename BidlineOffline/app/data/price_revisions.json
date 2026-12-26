@@ -1,0 +1,457 @@
+{
+ "_note": "Starter prices changed after estimates may already have used them (pricefix.py). \"old_hours\" and \"hours\" are labor hours per unit; \"tasks\" is how the new ones add up. \"material\" is a material whose price changed: materials.json holds the new one as unit_cost and the one before as model_cost. \"old_cost\" is the material price before, for a starter item whose material is bundled with it (build_trade_data.py puts it in materials.json as model_cost). \"old_crew\" is the crew before, where the wage changed and not the hours; \"old_wages\" is what its labor cost against the new crew's.",
+ "id": "2026-12-25-prices-8",
+ "date": "December 25, 2026",
+ "why": "The old prices were outside what public building estimates, agency price lists and a builders' cost survey show for the same work, or did not hold up against labor manuals and neighboring lines.",
+ "items": {
+  "HV-DUCT": {
+   "old_hours": 0.11,
+   "hours": 0.12,
+   "tasks": "Shop 0.03, hang and join 0.075, seal and test 0.015"
+  },
+  "CMU-8": {
+   "old_hours": 0.19,
+   "hours": 0.22,
+   "tasks": "Lay block 0.153, rebar 0.012, grout 0.034, scaffold and cleaning 0.021"
+  },
+  "CMU-12": {
+   "old_hours": 0.24,
+   "hours": 0.28,
+   "tasks": "Lay block 0.191, rebar 0.017, grout 0.047, scaffold and cleaning 0.025"
+  },
+  "PART-362-2S": {
+   "old_hours": 0.12034093528765615,
+   "hours": 0.13,
+   "tasks": "Lay out and frame 0.037, hang board 0.041, tape and finish 0.036, insulate 0.008, scaffold and cleanup 0.008"
+  },
+  "PART-600-2S": {
+   "old_hours": 0.12818925715424245,
+   "hours": 0.14,
+   "tasks": "Lay out and frame 0.045, hang board 0.041, tape and finish 0.038, insulate 0.008, scaffold and cleanup 0.008"
+  },
+  "PART-362-1S": {
+   "old_hours": 0.0810993259547248,
+   "hours": 0.09,
+   "tasks": "Lay out and frame 0.037, hang board 0.021, tape and finish 0.019, scaffold and cleanup 0.013"
+  },
+  "FLR-LVT": {
+   "material": "lvt"
+  },
+  "FENCE-CL": {
+   "material": "fence_cl"
+  },
+  "WIN-VINYL": {
+   "old_hours": 1.5,
+   "hours": 1.25,
+   "tasks": "Set and level 0.75, flash and seal 0.3, insulate and clean up 0.2",
+   "material": "tr_win_vinyl",
+   "old_cost": 520
+  },
+  "DOOR-RES-EXT": {
+   "old_hours": 4,
+   "hours": 3,
+   "tasks": "Set and plumb 1.5, flash and seal 0.5, lockset 0.6, weatherstrip and adjust 0.4",
+   "material": "tr_door_res_ext",
+   "old_cost": 950
+  },
+  "DOOR-RES": {
+   "old_hours": 1.5,
+   "hours": 1.25,
+   "tasks": "Set and shim 0.75, lockset 0.25, adjust 0.25",
+   "material": "tr_door_res",
+   "old_cost": 250
+  },
+  "WD-CASING": {
+   "old_hours": 0.06,
+   "hours": 0.04,
+   "tasks": "Measure and cut 0.015, nail 0.015, fill and touch up 0.01",
+   "material": "tr_wd_casing",
+   "old_cost": 2.2
+  },
+  "WD-BASE": {
+   "old_hours": 0.05,
+   "hours": 0.04,
+   "tasks": "Measure and cut 0.015, nail 0.015, fill and touch up 0.01",
+   "material": "tr_wd_base",
+   "old_cost": 2.4
+  },
+  "WD-WINTRIM": {
+   "old_hours": 1.5,
+   "hours": 1.0,
+   "tasks": "Stool and apron 0.5, casing 0.4, fill and touch up 0.1",
+   "material": "tr_wd_wintrim",
+   "old_cost": 42
+  },
+  "PL-PEX": {
+   "old_hours": 0.045,
+   "hours": 0.07,
+   "tasks": "Drill and run 0.035, fittings and supports 0.025, test 0.01"
+  },
+  "PL-PVC2": {
+   "old_hours": 0.22,
+   "hours": 0.36,
+   "tasks": "Drill and run 0.14, cut and glue fittings 0.15, support and test 0.07"
+  },
+  "PL-PVC3": {
+   "old_hours": 0.26,
+   "hours": 0.42,
+   "tasks": "Drill and run 0.17, cut and glue fittings 0.17, support and test 0.08"
+  },
+  "EL-SERV-RES": {
+   "old_hours": 16,
+   "hours": 18,
+   "tasks": "Service entrance and meter 6.0, panel set and made up 8.0, grounding 2.5, inspection and label 1.5",
+   "material": "tr_el_serv_res",
+   "old_cost": 1350
+  },
+  "PNT-WALL-RES": {
+   "old_hours": 0.026909378709932725,
+   "hours": 0.02,
+   "tasks": "Prime 0.006, two coats 0.012, cover and touch up 0.002"
+  },
+  "FP-HEAD": {
+   "old_hours": 3.922027831542923,
+   "hours": 4.5,
+   "tasks": "Head and arm-over 0.9, hang 12 ft of branch pipe 3.0, lay out and test 0.6",
+   "material": "spr_pipe"
+  },
+  "GEN-SUPER": {
+   "old_crew": [
+    [
+     "MGR",
+     1.0
+    ]
+   ],
+   "old_wages": 1.3334
+  },
+  "PL-WC": {
+   "old_hours": 3.5,
+   "hours": 4.5,
+   "tasks": "Set on flange or carrier and seal 1.5, flush valve, stop and supply 1.5, seat, caulk and test 1.0, unload and protect 0.5; pipe is its own item",
+   "material": "wc"
+  },
+  "PL-LAV": {
+   "old_hours": 3.0,
+   "hours": 4.0,
+   "tasks": "Hang on bracket or set in top 1.25, faucet 1.0, trap, stops, supplies and insulation kit 1.0, caulk and test 0.75; pipe is its own item",
+   "material": "lav"
+  },
+  "PL-SAN": {
+   "old_hours": 0.28,
+   "hours": 0.42,
+   "tasks": "Run pipe 0.16, fittings and joints 0.13, hangers and sleeves 0.08, test 0.05"
+  },
+  "PL-CI2": {
+   "old_hours": 0.26,
+   "hours": 0.38,
+   "tasks": "Run pipe 0.14, couplings and fittings 0.13, hangers and sleeves 0.07, test 0.04"
+  },
+  "PL-CI3": {
+   "old_hours": 0.3,
+   "hours": 0.44,
+   "tasks": "Run pipe 0.16, couplings and fittings 0.15, hangers and sleeves 0.08, test 0.05"
+  },
+  "PL-CI4": {
+   "old_hours": 0.36,
+   "hours": 0.52,
+   "tasks": "Run pipe 0.19, couplings and fittings 0.18, hangers and sleeves 0.1, test 0.05"
+  },
+  "PL-CI6": {
+   "old_hours": 0.5,
+   "hours": 0.72,
+   "tasks": "Run pipe 0.27, couplings and fittings 0.25, hangers and sleeves 0.13, test 0.07"
+  },
+  "PL-PVC4": {
+   "old_hours": 0.3,
+   "hours": 0.46,
+   "tasks": "Drill and run 0.19, cut and glue fittings 0.18, support and test 0.09"
+  },
+  "PL-PVC6": {
+   "old_hours": 0.4,
+   "hours": 0.6,
+   "tasks": "Drill and run 0.25, cut and glue fittings 0.23, support and test 0.12"
+  },
+  "HV-VRF": {
+   "old_hours": 8.0,
+   "hours": 16,
+   "tasks": "Outdoor unit share 2.0, indoor units 5.0, refrigerant pipe and branch boxes 6.0, condensate and controls 2.0, start-up 1.0",
+   "material": "tr_hv_vrf",
+   "old_cost": 2300
+  },
+  "HV-RADIANT": {
+   "old_hours": 0.03,
+   "hours": 0.045,
+   "tasks": "Lay out and tie tubing 0.03, manifold connections and pressure test 0.015",
+   "material": "tr_hv_radiant",
+   "old_cost": 3.5
+  },
+  "HV-DIFF": {
+   "old_hours": 1.7,
+   "hours": 1.3,
+   "tasks": "Set diffuser 0.45, tap and collar 0.35, 8 ft of flex with hangers 0.5"
+  },
+  "LT-TROFFER": {
+   "old_hours": 2.846172964059468,
+   "hours": 2.0,
+   "tasks": "Set fixture 0.75, whip and connect 0.5, share of branch wiring and box 0.75"
+  },
+  "LT-POLE": {
+   "old_hours": 12.0,
+   "hours": 10,
+   "tasks": "Base set 3.0, pole and fixture set 3.5, wire and connect 2.5, aim and test 1.0",
+   "material": "tr_lt_pole",
+   "old_cost": 4200
+  },
+  "FA-PANEL": {
+   "material": "tr_fa_panel",
+   "old_cost": 6500
+  },
+  "EL-EV": {
+   "material": "tr_el_ev",
+   "old_cost": 2600
+  },
+  "CMU-6": {
+   "old_hours": 0.24,
+   "hours": 0.2,
+   "tasks": "Lay block 0.145, rebar 0.01, grout 0.026, scaffold and cleaning 0.019"
+  },
+  "PNT-WALL": {
+   "old_hours": 0.026909378709932725,
+   "hours": 0.02,
+   "tasks": "Prime 0.006, two coats 0.012, cover and touch up 0.002"
+  },
+  "WT-CER": {
+   "old_hours": 0.2875366932762707,
+   "hours": 0.22,
+   "tasks": "Lay out and prepare 0.03, set tile 0.13, grout and clean 0.045, trim and cuts 0.015"
+  },
+  "FLR-PT": {
+   "old_hours": 0.2444061892848301,
+   "hours": 0.2,
+   "tasks": "Lay out and prepare 0.03, set tile 0.115, grout and clean 0.04, cuts and protection 0.015"
+  },
+  "FLR-CPT": {
+   "old_hours": 0.027315985861245715,
+   "hours": 0.022,
+   "tasks": "Prepare floor 0.004, lay tile 0.014, cuts and cleanup 0.004"
+  },
+  "BASE-RB": {
+   "old_hours": 0.04888123785696602,
+   "hours": 0.035,
+   "tasks": "Cut and fit 0.012, adhere and roll 0.018, corners and cleanup 0.005"
+  },
+  "CONC-SOG": {
+   "old_hours": 0.055,
+   "hours": 0.04,
+   "tasks": "Place and screed 0.014, finish 0.016, cure, joints and edge forms 0.01"
+  },
+  "ROOF-TPO": {
+   "old_hours": 0.02,
+   "hours": 0.034,
+   "tasks": "Unload and lay out 0.006, fasten and weld seams 0.02, details and edges 0.008",
+   "material": "tr_roof_tpo",
+   "old_cost": 2.3
+  },
+  "ROOF-EPDM": {
+   "old_hours": 0.02,
+   "hours": 0.036,
+   "tasks": "Unload and lay out 0.006, adhesive and sheet 0.02, seams, details and edges 0.01",
+   "material": "tr_roof_epdm",
+   "old_cost": 2.0
+  },
+  "ROOF-PVC": {
+   "old_hours": 0.02,
+   "hours": 0.036,
+   "tasks": "Unload and lay out 0.006, attach and weld seams 0.02, details and edges 0.01",
+   "material": "tr_roof_pvc",
+   "old_cost": 2.7
+  },
+  "ROOF-INS": {
+   "old_hours": 0.012,
+   "hours": 0.025,
+   "tasks": "Load roof 0.005, two layers laid with joints staggered 0.014, fasten or adhere 0.006",
+   "material": "tr_roof_ins",
+   "old_cost": 2.9
+  },
+  "ROOF-COVER": {
+   "old_hours": 0.008,
+   "hours": 0.0125,
+   "tasks": "Load roof 0.003, lay and fasten 0.0095",
+   "material": "tr_roof_cover",
+   "old_cost": 0.95
+  },
+  "ROOF-METAL": {
+   "old_hours": 0.04,
+   "hours": 0.105,
+   "tasks": "Underlayment and clips 0.025, panels set and seamed 0.05, ridge, eave and rake trim 0.03",
+   "material": "tr_roof_metal",
+   "old_cost": 9.0
+  },
+  "AIR-BARRIER": {
+   "old_hours": 0.012,
+   "hours": 0.032,
+   "tasks": "Prepare and prime 0.008, joint and opening treatment 0.01, apply to thickness 0.012, inspect 0.002",
+   "material": "tr_air_barrier",
+   "old_cost": 1.6
+  },
+  "WIN-ALUM": {
+   "old_hours": 0.18,
+   "hours": 0.25,
+   "tasks": "Unload and distribute 0.03, set, shim and anchor 0.12, perimeter seal 0.06, adjust and clean 0.04",
+   "material": "tr_win_alum",
+   "old_cost": 48.0
+  },
+  "CURTAIN-WALL": {
+   "old_hours": 0.35,
+   "hours": 0.5,
+   "tasks": "Layout and anchors 0.1, mullions and frames 0.18, glaze 0.14, seal and caps 0.08",
+   "material": "tr_curtain_wall",
+   "old_cost": 68.0
+  },
+  "DOOR-ALUM": {
+   "old_hours": 6.0,
+   "hours": 8,
+   "tasks": "Frame set and anchored 3.0, door hung 2.0, closer, pivots and hardware 2.0, adjust and seal 1.0",
+   "material": "tr_door_alum",
+   "old_cost": 2600.0
+  },
+  "SF-ALUM": {
+   "old_hours": 0.35,
+   "hours": 0.5,
+   "tasks": "Cut and assemble frame 0.17, set and anchor 0.15, glaze 0.13, seal 0.05",
+   "material": "storefront"
+  },
+  "FLR-EPOXY": {
+   "old_hours": 0.04,
+   "hours": 0.07,
+   "tasks": "Grind and clean the slab 0.02, primer and base coat 0.018, broadcast and body coat 0.017, top coat 0.01, protect 0.005",
+   "material": "tr_flr_epoxy",
+   "old_cost": 4.5
+  },
+  "DAMPPROOF": {
+   "old_hours": 0.008,
+   "hours": 0.018,
+   "tasks": "Clean the wall and patch ties 0.005, first coat 0.006, second coat 0.005, footing cove 0.002",
+   "material": "tr_dampproof",
+   "old_cost": 0.45
+  },
+  "DEMO-ROOF": {
+   "old_hours": 0.012,
+   "hours": 0.02,
+   "tasks": "Cut and strip the roofing 0.009, carry to the chute or bin 0.007, clean the deck 0.004",
+   "material": "tr_demo_roof",
+   "old_cost": 0.25
+  },
+  "PNT-CMU": {
+   "old_hours": 0.013,
+   "hours": 0.019,
+   "tasks": "Protect and prepare 0.003, block filler 0.008, two finish coats 0.008",
+   "material": "tr_pnt_cmu",
+   "old_cost": 0.42
+  },
+  "FLR-SEAL": {
+   "old_hours": 0.035763561195946,
+   "hours": 0.018,
+   "tasks": "Clean and prepare 0.006, two coats of sealer 0.01, protect 0.002"
+  },
+  "HV-COND": {
+   "old_hours": 0.12,
+   "hours": 0.18,
+   "tasks": "Lay out and hang 0.07, cut and join fittings and traps 0.08, slope, connect and test 0.03",
+   "material": "tr_hv_cond",
+   "old_cost": 4
+  },
+  "PL-MIXVALVE": {
+   "material": "tr_pl_mixvalve",
+   "old_cost": 720
+  },
+  "PL-CU112": {
+   "old_hours": 0.3,
+   "hours": 0.26,
+   "tasks": "Lay out and hang 0.08, cut and join fittings 0.13, test and tag 0.05",
+   "material": "tr_pl_cu112",
+   "old_cost": 24
+  },
+  "PL-CU2": {
+   "old_hours": 0.36,
+   "hours": 0.3,
+   "tasks": "Lay out and hang 0.09, cut and join fittings 0.15, test and tag 0.06",
+   "material": "tr_pl_cu2",
+   "old_cost": 36
+  },
+  "PL-CU3": {
+   "old_hours": 0.48,
+   "hours": 0.4,
+   "tasks": "Lay out and hang 0.13, cut and join fittings 0.2, test and tag 0.07",
+   "material": "tr_pl_cu3",
+   "old_cost": 72
+  },
+  "PL-CU4": {
+   "old_hours": 0.6,
+   "hours": 0.5,
+   "tasks": "Lay out and hang 0.17, cut and join fittings 0.25, test and tag 0.08",
+   "material": "tr_pl_cu4",
+   "old_cost": 115
+  },
+  "EL-DISC100": {
+   "old_hours": 3.5,
+   "hours": 4.5,
+   "tasks": "Mount and align 1.5, conduit entries and grounding 1.0, terminate six conductors 1.5, label and test 0.5"
+  },
+  "EL-DISC200": {
+   "old_hours": 5.5,
+   "hours": 7.5,
+   "tasks": "Mount and align 2.0, conduit entries and grounding 1.5, terminate six conductors 3.0, label and test 1.0"
+  },
+  "EL-GRROD": {
+   "old_hours": 0.75,
+   "hours": 1.5,
+   "tasks": "Lay out and drive the rod 0.9, clamp and conductor 0.4, test 0.2"
+  },
+  "HV-FLEX6": {
+   "old_hours": 0.05,
+   "hours": 0.07,
+   "tasks": "Stretch, cut and support 0.03, two connections with clamps and tape 0.04"
+  },
+  "HV-FLEX8": {
+   "old_hours": 0.06,
+   "hours": 0.09,
+   "tasks": "Stretch, cut and support 0.04, two connections with clamps and tape 0.05"
+  },
+  "HV-FLEX12": {
+   "old_hours": 0.08,
+   "hours": 0.12,
+   "tasks": "Stretch, cut and support 0.05, two connections with clamps and tape 0.07"
+  },
+  "HV-PIPEINS8": {
+   "old_hours": 0.11,
+   "hours": 0.14,
+   "tasks": "Cut and fit 0.07, seal the jacket 0.03, fittings and hanger blocks 0.04"
+  },
+  "HV-PIPEINS12": {
+   "old_hours": 0.15,
+   "hours": 0.2,
+   "tasks": "Cut and fit 0.1, seal the jacket 0.04, fittings and hanger blocks 0.06"
+  },
+  "HV-FINTUBE": {
+   "old_hours": 0.4,
+   "hours": 0.5,
+   "tasks": "Back plate and hangers 0.12, element and joints 0.2, enclosure and trim 0.14, test 0.04"
+  },
+  "PL-SHWR-RES": {
+   "old_hours": 5,
+   "hours": 7,
+   "tasks": "Set and level the stall 2.0, valve and riser 2.0, drain connection 1.5, trim, seal and test 1.5"
+  },
+  "EL-XFMR75": {
+   "old_hours": 20,
+   "hours": 18,
+   "tasks": "Set and level 6.0, primary and secondary 8.0, ground 2.0, test 2.0"
+  },
+  "EL-XFMR112": {
+   "old_hours": 26,
+   "hours": 21,
+   "tasks": "Set and level 7.0, primary and secondary 9.5, ground 2.0, test 2.5"
+  }
+ }
+}

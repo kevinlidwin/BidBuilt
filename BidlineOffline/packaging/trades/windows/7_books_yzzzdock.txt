@@ -1,0 +1,85 @@
+// Items from the harbor, mooring, dockside utility and temporary building round of Dec 26 2026 (list 320): free federal
+// guidance, BidLine's library notes. The notes give kinds of work, not hours or prices: hours are BidLine's own task build-ups
+// and materials are 2026 starter assumptions to replace with quotes (change list section 324). Every quantity is typed.
+@ 35-marine
+* DREDGE-PIPE   | 35 20 23 | LF | OPE .5 LAB .5 | 0.06 | 3    | 1.5  | 1/3 | Dredging plant; floating and shore pipe, laid and taken up | dredge pipeline
+* DREDGE-BOOST  | 35 20 23 | DAY | OPE 1        | 24   | 4200 | 0    | 1/3 | Dredging plant; extra pump along the pipe, with crew, per day | booster pump
+* DREDGE-SCOW   | 35 20 23 | DAY | OPE .6 LAB .4 | 24  | 5500 | 0    | 1/3 | Dredging plant; dump barge and tug to the disposal place, per day | scow;hopper barge
+* DREDGE-WALL   | 35 20 23 | CY | OPE .7 LAB .3 | 0.18 | 42   | 8    | 2/6 | Dredging by bucket; beside walls and piles or in small basins | clamshell dredging
+* DREDGE-ROCK   | 35 20 23 | CY | OPC .5 OPE .3 LAB .2 | 0.5 | 75 | 12 | 4/10 | Dredging, hard bottom; rock broken and lifted, starter figure until a quote replaces it | rock dredging
+* DREDGE-OVER   | 35 20 23 | CY | OPE .7 LAB .3 | 0.045 | 16  | 6    | 2/6 | Dredging, overdepth; soil below the paid line, dug and hauled | overdredge
+* DREDGE-CORE   | 02 32 00 | EA | -             | 0    | 0    | 2400 | 2/5 | Bottom survey; core taken from a boat, with log, a specialist's price | vibracore
+* DREDGE-PROBE  | 02 32 00 | EA | -             | 0    | 0    | 180  | 1/3 | Bottom survey; probe to find rock or debris, a specialist's price | jet probe
+* DREDGE-SONAR  | 02 21 00 | DAY | -            | 0    | 0    | 4200 | 2/4 | Bottom survey; sonar scan for wrecks and debris, a specialist's price per day | side scan sonar
+* DREDGE-LAB    | 02 32 00 | EA | -             | 0    | 0    | 1900 | 2/5 | Bottom survey; laboratory tests of one sample, grain size and chemistry | sediment testing
+* DREDGE-WATCH  | 01 57 00 | DAY | -            | 0    | 0    | 950  | 1/2 | Water quality; cloudiness of the water measured and logged during the work, per day | turbidity monitoring
+# Dredging plant and bottom surveys | DREDGE-PIPE, DREDGE-BOOST, DREDGE-SCOW, DREDGE-WALL, DREDGE-ROCK, DREDGE-OVER, DREDGE-CORE, DREDGE-PROBE, DREDGE-SONAR, DREDGE-LAB, DREDGE-WATCH
+* DREDGE-DIKE   | 31 24 00 | CY | OPE .7 LAB .3 | 0.04 | 4    | 1.5  | 1/3 | Disposal basin; earth dike of soil from the site, placed and packed | containment dike
+* DREDGE-WEIR   | 35 20 23 | EA | OPE .4 LAB .4 CAR .2 | 40 | 1200 | 9500 | 4/8 | Disposal basin; weir box with boards and outlet pipe | dredge weir box
+* DREDGE-BAG    | 35 20 23 | LF | LAB .6 OPE .4 | 0.45 | 10   | 70   | 3/6 | Dewatering bag; large fabric tube filled with wet soil and drained | geotextile tube
+# Disposal basins and dewatering bags | DREDGE-DIKE, DREDGE-WEIR, DREDGE-BAG
+* SHORE-CORE    | 35 31 16 | TON | OPE .6 LAB .4 | 0.1 | 11   | 42   | 1/4 | Shore protection; core stone, mixed quarry sizes, placed | core stone
+* SHORE-UNDER   | 35 31 16 | TON | OPE .6 LAB .4 | 0.14 | 12  | 50   | 1/4 | Shore protection; middle layer stone between core and armor | underlayer stone
+* SHORE-UNIT    | 35 31 16 | EA | OPC .5 CAR .3 CEM .2 | 6 | 420 | 1300 | 6/12 | Shore protection; cast concrete armor unit, about 5 tons, made and set | concrete armor unit
+* SHORE-GROIN   | 35 31 00 | LF | OPE .6 LAB .4 | 2.2  | 140  | 620  | 2/6 | Shore protection; stone groin out from a beach, about 10 tons a foot | groin;jetty
+* SHORE-SAND    | 35 31 00 | CY | OPE .7 LAB .3 | 0.04 | 4    | 34   | 1/3 | Shore protection; beach sand brought by truck, spread and shaped | beach fill;beach nourishment
+* SHORE-MARSH   | 32 72 00 | SF | LAB 1         | 0.03 | 0    | 1.6  | 4/16 | Shore protection; salt grass plugs set at the right height, one a square foot | marsh planting
+* SHORE-FLOATBW | 35 31 00 | LF | PDR .5 OPC .3 LAB .2 | 7 | 380 | 2900 | 10/20 | Shore protection; floating breakwater, units joined and anchored | wave attenuator
++ Shore protection | SHORE-CORE, SHORE-UNDER, SHORE-UNIT, SHORE-GROIN, SHORE-SAND, SHORE-MARSH, SHORE-FLOATBW
+* NAV-LIGHT     | 35 12 00 | EA | ELE .5 PDR .5 | 8    | 350  | 2600 | 6/12 | Channel marks; light with solar panel on a pile, pile apart | navigation light
+* NAV-BUOY      | 35 12 00 | EA | PDR .6 OPC .4 | 10   | 700  | 3200 | 6/12 | Channel marks; marker buoy with chain and sinker | channel buoy
+* NAV-BOARD     | 35 12 00 | EA | PDR 1         | 2.5  | 140  | 420  | 2/6 | Channel marks; day board on a pile, pile apart | dayboard;channel sign
+* SUBSEA-SPLIT  | 33 05 00 | LF | PDR 1         | 1.2  | 25   | 110  | 4/10 | Underwater crossing; split pipe jacket bolted round a pipe or cable by divers | split pipe
+* SUBSEA-TRENCH | 33 05 00 | LF | OPE .5 PDR .5 | 1.2  | 75   | 30   | 2/6 | Underwater crossing; trench dug and covered with stone, pipe apart | subaqueous trench
+# Channel marks and underwater crossings | NAV-LIGHT, NAV-BUOY, NAV-BOARD, SUBSEA-SPLIT, SUBSEA-TRENCH
+* MOOR-BUOY     | 35 51 00 | EA | PDR 1         | 4    | 200  | 1500 | 4/10 | Mooring; foam buoy, about 3 ft, with steel bar and top ring | mooring buoy
+* MOOR-CHAIN    | 35 51 00 | LF | PDR 1         | 0.12 | 5    | 17   | 2/8 | Mooring; chain, about 1 in, with links and shackles, laid | mooring chain
+* MOOR-DRAG     | 35 51 00 | EA | PDR .6 OPC .4 | 12   | 900  | 3600 | 6/12 | Mooring; drag anchor, about 1,000 lb, set and pulled in | drag anchor
+* MOOR-PLATE    | 31 60 00 | EA | PDR .7 OPC .3 | 24   | 1800 | 3200 | 6/12 | Mooring; steel plate anchor, driven and turned by a pull | plate anchor
+* MOOR-BLOCK    | 35 51 00 | EA | OPC .4 CEM .3 PDR .3 | 6 | 350 | 650 | 2/5 | Mooring; concrete block, about 4,000 lb, cast and set | mooring sinker
+* MOOR-PULL     | 35 51 00 | EA | PDR .7 OPC .3 | 8    | 700  | 0    | 1/3 | Mooring; pull test of one anchor or fitting with a load cell | mooring pull test
+* MOOR-LINE     | 35 51 00 | LF | LAB 1         | 0.02 | 0    | 5.5  | 1/4 | Mooring; nylon or polyester line, about 2 in, with eyes | mooring line
+* MOOR-STORM    | 35 51 00 | EA | PDR 1         | 16   | 400  | 0    | 1/2 | Mooring; storm lines rigged and taken down for one storm | heavy weather mooring
+* MOOR-DIVE     | 35 51 00 | EA | PDR 1         | 8    | 300  | 0    | 1/3 | Mooring; one mooring dived, chain measured, with report | mooring inspection
+* MOOR-ANODE    | 35 51 00 | EA | PDR 1         | 1    | 60   | 170  | 2/5 | Mooring; anode clamped to the chain by a diver | chain anode
+# Moorings | MOOR-BUOY, MOOR-CHAIN, MOOR-DRAG, MOOR-PLATE, MOOR-BLOCK, MOOR-PULL, MOOR-LINE, MOOR-STORM, MOOR-DIVE, MOOR-ANODE
+* PIER-HANGER   | 05 50 00 | EA | PLU 1         | 2.2  | 12   | 240  | 4/8 | Pier piping; hanger of stainless or glass fiber under a deck, glued anchors | under-deck pipe hanger
+* PIER-CAGE     | 05 50 00 | LF | IRS 1         | 0.9  | 5    | 95   | 4/8 | Pier piping; galvanized steel cage around a pipe over water | pipe guard cage
+* PIER-JACKET   | 23 07 00 | LF | INS 1         | 0.38 | 2    | 42   | 2/5 | Pier piping; foam insulation with a watertight metal jacket | jacketed pipe insulation
+* PIER-EPOXY    | 09 96 00 | SF | PNT 1         | 0.02 | 0.2  | 1.3  | 1/3 | Pier piping; two thick coats for salt spray, applied in the shop | marine epoxy coating
+* PIER-DRYFIRE  | 21 12 00 | LF | PLU 1         | 0.55 | 5    | 62   | 3/6 | Pier piping; dry fire main, 8 in galvanized, below or beside the deck | pier fire main
+* PIER-HOSEVLV  | 21 12 00 | EA | PLU 1         | 8    | 60   | 1500 | 3/6 | Pier piping; hose valve station on a post, painted | pier hose station
+* PIER-STEAMOUT | 33 63 00 | EA | PLU 1         | 14   | 100  | 4200 | 6/12 | Pier piping; steam outlet with valve, bleeder and coupling, hose apart | shore steam outlet
+* PIER-STEAMHOSE | 33 63 00 | EA | PLU 1        | 1    | 0    | 1700 | 4/8 | Pier piping; steam hose, 2 in, about 50 ft, with rack | steam hose
+* PIER-SALTPUMP | 21 30 00 | EA | PLU .6 ELE .4 | 90   | 1500 | 95000 | 20/36 | Pier piping; salt water pump in bronze or stainless with screen and controls, starter figure until a quote replaces it | salt water fire pump
+* PIER-SEWOUT   | 33 30 00 | EA | PLU 1         | 20   | 100  | 5200 | 6/12 | Pier piping; sewer outlet, four 4 in connections with check valves | ship sewage riser
+* PIER-SEWHOSE  | 33 30 00 | EA | PLU 1         | 1    | 0    | 900  | 3/6 | Pier piping; sewer hose, 4 in, with couplings and storage | sewage hose
+* PIER-FREEZEVLV | 22 11 19 | EA | PLU 1        | 2    | 0    | 280  | 2/4 | Pier piping; valve that opens by itself near freezing, with drain | freeze protection valve
+* PIER-BFPBOX   | 33 12 13 | EA | PLU .6 ELE .4 | 5    | 0    | 1900 | 3/6 | Pier piping; heated box for a backflow device | heated backflow enclosure
+# Pipes and outlets on a pier | PIER-HANGER, PIER-CAGE, PIER-JACKET, PIER-EPOXY, PIER-DRYFIRE, PIER-HOSEVLV, PIER-STEAMOUT, PIER-STEAMHOSE, PIER-SALTPUMP, PIER-SEWOUT, PIER-SEWHOSE, PIER-FREEZEVLV, PIER-BFPBOX
+n Who pays for soil dug below the paid depth, for days lost to weather and ship traffic, and for tests of the dredged soil.
+n Which months the permit closes the water for fish, turtles or birds.
+
+@ 26-electrical
+* SHORE-PWRSTA  | 26 20 00 | EA | ELE 1         | 60   | 600  | 58000 | 26/52 | Shore power; ship outlet station with four 400 A outlets and interlocks, starter figure until a quote replaces it | ship power outlet
+* SHORE-PWRCABLE | 26 05 13 | LF | ELE 1        | 0.03 | 0    | 48   | 8/20 | Shore power; portable cable with plugs | ship to shore cable
+* SHORE-PWRTEST | 26 01 26 | EA | ELE 1         | 2    | 60   | 0    | 1/2 | Shore power; yearly test of one portable cable, with tag | shore cable test
+* EL-BRKTEST    | 26 01 26 | EA | ELE 1         | 6    | 150  | 0    | 1/3 | Electrical testing; one large breaker taken out, tested and put back | breaker test
+* EL-FRPTRAY    | 26 05 36 | LF | ELE 1         | 0.34 | 0.3  | 48   | 4/8 | Cable tray, glass fiber; 24 in wide, for salt air | fiberglass cable tray
+# Ship power, breaker tests and salt air tray | SHORE-PWRSTA, SHORE-PWRCABLE, SHORE-PWRTEST, EL-BRKTEST, EL-FRPTRAY
+
+@ 01-general
+* TEMP-BUNK     | 13 34 00 | EA | CAR .4 PLU .2 ELE .2 LAB .2 | 220 | 6500 | 14000 | 4/10 | Temporary buildings; bunk building set on blocks and connected, about 2,400 SF, rent apart | temporary dormitory;man camp
+* TEMP-WASH     | 01 52 00 | MO | -             | 0    | 0    | 6100 | 1/4 | Temporary buildings; wash trailer with showers, toilets and sinks, rented, per month | shower trailer
+* TEMP-LAUNDRY  | 01 52 00 | MO | -             | 0    | 0    | 3800 | 1/4 | Temporary buildings; laundry trailer, rented, per month | laundry trailer
+* TEMP-MESS     | 01 52 00 | MO | -             | 0    | 0    | 9500 | 2/6 | Temporary buildings; kitchen and dining tent or trailer, rented, per month | mobile kitchen
+* TEMP-FABRIC   | 13 31 00 | SF | CAR .5 IRS .5 | 0.06 | 1.5  | 19   | 6/14 | Temporary buildings; fabric over a metal frame, put up, floor apart | fabric building;tension fabric structure
+* TEMP-REMOVE   | 02 41 00 | SF | LAB .6 OPE .4 | 0.04 | 1.2  | 0    | 1/2 | Temporary buildings; taken down, loaded and the site cleared | building removal temporary
+* TEMP-TIEDOWN  | 31 60 00 | EA | LAB 1         | 0.4  | 4    | 38   | 1/2 | Temporary buildings; screwed-in earth anchor with strap | trailer tie-down
+* TEMP-CONNECT  | 01 51 00 | EA | PLU .45 ELE .45 LAB .1 | 28 | 150 | 1900 | 1/3 | Temporary buildings; power, water, sewer and data hooked up for one unit | trailer hookup
+* TEMP-SPRTANK  | 21 41 00 | EA | PLU .7 ELE .3 | 30   | 350  | 16500 | 6/12 | Temporary buildings; sprinkler tank, about 2,000 gal, with pump | temporary sprinkler supply
+* TEMP-ALARM    | 28 46 00 | EA | LAB 1         | 0.5  | 0    | 165  | 1/3 | Temporary buildings; battery alarm unit with horn, light and push button, linked | wireless site alarm
+* TEMP-FUELBERM | 01 57 00 | EA | LAB 1         | 6    | 0    | 1900 | 1/3 | Temporary buildings; lined basin below a site fuel tank | fuel containment berm
+* TEMP-PLATE    | 10 14 00 | EA | LAB 1         | 0.4  | 0    | 60   | 1/3 | Temporary buildings; data plate at the door with year, use and life span | building data plate
+# Temporary buildings | TEMP-BUNK, TEMP-WASH, TEMP-LAUNDRY, TEMP-MESS, TEMP-FABRIC, TEMP-REMOVE, TEMP-TIEDOWN, TEMP-CONNECT, TEMP-SPRTANK, TEMP-ALARM, TEMP-FUELBERM, TEMP-PLATE
+n How many months the temporary buildings stay, and who pays rent, power and cleaning.

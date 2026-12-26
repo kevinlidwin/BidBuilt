@@ -1,0 +1,80 @@
+// Plumbing items from the trade book round (Dec 23 2026): Galeno, Plumbing Estimating Handbook, checked against current references.
+// Hours are BidLine's own build-ups (pipe per foot includes fittings and hangers); materials are 2026 starter assumptions to replace with quotes.
+@ 22-plumbing
+* PL-CU12      | 22 11 16 | LF | PLU 1         | 0.17 | 0   | 7    | 0/1 | Water distribution piping, copper type L; 1/2 in, with fittings and hangers | copper 1/2
+* PL-CU34      | 22 11 16 | LF | PLU 1         | 0.2  | 0   | 9.5  | 0/1 | Water distribution piping, copper type L; 3/4 in, with fittings and hangers | copper 3/4
+* PL-CU1       | 22 11 16 | LF | PLU 1         | 0.24 | 0   | 14   | 0/1 | Water distribution piping, copper type L; 1 in, with fittings and hangers | copper 1
+* PL-CU112     | 22 11 16 | LF | PLU 1         | 0.26 | 0   | 20   | 0/1 | Water distribution piping, copper type L; 1-1/2 in, with fittings and hangers | copper 1-1/2
+* PL-CU2       | 22 11 16 | LF | PLU 1         | 0.3  | 0   | 26   | 0/2 | Water distribution piping, copper type L; 2 in, with fittings and hangers | copper 2
+* PL-CU3       | 22 11 16 | LF | PLU 1         | 0.4  | 0.5 | 50   | 1/3 | Water distribution piping, copper type L; 3 in, with fittings and hangers | copper 3
+* PL-CU4       | 22 11 16 | LF | PLU 1         | 0.5  | 0.8 | 85   | 1/3 | Water distribution piping, copper type L; 4 in, with fittings and hangers | copper 4
+* PL-CI2       | 22 13 16 | LF | PLU 1         | 0.38 | 0   | 17   | 0/2 | Sanitary waste piping, cast iron no-hub; 2 in, with fittings and hangers | no hub 2
+* PL-CI3       | 22 13 16 | LF | PLU 1         | 0.44 | 0   | 23   | 0/2 | Sanitary waste piping, cast iron no-hub; 3 in, with fittings and hangers | no hub 3
+* PL-CI4       | 22 13 16 | LF | PLU 1         | 0.52 | 0   | 30   | 0/2 | Sanitary waste piping, cast iron no-hub; 4 in, with fittings and hangers | no hub 4;cast iron 4
+* PL-CI6       | 22 13 16 | LF | PLU 1         | 0.72 | 0.5 | 52   | 1/3 | Sanitary waste piping, cast iron no-hub; 6 in, with fittings and hangers | no hub 6
+* PL-PVC2      | 22 13 16 | LF | PLU 1         | 0.36 | 0   | 6.5  | 0/1 | Sanitary waste piping, PVC DWV; 2 in, with fittings and hangers | pvc 2
+* PL-PVC3      | 22 13 16 | LF | PLU 1         | 0.42 | 0   | 10   | 0/1 | Sanitary waste piping, PVC DWV; 3 in, with fittings and hangers | pvc 3
+* PL-PVC4      | 22 13 16 | LF | PLU 1         | 0.46 | 0   | 14   | 0/1 | Sanitary waste piping, PVC DWV; 4 in, with fittings and hangers | pvc 4
+* PL-PVC6      | 22 13 16 | LF | PLU 1         | 0.6  | 0   | 30   | 0/2 | Sanitary waste piping, PVC DWV; 6 in, with fittings and hangers | pvc 6
+* PL-GAS2      | 23 11 23 | LF | PLU 1         | 0.42 | 0   | 26   | 0/2 | Fuel gas piping, black steel threaded; 2 in, with fittings and hangers | gas pipe 2
+* PL-CSST      | 23 11 23 | LF | PLU 1         | 0.08 | 0   | 8    | 0/1 | Fuel gas piping, CSST; 1/2 to 3/4 in, with fittings and bonding | csst;flex gas
+* PL-MEDCU     | 22 63 13 | LF | PLU 1         | 0.26 | 0   | 16   | 1/3 | Medical gas piping, copper type L cleaned; 3/4 in, brazed, with fittings | med gas pipe
+* PL-BALL12    | 22 05 23 | EA | PLU 1         | 0.4  | 0   | 38   | 0/1 | Valves, ball; 1/2 to 3/4 in | ball valve small
+* PL-BALL2     | 22 05 23 | EA | PLU 1         | 1.2  | 0   | 190  | 0/2 | Valves, ball; 2 in | ball valve 2
+* PL-BFLY4     | 22 05 23 | EA | PLU 1         | 3    | 0   | 650  | 1/3 | Valves, butterfly; 4 in, grooved or lug | butterfly valve
+* PL-CHECK     | 22 05 23 | EA | PLU 1         | 0.8  | 0   | 130  | 0/2 | Valves, check; 1 to 2 in | check valve
+* PL-PRV       | 22 05 23 | EA | PLU 1         | 3    | 0   | 950  | 1/4 | Valves, pressure reducing; 2 in, with strainer and gauges | prv;pressure reducer
+* PL-BALVLV    | 22 05 23 | EA | PLU 1         | 1    | 0   | 170  | 0/3 | Valves, balancing; 1/2 to 1 in, hot water return | balancing valve;circuit setter
+* PL-GASCOCK   | 23 11 23 | EA | PLU 1         | 0.5  | 0   | 48   | 0/1 | Valves, gas shutoff; 1/2 to 1 in | gas cock
+* PL-HAMMER    | 22 11 19 | EA | PLU 1         | 0.5  | 0   | 48   | 0/1 | Domestic water specialties, water hammer arrester; per fixture group | shock arrester
+* PL-EXPTANK   | 22 11 19 | EA | PLU 1         | 1.5  | 0   | 170  | 0/1 | Domestic water specialties, thermal expansion tank; 2 to 5 gal | expansion tank
+* PL-METER     | 22 11 19 | EA | PLU 1         | 8    | 0   | 1900 | 1/4 | Domestic water specialties, meter assembly; 2 in, valves and bypass, meter by utility | meter setting
+* PL-BFP4      | 22 11 19 | EA | PLU 1         | 10   | 0   | 4800 | 2/5 | Domestic water specialties, backflow preventer; 4 in, reduced pressure | rpz 4
+* PL-PRIMER    | 22 13 19 | EA | PLU 1         | 1.5  | 0   | 150  | 0/2 | Drains, trap primer; with tubing to the drain | trap primer
+* PL-VTR       | 22 13 19 | EA | PLU 1         | 1.2  | 0   | 65   | 0/1 | Roof penetrations, vent through roof; flashing boot or sleeve | roof vent flashing
+* PL-AREADR    | 22 13 19 | EA | PLU 1         | 3.5  | 0   | 420  | 1/3 | Drains, area drain; with grate | area drain
+* PL-FLRSINK   | 22 13 19 | EA | PLU 1         | 4    | 0   | 560  | 1/3 | Drains, floor sink; with grate | floor sink
+* PL-SLEEVE    | 22 05 00 | EA | PLU 1         | 0.5  | 0   | 22   | 0/1 | Pipe sleeves; wall or floor, up to 4 in | sleeve
+* PL-ACCESS    | 22 05 00 | EA | PLU 1         | 1    | 0   | 130  | 0/2 | Access panels; for valves and cleanouts, 12 x 12 in | access door
+* PL-TAGS      | 22 05 53 | EA | PLU 1         | 0.1  | 0   | 6    | 0/1 | Identification, valve tag; per tagged valve, with chart share | valve tag
+* PL-MARKER    | 22 05 53 | EA | PLU 1         | 0.1  | 0   | 9    | 0/1 | Identification, pipe marker; per location | pipe label
+* PL-ISOL      | 22 05 48 | EA | PLU 1         | 1.5  | 0   | 260  | 1/2 | Vibration isolation; set under one pump or heater | isolators
+* PL-WC-WALL   | 22 42 13 | EA | PLU 1         | 4    | 0   | 980  | 1/4 | Commercial fixtures, water closet, wall-hung; flush valve and seat, carrier separate | wall toilet
+* PL-WC-TANK   | 22 41 13 | EA | PLU 1         | 3    | 0   | 380  | 0/2 | Residential fixtures, water closet; tank type, floor-mounted | tank toilet
+* PL-LAV-CTR   | 22 42 16 | EA | PLU 1         | 3    | 0   | 420  | 0/2 | Commercial fixtures, lavatory; countertop, with faucet and trim | vanity sink
+* PL-SINK2     | 22 42 16 | EA | PLU 1         | 5    | 0   | 900  | 1/3 | Commercial fixtures, sink; stainless, two-compartment, with faucet and trim | two bowl sink
+* PL-LAUNDRY   | 22 41 16 | EA | PLU 1         | 3    | 0   | 360  | 0/2 | Residential fixtures, laundry tub; with faucet | utility tub
+* PL-CLINSINK  | 22 42 16 | EA | PLU 1         | 6    | 0   | 2600 | 2/5 | Commercial fixtures, clinical sink; flush valve and bedpan washer | clinical sink
+* PL-WASHFTN   | 22 42 16 | EA | PLU 1         | 12   | 0   | 6800 | 3/6 | Commercial fixtures, wash fountain; 54 in, with trim | wash fountain
+* PL-EYEWASH   | 22 45 00 | EA | PLU 1         | 3    | 0   | 680  | 1/3 | Emergency fixtures, eyewash; wall or pedestal | eyewash
+* PL-EMSHOWER  | 22 45 00 | EA | PLU 1         | 5    | 0   | 1700 | 2/4 | Emergency fixtures, shower and eyewash; combination | safety shower
+* PL-WHE-COMM  | 22 33 00 | EA | PLU .8 ELE .2 | 10   | 0   | 5200 | 2/5 | Water heaters, commercial electric; 80 gal | electric water heater
+* PL-GREASE-HM | 22 13 23 | EA | PLU 1         | 6    | 0   | 1700 | 1/4 | Interceptors, grease, hydromechanical; 20 to 50 gpm, under sink or in floor | grease trap small
+* PL-EJECTOR   | 22 14 29 | EA | PLU .8 ELE .2 | 24   | 150 | 9800 | 4/8 | Sump and ejector pumps, ejector package; duplex, basin and controls | duplex ejector
+* PL-NEUTRAL   | 22 66 00 | EA | PLU 1         | 6    | 0   | 1400 | 2/4 | Acid waste, neutralizing tank; under sink or small central | acid neutralizer
+* PL-GASREG    | 23 11 23 | EA | PLU 1         | 2    | 0   | 280  | 1/3 | Natural gas specialties, pressure regulator; 1 to 2 in, vented | gas regulator
+* PL-GASCONN   | 23 11 23 | EA | PLU 1         | 1    | 0   | 60   | 0/1 | Natural gas specialties, appliance connection; shutoff, flex connector and drip leg | gas hookup
+* PL-MEDZONE   | 22 63 00 | EA | PLU 1         | 4    | 0   | 1500 | 2/4 | Medical gas specialties, zone valve box; two to four gases | zone valve box
+* PL-MEDALARM  | 22 63 00 | EA | PLU .7 ELE .3 | 5    | 0   | 2400 | 2/5 | Medical gas specialties, area alarm panel; with sensors | med gas alarm
+* PL-DEMOFIX   | 22 05 05 | EA | PLU 1         | 1.5  | 0   | 25   | 0/1 | Plumbing demolition, fixture removal; capped and hauled to the bin | remove fixture
+* PL-CAP       | 22 05 05 | EA | PLU 1         | 1    | 0   | 20   | 0/1 | Plumbing demolition, cap existing line; up to 2 in | cap pipe
+* PL-TIEIN     | 22 05 05 | EA | PLU 1         | 4    | 0   | 140  | 0/2 | Connection to existing piping; 2 to 4 in, with shutdown and drain-down | tie in
+* PL-RIGGING   | 22 05 00 | EA | -             | 0    | 1500 | 0   | 0/1 | Rigging; heavy lift by crane or rigger, quote | crane lift
+* PL-TEMPWATER | 01 51 36 | MO | PLU 1         | 4    | 0   | 250  | 0/1 | Temporary water; outlets on each floor, per month | temp water
+* PL-STARTUP   | 22 05 00 | EA | PLU 1         | 4    | 0   | 0    | 0/1 | Start-up and owner instruction; per major piece of equipment | startup;training
+* PL-SHOPDWG   | 22 05 00 | EA | MGR 1         | 16   | 0   | 150  | 0/2 | Shop and coordination drawings; plumbing, per floor | coordination drawings
+* PL-CLOSEOUT  | 22 05 00 | EA | PLU .5 MGR .5 | 8    | 0   | 100  | 0/1 | Closeout; as-built drawings, manuals and warranty | as builts
++ Fixtures | PL-WC-WALL, PL-WC-TANK, PL-LAV-CTR, PL-SINK2, PL-LAUNDRY, PL-CLINSINK, PL-WASHFTN, PL-EYEWASH, PL-EMSHOWER
++ Water piping and heating | PL-WHE-COMM, PL-HAMMER, PL-EXPTANK, PL-METER, PL-BFP4
++ Waste, vent and storm | PL-PRIMER, PL-VTR, PL-AREADR, PL-FLRSINK, PL-GREASE-HM, PL-EJECTOR, PL-NEUTRAL
++ Gas and medical gas | PL-GAS2, PL-CSST, PL-GASCOCK, PL-GASREG, PL-GASCONN, PL-MEDCU, PL-MEDZONE, PL-MEDALARM
+# Pipe by size and material | PL-CU12, PL-CU34, PL-CU1, PL-CU112, PL-CU2, PL-CU3, PL-CU4, PL-CI2, PL-CI3, PL-CI4, PL-CI6, PL-PVC2, PL-PVC3, PL-PVC4, PL-PVC6
+# Valves, devices and identification | PL-BALL12, PL-BALL2, PL-BFLY4, PL-CHECK, PL-PRV, PL-BALVLV, PL-SLEEVE, PL-ACCESS, PL-TAGS, PL-MARKER, PL-ISOL
+# Alterations, rigging and closeout | PL-DEMOFIX, PL-CAP, PL-TIEIN, PL-RIGGING, PL-TEMPWATER, PL-STARTUP, PL-SHOPDWG, PL-CLOSEOUT
+i Valve tags, charts and pipe identification where the specification asks for them
+i Start-up, owner instruction, as-built drawings and the one-year warranty
+x Equipment pads, rock excavation and site restoration
+x Painting of piping unless listed
+x Toilet accessories and fire extinguishers
+x Fire protection (sprinklers, standpipes, fire pumps): priced in the fire protection window
+n Pipe by size already includes its fittings and hangers. Typing any pipe by size replaces the pipe that BidLine works out per fixture.

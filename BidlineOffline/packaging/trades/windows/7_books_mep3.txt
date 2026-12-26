@@ -1,0 +1,59 @@
+// Second group of electrical and mechanical work that had no line: hospitals, laboratories, plants (Dec 25 2026), and transfer
+// switches and boilers by size, because one price per amp or per MBH does not fit small and large units (section 208). The list
+// of kinds came from reading two labor manuals (library notes LU01 to LU18 and ME01 to ME20); no hour or price here is taken from
+// them. Hours are BidLine's own task build-ups and materials are 2026 starter assumptions to replace with quotes. Every quantity
+// is typed: nothing here is added to a bid until a quantity is entered.
+@ 28-security
+* FA-FFPHONE    | 28 46 00 | EA  | ELE 1         | 2.5   | 0    | 260   | 2/5  | Firefighter telephone; station or jack, wired and tested | fire phone jack
++ Fire alarm | FA-FFPHONE
+
+@ 27-communications
+* COM-MASK      | 27 51 00 | SF  | ELE 1         | 0.007 | 0    | 0.95  | 2/6  | Sound masking; speakers, wiring and controller, per SF of floor | sound masking;white noise system
++ Audio, video and paging | COM-MASK
+
+@ 26-electrical
+* EL-ATS100     | 26 36 23 | EA  | ELE 1         | 10    | 0    | 4600  | 10/20 | Transfer switches; automatic, 100 A, set, terminated and tested | ats 100
+* EL-ATS225     | 26 36 23 | EA  | ELE 1         | 15    | 0    | 6200  | 10/22 | Transfer switches; automatic, 225 A, set, terminated and tested | ats 225;ats 200
+* EL-ATS400     | 26 36 23 | EA  | ELE 1         | 20    | 0    | 8200  | 12/24 | Transfer switches; automatic, 400 A, set, terminated and tested | ats 400
+* EL-ATS800     | 26 36 23 | EA  | ELE 1         | 30    | 0    | 12800 | 14/28 | Transfer switches; automatic, 800 A, set, terminated and tested | ats 800
+* EL-BYPASS     | 26 36 00 | EA  | ELE 1         | 40    | 0    | 28000 | 20/36 | Transfer switches; automatic with bypass isolation, 400 A, set, terminated and tested | bypass isolation switch
+* EL-BATTRACK   | 26 33 00 | EA  | ELE .8 LAB .2 | 14    | 0    | 3200  | 6/14 | Battery rack or cabinet; with spill containment, batteries set and strapped, batteries priced apart | battery rack
+* EL-ESS        | 26 33 13 | KWH | ELE .8 OPC .2 | 0.25  | 4    | 620   | 20/50 | Battery energy storage; cabinet set, anchored and connected, per kWh | energy storage;battery storage
++ Equipment, standby power and renewables | EL-ATS100, EL-ATS225, EL-ATS400, EL-ATS800, EL-BYPASS, EL-BATTRACK, EL-ESS
+* EL-CABLEBUS   | 26 25 00 | LF  | ELE 1         | 1.4   | 2    | 330   | 14/26 | Cable bus; with supports, about 1,200 A | cable bus
+* EL-PVCCOAT    | 26 05 33 | LF  | ELE 1         | 0.14  | 0    | 17    | 2/4  | Conduit, PVC coated rigid; about 1 in, with fittings and patching | pvc coated conduit
+* EL-FRPCOND    | 26 05 33 | LF  | ELE 1         | 0.12  | 0    | 13    | 2/5  | Conduit, fiberglass; about 4 in, hung or in a duct bank | fiberglass conduit
+* EL-HAZBOX     | 26 05 33 | EA  | ELE 1         | 2     | 0    | 240   | 2/6  | Boxes, explosion proof; box or device, threaded and sealed | explosion proof box
++ Feeders and raceway | EL-CABLEBUS, EL-PVCCOAT, EL-FRPCOND, EL-HAZBOX
+* EL-CHEMROD    | 26 05 26 | EA  | ELE .6 LAB .4 | 7     | 90   | 1100  | 2/6  | Grounding; electrolytic rod in an augered hole with backfill material | chemical ground rod
++ Service and distribution | EL-CHEMROD
+* LT-HAZ        | 26 55 33 | EA  | ELE 1         | 3     | 0    | 850   | 4/10 | Hazardous location lighting; explosion proof LED fixture, wired | explosion proof light
+* LT-UV         | 26 55 00 | EA  | ELE 1         | 2     | 0    | 950   | 4/8  | Ultraviolet disinfection fixture; upper air or surface, wired | uv fixture
+* LT-STAGE      | 26 55 61 | EA  | ELE 1         | 160   | 900  | 68000 | 12/24 | Stage lighting; dimming rack, connector strips, console and fixtures, small school stage, per system | theatrical lighting
++ Lighting | LT-HAZ, LT-UV, LT-STAGE
+
+@ 23-hvac
+* HV-BOILER200  | 23 52 16 | EA  | PLU 1         | 26    | 40   | 5200  | 6/12 | Boilers, condensing; about 200 MBH, wall hung, set, piped and started, flue priced apart | boiler 200
+* HV-BOILER500  | 23 52 16 | EA  | PLU 1         | 42    | 100  | 13500 | 8/14 | Boilers, condensing; about 500 MBH, set, piped and started, flue priced apart | boiler 500
+* HV-BOILER1000 | 23 52 16 | EA  | PLU 1         | 64    | 250  | 24000 | 8/16 | Boilers, condensing; about 1,000 MBH, set, piped and started, flue priced apart | boiler 1000
+* HV-BOILER2000 | 23 52 16 | EA  | PLU 1         | 90    | 500  | 41000 | 10/18 | Boilers, condensing; about 2,000 MBH, set, piped and started, flue priced apart | boiler 2000
+* HV-BREECH     | 23 51 00 | LF  | SHM 1         | 1     | 3    | 95    | 3/7  | Chimneys and vents; boiler breeching or large flue, about 14 in, double wall, with fittings | breeching;boiler flue
+* HV-STEAM      | 23 22 13 | LF  | PLU 1         | 0.4   | 0    | 26    | 1/2  | Steam and condensate piping; about 2 in, black steel, insulation priced apart | steam pipe
+* HV-STEAMTRAP  | 23 22 16 | EA  | PLU 1         | 3     | 0    | 420   | 1/3  | Steam trap; with strainer, unions and valves | steam trap
+* HV-HTX        | 23 57 00 | EA  | PLU 1         | 18    | 80   | 7800  | 6/14 | Heat exchanger; plate or shell and tube, about 500 MBH, set and piped | plate heat exchanger
+* HV-UGPIPE     | 23 21 13 | LF  | PLU .8 LAB .2 | 0.6   | 4    | 95    | 6/12 | Hydronic piping, underground; pre-insulated, about 4 in, trench priced apart | preinsulated pipe
+* HV-CHILLWC    | 23 64 16 | TON | PLU .6 ELE .2 OPC .2 | 1.2 | 15 | 560 | 20/36 | Water cooled chiller; about 200 to 500 tons, set and piped, tower priced apart, per ton | centrifugal chiller
++ Heating and cooling plant | HV-BOILER200, HV-BOILER500, HV-BOILER1000, HV-BOILER2000, HV-BREECH, HV-STEAM, HV-STEAMTRAP, HV-HTX, HV-UGPIPE, HV-CHILLWC
+* HV-VANEAX     | 23 34 13 | EA  | SHM 1         | 30    | 200  | 14500 | 10/18 | Fans, vane axial; about 20,000 CFM, with inlet and outlet pieces | vane axial fan
+* HV-CYCLONE    | 23 35 16 | EA  | SHM .8 LAB .2 | 30    | 250  | 9500  | 8/16 | Dust collection; cyclone, about 4,000 CFM, with support and drum | cyclone collector
+* HV-BAGHOUSE   | 23 35 16 | EA  | SHM .8 LAB .2 | 60    | 500  | 26000 | 12/22 | Dust collection; bag filter collector, about 6,000 CFM, with hopper, support and fan | baghouse
+* HV-SCRUBBER   | 23 35 16 | EA  | SHM .6 PLU .4 | 70    | 600  | 42000 | 14/26 | Fume scrubber; wet, about 5,000 CFM, with recirculation piping | wet scrubber
+* HV-HEATWHL    | 23 72 00 | EA  | SHM .8 ELE .2 | 28    | 200  | 14000 | 10/18 | Energy recovery section; heat wheel or plate exchanger in an air unit, about 5,000 CFM | heat wheel
++ Air equipment | HV-VANEAX, HV-CYCLONE, HV-BAGHOUSE, HV-SCRUBBER, HV-HEATWHL
+* HV-DUCT-FRP   | 23 31 16 | SF  | SHM 1         | 0.2   | 0.1  | 22    | 4/8  | Nonmetal ductwork; fiberglass reinforced or PVC, for corrosive exhaust, per SF of duct surface | frp duct;pvc duct
+* HV-DUCT-BLK   | 23 31 13 | LB  | SHM 1         | 0.08  | 0.05 | 2.2   | 3/6  | Metal ductwork, black steel; heavy gauge, welded or flanged | black iron duct
++ Duct by type and size | HV-DUCT-FRP, HV-DUCT-BLK
+
+@ 34-transportation
+* SIGNAL-LOOP   | 34 41 13 | EA  | ELE .6 LAB .4 | 7     | 90   | 260   | 1/3  | Traffic loop detector; sawcut, wire and sealant, one loop with lead-in | loop detector
++ Signs, signals and markings | SIGNAL-LOOP

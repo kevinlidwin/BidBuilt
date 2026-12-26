@@ -1,0 +1,344 @@
+{
+ "about": "How finished plan sets are laid out, measured by drawlearn.py. Numbers only: no drawing, detail or text from any set is stored here.",
+ "rooms_about": "rooms: BidLine's own starting sizes, SF. rooms_collection: middle sizes from ResPlan (17,000 apartment plans, github.com/m-agour/ResPlan; its files disagree on CC BY 4.0 or CC BY-NC-SA 4.0, so treat these three numbers as noncommercial). Delete rooms_collection to remove them.",
+ "rooms": {
+  "living": 300,
+  "kitchen": 235,
+  "bed1": 195,
+  "bed": 132,
+  "bath": 52,
+  "laundry": 60,
+  "den": 125,
+  "office": 125,
+  "conference": 220,
+  "reception": 200,
+  "breakroom": 190
+ },
+ "rooms_collection": {
+  "bed1": 221,
+  "bed": 192,
+  "bath": 52
+ },
+ "sets": [
+  {
+   "name": "Grayhill Apartments modernization",
+   "sheets": 30,
+   "size": [
+    42.0,
+    30.0
+   ],
+   "strip": 4.03,
+   "note_pt": 9.4,
+   "head_pt": 13.4,
+   "number_pt": 37.591,
+   "caps": 0.901,
+   "dims_spaced": 0.0,
+   "lines": {
+    "0.2": 0.72,
+    "0.5": 0.72,
+    "0.8": 0.72,
+    "0.95": 0.72
+   },
+   "scales": {
+    "plan": {
+     "1/8\" = 1'-0\"": 19
+    },
+    "site": {
+     "1\" = 20'": 1
+    },
+    "roof": {
+     "1/8\" = 1'-0\"": 1
+    },
+    "ceiling": {
+     "1/8\" = 1'-0\"": 2
+    }
+   },
+   "order": [
+    "cover",
+    "code",
+    "schedule",
+    "site",
+    "demo",
+    "plan",
+    "ceiling",
+    "finish"
+   ],
+   "prefixes": {
+    "G": 10,
+    "A": 10,
+    "D": 9,
+    "C": 1
+   },
+   "dash": 0.0,
+   "subjects": {
+    "do_not_scale": 0.033,
+    "field_verify": 0.133,
+    "codes": 0.2,
+    "permits": 0.067,
+    "discrepancy": 0.2,
+    "dim_basis": 0.033,
+    "blocking": 0.167,
+    "patch": 0.167,
+    "protect": 0.333,
+    "clean": 0.033,
+    "coordinate": 0.567,
+    "firestop": 0.167,
+    "smoke_alarm": 0.367,
+    "safety_glass": 0.067,
+    "insulation": 0.533,
+    "egress_window": 0.2,
+    "submittals": 0.067,
+    "hazard": 0.1,
+    "accessible": 0.3,
+    "exit_signs": 0.5,
+    "door_clear": 0.1,
+    "warranty": 0.033,
+    "schedule": 0.1
+   },
+   "rooms": {}
+  },
+  {
+   "name": "Starbucks cafe refresh",
+   "sheets": 14,
+   "size": [
+    42.0,
+    30.0
+   ],
+   "strip": 4.0,
+   "note_pt": 9.6,
+   "head_pt": 12.6,
+   "number_pt": 69.016,
+   "caps": 0.735,
+   "dims_spaced": 0.789,
+   "lines": {
+    "0.2": 0.36,
+    "0.5": 0.48,
+    "0.8": 0.72,
+    "0.95": 0.96
+   },
+   "scales": {
+    "plan": {
+     "1/4\" = 1'-0\"": 3,
+     "3/4\" = 1'-0\"": 2
+    },
+    "ceiling": {
+     "1/4\" = 1'-0\"": 2,
+     "1:46": 1,
+     "3/8\" = 1'-0\"": 1
+    },
+    "detail": {
+     "1/4\" = 1'-0\"": 2
+    },
+    "elevation": {
+     "3/4\" = 1'-0\"": 15
+    }
+   },
+   "order": [
+    "code",
+    "demo",
+    "ceiling",
+    "detail",
+    "schedule",
+    "elevation"
+   ],
+   "prefixes": {
+    "A": 11,
+    "G": 2,
+    "AD": 1
+   },
+   "dash": 0.0,
+   "subjects": {
+    "field_verify": 0.357,
+    "codes": 0.357,
+    "discrepancy": 0.143,
+    "dim_basis": 0.071,
+    "blocking": 0.5,
+    "patch": 0.143,
+    "protect": 1.0,
+    "manufacturer": 0.143,
+    "coordinate": 0.071,
+    "firestop": 0.071,
+    "smoke_alarm": 0.071,
+    "safety_glass": 0.071,
+    "insulation": 0.071,
+    "egress_window": 0.071,
+    "submittals": 0.143,
+    "hazard": 0.071,
+    "accessible": 0.143,
+    "exit_signs": 0.071,
+    "door_clear": 0.071,
+    "schedule": 0.071
+   },
+   "rooms": {}
+  },
+  {
+   "name": "Princeton High School renovations",
+   "sheets": 14,
+   "size": [
+    48.0,
+    36.0
+   ],
+   "strip": 4.26,
+   "note_pt": 10.6,
+   "head_pt": 20.05,
+   "number_pt": 70.8,
+   "caps": 0.89,
+   "dims_spaced": 0.023,
+   "lines": {
+    "0.2": 0.48,
+    "0.5": 0.72,
+    "0.8": 1.08,
+    "0.95": 1.08
+   },
+   "scales": {
+    "detail": {
+     "1/2\" = 1'-0\"": 12,
+     "1/4\" = 1'-0\"": 1,
+     "3/4\" = 1'-0\"": 1
+    },
+    "ceiling": {
+     "3/4\" = 1'-0\"": 1,
+     "1/4\" = 1'-0\"": 1
+    },
+    "plan": {
+     "1/8\" = 1'-0\"": 2,
+     "1/4\" = 1'-0\"": 2,
+     "1/16\" = 1'-0\"": 1
+    },
+    "section": {
+     "3/4\" = 1'-0\"": 6
+    },
+    "foundation": {
+     "1/2\" = 1'-0\"": 2
+    },
+    "elevation": {
+     "1/2\" = 1'-0\"": 2
+    }
+   },
+   "order": [
+    "cover",
+    "code",
+    "demo",
+    "plan",
+    "ceiling"
+   ],
+   "prefixes": {
+    "A": 10,
+    "G": 3,
+    "P": 1
+   },
+   "dash": 0.0,
+   "subjects": {
+    "do_not_scale": 0.143,
+    "field_verify": 0.643,
+    "codes": 0.357,
+    "permits": 0.214,
+    "discrepancy": 0.286,
+    "blocking": 0.071,
+    "patch": 0.357,
+    "protect": 0.571,
+    "manufacturer": 0.143,
+    "coordinate": 0.5,
+    "firestop": 0.286,
+    "safety_glass": 0.143,
+    "moisture_gyp": 0.071,
+    "insulation": 0.429,
+    "gfci": 0.071,
+    "submittals": 0.143,
+    "hazard": 0.143,
+    "accessible": 0.429,
+    "door_clear": 0.286,
+    "warranty": 0.143,
+    "schedule": 0.071
+   },
+   "rooms": {}
+  },
+  {
+   "name": "JCPenney 0355, Sephora shop",
+   "sheets": 11,
+   "size": [
+    36.0,
+    24.0
+   ],
+   "strip": 2.55,
+   "note_pt": 12.4,
+   "head_pt": 18.7,
+   "number_pt": 50.115,
+   "caps": 0.701,
+   "dims_spaced": 0.0,
+   "lines": {
+    "0.2": 0.42,
+    "0.5": 0.54,
+    "0.8": 0.54,
+    "0.95": 0.54
+   },
+   "scales": {},
+   "order": [
+    "cover",
+    "plan",
+    "detail"
+   ],
+   "prefixes": {
+    "A": 5,
+    "I": 4
+   },
+   "dash": 0.0,
+   "subjects": {
+    "permits": 0.455
+   },
+   "rooms": {}
+  },
+  {
+   "name": "Franklin fire station rooftop units",
+   "sheets": 7,
+   "size": [
+    42.0,
+    30.0
+   ],
+   "strip": 3.0,
+   "note_pt": 11.0,
+   "head_pt": 19.9,
+   "number_pt": 32.009,
+   "caps": 0.985,
+   "dims_spaced": 0.737,
+   "lines": {
+    "0.2": 0.3,
+    "0.5": 0.3,
+    "0.8": 0.48,
+    "0.95": 1.44
+   },
+   "scales": {
+    "roof": {
+     "1/4\" = 1'-0\"": 10
+    }
+   },
+   "order": [
+    "roof"
+   ],
+   "prefixes": {
+    "E": 2,
+    "C": 1,
+    "M": 1
+   },
+   "dash": 0.0,
+   "subjects": {
+    "field_verify": 0.286,
+    "codes": 0.429,
+    "patch": 0.143,
+    "protect": 0.714,
+    "clean": 0.143,
+    "manufacturer": 0.286,
+    "coordinate": 0.571,
+    "firestop": 0.143,
+    "smoke_alarm": 0.143,
+    "insulation": 0.143,
+    "gfci": 0.429,
+    "hazard": 0.143,
+    "accessible": 0.143,
+    "warranty": 0.286,
+    "schedule": 0.143
+   },
+   "rooms": {}
+  }
+ ]
+}

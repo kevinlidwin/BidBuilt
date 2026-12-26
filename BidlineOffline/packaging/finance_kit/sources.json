@@ -1,0 +1,122 @@
+{
+  "page_basis": "PDF viewer, one-based including covers. Intervals include endpoints.",
+  "sources": {
+    "B01": {
+      "title": "Roger Staiger, Foundations of Real Estate Financial Modelling, 3rd ed., 2024",
+      "pages": 563,
+      "sha256": "ff9e3e3ea74685c816cd2ee8b854fc2ad318f692c58d7e175eef3070057b95fb",
+      "status": "selected_passages",
+      "note": "Rent roll, development timing, investor distributions, simulation",
+      "permitted_for_note_retrieval": true
+    },
+    "B02": {
+      "title": "Charles Long, Finance for Real Estate Development, ULI, 2011",
+      "pages": 427,
+      "sha256": "ddabce4c2ab8db8b67f17c920a0af639d4d3dba359bdd3c3a4219011ff4aa89a",
+      "status": "selected_passages",
+      "note": "Supportable cost, land, predevelopment, governance, entitlement",
+      "permitted_for_note_retrieval": true
+    },
+    "B03": {
+      "title": "File labeled Steven Peterson, Construction Accounting and Financial Management",
+      "pages": 812,
+      "sha256": "7ade6701145719061394e37489bb2f6c011bb8f4525e2d691219bc50c980fcb5",
+      "status": "exclude",
+      "note": "Exclude. 809 blank pages. Pages 1 and 205 contain promotions. Page 204 is a different accounting title. No usable Peterson chapter.",
+      "permitted_for_note_retrieval": false,
+      "body_page_intervals": []
+    },
+    "B04": {
+      "title": "David Geltner, Norman Miller, Jim Clayton and Piet Eichholtz, Commercial Real Estate Analysis & Investments, 2nd ed.",
+      "pages": 881,
+      "sha256": "26dad6f7d2d64d3a3836bd914a45b45ff71eb4be6d6c04c17e0e81faf70aade9",
+      "status": "different_title_edition",
+      "note": "This title and edition differ from the requested title. Use the attached edition for markets, DCF, underwriting and land options.",
+      "permitted_for_note_retrieval": true
+    },
+    "B05": {
+      "title": "Chris Hendrickson with Tung Au, Project Management for Construction, compiled chapter pages",
+      "pages": 683,
+      "sha256": "2fe0c72cc95df40238ae8c80c079464504d5c8ce5c7d435ec02b7efb8ace6b50",
+      "status": "selected_passages",
+      "note": "Methods for estimates, cash flows, contracting and control. Chapters 13–14 appear near the front.",
+      "permitted_for_note_retrieval": true
+    },
+    "B06": {
+      "title": "Nathan S. Collier, Courtland A. Collier and Don A. Halperin, Construction Funding, 4th ed., 2008",
+      "pages": 538,
+      "sha256": "61e15ec8dfa6ae7f07685fce19bcf6a0d1d7987e40a358ac09afa1159a01d7f0",
+      "status": "selected_passages",
+      "note": "Appraisal, loan process, illustrative agreements, JV negotiation and draws",
+      "permitted_for_note_retrieval": true
+    },
+    "B07": {
+      "title": "William B. Brueggeman and Jeffrey D. Fisher, Real Estate Finance and Investments, 17th ed.",
+      "pages": 34,
+      "sha256": "dd09d6447c71c8d797eb86fba6eabdb83cd878bc52a92ff1afb900892ff4810c",
+      "status": "partial",
+      "note": "Partial. Useful body on pp. 13–33 covers property interests and part of Chapter 2. Later headings in the contents do not constitute chapter text.",
+      "permitted_for_note_retrieval": true,
+      "body_page_intervals": [
+        [
+          13,
+          33
+        ]
+      ]
+    },
+    "B08": {
+      "title": "Tim Havard, Financial Feasibility Studies for Property Development, 2014",
+      "pages": 292,
+      "sha256": "8d6d2bf6e20e8b0614b2cfb5f7ca653ba66c72a6e87482da6ba9ba176bf83848",
+      "status": "selected_passages",
+      "note": "Development constraints, residual and discounted appraisals, sensitivity, spreadsheet design. Scanned text has recognition errors.",
+      "permitted_for_note_retrieval": true
+    },
+    "B09": {
+      "title": "Richard B. Peiser, David Hamilton and contributors, Professional Real Estate Development, ULI, 4th ed., 2023",
+      "pages": 861,
+      "sha256": "760a9d114c615e052648d9718c7f47b82a66f779ccbeba937837d3af453a315f",
+      "status": "selected_passages",
+      "note": "Land, multifamily, office, industrial and retail decisions",
+      "permitted_for_note_retrieval": true
+    },
+    "B10": {
+      "title": "Mike E. Miles, Laurence M. Netherton and Adrienne Schmitz, Real Estate Development, 5th ed., 2015",
+      "pages": 802,
+      "sha256": "5514fd2b036cc4f6411069f1cef30f7dd269bc879771e4f906c99043bbfe8fb2",
+      "status": "selected_passages",
+      "note": "Development stages, feasibility, commitments, execution, operations",
+      "permitted_for_note_retrieval": true
+    },
+    "B11": {
+      "title": "Anthony Higham, Carl Bridge and Peter Farrell, Project Finance for Construction, 2017",
+      "pages": 414,
+      "sha256": "6e4e62e219cdaffbe36b1f2fb2c16f05e81cf77596367558a69d075f9a6ed5f7",
+      "status": "selected_passages",
+      "note": "Tender build-up, interim valuations, closeout, company accounts and liquidity. UK context.",
+      "permitted_for_note_retrieval": true
+    },
+    "B12": {
+      "title": "Edward Bodmer, Corporate and Project Finance Modeling, copyright 2015",
+      "pages": 627,
+      "sha256": "98a3bfb94a5ab2f0ee0b65eff423fe861118f821fc20ecd32add59362cb44763",
+      "status": "selected_passages",
+      "note": "Timelines, risk, debt sizing, reserves, covenants and refinancing",
+      "permitted_for_note_retrieval": true
+    },
+    "A13": {
+      "title": "Reading list teaching an AI to read construction plans and estimate",
+      "pages": 11,
+      "sha256": "8929cc7ea4668358a95b21e2337485f974ba90a61a28acd830261318079ef6cb",
+      "status": "supplemental",
+      "note": "Additional user material. Pages 10–11 inform drawing-to-estimate traceability. It is a reading list.",
+      "permitted_for_note_retrieval": true
+    }
+  },
+  "external_checks": [
+    "https://www.pearson.com/en-us/subject-catalog/p/construction-accounting-and-financial-management/P200000001686?view=educator",
+    "https://www.cmu.edu/cee/projects/PMbook/07_Financing_of_Constructed_Facilities.html",
+    "https://www.cmu.edu/cee/projects/PMbook/12_Cost_Control%2C_Monitoring%2C_and_Accounting.html",
+    "https://occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf"
+  ]
+}

@@ -1,0 +1,61 @@
+// Items from the building systems round of Dec 25 2026: free federal criteria for heating and cooling, electrical, lighting, plumbing,
+// fire protection and roofing (BidLine's library notes HV01 to HV15, EL01 to EL13, LT01 to LT08, PF01 to PF10). The notes give kinds
+// of work, not hours or prices: hours are BidLine's own task build-ups and materials are 2026 starter assumptions to replace with
+// quotes. Public prices were found for a few only (change list section 246). Every quantity is typed.
+@ 23-hvac
+// HV04 to HV06, HV10 to HV13, HV15
+* HV-TAILHOSE     | 23 35 16 | EA  | SHM .7 ELE .3 | 14    | 60   | 3200 | 4/8  | Vehicle exhaust; repair shop hose on a spring reel, 25 ft, with damper and short duct to the fan main | tailpipe exhaust;vehicle exhaust reel
+* HV-EXPFAN       | 23 34 16 | EA  | SHM .7 ELE .3 | 14    | 80   | 5200 | 8/14 | Fans, exhaust fan; spark-resistant with explosion-proof motor, about 2,000 CFM | explosion proof fan;non-sparking fan
+* HV-GASDET       | 23 09 23 | EA  | ELE 1         | 8     | 0    | 1350 | 3/6  | Garage gas sensors; carbon monoxide and nitrogen dioxide pair, wired to the fan panel | co detector;garage gas detection
+* HV-HOODCTRL     | 23 38 13 | EA  | ELE .7 SHM .3 | 28    | 0    | 9500 | 6/10 | Kitchen hood demand control; sensors, panel and fan drives, per hood system | demand control kitchen ventilation
+* HV-REFDET       | 23 09 23 | EA  | ELE .8 PLU .2 | 7     | 0    | 1250 | 3/6  | Refrigerant leak detector; one room, wired to an alarm or a shutoff | refrigerant monitor
+* HV-GEOTEST      | 23 81 40 | EA  | -             | 0     | 0    | 33000| 3/6  | Ground loop field; one test well about 500 ft deep, with 48 hour heat test and report | thermal conductivity test
+* HV-GEOMANIF     | 23 81 40 | EA  | PLU .8 OPE .2 | 40    | 350  | 9000 | 6/12 | Ground loop field; manifold for about ten circuits, with shutoff and balancing valves | geothermal header;geothermal vault
+* HV-GEOFLUSH     | 23 81 40 | EA  | PLU 1         | 3     | 60   | 45   | 0/1  | Ground loop field; one circuit flushed, purged, tested and charged | loop flushing
+* HV-COILCOAT     | 23 05 00 | EA  | -             | 0     | 0    | 1900 | 3/6  | Corrosion coating; shop-dipped coil or outdoor unit for salt air, about 10 tons, added to the unit's price | coil coating;salt air coating
+* HV-FEEDSET      | 23 22 23 | EA  | PLU .8 ELE .2 | 24    | 60   | 9800 | 6/12 | Boiler feed or condensate set; tank with two pumps and controls | boiler feed pump;condensate pump set
+* HV-PIPELOOP     | 23 05 16 | EA  | PLU 1         | 12    | 40   | 520  | 1/3  | Pipe expansion loop or joint; 2 to 3 in, with guides and anchors | expansion loop;expansion joint pipe
+* HV-TESTPORT     | 23 05 19 | EA  | PLU 1         | 0.6   | 0    | 22   | 0/1  | Pressure and temperature test port; in a pipe or at a coil | pete's plug;p/t plug
+* HV-SIDESTREAM   | 23 25 00 | EA  | PLU .8 ELE .2 | 16    | 40   | 6200 | 5/9  | Side stream filter; hydronic or tower loop, with pump, piped and wired | side stream filtration
++ Air equipment | HV-TAILHOSE, HV-EXPFAN
++ Controls, balancing and startup | HV-GASDET, HV-HOODCTRL, HV-REFDET, HV-TESTPORT
++ Split, heat pump and residential | HV-GEOTEST, HV-GEOMANIF, HV-GEOFLUSH, HV-COILCOAT
++ Heating and cooling plant | HV-FEEDSET, HV-PIPELOOP, HV-SIDESTREAM
+
+@ 01-general
+// HV15
+* GEN-TEMPDRY     | 01 51 00 | WK  | LAB 1         | 4     | 1500 | 450  | 0/1 | Temporary drying or cooling; closed building, per week for about 10,000 SF | temporary dehumidifier;temporary air conditioning
++ Site setup and temporary facilities | GEN-TEMPDRY
+
+@ 26-electrical
+// EL02 to EL04, EL09, EL13
+* EL-STUDY        | 26 05 73 | EA  | ELE 1         | 8     | 0    | 7500 | 4/8 | Power system study; fault, breaker coordination and arc flash, with labels, by an engineer, small to mid-size building | coordination study;short circuit study
+* EL-ARCRED       | 26 24 13 | EA  | ELE 1         | 4     | 0    | 2400 | 8/20| Arc energy reduction; switch and trip setting on a breaker of 1,200 A or more, added to the gear's price | maintenance switch;arc reduction
+* EL-SPARECOND    | 26 05 33 | EA  | ELE 1         | 1.1   | 0    | 16   | 0/1 | Spare conduit; empty 3/4 in from a panel in a wall to above the ceiling, capped and tagged | spare conduit
+* EL-SOFTSTART    | 26 29 13 | EA  | ELE 1         | 9     | 0    | 2100 | 4/8 | Motor starter, soft start; about 25 HP at 480 V, set and wired | soft starter
+* EL-FURNFEED     | 26 27 26 | EA  | ELE 1         | 2.2   | 0    | 65   | 0/2 | Furniture power feed; from a wall or floor box to the furniture's own wiring | furniture feed;cubicle whip
++ Service and distribution | EL-STUDY, EL-ARCRED
++ Feeders and raceway | EL-SPARECOND
++ Equipment, standby power and renewables | EL-SOFTSTART
++ Devices | EL-FURNFEED
+// LT02, LT03, LT05 (LT07 is the existing LT-UV)
+* LT-NODE         | 26 56 00 | EA  | ELE 1         | 0.7   | 25   | 190  | 3/6 | Site lighting; wireless control node on a pole light, set and entered in the system | street light controller;lighting node
+* LT-SHIELD       | 26 56 00 | EA  | ELE 1         | 0.6   | 25   | 65   | 2/4 | Site lighting; house-side shield on a pole light, set from a lift | glare shield;house side shield
+* LT-TUNE         | 26 09 23 | EA  | ELE 1         | 2     | 0    | 0    | 0/0 | Lighting controls; one room set up, named and tuned, with a return visit after move-in | lighting control commissioning
++ Lighting | LT-NODE, LT-SHIELD, LT-TUNE
+n A power system study: whose engineer does it, and when the gear settings are needed.
+
+@ 22-plumbing
+// PF04
+* PL-WATERSAMPLE  | 22 05 00 | EA  | PLU 1         | 1     | 0    | 140  | 0/1 | Water sample; for bacteria, taken at the end of the job and tested by a laboratory | bacteria test;water quality test
++ Connections, tests and permit | PL-WATERSAMPLE
+
+@ 21-fire
+// PF06
+* FP-FOAMOUT      | 21 05 00 | EA  | PLU 1         | 24    | 200  | 6500 | 2/5 | Special systems; old foam drained, tank and pipe rinsed three times, foam sent to a licensed site, about 200 gallons | foam removal;pfas foam disposal
++ Special systems | FP-FOAMOUT
+
+@ 07-roofing
+// PF09
+* RF-PHENOLOUT    | 07 05 00 | SF  | ROF 1         | 0.035 | 0.2  | 0.55 | 0/1 | Roof tear-off adder; phenolic insulation taken off, rusted steel deck cleaned and coated | phenolic insulation removal
++ Tear-off and repair | RF-PHENOLOUT

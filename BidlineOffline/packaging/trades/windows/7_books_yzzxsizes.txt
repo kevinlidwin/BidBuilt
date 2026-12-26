@@ -1,0 +1,43 @@
+// Items from the round of Dec 26 2026 that compared the windows with a public police station estimate (section 311): sizes of
+// machines and doors a single line could not price well, and the parts of an animal shelter. Hours are BidLine's own task
+// build-ups, materials 2026 starter assumptions to replace with quotes. Every quantity is typed.
+@ 26-electrical
+* EL-GEN50        | 26 32 13 | EA | ELE .75 IRS .25 | 36  | 350  | 34000  | 20/36 | Generators, diesel with outdoor housing and base tank; 50 kW, set, wired and tested, pad and transfer switch apart | 50 kw generator
+* EL-GEN100       | 26 32 13 | EA | ELE .75 IRS .25 | 46  | 500  | 52000  | 24/44 | Generators, diesel with outdoor housing and base tank; 100 kW, set, wired and tested, pad and transfer switch apart | 100 kw generator
+* EL-GEN150       | 26 32 13 | EA | ELE .75 IRS .25 | 56  | 700  | 68000  | 26/48 | Generators, diesel with outdoor housing and base tank; 150 kW, set, wired and tested, pad and transfer switch apart | 150 kw generator
+* EL-GEN250       | 26 32 13 | EA | ELE .75 IRS .25 | 72  | 1100 | 98000  | 30/54 | Generators, diesel with outdoor housing and base tank; 250 kW, set, wired and tested, pad and transfer switch apart | 250 kw generator
+* EL-GEN400       | 26 32 13 | EA | ELE .75 IRS .25 | 96  | 1600 | 140000 | 34/60 | Generators, diesel with outdoor housing and base tank; 400 kW, set, wired and tested, pad and transfer switch apart | 400 kw generator
+# Generators by size | EL-GEN50, EL-GEN100, EL-GEN150, EL-GEN250, EL-GEN400
+n Generators by size replace the per kW line for the same machine: use one or the other.
+
+@ 08-openings
+* DOOR-SECT14     | 08 36 13 | EA | CAR 1        | 30   | 220 | 10500 | 6/12 | Overhead door, sectional; insulated, high lift, about 14 x 14 ft | truck bay door
+* DOOR-SECT16     | 08 36 13 | EA | CAR 1        | 38   | 300 | 14500 | 6/12 | Overhead door, sectional; insulated, high lift, about 16 x 16 ft | large truck bay door
+* DOOR-GUILLOTINE | 08 34 00 | EA | CAR 1        | 4    | 0   | 620  | 4/8  | Animal room doors; small sliding door between an inside and an outside run, with cable and pulley | kennel guillotine door
++ Overhead and specialty doors | DOOR-SECT14, DOOR-SECT16, DOOR-GUILLOTINE
+
+@ 23-hvac
+* HV-DOAS         | 23 74 33 | CFM | SHM .6 PLU .2 ELE .2 | 0.02 | 0.4 | 19 | 14/26 | Fresh air unit with heat recovery, heating and cooling; per CFM, set and started | dedicated outdoor air unit;doas
+* HV-DEHUMCOM     | 23 84 16 | EA | SHM .5 PLU .3 ELE .2 | 18 | 100 | 11500 | 6/14 | Dehumidifiers; commercial, ducted, for a locker, evidence or storage room | commercial dehumidifier
++ Air equipment | HV-DOAS, HV-DEHUMCOM
+* HV-EXPTANK35    | 23 21 16 | EA | PLU 1        | 7    | 40  | 3000 | 3/6 | Hydronic specialties, expansion tank; bladder type, about 35 gal, floor set | large expansion tank
+* HV-BUFFER       | 23 21 16 | EA | PLU 1        | 9    | 60  | 2300 | 3/7 | Hydronic specialties; buffer tank, about 150 gal, insulated, piped | buffer tank
++ Heating and cooling plant | HV-EXPTANK35, HV-BUFFER
+
+@ 22-plumbing
+* PL-DOGWASH      | 22 42 00 | EA | PLU 1        | 14   | 0   | 3400 | 3/8 | Animal care fixtures; raised steel wash tub with ramp, sprayer and hair trap | dog wash;grooming tub
+* PL-HOSEREELWALL | 22 42 00 | EA | PLU 1        | 5    | 0   | 1100 | 2/6 | Animal care fixtures; wall hose reel with mixing valve and cleaner injector for washing down runs | wash down station
++ Fixtures | PL-DOGWASH, PL-HOSEREELWALL
+
+@ 11-equipment
+* KEN-RUN         | 11 97 00 | EA | CAR .7 LAB .3 | 5   | 0   | 2300 | 6/14 | Animal shelter; dog run, solid side panel, front with gate and latch, about 4 x 6 ft, floor apart | kennel run;kennel panel
+* KEN-CATBANK     | 11 97 00 | EA | CAR .7 LAB .3 | 6   | 0   | 5200 | 6/14 | Animal shelter; bank of six cat cages with litter side, on a base | cat condo
+* KEN-CAGESTEEL   | 11 97 00 | EA | CAR .7 LAB .3 | 6   | 0   | 5600 | 6/14 | Animal shelter; bank of six stainless cages for a treatment room | veterinary cage bank
+* KEN-EXAM        | 11 97 00 | EA | CAR .7 LAB .3 | 3   | 0   | 1900 | 3/8 | Animal shelter; examination table, wall hung or fixed base | exam table
+* KEN-BOWL        | 11 97 00 | EA | CAR 1        | 0.5  | 0   | 95   | 2/6 | Animal shelter; swing-out bowl holder in a gate | food bowl holder
+* KEN-COOLER      | 11 97 00 | EA | CAR .6 ELE .4 | 14 | 0   | 9500 | 6/14 | Animal shelter; small walk-in freezer for remains, about 6 x 6 ft, wired | morgue cooler
+# Animal shelter | KEN-RUN, KEN-CATBANK, KEN-CAGESTEEL, KEN-EXAM, KEN-BOWL, KEN-COOLER
+
+@ 32-fence
+* KEN-YARD        | 32 31 13 | EA | LAB .7 CAR .3 | 14 | 40  | 1700 | 2/6 | Chain link accessories; outside dog run, 6 x 20 ft, three sides, top cover and gate | outdoor kennel
++ Chain link and security | KEN-YARD

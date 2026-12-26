@@ -1,0 +1,84 @@
+// Items from the utility and fence round of Dec 25 2026: free federal criteria for pavement recycling, dust control, water, wastewater,
+// buried heating lines and fences (BidLine's library notes RQ, DU, WA, WW, XM and FE). The notes give kinds of work, not hours or
+// prices: hours are BidLine's own task build-ups and materials are 2026 starter assumptions to replace with quotes. Some were set
+// beside public unit prices (change list section 262). Every quantity is typed.
+@ 32-paving
+// RQ03, RQ06 to RQ08, RQ11 to RQ13
+* PAVE-CIR        | 32 01 16 | SY  | OPE .7 LAB .3 | 0.012 | 1.8  | 3.1  | 0/2 | Pavement recycling; cold in place, 3 in, milled, mixed with emulsion, laid and rolled, top layer apart | cold in-place recycling
+* PAVE-HIR        | 32 01 16 | SY  | OPE .7 LAB .3 | 0.02  | 3.6  | 1.3  | 0/2 | Pavement recycling; hot in place, 1 to 2 in, heated, loosened and relaid | hot in-place recycling
+* PAVE-RECYCMOB   | 01 71 13 | EA  | OPE .5 TMS .5 | 60    | 13000| 0    | 0/2 | Mobilization, paving; recycling train or reclaimer moved in and out | recycling mobilization
+* PAVE-MILLHAUL   | 32 01 16 | TON | TMS .8 OPE .2 | 0.06  | 5    | 0    | 0/0 | Pavement recycling; millings loaded and hauled away or to the owner's pile | haul millings
+* PAVE-CRACKSEAT  | 32 01 26 | SY  | OPE .7 LAB .3 | 0.007 | 0.8  | 0    | 0/1 | Pavement recycling; old concrete slab cracked short and seated with a heavy roller | crack and seat
+* PAVE-RUBBLE     | 32 01 26 | SY  | OPE .7 LAB .3 | 0.009 | 1.3  | 0    | 0/1 | Pavement recycling; old concrete slab broken to stone in place and rolled | rubblizing
+# Pavement recycling | PAVE-CIR, PAVE-HIR, PAVE-RECYCMOB, PAVE-MILLHAUL, PAVE-CRACKSEAT, PAVE-RUBBLE
+
+@ 31-earthwork
+// RQ14, RQ15
+* CONC-CRUSHSITE  | 02 41 13 | TON | OPE .6 LAB .4 | 0.06  | 7    | 0    | 0/1 | Concrete crushed on site; for base, steel taken out, demolition apart | crush concrete on site
+* CONC-CRUSHMOB   | 01 71 13 | EA  | OPE .5 TMS .5 | 32    | 6500 | 0    | 0/2 | Mobilization, earthwork; crusher moved in, set up and taken away | crusher mobilization
++ Haul and disposal | CONC-CRUSHSITE, CONC-CRUSHMOB
+
+@ 31-erosion
+// DU02 to DU05, DU08
+* DUST-BINDER     | 31 25 00 | SY  | TMS .6 LAB .4 | 0.003 | 0.15 | 0.75 | 0/1 | Dust and blowing sand; binder sprayed on a yard or haul road, one coat | dust palliative
+* DUST-MIXED      | 31 25 00 | SY  | OPE .6 LAB .4 | 0.012 | 0.8  | 1.7  | 0/1 | Dust and blowing sand; binder mixed about 3 in into a haul road and rolled | mixed dust binder
+* DUST-SALT       | 31 25 00 | SY  | TMS .6 LAB .4 | 0.002 | 0.1  | 0.45 | 0/0 | Dust and blowing sand; salt brine or flakes on a haul road, one treatment | calcium chloride;magnesium chloride
+* SAND-FENCE      | 31 25 00 | LF  | LAB 1         | 0.05  | 0.1  | 3.2  | 0/1 | Dust and blowing sand; open fence that stops blowing sand, about 4 ft | sand fence;snow fence
+# Dust and blowing sand | DUST-BINDER, DUST-MIXED, DUST-SALT, SAND-FENCE
+
+@ 33-utilities
+// WA01 to WA03, WA05, WA06, WA08 (a meter with its pit is the existing UT-METER)
+* WATER-ARV       | 33 14 19 | EA  | PLU .5 LAB .5 | 10    | 100  | 2300 | 1/3 | Water main fittings; air or vacuum valve in a box | air release valve
+* WATER-BLOWOFF   | 33 14 19 | EA  | PLU .5 LAB .5 | 10    | 120  | 1900 | 1/3 | Water main fittings; blow-off or flushing hydrant at a dead end, with valve and drain | blow-off;flushing hydrant
+* UT-CROSSPIPE    | 33 05 00 | EA  | PLU .4 LAB .4 OPE .2 | 10 | 180 | 900 | 0/2 | Utility crossing; water and sewer crossed with a pressure pipe section and support | pipe crossing
+* WATER-BOOSTSTA  | 33 14 00 | EA  | PLU .4 ELE .3 LAB .3 | 260 | 5000 | 135000 | 12/24 | Water booster pump station; small building, two pumps and controls | booster station
+* WATER-GRTANK    | 33 16 13 | EA  | -             | 0     | 0    | 690000 | 10/20 | Water storage tank; ground level, about 250,000 gal, with base and fittings, quote line | ground storage tank
+* WATER-ELEVTANK  | 33 16 19 | EA  | -             | 0     | 0    | 2100000 | 16/30 | Water storage tank; elevated steel, about 250,000 gal, on its foundation, quote line | elevated tank;water tower
++ Water | WATER-ARV, WATER-BLOWOFF, UT-CROSSPIPE, WATER-BOOSTSTA, WATER-GRTANK, WATER-ELEVTANK
+// WW05 to WW09, WW11 to WW13
+* SAN-FORCE       | 33 31 23 | LF  | LAB .4 OPE .3 PLU .3 | 0.13 | 3 | 9    | 1/3 | Sewage force main; 4 in, trench separate | force main
+* SAN-BYPASS      | 33 01 30 | DAY | OPE .5 LAB .5 | 12    | 950  | 150  | 0/1 | Sewer work support; bypass pumping of sewage, with watch, per day | bypass pumping
+* MH-LINING       | 33 01 30 | VLF | LAB .6 CEM .4 | 2     | 45   | 290  | 1/3 | Manhole work; inside coating or lining of an old sewer manhole, cleaned and patched first | manhole lining;manhole rehabilitation
+* MH-WTLID        | 33 05 61 | EA  | LAB 1         | 0.5   | 0    | 420  | 1/3 | Manhole work; watertight or truck-rated frame and lid, adder | watertight manhole cover
+* SAN-SAMPLEMH    | 33 05 61 | EA  | LAB .4 OPE .3 CEM .3 | 24 | 700 | 6800 | 4/8 | Manhole; sampling, with a weir or flume | sampling manhole;flume
+* SAN-HOLDTANK    | 33 34 00 | EA  | OPE .4 LAB .4 ELE .2 | 20 | 800 | 7200 | 2/6 | Sewage holding tank; below ground, about 3,000 gal, with alarm | holding tank
+* SAN-OWS         | 22 13 23 | EA  | OPE .3 LAB .3 PLU .3 ELE .1 | 40 | 1100 | 16500 | 6/12 | Oil and water separator; below ground, about 1,000 gal, with alarm and vent | oil water separator
+* SAN-GRIT        | 22 13 23 | EA  | OPE .4 LAB .6 | 14    | 500  | 3600 | 2/5 | Grit basin; precast, ahead of a separator, with grate | sand trap;grit chamber
+* SAN-PKGPLANT    | 33 32 00 | EA  | PLU .4 OPE .3 ELE .3 | 240 | 6000 | 265000 | 16/30 | Sewage treatment plant; factory built, about 10,000 gal a day, on a slab, quote line | package treatment plant
++ Sanitary sewer | SAN-FORCE, SAN-BYPASS, MH-LINING, MH-WTLID, SAN-SAMPLEMH, SAN-HOLDTANK, SAN-OWS, SAN-GRIT, SAN-PKGPLANT
+n Quote lines: tank and treatment plant makers' quotes, soil report, and who pays for power and testing.
+
+@ 23-hvac
+// XM04 to XM14
+* HV-UGSTEAM      | 33 63 00 | LF  | PLU .8 LAB .2 | 1.1   | 8    | 215  | 8/16 | Buried heating lines; insulated steam pipe in a casing, about 6 in, trench priced apart | buried steam pipe
+* HV-UGCOND       | 33 63 00 | LF  | PLU .8 LAB .2 | 0.7   | 5    | 125  | 8/16 | Buried heating lines; condensate pipe in its own casing, about 3 in, trench priced apart | buried condensate pipe
+* HV-UGLOOP       | 33 61 00 | EA  | PLU .8 LAB .2 | 40    | 450  | 7200 | 8/16 | Buried heating lines; expansion loop, with foam pads or a wider casing | expansion loop buried
+* HV-UGANCHOR     | 33 61 00 | EA  | LAB .5 CEM .3 PLU .2 | 14 | 120 | 1150 | 2/6 | Buried heating lines; concrete anchor | pipe anchor buried
+* HV-UGJOINT      | 33 61 00 | EA  | PLU 1         | 6     | 40   | 520  | 1/4 | Buried heating lines; field joint, welded, X-rayed, insulated and casing closed with an air test | field joint kit
+* HV-CATHODIC     | 26 42 00 | EA  | ELE .6 LAB .4 | 7     | 90   | 520  | 1/3 | Buried heating lines; zinc or magnesium anode with test station | cathodic protection;sacrificial anode
+* HV-TRENCHCONC   | 33 61 00 | LF  | CAR .3 LAB .4 CEM .2 IRW .1 | 3.6 | 22 | 190 | 1/3 | Heating pipe trench; concrete, shallow, with lids, about 30 x 30 in inside, digging apart | shallow utility trench
+* HV-TRENCHLID    | 33 61 00 | EA  | LAB .7 OPE .3 | 2     | 45   | 18   | 0/0 | Heating pipe trench; lid lifted, set back and sealed again | trench lid
+* HV-VALVEMH      | 33 61 00 | EA  | CAR .3 LAB .4 CEM .2 IRW .1 | 190 | 3200 | 17500 | 4/8 | Valve manhole; cast in place, about 8 x 8 ft, with raised aluminum lid and ladder, pipe apart | steam manhole;valve vault
+* HV-MHSUMP       | 33 61 00 | EA  | PLU .5 ELE .5 | 26    | 60   | 6800 | 4/8 | Valve manhole; two hot-water sump pumps with panel and light | manhole sump pump
+* HV-DRIPSTA      | 23 22 16 | EA  | PLU 1         | 14    | 20   | 1650 | 1/4 | Steam trap; drip station on a main, with leg, strainer, valves and bypass | drip leg;drip station
+* HV-PIPEPIER     | 33 61 00 | EA  | LAB .5 CEM .2 PLU .3 | 6 | 40 | 290  | 0/2 | Outdoor pipe support; low, on a concrete pier | pipe pier
+* HV-PIPEPOST     | 33 61 00 | EA  | IRS .5 LAB .3 CEM .2 | 28 | 750 | 3900 | 4/8 | Outdoor pipe support; high, at a road crossing, steel posts on a footing | pipe bridge support
+# Buried and outdoor heating lines | HV-UGSTEAM, HV-UGCOND, HV-UGLOOP, HV-UGANCHOR, HV-UGJOINT, HV-CATHODIC, HV-TRENCHCONC, HV-TRENCHLID, HV-VALVEMH, HV-MHSUMP, HV-DRIPSTA, HV-PIPEPIER, HV-PIPEPOST
+
+@ 32-fence
+// FE01 to FE09
+* FENCE-LINEPOST  | 32 31 13 | EA  | LAB .7 IRS .3 | 1.1   | 6    | 72   | 0/2 | Chain link accessories; security fence line post in a deep footing | line post
+* FENCE-BARBARM   | 32 31 13 | LF  | LAB .6 IRS .4 | 0.035 | 0    | 2.4  | 0/2 | Chain link accessories; barbed wire, three strands on arms | barbed wire
+* FENCE-COIL      | 32 31 13 | LF  | LAB .6 IRS .4 | 0.06  | 0.2  | 5.5  | 1/3 | Chain link accessories; barbed coil wire on top | razor wire;concertina
+* FENCE-CABLE     | 34 71 13 | LF  | IRS .6 LAB .4 | 0.12  | 0.6  | 13   | 2/5 | Vehicle barrier; two steel ropes on a fence, blocks apart | cable barrier;anti ram cable
+* FENCE-DEADMAN   | 34 71 13 | EA  | LAB .5 OPE .3 CEM .2 | 14 | 220 | 1250 | 1/3 | Vehicle barrier; anchor block with rods and turnbuckles | deadman anchor
++ Chain link and security | FENCE-LINEPOST, FENCE-BARBARM, FENCE-COIL, FENCE-CABLE, FENCE-DEADMAN
+* FENCE-FARM      | 32 31 26 | LF  | LAB 1         | 0.05  | 0.5  | 4.6  | 0/2 | Wire fence; barbed or woven wire on wood posts, bracing included | farm fence;woven wire fence
++ Ornamental, wood and vinyl | FENCE-FARM
+* GATE-PERSON     | 32 31 13 | EA  | LAB .7 IRS .3 | 4     | 5    | 620  | 1/3 | Chain link gate; for people, 4 ft, with posts and latch | pedestrian gate;walk gate
+* GATE-OVERHEAD   | 32 31 13 | EA  | IRS .5 LAB .3 ELE .2 | 60 | 900 | 21000 | 8/14 | Slide gate; on an overhead track, about 24 ft, with posts and operator | overhead slide gate
+* GATE-TURNSTILE  | 32 31 00 | EA  | IRS .6 LAB .4 | 16    | 200  | 9200 | 6/12 | Turnstile; full height, on its slab, power and reader apart | full height turnstile
+* GATE-DROP       | 32 31 13 | EA  | LAB 1         | 1     | 6    | 45   | 0/1 | Gate accessories; drop bar sleeve set in paving, cored and patched | drop rod sleeve
++ Gates | GATE-PERSON, GATE-OVERHEAD, GATE-TURNSTILE, GATE-DROP
+* BOLLARD-PLATE   | 05 50 00 | EA  | IRS .5 LAB .5 | 2     | 12   | 520  | 1/4 | Bollard; on a base plate with anchors | surface mounted bollard
++ Site improvements | BOLLARD-PLATE

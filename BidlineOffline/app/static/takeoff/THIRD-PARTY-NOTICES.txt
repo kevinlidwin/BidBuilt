@@ -1,0 +1,23 @@
+Takeoff Workbench bundles these third-party libraries, unmodified:
+
+PDF.js 3.11.174 (pdf.min.js, pdf.worker.min.js)
+  Copyright Mozilla Foundation. Licensed under the Apache License, Version 2.0.
+  https://github.com/mozilla/pdf.js
+
+ExcelJS 4.4.0 (exceljs.min.js)
+  Copyright (c) 2014-2019 Guyon Roche. Licensed under the MIT License.
+  https://github.com/exceljs/exceljs
+
+jsPDF 2.5.1 (jspdf.umd.min.js)
+  Copyright (c) 2010-2021 James Hall and contributors. Licensed under the MIT License.
+  https://github.com/parallax/jsPDF
+
+Tesseract.js 5.1.1 and tesseract.js-core 5.1.1 (lib/tesseract/, offline build only)
+  Copyright the Tesseract.js authors; Tesseract OCR engine copyright Google and contributors.
+  Licensed under the Apache License, Version 2.0. https://github.com/naptha/tesseract.js
+  English language data (eng.traineddata) from the Tesseract tessdata project, Apache License 2.0,
+  packaged as @tesseract.js-data/eng.
+
+Full licence texts are in lib/LICENSE-pdfjs.txt, lib/LICENSE-exceljs.txt, lib/LICENSE-jspdf.txt
+and lib/LICENSE-tesseract.txt.
+All other code in this app was written new for it.

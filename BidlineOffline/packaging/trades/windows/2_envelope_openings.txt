@@ -1,0 +1,303 @@
+@ 07-waterproofing
+* WP-PRIME     | 07 13 00 | SF | ROF 1         | 0.004 | 0  | 0.28 | 0/1 | Waterproofing preparation; surface cleaning and primer | primer
+* WP-TERM      | 07 13 00 | LF | ROF 1         | 0.05 | 0   | 2.2 | 0/1 | Waterproofing accessories; termination bar with sealant | termination bar
+* WP-COVE      | 07 13 00 | LF | ROF 1         | 0.04 | 0   | 1.6 | 0/1 | Waterproofing accessories; footing cove and corner strip | cant strip
+* WP-PEN       | 07 13 00 | EA | ROF 1         | 0.75 | 0   | 28  | 0/1 | Waterproofing accessories; pipe penetration | pipe boot
+* WP-INJECT    | 07 01 10 | LF | CEM 1         | 0.5  | 2   | 14  | 0/2 | Crack injection; from the inside | epoxy injection
+* WP-PIT       | 07 16 00 | EA | CEM 1         | 20   | 0   | 420 | 0/2 | Pit waterproofing; elevator pit or sump | elevator pit
+* WP-UNDERSLAB | 07 13 00 | SF | ROF 1         | 0.016 | 0  | 2.4 | 1/3 | Sheet waterproofing, under slab; bonded membrane | blindside
+* WP-PLAZA     | 07 14 16 | SF | ROF 1         | 0.04 | 0.2 | 5.2 | 2/4 | Hot fluid-applied membrane; plaza or podium deck | hot rubber
+* WP-TEST      | 07 14 00 | EA | ROF 1         | 8    | 0   | 60  | 0/0 | Flood test; per area | water test
+d fdn_lf | Foundation wall length | LF | 0 |
+d fdn_ht | Height below grade | FT | 9 |
+d fdn_ftg | Footing edge covered | FT | 1 |
+d fdn_sys | System (1 = dampproofing, 2 = sheet, 3 = fluid, 4 = bentonite) |  | 2 |
+d fdn_board | Drainage board over it (1 = yes, 0 = no) |  | 1 |
+~ dampproof | (fdn_lf * (fdn_ht + fdn_ftg) if fdn_sys == 1 else 0)
+~ wp_sheet | (fdn_lf * (fdn_ht + fdn_ftg) if fdn_sys == 2 else 0)
+~ wp_fluid | (fdn_lf * (fdn_ht + fdn_ftg) if fdn_sys == 3 else 0)
+~ wp_bentonite | (fdn_lf * (fdn_ht + fdn_ftg) if fdn_sys == 4 else 0)
+~ wp_drainbd | fdn_lf * fdn_ht * fdn_board
+= WP-PRIME | wp_prime + wp_sheet + wp_fluid
+= WP-TERM | wp_term + (fdn_lf if fdn_sys > 1 else 0)
+= WP-COVE | wp_cove + (fdn_lf if fdn_sys > 1 else 0)
+# Below grade | DAMPPROOF, WP-SHEET, WP-FLUID, WP-BENTONITE, WP-UNDERSLAB, WP-DRAINBD, WP-PRIME
+# Edges and penetrations | WP-TERM, WP-COVE, WP-PEN
+# Pits, interior and repair | WP-CEMENT, WP-PIT, WP-INJECT
+# Decks | WP-TRAFFIC, WP-PLAZA, WP-TEST
+i Primer, corner reinforcing, terminations and penetrations
+x Excavation, backfill and dewatering
+x Repair of concrete surfaces beyond normal preparation
+n Membrane prices and coverage from the manufacturer, and a waterproofing estimating reference. The library has drawing notes but no production rates.
+
+@ 07-insulation
+* INS-VAPOR    | 07 26 00 | SF | INS 1         | 0.003 | 0  | 0.12 | 0/1 | Vapor retarder; polyethylene, 6 to 10 mil | vapor barrier
+* INS-FDN      | 07 21 13 | SF | INS .5 LAB .5 | 0.012 | 0  | 1.7 | 0/2 | Board insulation; foundation or under slab, 2 in | perimeter insulation
+* INS-CI-CLIP  | 07 21 13 | SF | INS 1         | 0.01 | 0   | 0.9 | 1/3 | Continuous insulation supports; clips and rails, per SF of wall | thermal clip
+* AIR-TRANS    | 07 27 00 | LF | INS .5 ROF .5 | 0.05 | 0   | 2.6 | 0/2 | Air barrier transitions; at openings and edges | transition membrane
+* AIR-TEST     | 07 27 00 | EA | -             | 0    | 0   | 3200 | 1/3 | Air leakage test; whole building | blower door
+* INS-BAFFLE   | 07 21 16 | EA | INS 1         | 0.1  | 0   | 2.2 | 0/1 | Attic ventilation baffle; per rafter bay | rafter vent
+* EIFS-TRIM    | 07 24 00 | LF | DRY 1         | 0.1  | 0   | 5   | 1/3 | EIFS accessories; trim, reveal or edge | eifs reveal
+* INS-IGNIT    | 07 21 19 | SF | PNT 1         | 0.01 | 0.1 | 1.1 | 0/2 | Spray foam protection; thermal or ignition barrier coating | ignition barrier
+d ext_lf | Exterior wall length | LF | 0 |
+d ext_ht | Wall height | FT | 10 |
+d ext_open | Openings in the walls | % | 18 |
+d ext_batt | Batts in the wall (1 = yes, 0 = no) |  | 1 |
+d ext_ci | Continuous insulation (0 = none, 1 = foam board, 2 = mineral wool) |  | 0 |
+d ext_wrb | Weather barrier (0 = none, 1 = building wrap, 2 = fluid-applied) |  | 1 |
+d open_n | Windows and doors to seal | EA | 0 |
+d open_per | Perimeter of each | LF | 16 |
+d attic_sf | Attic floor area | SF | 0 |
+~ ins_batt | ext_lf * ext_ht * (100 - ext_open) / 100 * ext_batt
+~ ins_rigid | (ext_lf * ext_ht * (100 - ext_open) / 100 if ext_ci == 1 else 0)
+~ ins_mw_ci | (ext_lf * ext_ht * (100 - ext_open) / 100 if ext_ci == 2 else 0)
+~ wrb | (ext_lf * ext_ht * (100 - ext_open) / 100 if ext_wrb == 1 else 0)
+~ air_barrier | (ext_lf * ext_ht * (100 - ext_open) / 100 if ext_wrb == 2 else 0)
+~ ins_blown | attic_sf
+= AIR-TRANS | air_trans + open_n * open_per
+# Wall and attic insulation | INS-BATT, INS-SOUND, INS-SPRAY, INS-IGNIT, INS-BLOWN, INS-BAFFLE, INS-VAPOR
+# Continuous and below-grade insulation | INS-RIGID, INS-MW-CI, INS-CI-CLIP, INS-FDN
+# Air and weather barrier | WRB, AIR-BARRIER, AIR-TRANS, AIR-TEST
+# Exterior insulation and finish | EIFS, EIFS-TRIM
+i Sealing of the air barrier at openings
+x Firestopping
+x Repair of insulation disturbed by other trades
+t house | ext_ht=9, ext_open=15
+t office,health,school,multifamily | ext_wrb=2, ext_ci=2, ext_ht=13, ext_open=30
+n Supplier prices by R-value, and your state's energy code tables.
+
+@ 07-cladding
+* CLAD-GIRT    | 07 42 13 | LF | SHM 1         | 0.05 | 0   | 3.2 | 1/4 | Cladding support; sub-girt, hat channel or furring | z-girt;furring
+* CLAD-TRIM    | 07 42 13 | LF | SHM 1         | 0.08 | 0   | 6   | 2/5 | Panel trim; corner, opening and closure | j-trim
+* CLAD-LIFT    | 01 54 19 | WK | -             | 0    | 650 | 0   | 0/1 | Equipment rental, cladding; lift, per week | boom lift
+* CLAD-PHENOL  | 07 42 43 | SF | CAR .5 SHM .5 | 0.14 | 0.5 | 34  | 8/14 | Rainscreen panel; phenolic or high-pressure laminate | hpl panel
+* CLAD-TERRA   | 07 42 26 | SF | BRK .6 SHM .4 | 0.18 | 0.6 | 46  | 10/18 | Rainscreen panel; terracotta | terra cotta
+* CLAD-FC-PNL  | 07 46 46 | SF | CAR 1         | 0.05 | 0   | 4.6 | 1/3 | Fiber-cement siding; panel with trim | panel siding
+* CLAD-FASCIA  | 07 42 93 | LF | CAR 1         | 0.09 | 0   | 6   | 1/3 | Fascia; wrapped or composite | fascia
+* CLAD-SHUTTER | 07 46 00 | EA | CAR 1         | 0.75 | 0   | 95  | 2/5 | Siding accessories; shutter or gable vent | shutters
+d ext_lf | Exterior wall length | LF | 0 |
+d ext_ht | Wall height | FT | 10 |
+d ext_open | Openings in the walls | % | 18 |
+d clad_sys | Cladding (1 = metal panel, 2 = insulated panel, 3 = composite panel, 4 = fiber cement, 5 = vinyl, 6 = wood) |  | 4 |
+d clad_waste | Waste | % | 10 |
+d open_n | Windows and doors | EA | 0 |
+d open_per | Trim around each | LF | 16 |
+d corners | Building corners | EA | 0 |
+d girt_sp | Girt spacing for metal and composite panels | IN | 24 |
+d sf_week | Wall covered per lift week | SF | 0 | 0 leaves the lift out
+~ mtl_panel | (ext_lf * ext_ht * (100 - ext_open) / 100 * (1 + clad_waste / 100) if clad_sys == 1 else 0)
+~ imp | (ext_lf * ext_ht * (100 - ext_open) / 100 * (1 + clad_waste / 100) if clad_sys == 2 else 0)
+~ acm_panel | (ext_lf * ext_ht * (100 - ext_open) / 100 * (1 + clad_waste / 100) if clad_sys == 3 else 0)
+~ fc_siding | (ext_lf * ext_ht * (100 - ext_open) / 100 * (1 + clad_waste / 100) if clad_sys == 4 else 0)
+~ vinyl_siding | (ext_lf * ext_ht * (100 - ext_open) / 100 * (1 + clad_waste / 100) if clad_sys == 5 else 0)
+~ wd_siding | (ext_lf * ext_ht * (100 - ext_open) / 100 * (1 + clad_waste / 100) if clad_sys == 6 else 0)
+= CLAD-GIRT | clad_girt + (ext_lf * ext_ht * (100 - ext_open) / 100 * 12 / girt_sp if clad_sys == 1 or clad_sys == 3 else 0)
+= CLAD-TRIM | clad_trim + open_n * open_per + corners * ext_ht
+= CLAD-LIFT | clad_lift + (ceil(ext_lf * ext_ht / sf_week) if sf_week > 0 else 0)
+# Panels | MTL-PANEL, IMP, ACM-PANEL, CLAD-PHENOL, CLAD-TERRA
+# Siding | FC-SIDING, CLAD-FC-PNL, VINYL-SIDING, WD-SIDING
+# Framing, trim and soffit | CLAD-GIRT, CLAD-TRIM, SOFFIT, CLAD-FASCIA, CLAD-SHUTTER
+# Access | CLAD-LIFT
+i Trim at openings and corners, and lift rental as listed
+x Air barrier and insulation behind the cladding
+x Painting of field-finished siding
+t house | clad_sys=5, ext_ht=9
+t industrial | clad_sys=1, ext_ht=28, ext_open=5
+t office,health,school,retail | clad_sys=3, ext_ht=14, ext_open=30
+n Panel quotes with fabrication, lift time by wall height, and a cladding installation reference.
+
+@ 07-roofing
+* ROOF-ICE     | 07 30 00 | SQ | ROF 1         | 0.3  | 0   | 62  | 0/2 | Ice and water shield; self-adhered, per square | ice shield
+* ROOF-DRIP    | 07 62 00 | LF | ROF 1         | 0.03 | 0   | 1.6 | 0/1 | Roof edge metal; drip edge or gravel stop | gravel stop
+* ROOF-RIDGE   | 07 72 26 | LF | ROF 1         | 0.06 | 0   | 4.5 | 0/1 | Ridge vent; with caps | ridge cap
+* ROOF-NAILER  | 06 10 53 | LF | CAR 1         | 0.07 | 0   | 3.8 | 0/1 | Roof edge nailer; treated wood | roof blocking
+* ROOF-BASEFL  | 07 54 00 | LF | ROF 1         | 0.12 | 0   | 6.5 | 1/3 | Membrane flashing; base, at walls and curbs | wall flashing
+* ROOF-DRAINFL | 07 54 00 | EA | ROF 1         | 1.5  | 0   | 45  | 1/3 | Membrane flashing; roof drain | drain flashing
+* ROOF-VAPOR   | 07 26 00 | SF | ROF 1         | 0.006 | 0  | 0.55 | 1/3 | Roof vapor retarder; self-adhered | vapor barrier
+* ROOF-WARR    | 07 50 00 | SF | -             | 0    | 0   | 0.14 | 0/2 | Roof warranty fee; manufacturer, 20 year | ndl warranty
+* ROOF-SNOW    | 07 72 53 | LF | ROF .5 SHM .5 | 0.2  | 0   | 24  | 2/5 | Snow guard; rail type | snow guards
+* ROOF-GREEN   | 07 33 63 | SF | ROF .5 LAB .5 | 0.05 | 0.4 | 14  | 4/8 | Vegetated roof; tray system | green roof
+* ROOF-REPAIR  | 07 01 50 | SF | ROF 1         | 0.08 | 0   | 2.8 | 0/1 | Roof deck repair; replace or patch | deck repair
+* ROOF-PAVER   | 07 76 00 | SF | ROF .5 LAB .5 | 0.06 | 0.2 | 11  | 3/6 | Roof pavers; on pedestals | ballast pavers
+d low_sf | Low-slope roof area | SF | 0 |
+d low_sys | Membrane (1 = TPO, 2 = PVC, 3 = EPDM, 4 = modified bitumen) |  | 1 |
+d low_perim | Roof edge length | LF | 0 |
+d low_parapet | Share of the edge that is parapet | % | 100 |
+d low_waste | Membrane waste and laps | % | 5 |
+d drains | Roof drains | EA | 0 |
+d eave_lf | Pitched roof eaves | LF | 0 |
+d rake_lf | Pitched roof rakes | LF | 0 |
+d ridge_lf | Ridge | LF | 0 |
+d tearoff | Tear off the old roof (1 = yes, 0 = no) |  | 0 |
+~ roof_tpo | (low_sf * (1 + low_waste / 100) if low_sys == 1 else 0)
+~ roof_pvc | (low_sf * (1 + low_waste / 100) if low_sys == 2 else 0)
+~ roof_epdm | (low_sf * (1 + low_waste / 100) if low_sys == 3 else 0)
+~ roof_modbit | (low_sf * (1 + low_waste / 100) if low_sys == 4 else 0)
+~ coping | (low_perim * low_parapet / 100 if (rf_coping12 + rf_coping24 + rf_copingcu) == 0 else 0)
+~ gutter | (eave_lf if (rf_gut_k6 + rf_gut_box + rf_gut_cu) == 0 else 0)
+~ demo_roof | tearoff * (low_sf + (shingle_plan_sf + metal_plan_sf) * (1 + (pitch / 12) ** 2) ** 0.5)
+~ downspout | (ceil(eave_lf / 35) * 10 if eave_lf > 0 and (rf_ds_rect + rf_ds_cu) == 0 else 0)
+= ROOF-BASEFL | roof_basefl + low_perim * low_parapet / 100
+= ROOF-DRIP | roof_drip + low_perim * (100 - low_parapet) / 100 + eave_lf + rake_lf
+= ROOF-NAILER | roof_nailer + low_perim
+= ROOF-ICE | roof_ice + eave_lf * 3 / 100
+= ROOF-RIDGE | roof_ridge + ridge_lf
+= ROOF-DRAINFL | roof_drainfl + drains
+= ROOF-WARR | roof_warr + low_sf
+# Low-slope roof | ROOF-TPO, ROOF-PVC, ROOF-EPDM, ROOF-MODBIT, ROOF-INS, ROOF-TAPER, ROOF-COVER, ROOF-VAPOR, ROOF-WARR
+# Pitched roof | ROOF-SHINGLE, ROOF-UNDERLAY, ROOF-ICE, ROOF-METAL, ROOF-RIDGE, ROOF-SNOW
+# Edges, flashing and drainage | ROOF-BASEFL, ROOF-DRIP, ROOF-NAILER, COPING, FLASH-SM, GUTTER, DOWNSPOUT, ROOF-DRAINFL, ROOF-PEN
+# Accessories | ROOF-HATCH, ROOF-CURB, SKYLIGHT, ROOF-WALK, ROOF-PAVER, ROOF-GREEN
+# Tear-off and repair | DEMO-ROOF, ROOF-REPAIR
+i Edge metal, base flashing, nailers and penetrations as listed
+i Tear-off and disposal only where listed
+x Structural deck replacement beyond the quantity listed
+x Mechanical unit disconnects and reconnects
+n Membrane, insulation and shingle quotes, and warranty fees from the manufacturer.
+
+@ 07-fireproofing
+* SFRM-DECK    | 07 81 00 | SF | INS .7 LAB .3 | 0.012 | 0.15 | 1 | 1/2 | Sprayed fireproofing; underside of deck | deck fireproofing
+* SFRM-MASK    | 07 81 00 | SF | LAB 1         | 0.005 | 0  | 0.12 | 0/0 | Fireproofing protection; masking and cleanup, per SF of floor | overspray protection
+* SFRM-PATCH   | 07 81 00 | SF | INS 1         | 0.06 | 0   | 1.4 | 0/1 | Sprayed fireproofing; patch after other trades | patching
+* SFRM-SEAL    | 07 81 00 | SF | INS 1         | 0.006 | 0.05 | 0.3 | 0/1 | Fireproofing sealer; air plenums | overspray sealer
+* FIRE-BOARD   | 07 82 00 | SF | CAR 1         | 0.09 | 0   | 6.5 | 2/4 | Board fireproofing; columns and beams | board enclosure
+* FIRESTOP-LG  | 07 84 13 | EA | INS 1         | 1.5  | 0   | 85  | 0/1 | Penetration firestopping; large: duct, tray or bus | cable tray firestop
+* FIRESTOP-SLV | 07 84 13 | EA | INS 1         | 0.4  | 0   | 48  | 0/2 | Penetration firestopping; cast-in or drop-in device | firestop sleeve
+* FIRESTOP-EDGE| 07 84 43 | LF | INS 1         | 0.12 | 0   | 9   | 0/2 | Joint firestopping; curtain wall slab edge | safing
+* FIRE-TEST    | 07 81 00 | EA | -             | 0    | 0   | 550 | 0/1 | Fireproofing test visit; thickness, density and bond | special inspection
+d mep_sf | Floor area with pipe, conduit and duct penetrations | SF | 0 |
+d pen_per | Penetrations per 1,000 SF of floor | EA | 6 | An assumption; count them on the MEP sheets when you can
+d rated_lf | Fire-rated walls to the deck, length | LF | 0 |
+d edge_lf | Curtain wall slab edge, all floors | LF | 0 |
+d plenum | Plenum sealer on sprayed areas (1 = yes, 0 = no) |  | 0 |
+~ firestop_pen | ceil(mep_sf / 1000 * pen_per)
+~ firestop_jt | rated_lf
+= FIRESTOP-EDGE | firestop_edge + edge_lf
+= SFRM-MASK | sfrm_mask + frame_sf
+= SFRM-SEAL | plenum * (sfrm + frame_sf * surface_ratio)
+# Structural steel | SFRM, SFRM-DECK, SFRM-MASK, SFRM-SEAL, SFRM-PATCH, INTUMESCENT, FIRE-BOARD, FIRE-TEST
+# Penetrations | FIRESTOP-PEN, FIRESTOP-LG, FIRESTOP-SLV
+# Joints | FIRESTOP-JT, FIRESTOP-EDGE
+i Masking, cleanup and labels at firestop systems
+x Patching of fireproofing damaged by other trades beyond the quantity listed
+x Fire-rated enclosures framed by the drywall trade
+n Thickness by rating and member from the listed design, bag yield from the manufacturer, and a fireproofing production reference.
+
+@ 07-sealants
+* SEAL-CUT     | 07 01 90 | LF | PNT 1         | 0.04 | 0   | 0.15 | 0/0 | Joint preparation; cut out and clean old sealant | recaulk
+* SEAL-WIN     | 07 92 00 | LF | PNT 1         | 0.045 | 0.05 | 1.1 | 0/1 | Joint sealant, exterior; window or door perimeter, one side | window caulking
+* SEAL-FLOOR   | 07 92 00 | LF | CEM .5 PNT .5 | 0.05 | 0.1 | 2.4 | 0/1 | Joint sealant, traffic grade; floor or paving | traffic sealant
+* SEAL-SAN     | 07 92 00 | LF | PNT 1         | 0.03 | 0   | 0.5 | 0/0 | Joint sealant, interior; sanitary, at fixtures, counters and tile | silicone
+* SEAL-ACOUS   | 07 92 19 | LF | DRY 1         | 0.012 | 0  | 0.3 | 0/0 | Acoustical sealant; at partitions | sound sealant
+* SEAL-SFILL   | 03 01 30 | LF | CEM 1         | 0.03 | 0.2 | 1.9 | 0/1 | Slab joint filler; semi-rigid | joint filler;polyurea
+* SEAL-PRECOMP | 07 91 00 | LF | PNT 1         | 0.06 | 0   | 11  | 1/3 | Preformed joint seal; precompressed foam | expansion foam
+* SEAL-LIFT    | 01 54 19 | DAY | -            | 0    | 380 | 0   | 0/0 | Equipment rental, sealants; lift or swing stage, per day | swing stage
+* SEAL-TEST    | 07 92 00 | EA | PNT 1         | 2    | 0   | 30  | 0/1 | Sealant adhesion test; field pull | pull test
+d win_n | Windows and doors | EA | 0 |
+d win_per | Perimeter of each | LF | 16 |
+d win_sides | Sides sealed (1 = outside, 2 = both) |  | 1 |
+d wall_lf | Panel or masonry wall length | LF | 0 |
+d wall_ht | Wall height | FT | 0 |
+d wall_jt | Vertical joint spacing | FT | 25 |
+d slab_sf | Slab with sawn joints to fill | SF | 0 |
+d slab_sp | Joint spacing each way | FT | 15 |
+d recaulk | Cut out old sealant first (1 = yes, 0 = no) |  | 0 |
+d lf_day | Sealant placed per lift day | LF | 0 | 0 leaves the lift out
+~ seal_ext | (max(0, ceil(wall_lf / wall_jt) - 1) * wall_ht if wall_lf > 0 else 0)
+~ seal_win | win_n * win_per * win_sides
+= SEAL-SFILL | seal_sfill + 2 * slab_sf / slab_sp
+= SEAL-CUT | seal_cut + recaulk * (seal_ext + seal_win)
+= SEAL-LIFT | seal_lift + (ceil((seal_ext + seal_win) / lf_day) if lf_day > 0 else 0)
+# Exterior joints | SEAL-EXT, SEAL-WIN, SEAL-PRECOMP, SEAL-CUT, SEAL-LIFT, SEAL-TEST
+# Interior joints | MISC-SEAL, SEAL-SAN, SEAL-ACOUS
+# Floors and paving | SEAL-FLOOR, SEAL-SFILL
+# Expansion joint covers | EXP-JOINT
+i Joint cleaning, primer, backer rod and tooling
+i Lift or swing stage as listed
+x Fire-rated joints and penetrations
+x Repair of joint edges
+n Sealant yield by joint size from the manufacturer, and your own LF per day by access method. The library has no caulking production source.
+
+@ 08-openings
+* DOOR-FRAME   | 08 12 13 | EA | CAR 1         | 1.75 | 0   | 240 | 3/7 | Hollow metal frame; frame only, single | borrowed lite frame
+* DOOR-RATED   | 08 11 13 | EA | -             | 0    | 0   | 110 | 0/0 | Door adders; fire rating and label, per opening | rated door
+* DOOR-LITE    | 08 80 00 | EA | GLZ 1         | 0.75 | 0   | 140 | 2/5 | Door adders; vision lite, glazed | vision panel
+* DOOR-PAIR    | 08 11 13 | EA | CAR 1         | 3    | 0   | 780 | 3/8 | Door adders; second leaf of a pair, with hardware | double door
+* DOOR-RES     | 08 14 00 | EA | CAR 1         | 1.25 | 0   | 200 | 1/4 | Interior door, residential; prehung | prehung
+* DOOR-RES-EXT | 08 15 00 | EA | CAR 1         | 3    | 0   | 450 | 2/6 | Entry door, residential; prehung | entry door
+* DOOR-PATIO   | 08 32 13 | EA | CAR .6 GLZ .4 | 6    | 0   | 1650 | 3/7 | Sliding glass door; patio, 6 ft | sliding glass door
+* DOOR-GARAGE  | 08 36 13 | EA | CAR 1         | 8    | 0   | 1650 | 2/5 | Garage door, residential; with opener | garage door
+* HW-PANIC     | 08 71 00 | EA | CAR 1         | 1.5  | 0   | 780 | 3/7 | Door hardware; exit device | panic bar
+* HW-CLOSER    | 08 71 00 | EA | CAR 1         | 0.75 | 0   | 230 | 2/5 | Door hardware; closer | closer
+* HW-SEALS     | 08 71 00 | EA | CAR 1         | 1    | 0   | 135 | 1/4 | Door hardware; threshold, sweep and weatherstrip set | threshold
+* HW-KEYING    | 08 71 00 | EA | CAR 1         | 0.25 | 0   | 38  | 1/3 | Door hardware; core and keying, per lock | master key
+* DOOR-FIRESHUT| 08 33 00 | EA | CAR 1         | 16   | 0   | 6800 | 8/14 | Coiling door; fire shutter or counter door | counter shutter
+* DOOR-OPER    | 08 33 23 | EA | CAR .5 ELE .5 | 8    | 0   | 1500 | 3/7 | Overhead door operator; motor, wired | door operator
+* DOOR-SPEED   | 08 33 00 | EA | CAR .7 ELE .3 | 20   | 0   | 11500 | 8/14 | High-speed door; fabric | rapid door
+d door_n | Doors in the project, single | EA | 0 |
+d door_wd_pct | Share that are wood | % | 60 | The rest are hollow metal
+d door_rate | Share that are fire rated | % | 25 |
+d door_close | Closers added | % | 0 | The door price already carries standard hardware
+d door_exit | Doors with exit devices | EA | 0 |
+d door_ext | Exterior doors needing seals | EA | 0 |
+~ door_hm | ceil(door_n * (100 - door_wd_pct) / 100)
+~ door_wd | door_n - ceil(door_n * (100 - door_wd_pct) / 100)
+= DOOR-RATED | door_rated + ceil(door_n * door_rate / 100)
+= HW-CLOSER | hw_closer + ceil(door_n * door_close / 100)
+= HW-PANIC | hw_panic + door_exit
+= HW-SEALS | hw_seals + door_ext
+= HW-KEYING | hw_keying + door_n
+# Doors and frames | DOOR-HM, DOOR-WD, DOOR-PAIR, DOOR-FRAME, DOOR-RATED, DOOR-LITE
+# Hardware | HW-PANIC, HW-CLOSER, HW-SEALS, HW-KEYING, HW-ELEC
+# Residential doors | DOOR-RES, DOOR-RES-EXT, DOOR-PATIO, DOOR-GARAGE
+# Overhead and specialty doors | DOOR-OH-COIL, DOOR-OH-SECT, DOOR-OPER, DOOR-SPEED, DOOR-FIRESHUT
+# Access doors and louvers | ACCESS-PANEL, LOUVER
+i Fire labels, keying and hardware sets as scheduled
+i Delivery, distribution and hanging
+x Field finishing of doors and frames
+x Rough openings and blocking
+t industrial | door_wd_pct=0
+t school,health | door_rate=40
+n The door and hardware schedule priced by a supplier. Hardware sets vary more than any other item here.
+
+@ 08-glazing
+* GLZ-SPANDREL | 08 44 13 | SF | GLZ 1         | 0.1  | 0   | 22  | 6/12 | Curtain wall adders; spandrel glass or insulated panel | spandrel
+* GLZ-UPGRADE  | 08 80 00 | SF | -             | 0    | 0   | 9   | 0/0 | Glass adders; tempered, laminated or triple | laminated glass
+* GLZ-SEAL     | 07 92 00 | LF | GLZ 1         | 0.05 | 0.05 | 1.4 | 0/1 | Glazing perimeter sealant; with backer rod | perimeter caulk
+* GLZ-FLASH    | 08 41 13 | LF | GLZ 1         | 0.06 | 0   | 6   | 1/3 | Storefront accessories; sill pan and flashing | subsill
+* GLZ-BRAKE    | 08 41 13 | LF | GLZ 1         | 0.1  | 0   | 9   | 1/3 | Storefront accessories; brake metal trim | break metal
+* GLZ-SHOWER   | 08 83 00 | EA | GLZ 1         | 6    | 0   | 1450 | 2/5 | Shower enclosure; frameless glass | shower door
+* GLZ-RAIL     | 08 88 00 | LF | GLZ 1         | 1.2  | 0   | 260 | 6/10 | Glass railing; with base shoe | glass guardrail
+* GLZ-DEMOUNT  | 10 22 19 | LF | GLZ .6 CAR .4 | 1.2  | 0   | 380 | 6/12 | Demountable partition; glass office front, 9 ft | office front
+* GLZ-SUNSHADE | 10 71 13 | LF | GLZ 1         | 0.6  | 2   | 120 | 8/14 | Exterior sunshade; aluminum | brise soleil
+* GLZ-REPLACE  | 08 01 50 | SF | GLZ 1         | 0.35 | 0   | 24  | 1/3 | Glass replacement; in an existing frame | reglaze
+* GLZ-TEST     | 08 41 13 | EA | -             | 0    | 0   | 2400 | 1/3 | Glazing field test; water and air | aama 502
+* GLZ-LIFT     | 01 54 19 | WK | -             | 0    | 750 | 0   | 0/1 | Equipment rental, glazing; lift with glass handling, per week | glass lift
+* GLZ-DWG      | 08 41 13 | EA | -             | 0    | 0   | 3500 | 3/6 | Glazing shop drawings; with engineering | delegated design
+d sf_lf | Storefront length | LF | 0 |
+d sf_ht | Storefront height | FT | 10 |
+d cw_lf | Curtain wall length | LF | 0 |
+d cw_ht | Curtain wall height | FT | 24 |
+d win_n | Aluminum windows | EA | 0 |
+d win_w | Window width | FT | 4 |
+d win_h | Window height | FT | 5 |
+d ent_n | Entrance doors in the storefront | EA | 0 | Their area is taken out of the storefront
+d glass_up | Glass area at the upgrade price | % | 0 |
+~ sf_alum | max(0, sf_lf * sf_ht - ent_n * 21)
+~ curtain_wall | cw_lf * cw_ht
+~ win_alum | win_n * win_w * win_h
+~ door_alum | ent_n
+= GLZ-SEAL | glz_seal + 2 * (2 * sf_lf + (2 * sf_ht if sf_lf > 0 else 0)) + 2 * (2 * cw_lf + (2 * cw_ht if cw_lf > 0 else 0)) + 4 * win_n * (win_w + win_h)
+= GLZ-FLASH | glz_flash + sf_lf + cw_lf + win_n * win_w
+= GLZ-UPGRADE | glz_upgrade + (sf_alum + curtain_wall + win_alum) * glass_up / 100
+# Storefront and entrances | SF-ALUM, DOOR-ALUM, DOOR-AUTO
+# Curtain wall | CURTAIN-WALL, GLZ-SPANDREL, GLZ-SUNSHADE
+# Windows | WIN-ALUM, WIN-VINYL
+# Perimeter, trim and glass | GLZ-SEAL, GLZ-FLASH, GLZ-BRAKE, GLZ-UPGRADE, GLZ-REPLACE
+# Interior glass | GLASS-INT, GLZ-DEMOUNT, GLZ-RAIL, GLZ-SHOWER, MIRROR
+# Engineering, testing and access | GLZ-DWG, GLZ-TEST, GLZ-LIFT
+i Shop drawings, sill flashing and perimeter sealant
+x Final cleaning of glass
+x Structural support steel behind the glazing
+t retail | sf_ht=11
+n Frame and glass quotes by system, and a glazing contractor's estimating manual to replace the assumed hours.

@@ -1,0 +1,64 @@
+// Section 344: work in frozen ground and the upkeep of septic systems and small sewage plants, from the books thread's list 336. All quantities are typed.
+@ 31-foundations
+* SITE-FROZENCORE | 02 32 00 | LF | OPE .5 LAB .5 | 0.7  | 38   | 6    | 1/3 | Frozen ground; test hole with the core taken out frozen, per foot | frozen core drilling
+* SITE-COREBOX  | 02 32 00 | EA | LAB 1         | 2    | 20   | 260  | 1/3 | Frozen ground; cold box of core packed, flown out and kept frozen at the laboratory | frozen core shipping
+* SITE-FROSTROD | 02 32 00 | DAY | LAB 1        | 10   | 60   | 15   | 0/1 | Frozen ground; depth of thaw checked with a hand rod, two people, per day | thaw probe
+* PERM-HEATPIPE | 31 66 00 | EA | PLU .4 OPE .3 LAB .3 | 18 | 500 | 7200 | 12/20 | Frozen ground; heat pipe that cools the ground, loop with riser and fins, charged | flat loop thermosyphon
+* PERM-RELEVEL  | 31 66 00 | EA | CAR .5 LAB .5 | 5    | 40   | 90   | 1/2 | Building on posts; jacked and shimmed level again, per post | foundation releveling
+* PERM-ADJPOST  | 31 66 00 | EA | CAR .6 LAB .4 | 4.5  | 40   | 620  | 2/5 | Post on a pad; steel post with a screw head for leveling, with its timber pad | adjustable post and pad
+* PILE-FROZENSET | 31 63 00 | EA | PDR .7 OPE .3 | 14  | 900  | 260  | 1/3 | Frozen ground; pile set in a drilled hole, wet sand shaken in and left to freeze, pile and hole apart | slurried pile
+* PILE-FROSTSLEEVE | 31 62 00 | EA | PDR .5 LAB .5 | 2.5 | 40  | 240  | 1/3 | Pile or post; loose sleeve or greased wrap where frost grips it | frost jacking sleeve
+* PILE-FREEZETEST | 31 62 00 | EA | OPE .4 IRS .4 LAB .2 | 160 | 5200 | 9500 | 4/8 | Pile test in frozen ground; load held for weeks, gauges read, report | creep test
+# Frozen ground | SITE-FROZENCORE, SITE-COREBOX, SITE-FROSTROD, PILE-FROZENSET, PILE-FROSTSLEEVE, PILE-FREEZETEST, PERM-HEATPIPE, PERM-ADJPOST, PERM-RELEVEL
+
+@ 31-earthwork
+* PERM-PADGRAVEL | 31 23 23 | CY | OPE .6 LAB .4 | 0.06 | 5.5  | 36   | 1/3 | Gravel pad on frozen ground; end-dumped over the moss, wide edge and flat slopes | tundra pad
+* PERM-WINTERFILL | 31 23 23 | CY | OPE .7 LAB .3 | 0.05 | 6    | 0    | 0/1 | Frozen gravel laid in winter; dried, shaped and rolled again in summer, extra work only | winter placed fill
+* PERM-AIRDUCT  | 31 66 00 | LF | OPE .3 LAB .7 | 0.4  | 5    | 46   | 2/5 | Gravel pad under a building; air pipe, about 24 in, with a share of its winter doors | ventilated pad
+* GND-THAWROD   | 31 30 00 | EA | ELE .3 LAB .7 | 1.6  | 24   | 22   | 0/1 | Frozen ground; electric rod in a drilled hole to thaw it, moved on afterward | thaw rod
+* DIG-FROZEN    | 31 23 16 | CY | OPE .7 LAB .3 | 0.16 | 19   | 0    | 0/1 | Digging in frozen soil; ripped or hammered and loaded | frozen excavation
+# Work in frozen ground | PERM-PADGRAVEL, PERM-WINTERFILL, PERM-AIRDUCT, GND-THAWROD, DIG-FROZEN
+
+@ 31-support
+* GND-FREEZEWALL | 31 52 00 | LF | OPE .4 LAB .3 PLU .3 | 0.9 | 42 | 38 | 4/10 | Ground frozen to hold a deep hole; freeze pipe drilled and set, share of the cooling plant and power, per foot of pipe, starter figure until a quote replaces it | ground freezing
+# Ground freezing | GND-FREEZEWALL
+
+@ 33-utilities
+* WAT-ARCTICPIPE | 33 11 00 | LF | PLU .5 LAB .3 OPE .2 | 0.6 | 5  | 82   | 8/14 | Water or sewer pipe with foam and a hard jacket; about 6 in in 12 in, laid, trench or supports apart | arctic pipe
+* WAT-ARCTICJOINT | 33 11 00 | EA | PLU .7 LAB .3 | 2.5 | 15   | 210  | 4/8 | Pipe with foam and jacket; joint fused, foam and sleeve kit placed | arctic pipe joint kit
+* WAT-LOOPPUMP  | 33 11 00 | EA | PLU .6 ELE .4 | 40   | 100  | 9500 | 6/12 | Water main in the cold; pump, heater and controls that keep the loop moving | circulating water main
+* WAT-SNOWMELTER | 33 11 00 | EA | PLU .6 ELE .2 LAB .2 | 60 | 300 | 24000 | 12/20 | Snow melter for drinking water; tank, burner and pump, starter figure until a quote replaces it | snow melter
+* TANK-MIXHEAT  | 33 16 00 | EA | PLU .6 ELE .4 | 48   | 300  | 16500 | 8/16 | Outdoor water tank; mixing pump and heater against ice | tank circulator
+* SEW-FROSTMH   | 33 05 61 | EA | LAB .7 OPE .3 | 9    | 160  | 1150 | 2/5 | Manhole in the cold; loose wrap, foam outside and foam lid, manhole apart | insulated manhole
+* SEW-VACSTATION | 33 32 00 | EA | PLU .5 ELE .3 OPE .2 | 420 | 5500 | 165000 | 20/36 | Vacuum sewer; small plant with tank, pumps and controls in a container, starter figure until a quote replaces it | vacuum station
+* SEW-VACVALVE  | 33 32 00 | EA | PLU .5 LAB .3 OPE .2 | 12 | 380 | 3400 | 6/12 | Vacuum sewer; pit with its valve at a house | vacuum valve pit
+* SEW-FREEZEBED | 33 34 00 | SF | OPE .3 LAB .4 CAR .3 | 0.22 | 2.5 | 24 | 3/6 | Sludge bed; dries by freezing, sand, drains, curbs and roof | sludge freezing bed
+* UTIL-BOXRUN   | 33 05 00 | LF | CAR .5 PLU .2 LAB .3 | 2.2 | 12 | 165 | 6/12 | Pipe box above ground; insulated shell on low supports, pipes apart | utilidor
+* SEPTIC-PUMP   | 33 34 00 | EA | OPE .5 LAB .5 | 2.5  | 140  | 170  | 0/1 | Septic service; one tank pumped out, looked at and hauled, about 1,000 gal | septic pump out
+* SEPTIC-SCREEN | 33 34 00 | EA | LAB 1         | 1    | 10   | 95   | 0/1 | Septic service; screen on the tank's outlet placed or cleaned | effluent filter
+* SEPTIC-MOUND  | 33 34 00 | SF | OPE .5 LAB .5 | 0.12 | 3    | 8    | 1/3 | Drain field in a raised sand mound; sand, stone, pipe, cover and a share of the pump chamber, per SF of mound | sand mound
+* WW-DIGESTCLEAN | 02 65 00 | CY | OPE .4 LAB .6 | 1.8 | 75   | 95   | 2/4 | Sewage plant; closed sludge tank emptied, sand and rags dug out, gas tested, hauled | digester cleaning
+* WW-GRITOUT    | 02 65 00 | CY | OPE .5 LAB .5 | 1.2  | 70   | 60   | 1/2 | Sewage plant; sand sucked out of a tank with a vacuum truck and hauled | grit removal
+* WW-MEDIA      | 32 91 13 | CY | OPE .4 LAB .6 | 0.55 | 14   | 48   | 1/3 | Air cleaner for smell; old wood chips out, new ones in | biofilter media
+* WW-CARBON     | 23 41 13 | LB | LAB 1         | 0.012 | 0.25 | 2.6 | 3/6 | Air cleaner for smell; spent carbon sucked out, new carbon in, per pound | carbon change
+* WW-DIFFUSER   | 22 05 23 | EA | PLU .5 LAB .5 | 0.45 | 2    | 38   | 4/8 | Sewage plant air tank; bubble disc changed, with a share of draining and washing | fine bubble diffuser
+* WW-DOPROBE    | 25 35 00 | EA | ELE 1         | 10   | 0    | 4200 | 4/8 | Sewage plant air tank; oxygen meter with controller that steers the blower | dissolved oxygen probe
+* WW-UVLAMP     | 22 31 00 | EA | ELE .5 LAB .5 | 0.7  | 0    | 230  | 2/4 | Sewage plant; germ-killing lamp and its glass sleeve changed | uv lamp
+* WW-TANKCOVER  | 13 34 00 | SF | IRW .5 LAB .5 | 0.09 | 2.5  | 42   | 10/18 | Settling tank; light aluminum or fiberglass cover | tank cover
+# Pipes in frozen ground | WAT-ARCTICPIPE, WAT-ARCTICJOINT, WAT-LOOPPUMP, WAT-SNOWMELTER, TANK-MIXHEAT, SEW-FROSTMH, UTIL-BOXRUN, SEW-VACSTATION, SEW-VACVALVE, SEW-FREEZEBED
+# Septic service and mounds | SEPTIC-PUMP, SEPTIC-SCREEN, SEPTIC-MOUND
+# Small sewage plant upkeep | WW-DIGESTCLEAN, WW-GRITOUT, WW-MEDIA, WW-CARBON, WW-DIFFUSER, WW-DOPROBE, WW-UVLAMP, WW-TANKCOVER
+
+@ 22-plumbing
+* GREASE-PUMP   | 22 13 23 | EA | OPE .5 LAB .5 | 2    | 130  | 190  | 0/1 | Grease trap service; in-ground trap pumped out, scraped and hauled, about 1,000 gal | grease trap cleaning
+* OWS-CLEAN     | 22 13 23 | EA | OPE .5 LAB .5 | 5    | 260  | 420  | 0/1 | Oil separator service; mud and oil pumped out, plates hosed, hauled | oil water separator cleaning
+* WW-BREAKTANK  | 22 11 23 | EA | PLU .8 ELE .2 | 36   | 60   | 9800 | 6/12 | Plant water; break tank with an air gap, two pumps and controls | break tank
+* WW-CHEMTRACE  | 22 05 33 | LF | PLU .4 ELE .3 INS .3 | 0.45 | 0 | 26 | 3/6 | Caustic pipe; heat cable, foam and jacket, pipe apart | caustic heat trace
+* VIBE-ROUND    | 01 78 23 | EA | PLU 1         | 0.8  | 0    | 45   | 0/1 | Pump or fan checked; shaking and heat measured, one line in a report | vibration analysis
+# Traps and plant upkeep | GREASE-PUMP, OWS-CLEAN, WW-BREAKTANK, WW-CHEMTRACE, VIBE-ROUND
+
+@ 26-electrical
+* ELEC-GROUNDSLEEPER | 33 71 00 | LF | ELE .5 LAB .5 | 0.07 | 0.6 | 5.5 | 2/4 | Power cable on the ground; timbers and clamps, cable apart | surface cable sleepers
+* ELEC-LAKEGRID | 26 05 26 | EA | ELE .7 OPE .3 | 60   | 1300 | 6200 | 3/6 | Ground wire grid; laid in a lake or thawed ground, with its cable to the site | lake grounding grid
+* ELEC-POLEFROZEN | 33 71 16 | EA | ELE .5 OPE .5 | 12 | 850  | 1050 | 3/6 | Wood pole in frozen ground; drilled hole, sleeve and wet sand | permafrost pole
+# Power in frozen ground | ELEC-GROUNDSLEEPER, ELEC-LAKEGRID, ELEC-POLEFROZEN

@@ -1,0 +1,511 @@
+@ 31-earthwork
+* EARTH-MOB    | 01 71 13 | EA | OPE .5 TMS .5 | 16   | 1400 | 0  | 0/1 | Mobilization, earthwork; equipment delivered and removed | mobilization
+* EXC-HAND     | 31 23 16 | CY | LAB 1         | 2.2  | 0   | 0   | 0/0 | Excavation, by hand; ordinary soil | hand dig
+* EXC-SCRAPER  | 31 23 16 | CY | OPE 1         | 0.018 | 2.2 | 0  | 0/1 | Mass grading; cut moved to fill on site by scraper | scraper
+* PROOF-ROLL   | 31 22 00 | SY | OPE 1         | 0.004 | 0.1 | 0  | 0/0 | Subgrade preparation; proof rolling | proofroll
+* EARTH-DUST   | 31 23 00 | DAY | TMS 1        | 4    | 180 | 25  | 0/0 | Dust control; water truck, per day | dust control
+* GEOGRID-BASE | 31 32 19 | SY | LAB 1         | 0.01 | 0   | 2.4 | 1/2 | Base reinforcement; geogrid | geogrid
+* STONE-PAD    | 31 23 23 | CY | OPE .5 LAB .5 | 0.09 | 5   | 42  | 0/1 | Stone fill; crushed stone pad under slabs or footings | building pad stone
+* EARTH-SURVEY | 01 71 23 | DAY | -            | 0    | 0   | 1500 | 0/1 | Grade control; stakes or machine model, per day | grade stakes
+* SPOIL-CONTAM | 02 61 13 | TON | TMS 1        | 0.12 | 14  | 65  | 1/4 | Regulated soil; hauled and disposed | contaminated soil
+d site_sf | Site area to strip | SF | 0 |
+d strip_in | Topsoil depth | IN | 6 |
+d cut_cy | Cut moved on site to fill | CY | 0 | From the earthwork quantities
+d ftg_lf | Footing excavation length | LF | 0 |
+d ftg_w | Footing width | FT | 3 |
+d ftg_work | Working room each side | FT | 2 |
+d ftg_d | Footing excavation depth | FT | 4 |
+d ftg_fill | Share of it backfilled | % | 60 |
+~ strip_topsoil | site_sf * strip_in / 324
+~ grade_fine | site_sf
+~ exc_struc | ftg_lf * (ftg_w + 2 * ftg_work) * ftg_d / 27
+~ fill_onsite | ftg_lf * (ftg_w + 2 * ftg_work) * ftg_d / 27 * ftg_fill / 100
+= EXC-SCRAPER | exc_scraper + cut_cy
+= PROOF-ROLL | proof_roll + pad_l * pad_w / 9
+# Mobilization, stripping and layout | EARTH-MOB, EARTH-SURVEY, STRIP-TOPSOIL, EARTH-DUST
+# Excavation | EXC-BULK, EXC-SCRAPER, EXC-STRUC, EXC-HAND, ROCK-EXC, TRENCH-UTIL
+# Fill, base and stabilization | FILL-ONSITE, FILL-SELECT, IMPORT-FILL, STONE-PAD, SUBGRADE-STAB, GEOGRID-BASE, GEOTEX, UNDERCUT
+# Haul and disposal | EXPORT, SPOIL-CONTAM
+# Grading | GRADE-FINE, PROOF-ROLL
+i Mobilization, grade control and dust control as listed
+x Testing laboratory and geotechnical inspection
+t house | ftg_w=2
+n Your equipment rates and haul distance. The library's earthwork formulas already cover volumes, swell and production.
+
+@ 31-dewater
+* DW-PUMP      | 31 23 19 | DAY | -            | 0    | 85  | 0   | 0/1 | Dewatering pump; rental with hoses, per pump per day | trash pump
+* DW-WATCH     | 31 23 19 | DAY | OPE 1        | 4    | 40  | 0   | 0/0 | Dewatering operation; pump tending and fuel, per day | pump watch
+* DW-DEEPWELL  | 31 23 19 | EA | OPE .5 LAB .5 | 24   | 1600 | 2100 | 1/3 | Dewatering wells; deep well with submersible pump, to 40 ft | deep well
+* DW-POINT     | 31 23 19 | EA | LAB .6 OPE .4 | 1.2  | 18  | 22  | 1/2 | Dewatering wells; added wellpoint, beyond the system | well point
+* DW-DISCHARGE | 31 23 19 | LF | LAB 1         | 0.03 | 0.6 | 1.8 | 0/1 | Dewatering discharge; pipe or hose, laid and removed | discharge line
+* DW-TRENCH    | 31 23 19 | LF | OPE .4 LAB .6 | 0.08 | 1.5 | 8   | 0/1 | Drainage trench; stone filled, at the bottom of the excavation | french drain
+* DW-MONWELL   | 31 09 13 | EA | OPE .5 LAB .5 | 10   | 700 | 420 | 1/3 | Observation well; piezometer | monitoring well
+* DW-TEST      | 31 23 19 | EA | OPE 1         | 24   | 2200 | 0  | 1/3 | Pumping test; with drawdown readings | drawdown test
+* DW-FILTER    | 31 23 19 | EA | LAB 1         | 1    | 0   | 85  | 0/1 | Dewatering discharge; sediment filter bag | dewatering bag
+* DW-MOB       | 01 71 13 | EA | LAB .6 OPE .4 | 24   | 2400 | 0  | 1/2 | Mobilization, dewatering; system set up and removed | mobilization
+* DW-PERMIT    | 01 41 00 | EA | MGR 1         | 8    | 0   | 900 | 3/8 | Discharge permit; with sampling plan | npdes permit
+* DW-SAMPLE    | 31 23 19 | EA | -             | 0    | 0   | 320 | 0/1 | Dewatering discharge; water sample and laboratory test | water sampling
+* DW-STANDBY   | 31 23 19 | DAY | -            | 0    | 110 | 0   | 0/1 | Dewatering pump; standby pump or generator, per day | standby generator
+d exc_l | Excavation length | FT | 0 |
+d exc_w | Excavation width | FT | 0 |
+d dw_sys | System (1 = sumps and pumps, 2 = wellpoints, 3 = deep wells) |  | 1 | From the soil and the groundwater depth
+d dw_wks | Weeks of pumping | WK | 0 |
+d dw_pumps | Pumps running at once | EA | 1 |
+d well_sp | Deep well spacing | FT | 40 |
+d dw_out | Distance to the discharge point | FT | 0 |
+d sample_wk | Discharge samples per week | EA | 0 |
+~ dewater_sump | (max(1, ceil(exc_l * exc_w / 2500)) if dw_sys == 1 and exc_l * exc_w > 0 else 0)
+~ wellpoint | (2 * (exc_l + exc_w) if dw_sys == 2 else 0)
+= DW-DEEPWELL | dw_deepwell + (ceil(2 * (exc_l + exc_w) / well_sp) if dw_sys == 3 else 0)
+= DW-TRENCH | dw_trench + (2 * (exc_l + exc_w) if dw_sys == 1 else 0)
+= DW-PUMP | dw_pump + dw_wks * 7 * dw_pumps
+= DW-WATCH | dw_watch + dw_wks * 7
+= DW-DISCHARGE | dw_discharge + dw_out
+= DW-SAMPLE | dw_sample + ceil(dw_wks * sample_wk)
+= DW-MOB | dw_mob + (1 if exc_l * exc_w > 0 and dw_sys > 1 else 0)
+# Setup | DW-MOB, DW-PERMIT, DW-TEST, DW-MONWELL
+# Sumps and trenches | DEWATER-SUMP, DW-TRENCH, DEWATER
+# Wellpoints and deep wells | WELLPOINT, DW-POINT, DW-DEEPWELL
+# Pumping time | DW-PUMP, DW-WATCH, DW-STANDBY
+# Discharge and treatment | DW-DISCHARGE, DW-FILTER, DEWATER-TREAT, DW-SAMPLE
+i Installation, pumping and removal for the weeks listed
+i Discharge piping to the point shown
+x Pumping beyond the weeks listed (weekly rate applies)
+x Settlement caused by lowering the groundwater
+n The geotechnical report with groundwater depth and permeability. A dewatering reference for well spacing and flow is this trade's biggest gap.
+
+@ 31-support
+* SUP-MOB      | 01 71 13 | EA | PDR .5 TMS .5 | 24   | 6500 | 0  | 1/3 | Mobilization, shoring; rig delivered and removed | rig mobilization
+* SUP-DESIGN   | 31 50 00 | EA | -             | 0    | 0   | 8500 | 2/5 | Shoring design; sealed drawings | shoring engineer
+* SUP-WALER    | 31 50 00 | LF | IRS .7 OPC .3 | 0.5  | 6   | 58  | 2/5 | Excavation bracing; steel waler, set and removed | waler
+* SUP-STRUT    | 31 50 00 | EA | IRS .7 OPC .3 | 14   | 160 | 1300 | 2/5 | Excavation bracing; cross-lot or corner strut | strut
+* SUP-RAKER    | 31 50 00 | EA | IRS .6 OPC .2 LAB .2 | 18 | 180 | 1500 | 2/5 | Excavation bracing; raker with heel block | raker
+* SUP-NAIL     | 31 68 00 | EA | OPE .5 LAB .5 | 3.5  | 55  | 190 | 1/3 | Ground anchors; soil nail, grouted, to 25 ft | soil nail
+* SUP-SHOTCRETE| 31 37 00 | SF | CEM .6 LAB .4 | 0.07 | 1.2 | 5.5 | 0/2 | Shotcrete facing; 4 in with mesh | shotcrete
+* SUP-SECANT   | 31 63 00 | VLF | OPE .5 LAB .3 IRW .2 | 0.7 | 26 | 62 | 2/6 | Secant or tangent pile; 30 in | secant pile
+* SUP-UNDERPIN | 31 48 00 | CY | LAB .7 CAR .2 CEM .1 | 14 | 30 | 260 | 0/2 | Underpinning; pit excavated by hand and filled | underpinning
+* SUP-MONITOR  | 31 09 00 | DAY | -            | 0    | 0   | 1100 | 0/1 | Monitoring; movement survey and vibration, per visit | optical survey
+* SUP-PLATE    | 31 50 00 | EA | OPE .5 LAB .5 | 1    | 45  | 120 | 0/1 | Steel road plate; per month | road plate
+* SUP-CUTOFF   | 31 50 00 | EA | IRS 1         | 2    | 8   | 6   | 0/0 | Pile removal; cut off below grade | cut off
+* SUP-TIETEST  | 31 68 00 | EA | OPE .5 LAB .5 | 6    | 60  | 0   | 0/1 | Ground anchors; tieback performance test | performance test
+d sh_lf | Shored wall length | LF | 0 |
+d sh_ht | Excavation depth | FT | 0 |
+d sh_emb | Embedment below the bottom | FT | 8 | From the shoring design
+d sh_sys | System (1 = soldier piles and lagging, 2 = sheet piling, 3 = soil nails and shotcrete) |  | 1 |
+d tb_rows | Rows of tiebacks | EA | 0 |
+d tb_sp | Tieback spacing | FT | 8 |
+d nail_sf | Wall area per soil nail | SF | 25 |
+d mon_wk | Weeks of monitoring, one visit a week | WK | 0 |
+~ soldier_lag | (sh_lf * sh_ht if sh_sys == 1 else 0)
+~ sheet_pile | (sh_lf * (sh_ht + sh_emb) if sh_sys == 2 else 0)
+~ tieback | (tb_rows * (ceil(sh_lf / tb_sp) + 1) if tb_rows > 0 and sh_lf > 0 else 0)
+= SUP-NAIL | sup_nail + (ceil(sh_lf * sh_ht / nail_sf) if sh_sys == 3 else 0)
+= SUP-SHOTCRETE | sup_shotcrete + (sh_lf * sh_ht if sh_sys == 3 else 0)
+= SUP-WALER | sup_waler + (sh_lf * tb_rows if sh_sys < 3 else 0)
+= SUP-MONITOR | sup_monitor + mon_wk
+= SUP-MOB | sup_mob + (1 if sh_lf > 0 else 0)
+= SUP-DESIGN | sup_design + (1 if sh_lf > 0 else 0)
+= SUP-TIETEST | sup_tietest + (max(2, ceil(tb_rows * (ceil(sh_lf / tb_sp) + 1) * 0.05)) if tb_rows > 0 and sh_lf > 0 else 0)
+# Design and mobilization | SUP-DESIGN, SUP-MOB
+# Wall systems | SOLDIER-LAG, SHEET-PILE, SUP-SECANT, SUP-SHOTCRETE, SUP-NAIL
+# Bracing and anchors | TIEBACK, SUP-TIETEST, SUP-WALER, SUP-STRUT, SUP-RAKER
+# Trenches and underpinning | TRENCH-BOX, SUP-PLATE, SUP-UNDERPIN
+# Monitoring and removal | SUP-MONITOR, SUP-CUTOFF
+i Sealed shoring drawings and rig mobilization as listed
+i Tieback testing as listed
+x Excavation and spoil removal
+x Easements for tiebacks under adjacent property
+x Repair of adjacent structures
+n A soils report and a sealed shoring design. A contractor's cost source for lagging and tiebacks is still missing.
+
+@ 31-foundations
+* PILE-PIPE    | 31 62 16 | LF | PDR .7 OPC .3 | 0.13 | 7   | 46  | 3/7 | Steel pipe pile; 12 in, driven and filled | pipe pile
+* PILE-CONC    | 31 62 13 | LF | PDR .7 OPC .3 | 0.1  | 6   | 34  | 4/9 | Concrete pile, precast; 14 in, driven | prestressed pile
+* PILE-TIMBER  | 31 62 19 | LF | PDR .7 OPC .3 | 0.07 | 4   | 16  | 2/6 | Timber pile; treated, driven | wood pile
+* PILE-PREDRILL| 31 62 00 | LF | OPE .6 LAB .4 | 0.05 | 4   | 0   | 0/1 | Driven pile operations; predrilling | pre-auger
+* PILE-SPLICE  | 31 62 00 | EA | IRS 1         | 3    | 12  | 85  | 0/2 | Driven pile accessories; welded splice | splice
+* PILE-TIP     | 31 62 00 | EA | IRS 1         | 1    | 4   | 140 | 1/3 | Driven pile accessories; tip or driving shoe | driving point
+* PILE-PDA     | 31 62 00 | EA | -             | 0    | 0   | 3200 | 1/3 | Pile testing; dynamic, with report | pda
+* SHAFT-CASING | 31 63 29 | LF | OPE .6 LAB .4 | 0.15 | 8   | 34  | 1/3 | Drilled shaft adders; temporary casing | casing
+* SHAFT-ROCK   | 31 63 29 | LF | OPE .6 LAB .4 | 1.4  | 75  | 0   | 1/3 | Drilled shaft adders; rock socket, 30 in | rock socket
+* SHAFT-CSL    | 31 63 29 | EA | -             | 0    | 0   | 950 | 1/2 | Drilled shaft adders; integrity test | csl test
+* AGG-PIER     | 31 34 00 | LF | OPE .6 LAB .4 | 0.14 | 8   | 15  | 2/5 | Aggregate pier; rammed | ground improvement
+* PILE-SPOIL   | 31 23 23 | CY | OPE .4 TMS .6 | 0.12 | 7   | 14  | 0/1 | Drill spoil; loaded and hauled | spoils
+* PILE-OBSTR   | 31 62 00 | HR | OPE .5 LAB .5 | 3    | 240 | 0   | 0/0 | Driven pile operations; obstruction removal, per rig hour | obstruction
+* PILE-LAYOUT  | 01 71 23 | DAY | -            | 0    | 0   | 1500 | 0/1 | Pile layout; stakes and as-built survey, per day | pile survey
+d pipe_n | Pipe piles | EA | 0 |
+d pipe_len | Length of each pipe pile | FT | 40 |
+d helical_n | Helical piles | EA | 0 |
+d shaft_dia | Drilled shaft diameter, for spoil | IN | 30 | The shaft price is for 30 in
+d acip_dia | Auger-cast diameter, for spoil | IN | 16 |
+d case_pct | Shaft length that needs casing | % | 0 |
+d rock_ft | Rock socket in each shaft | FT | 0 |
+d pda_pct | Driven piles tested | % | 0 |
+d lay_day | Piles laid out per day | EA | 40 |
+~ helical | helical_n
+= PILE-PIPE | pile_pipe + pipe_n * pipe_len
+= PILE-SPOIL | pile_spoil + (shaft_n * shaft_len * pi * (shaft_dia / 24) ** 2 + acip_n * acip_len * pi * (acip_dia / 24) ** 2) / 27 * 1.25
+= SHAFT-CASING | shaft_casing + shaft_n * shaft_len * case_pct / 100
+= SHAFT-ROCK | shaft_rock + shaft_n * rock_ft
+= PILE-PDA | pile_pda + ceil((hpile_n + pipe_n) * pda_pct / 100)
+= PILE-MOB | pile_mob + (1 if hpile_n + acip_n + shaft_n + pipe_n + helical_n > 0 else 0)
+= PILE-CUTOFF | pile_cutoff + hpile_n + acip_n + pipe_n
+= PILE-LAYOUT | pile_layout + ceil((hpile_n + acip_n + shaft_n + pipe_n + helical_n) / lay_day)
+# Driven piles | PILE-H, PILE-PIPE, PILE-CONC, PILE-TIMBER, PILE-PREDRILL, PILE-SPLICE, PILE-TIP
+# Drilled piles and shafts | AUGERCAST, DRILLED-SHAFT, SHAFT-CASING, SHAFT-ROCK, MICROPILE, HELICAL, AGG-PIER
+# Mobilization, layout and cutoff | PILE-MOB, PILE-LAYOUT, PILE-CUTOFF, PILE-SPOIL, PILE-OBSTR
+# Testing | PILE-TEST, PILE-PDA, SHAFT-CSL
+i Layout, cutoff, spoil haul and tests as listed
+x Pile caps, grade beams and excavation to cutoff grade
+x Working pad for the rig
+n The soils report and pile schedule, and a specialty contractor's quote for the rig and crew.
+
+@ 31-erosion
+* ESC-CHECKDAM | 31 25 00 | EA | OPE .4 LAB .6 | 2.5  | 30  | 140 | 0/1 | Sediment control structures; stone check dam | check dam
+* ESC-SEDTRAP  | 31 25 00 | EA | OPE .6 LAB .4 | 16   | 500 | 700 | 0/1 | Sediment control structures; trap or skimmer basin | sediment basin
+* ESC-WASHOUT  | 31 25 00 | EA | LAB 1         | 4    | 0   | 320 | 0/1 | Sediment control structures; concrete washout | washout
+* ESC-SWPPP    | 01 57 13 | EA | -             | 0    | 0   | 3500 | 2/5 | Stormwater plan; with permit filing | swppp
+* ESC-MAINT    | 31 25 00 | MO | LAB .7 OPE .3 | 12   | 90  | 120 | 0/0 | Erosion control upkeep; repair and sediment removal, per month | maintenance
+* ESC-REMOVE   | 31 25 00 | LF | LAB 1         | 0.02 | 0.1 | 0   | 0/0 | Erosion control upkeep; remove silt fence | removal
+* ESC-TREEPROT | 31 25 00 | LF | LAB 1         | 0.05 | 0   | 2.6 | 0/1 | Perimeter control; tree protection fence | tree protection
+* ESC-SUPERSF  | 31 25 00 | LF | LAB .8 OPE .2 | 0.09 | 0.6 | 8.5 | 0/2 | Perimeter control; silt fence, wire backed | super silt fence
+* ESC-SWEEP    | 31 25 00 | DAY | -            | 0    | 0   | 780 | 0/1 | Erosion control upkeep; street sweeping, per day | sweeper
+* ESC-DIVERT   | 31 25 00 | LF | OPE .6 LAB .4 | 0.04 | 1.2 | 0   | 0/0 | Perimeter control; diversion swale or berm | diversion
+* ESC-HYDRO    | 32 92 00 | SF | LAB .5 TMS .5 | 0.0009 | 0.02 | 0.05 | 0/1 | Temporary seeding; hydroseed | hydroseeding
+d dist_l | Disturbed area, length | FT | 0 |
+d dist_w | Disturbed area, width | FT | 0 |
+d fence_pct | Share of the edge that gets silt fence | % | 60 | Normally the downhill sides
+d esc_wks | Weeks the controls stay in place | WK | 0 |
+d seed_pct | Disturbed area seeded | % | 100 |
+d slope_sf | Slopes that need blanket | SF | 0 |
+~ esc_silt | 2 * (dist_l + dist_w) * fence_pct / 100
+~ esc_seed | dist_l * dist_w * seed_pct / 100
+~ esc_blanket | slope_sf / 9
+~ esc_inspect | esc_wks
+= ESC-REMOVE | esc_remove + esc_silt + esc_supersf
+= ESC-MAINT | esc_maint + esc_wks / 4.33
+# Plan and inspections | ESC-SWPPP, ESC-INSPECT
+# Perimeter controls | ESC-SILT, ESC-SUPERSF, ESC-WATTLE, ESC-TREEPROT, ESC-DIVERT
+# Entrances, inlets and basins | ESC-ENTRANCE, ESC-INLET, ESC-CHECKDAM, ESC-SEDTRAP, ESC-WASHOUT
+# Slopes and seeding | ESC-BLANKET, ESC-SEED, ESC-HYDRO
+# Upkeep and removal | ESC-MAINT, ESC-SWEEP, ESC-REMOVE
+i Weekly inspections, repairs and removal for the weeks listed
+x Permanent seeding and landscaping
+x Fines and work caused by other trades' damage
+n Your state's erosion control manual for spacing and details, and local unit prices from public bid tabs.
+
+@ 32-paving
+* PAVE-TACK    | 32 12 13 | SF | OPE .5 LAB .5 | 0.0005 | 0.01 | 0.05 | 0/1 | Tack coat; between asphalt lifts | tack
+* PAVE-PATCH   | 32 01 17 | SF | OPE .4 LAB .6 | 0.04 | 0.8 | 3.6 | 0/1 | Paving repair; asphalt patch, full depth | pothole
+* PAVE-SEAL    | 32 01 13 | SF | LAB 1         | 0.001 | 0.02 | 0.09 | 0/1 | Paving seal coat; two coats | sealcoat
+* PAVE-CRACK   | 32 01 17 | LF | LAB 1         | 0.012 | 0.1 | 0.35 | 0/1 | Paving repair; crack sealing | crack fill
+* CONC-APRON   | 32 13 13 | SF | CEM .5 CAR .2 LAB .3 | 0.05 | 0.3 | 7.5 | 0/1 | Concrete paving; driveway apron, 8 in | apron
+* PAVE-CURBASPH| 32 16 13 | LF | OPE .4 LAB .6 | 0.03 | 0.8 | 3.2 | 0/1 | Curb; asphalt, machine formed | berm
+* STRIPE-SYM   | 32 17 23 | EA | PNT 1         | 0.5  | 2   | 14  | 0/1 | Pavement marking; arrow, legend or accessible symbol | arrow
+* CASTING-ADJ  | 33 05 61 | EA | LAB .5 OPE .3 CEM .2 | 3 | 25 | 95 | 0/1 | Casting adjustment; manhole or inlet frame to grade | raise manhole
+* PAVE-PERV    | 32 12 43 | SF | OPE .4 LAB .6 | 0.025 | 0.5 | 6.8 | 1/3 | Pervious paving; with stone reservoir | porous asphalt
+* CONC-STEPSITE| 32 16 23 | LF | CEM .5 CAR .5 | 1.1  | 0   | 24  | 0/1 | Exterior steps; concrete, per LF of riser | site stairs
+* PAVE-MOB     | 01 71 13 | EA | OPE .5 TMS .5 | 12   | 1300 | 0  | 0/1 | Mobilization, paving; crew and equipment | mobilization
+* CONC-STAMP   | 32 13 16 | SF | CEM 1         | 0.03 | 0.1 | 1.6 | 0/1 | Decorative concrete adder; color or stamped finish | stamped concrete
+d stalls | Parking stalls | EA | 0 |
+d stall_sf | Paving per stall with aisles | SF | 325 | An assumption; use the paving area when you have it
+d drive_l | Drive or road length | LF | 0 |
+d drive_w | Drive or road width | FT | 24 |
+d walk_lf | Sidewalk length | LF | 0 |
+d walk_w | Sidewalk width | FT | 5 |
+d curb_both | Curb on both sides of the drive (1 = yes, 0 = no) |  | 0 |
+d hc_stalls | Accessible stalls | EA | 0 | Each gets a symbol, a sign and a ramp
+~ pave_hma | stalls * stall_sf + drive_l * drive_w
+~ conc_walk | walk_lf * walk_w
+~ conc_curb | 2 * drive_l * curb_both
+~ stripe_stall | stalls
+~ sign_site | hc_stalls
+~ ada_ramp | hc_stalls
+= STRIPE-SYM | stripe_sym + hc_stalls
+= PAVE-TACK | pave_tack + pave_overlay
+# Asphalt | PAVE-HMA, PAVE-BASE, PAVE-MILL, PAVE-OVERLAY, PAVE-TACK, PAVE-PATCH, PAVE-PERV, PAVE-CURBASPH, PAVE-MOB
+# Concrete flatwork and curb | PAVE-CONC, CONC-APRON, CONC-WALK, CONC-CURB, CONC-STEPSITE, CONC-STAMP, ADA-RAMP, DET-WARN
+# Unit pavers | PAVERS, CLAY-PAVER, PAVER-SAND, GEOTEX, PAVER-EDGE
+# Markings, signs and adjustments | STRIPE-LINE, STRIPE-STALL, STRIPE-SYM, WHEEL-STOP, SIGN-SITE, CASTING-ADJ
+# Upkeep | PAVE-SEAL, PAVE-CRACK
+i Mobilization and adjustment of castings as listed
+x Subgrade undercut and stabilization
+n Asphalt and concrete quotes at your plant, and tonnage by thickness.
+
+@ 32-fence
+* FENCE-VINYL  | 32 31 23 | LF | LAB .6 CAR .4 | 0.28 | 0   | 24  | 2/5 | Plastic fence; vinyl privacy, 6 ft | pvc fence
+* FENCE-CLHI   | 32 31 13 | LF | LAB .7 IRS .3 | 0.2  | 0.8 | 22  | 1/3 | Chain link fence; 8 ft with barbed wire | security fence
+* FENCE-SLAT   | 32 31 13 | LF | LAB 1         | 0.08 | 0   | 9   | 1/3 | Chain link accessories; privacy slats or windscreen | slats
+* FENCE-SECUR  | 32 31 13 | LF | IRS .5 LAB .5 | 0.45 | 2   | 68  | 5/10 | High-security fence; anti-climb, 8 ft | anti-climb
+* FENCE-CORNER | 32 31 13 | EA | LAB 1         | 1.5  | 5   | 95  | 1/3 | Chain link accessories; corner, end or gate post with brace | terminal post
+* FENCE-CORE   | 32 31 00 | EA | LAB 1         | 0.75 | 6   | 14  | 0/1 | Fence post setting; core drilled in concrete | core drill
+* FENCE-REMOVE | 02 41 13 | LF | LAB 1         | 0.06 | 0.5 | 0   | 0/0 | Site demolition; fence | remove fence
+* FENCE-CLEAR  | 31 11 00 | LF | LAB .6 OPE .4 | 0.04 | 0.6 | 0   | 0/0 | Clearing; fence line | clear line
+* GATE-WOOD    | 32 31 29 | EA | CAR 1         | 4    | 0   | 420 | 1/3 | Wood gate; with hardware | wood gate
+* GATE-ORN     | 32 31 19 | EA | IRS 1         | 6    | 0   | 1250 | 4/8 | Ornamental gate; 4 ft | iron gate
+* GATE-OPER    | 32 31 11 | EA | ELE .6 IRS .4 | 14   | 0   | 3600 | 4/8 | Gate operator; with safety devices | gate motor
+* ENCLOSURE    | 32 31 00 | EA | CAR .4 LAB .4 BRK .2 | 60 | 0 | 4800 | 3/6 | Dumpster enclosure; with gates | trash enclosure
+* FENCE-GROUND | 26 05 26 | EA | ELE 1         | 1.5  | 0   | 48  | 0/1 | Fence grounding; rod and bond | grounding
+* RAIL-SITE    | 32 31 00 | LF | LAB .5 CAR .5 | 0.18 | 1   | 26  | 1/3 | Wood guide rail; split rail or timber | split rail
+d run_l | Fenced area, length | FT | 0 |
+d run_w | Fenced area, width | FT | 0 |
+d run_x | Other fence runs | LF | 0 |
+d run_sys | Fence (1 = chain link 6 ft, 2 = chain link 8 ft with barbed wire, 3 = ornamental, 4 = wood, 5 = vinyl) |  | 1 |
+d gate_n | Swing gates | EA | 0 |
+d gate_w | Gate width, taken out of the fence | FT | 12 |
+d corner_n | Corners and ends | EA | 0 |
+d redo | Remove the old fence first (1 = yes, 0 = no) |  | 0 |
+~ fence_cl | (max(0, 2 * (run_l + run_w) + run_x - gate_n * gate_w) if run_sys == 1 else 0)
+~ fence_orn | (max(0, 2 * (run_l + run_w) + run_x - gate_n * gate_w) if run_sys == 3 else 0)
+~ fence_wood | (max(0, 2 * (run_l + run_w) + run_x - gate_n * gate_w) if run_sys == 4 else 0)
+~ gate_swing | (gate_n if run_sys < 3 else 0)
+= FENCE-CLHI | fence_clhi + (max(0, 2 * (run_l + run_w) + run_x - gate_n * gate_w) if run_sys == 2 else 0)
+= FENCE-VINYL | fence_vinyl + (max(0, 2 * (run_l + run_w) + run_x - gate_n * gate_w) if run_sys == 5 else 0)
+= GATE-ORN | gate_orn + (gate_n if run_sys == 3 else 0)
+= GATE-WOOD | gate_wood + (gate_n if run_sys > 3 else 0)
+= FENCE-CORNER | fence_corner + (corner_n + 2 * gate_n if run_sys < 3 else 0)
+= FENCE-REMOVE | fence_remove + redo * (2 * (run_l + run_w) + run_x)
+# Chain link and security | FENCE-CL, FENCE-CLHI, FENCE-SLAT, FENCE-SECUR, FENCE-CORNER, FENCE-GROUND
+# Ornamental, wood and vinyl | FENCE-ORN, FENCE-WOOD, FENCE-VINYL, RAIL-SITE
+# Gates | GATE-SWING, GATE-SLIDE, GATE-ORN, GATE-WOOD, GATE-OPER
+# Preparation and removal | FENCE-CLEAR, FENCE-REMOVE, FENCE-CORE, FENCE-TEMP
+# Site improvements | ENCLOSURE
+i Terminal posts, concrete and hardware
+x Clearing, grading and utility locating unless listed
+x Rock excavation for post holes
+x Permits and property line survey
+t house | run_sys=4, gate_w=4
+t industrial,utilities,datacenter | run_sys=2
+n A fence supplier's price list, and your LF per day by type. The library has no fence production source.
+
+@ 32-landscape
+* LAND-TOPSOIL | 32 91 19 | CY | OPE .4 LAB .6 | 0.25 | 5   | 34  | 0/1 | Topsoil; imported and placed | topsoil
+* LAND-AMEND   | 32 91 13 | SF | LAB 1         | 0.004 | 0.02 | 0.14 | 0/1 | Soil preparation; amendment, tilled in | compost
+* LAND-PEREN   | 32 93 00 | EA | LAB 1         | 0.12 | 0   | 13  | 1/3 | Plants; perennial or grass, 1 gal | perennials
+* LAND-TREE-LG | 32 93 43 | EA | LAB .7 OPE .3 | 7    | 60  | 1100 | 2/6 | Trees; shade, 4 in caliper | specimen tree
+* LAND-EVERGRN | 32 93 43 | EA | LAB .8 OPE .2 | 3.5  | 20  | 380 | 1/4 | Trees; evergreen, 7 to 8 ft | evergreen
+* LAND-STAKE   | 32 94 00 | EA | LAB 1         | 0.4  | 0   | 22  | 0/1 | Planting accessories; tree staking and watering bag | tree stakes
+* LAND-FABRIC  | 32 94 00 | SF | LAB 1         | 0.004 | 0  | 0.18 | 0/1 | Planting accessories; weed barrier fabric | weed mat
+* LAND-ROCK    | 32 94 00 | TON | LAB .6 OPE .4 | 0.6 | 8   | 78  | 0/2 | Landscape stone; decorative or river rock | river rock
+* LAND-BOULDER | 32 94 00 | TON | OPE .6 LAB .4 | 0.9 | 25  | 190 | 1/3 | Landscape stone; boulder, set | boulders
+* LAND-HYDRO   | 32 92 19 | SF | LAB .5 TMS .5 | 0.0009 | 0.02 | 0.07 | 0/1 | Lawn seeding; hydroseed | hydroseeding
+* LAND-RAIN    | 32 90 00 | SF | LAB .6 OPE .4 | 0.05 | 0.6 | 9   | 1/3 | Rain garden; soil media and plants | bioretention
+* IRR-CTRL     | 32 84 00 | EA | ELE .5 LAB .5 | 8    | 0   | 950 | 1/4 | Irrigation accessories; controller, backflow and tap | irrigation controller
+* IRR-SLEEVE   | 32 84 00 | LF | LAB 1         | 0.06 | 0.3 | 3.2 | 0/1 | Irrigation accessories; sleeve under paving | sleeve
+d lawn_sf | Lawn area | SF | 0 |
+d lawn_sys | Lawn (1 = topsoil and seed, 2 = sod, 3 = hydroseed) |  | 1 | Topsoil is in choice 1; the others need it added
+d soil_in | Topsoil depth under sod or hydroseed | IN | 4 |
+d bed_sf | Planting bed area | SF | 0 |
+d bed_shrub | Bed area per shrub | SF | 16 |
+d bed_peren | Bed area per perennial | SF | 0 | 0 leaves them out
+d irr | Irrigate lawns and beds (1 = yes, 0 = no) |  | 0 |
+d est_mo | Establishment period | MO | 0 |
+~ topsoil_seed | (lawn_sf if lawn_sys == 1 else 0)
+~ sod | (lawn_sf if lawn_sys == 2 else 0)
+~ shrub | (ceil(bed_sf / bed_shrub) if bed_sf > 0 else 0)
+~ mulch | bed_sf
+~ irrigation | irr * (lawn_sf + bed_sf)
+~ plant_maint | est_mo
+= LAND-HYDRO | land_hydro + (lawn_sf if lawn_sys == 3 else 0)
+= LAND-TOPSOIL | land_topsoil + (lawn_sf * soil_in / 324 if lawn_sys > 1 else 0) + bed_sf * 6 / 324
+= LAND-AMEND | land_amend + bed_sf
+= LAND-PEREN | land_peren + (ceil(bed_sf / bed_peren) if bed_peren > 0 else 0)
+= LAND-STAKE | land_stake + tree_plant + land_tree_lg + land_evergrn
+= IRR-CTRL | irr_ctrl + irr
+# Soil and lawn | TOPSOIL-SEED, SOD, LAND-HYDRO, LAND-TOPSOIL, LAND-AMEND
+# Trees and shrubs | TREE-PLANT, LAND-TREE-LG, LAND-EVERGRN, LAND-STAKE, SHRUB, LAND-PEREN
+# Beds and stone | MULCH, EDGING, LAND-FABRIC, LAND-ROCK, LAND-BOULDER, LAND-RAIN
+# Irrigation | IRRIGATION, IRR-CTRL, IRR-SLEEVE
+# Establishment | PLANT-MAINT
+i Planting soil, staking and mulch as listed
+i One-time replacement of plants that fail in the warranty period
+x Rough grading by the earthwork trade
+n Nursery quotes by plant size, your planting crew's hours, and a landscape estimating reference.
+
+@ 32-walls
+* WALL-EXC     | 31 23 16 | CY | OPE .6 LAB .4 | 0.05 | 4   | 0   | 0/0 | Excavation, retaining wall; behind and below, stockpiled | wall excavation
+* WALL-BACKFILL| 31 23 23 | CY | OPE .5 LAB .5 | 0.08 | 4.5 | 0   | 0/0 | Backfill, retaining wall; site soil, compacted | wall backfill
+* WALL-BIGBLK  | 32 32 13 | SF | OPE .5 LAB .5 | 0.09 | 4   | 26  | 2/5 | Gravity wall; large precast block | big block wall
+* WALL-MSEPNL  | 32 32 16 | SF | OPE .4 LAB .4 CAR .2 | 0.12 | 5 | 34 | 6/12 | Mechanically stabilized wall; precast panel and strips | mse panel
+* WALL-TIMBER  | 32 32 29 | SF | CAR .5 LAB .5 | 0.2  | 0.5 | 13  | 0/2 | Timber retaining wall; with deadmen | tie wall
+* WALL-BOULDER | 32 32 53 | SF | OPE .6 LAB .4 | 0.12 | 7   | 19  | 1/3 | Stone retaining wall; boulder | rockery
+* WALL-STEP    | 32 32 23 | LF | LAB 1         | 0.6  | 0   | 42  | 1/3 | Segmental wall accessories; step tread | block steps
+* WALL-DESIGN  | 32 32 00 | EA | -             | 0    | 0   | 4500 | 2/5 | Retaining wall design; sealed drawings | wall engineering
+* WALL-TEST    | 32 32 00 | DAY | -            | 0    | 0   | 850 | 0/1 | Backfill compaction testing; per day | density test
+* WALL-SWALE   | 31 23 00 | LF | OPE .5 LAB .5 | 0.05 | 1.2 | 2.5 | 0/1 | Drainage swale; lined, behind the top of wall | drainage swale
+d wall_sys | Added wall type (0 = none, 1 = large block, 2 = MSE panel, 3 = timber, 4 = boulder) |  | 0 |
+d alt_lf | Its length | LF | 0 |
+d alt_ht | Its average height | FT | 6 |
+d dig | Excavate behind the walls (1 = yes, 0 = no) |  | 0 |
+d dig_ratio | Dig width as a share of wall height | % | 80 | Reinforced zone plus working room; use the design's grid length
+d rail_top | Fence at the top of the wall (1 = yes, 0 = no) |  | 0 |
+= WALL-BIGBLK | wall_bigblk + (alt_lf * alt_ht if wall_sys == 1 else 0)
+= WALL-MSEPNL | wall_msepnl + (alt_lf * alt_ht if wall_sys == 2 else 0)
+= WALL-TIMBER | wall_timber + (alt_lf * alt_ht if wall_sys == 3 else 0)
+= WALL-BOULDER | wall_boulder + (alt_lf * alt_ht if wall_sys == 4 else 0)
+= WALL-EXC | wall_exc + dig * dig_ratio / 100 * (srw_lf * srw_ht ** 2 + cip_lf * cip_ht ** 2 + (alt_lf * alt_ht ** 2 if wall_sys > 0 else 0)) / 27
+= WALL-BACKFILL | wall_backfill + dig * dig_ratio / 100 * cip_lf * cip_ht ** 2 / 27 * 0.8
+= FENCE-ORN | rail_top * (srw_lf + cip_lf + (alt_lf if wall_sys > 0 else 0))
+= WALL-DESIGN | wall_design + (1 if (srw_lf > 0 and srw_ht >= 4) or (alt_lf > 0 and wall_sys > 0) else 0)
+# Segmental block wall | SRW-WALL, SRW-CAP, WALL-STEP
+# Concrete wall | CONC-WALL, CONC-FTG
+# Other wall types | WALL-BIGBLK, WALL-MSEPNL, WALL-TIMBER, WALL-BOULDER, GABION
+# Excavation, backfill and drainage | WALL-EXC, WALL-BACKFILL, UNDERDRAIN-6, WALL-SWALE
+# Design, testing and top of wall | WALL-DESIGN, WALL-TEST, FENCE-ORN
+t house | srw_ht=4
+n The wall design with grid lengths. BidLine's retaining wall window goes deeper than this form, so use it for designed walls.
+
+@ 33-utilities
+* UT-HDPE      | 33 14 13 | LF | PLU .5 OPE .3 LAB .2 | 0.12 | 2 | 19 | 1/4 | Water main, HDPE; 6 in, fused, trench separate | hdpe pipe
+* UT-FITTING   | 33 14 13 | EA | PLU .5 LAB .5 | 2.5  | 10  | 290 | 1/4 | Water main fittings; bend, tee or reducer, restrained | bend;tee
+* UT-METER     | 33 12 33 | EA | PLU .5 LAB .3 OPE .2 | 16 | 80 | 2600 | 3/8 | Water meter; with pit or vault | meter vault
+* UT-BORE      | 33 05 07 | LF | OPE .5 LAB .5 | 1.6  | 70  | 95  | 2/5 | Trenchless installation; jack and bore, 18 in steel casing | jack and bore
+* UT-HDD       | 33 05 07 | LF | OPE .5 LAB .5 | 0.18 | 11  | 6   | 1/3 | Trenchless installation; directional drill, to 6 in | hdd
+* UT-TESTWATER | 33 01 10 | LF | PLU .5 LAB .5 | 0.012 | 0.1 | 0.05 | 0/1 | Water main testing; pressure test and disinfect | chlorination
+* UT-TESTSEWER | 33 01 30 | LF | LAB 1         | 0.01 | 0.9 | 0   | 0/1 | Sewer testing; air, mandrel and video | cctv inspection
+* STORM-36     | 33 42 11 | LF | LAB .5 OPE .5 | 0.5  | 6   | 82  | 2/5 | Storm pipe, concrete; 36 in | rcp 36
+* STORM-CHAMBER| 33 46 00 | CF | LAB .5 OPE .5 | 0.035 | 0.7 | 7.5 | 2/6 | Stormwater storage, underground; chambers, per CF stored | detention;infiltrator
+* STORM-MH     | 33 05 61 | EA | LAB .5 OPE .3 PLU .2 | 14 | 220 | 2300 | 2/5 | Manhole; storm, 4 ft | storm manhole
+* STORM-OCS    | 33 44 00 | EA | LAB .5 OPE .3 CEM .2 | 24 | 300 | 4800 | 4/8 | Stormwater structures; outlet control | outlet structure
+* STORM-WQ     | 33 44 00 | EA | LAB .5 OPE .5 | 20   | 400 | 14500 | 6/12 | Stormwater structures; water quality unit | hydrodynamic separator
+* UT-PUMPSTA   | 33 32 00 | EA | PLU .4 OPE .3 ELE .3 | 200 | 4000 | 62000 | 12/22 | Sewage pump station; packaged | lift station
+* UT-SEPTIC    | 33 34 00 | EA | OPE .5 LAB .5 | 40   | 1200 | 6800 | 2/5 | Septic system; tank and drain field, one house | septic system
+* UT-CONNECT   | 33 05 00 | EA | PLU .4 LAB .3 OPE .3 | 12 | 120 | 350 | 0/2 | Utility connection; to an existing manhole or structure | core and boot
+* UT-ABANDON   | 33 01 00 | LF | LAB 1         | 0.03 | 1   | 5   | 0/1 | Pipe abandonment; flowable fill | grout abandoned pipe
+* UT-POTHOLE   | 33 05 97 | EA | LAB .5 OPE .5 | 4    | 180 | 25  | 0/1 | Utility location; test hole | potholing;soft dig
+* UT-PATCH     | 32 01 17 | SF | OPE .4 LAB .6 | 0.04 | 1.2 | 6.5 | 0/1 | Paving repair; trench restoration | street patch
+* UT-DEEP      | 31 23 16 | CY | OPE .5 LAB .5 | 0.09 | 6   | 0   | 0/0 | Trench excavation; below 5 ft, dug and backfilled | deep trench
+* UT-BOX       | 31 50 00 | DAY | -            | 0    | 190 | 0   | 0/0 | Trench shield, utilities; per day | trench shield
+* UT-TC        | 01 55 26 | DAY | LAB 1        | 16   | 220 | 0   | 0/0 | Traffic control; street work, two flaggers, per day | flaggers
+d paved_pct | Share of the trench in pavement | % | 0 |
+d patch_w | Restoration width | FT | 5 |
+d depth | Average trench depth | FT | 5 | Over 5 ft adds deep trench volume
+d trench_w | Trench width | FT | 3.5 |
+d lf_day | Pipe laid per day | LF | 0 | Over 0 adds trench box and, in pavement, traffic control days
+d fit_lf | Water main length per fitting | LF | 0 | 0 leaves fittings to the typed count
+d detain | Stormwater to store underground | CF | 0 |
+= UT-TESTWATER | ut_testwater + water_di + water_pvc + ut_hdpe
+= UT-TESTSEWER | ut_testsewer + san_pvc
+= UT-FITTING | ut_fitting + (ceil((water_di + water_pvc + ut_hdpe) / fit_lf) if fit_lf > 0 else 0)
+= UT-PATCH | ut_patch + (water_di + water_pvc + water_svc + san_pvc + san_lateral + storm_12 + storm_18 + storm_24 + storm_36 + ut_hdpe + san_force) * paved_pct / 100 * patch_w
+= UT-DEEP | ut_deep + (water_di + water_pvc + san_pvc + storm_12 + storm_18 + storm_24 + storm_36 + ut_hdpe + san_force) * max(0, depth - 5) * trench_w / 27
+= UT-BOX | ut_box + (ceil((water_di + water_pvc + san_pvc + storm_12 + storm_18 + storm_24 + storm_36 + ut_hdpe + san_force) / lf_day) if lf_day > 0 and depth >= 5 else 0)
+= UT-TC | ut_tc + (ceil((water_di + water_pvc + san_pvc + storm_12 + storm_18 + storm_24 + storm_36 + ut_hdpe) * paved_pct / 100 / lf_day) if lf_day > 0 else 0)
+= TRENCH-UTIL | (water_di + water_pvc + water_svc + san_pvc + san_lateral + storm_18 + storm_24 + storm_36 + ut_hdpe + gas_svc + ductbank + comm_duct + san_force) * trench
+= STORM-CHAMBER | storm_chamber + detain
+# Water | WATER-DI, WATER-PVC, UT-HDPE, WATER-SVC, HYDRANT, VALVE-GATE, UT-FITTING, WATER-TAP, UT-METER, UT-TESTWATER
+# Sanitary sewer | SAN-PVC, SAN-LATERAL, MANHOLE, MANHOLE-VF, UT-CONNECT, UT-PUMPSTA, UT-SEPTIC, UT-TESTSEWER
+# Storm drainage | STORM-12, STORM-18, STORM-24, STORM-36, STRUCT-INLET, STORM-MH, STORM-FES, STORM-OCS, STORM-WQ, STORM-CHAMBER, UNDERDRAIN-6
+# Gas, power and communications | GAS-SVC, DUCTBANK, COMM-DUCT
+# Trench, bore and restoration | TRENCH-UTIL, UT-DEEP, UT-BOX, UT-BORE, UT-HDD, UT-PATCH, UT-TC, UT-POTHOLE, UT-ABANDON
+# Fees | UTIL-FEES
+i Pressure, disinfection, air and video tests of the pipe listed
+i Pavement restoration only where listed
+x Rock and unsuitable soil removal
+x Dewatering beyond sump pumps
+n Pipe and structure quotes, and local bid tabs. The pipe price does not change with depth, so check deep runs.
+
+@ 34-transportation
+* RD-MOB       | 01 71 13 | EA | MGR .3 OPE .4 TMS .3 | 80 | 6000 | 2500 | 1/3 | Mobilization, road and bridge; with field office | mobilization
+* BR-DECK      | 03 30 00 | SF | CAR .35 LAB .25 CEM .1 IRW .3 | 0.22 | 1.5 | 16 | 2/5 | Bridge deck; concrete, 8 in, formed and reinforced | bridge deck
+* BR-GIRDER    | 05 12 00 | TON | IRS .6 OPC .4 | 12 | 380 | 3600 | 14/26 | Bridge girder; steel, erected | plate girder
+* BR-PCBEAM    | 34 11 00 | LF | IRS .6 OPC .4 | 0.5  | 28  | 290 | 12/22 | Bridge beam; prestressed concrete, erected | bulb tee
+* BR-BEARING   | 05 12 00 | EA | IRS 1         | 6    | 40  | 780 | 6/12 | Bridge accessories; bearing | elastomeric bearing
+* BR-JOINT     | 05 12 00 | LF | IRS .6 CEM .4 | 2.5  | 15  | 260 | 6/12 | Bridge accessories; expansion joint | strip seal
+* BR-PARAPET   | 03 30 00 | LF | CAR .4 LAB .3 IRW .2 CEM .1 | 1.4 | 8 | 62 | 1/3 | Bridge parapet; concrete, cast in place | parapet
+* BR-REPAIR    | 03 01 00 | SF | CEM .5 LAB .5 | 1.4  | 9   | 24  | 0/2 | Concrete repair; partial depth | spall repair
+* BAR-TEMP     | 01 55 26 | LF | OPE .5 LAB .5 | 0.08 | 3   | 14  | 1/3 | Traffic control; temporary concrete barrier, set and removed | jersey barrier
+* BAR-CUSHION  | 34 71 00 | EA | LAB .6 OPE .4 | 16   | 200 | 13500 | 6/12 | Roadway safety; crash cushion | attenuator
+* SIGN-OVER    | 34 71 00 | EA | IRS .5 OPC .3 CEM .2 | 160 | 3500 | 62000 | 18/30 | Overhead sign structure; with foundations | sign bridge
+* RD-RUMBLE    | 34 71 00 | LF | OPE 1         | 0.002 | 0.08 | 0 | 0/1 | Roadway safety; milled rumble strip | rumble strip
+* RD-DELIN     | 34 71 00 | EA | LAB 1         | 0.4  | 1   | 42  | 1/3 | Roadway safety; delineator or object marker | delineator
+* RD-MARKER    | 32 17 23 | EA | LAB 1         | 0.12 | 0.5 | 6   | 1/3 | Pavement marking; raised marker | reflector
+* RAIL-TIE     | 34 11 00 | EA | LAB .6 OPE .4 | 0.6  | 6   | 82  | 4/8 | Railroad track work; tie replacement | crosstie
+* RAIL-SWITCH  | 34 11 00 | EA | LAB .6 OPE .4 | 120  | 2200 | 46000 | 16/28 | Railroad track work; turnout | turnout
+* RAIL-XING    | 34 11 00 | TF | LAB .6 OPE .4 | 2.2  | 25  | 420 | 6/12 | Railroad track work; road crossing surface, per track foot | grade crossing
+* RAIL-FLAG    | 34 05 00 | DAY | -            | 0    | 0   | 1500 | 2/6 | Railroad protection; flagger, per day | railroad flagging
+* SIGNAL-PED   | 34 41 00 | EA | ELE .7 LAB .3 | 24   | 100 | 3600 | 8/16 | Traffic signals; pedestrian signal or beacon | pedestrian beacon
+d road_ft | Road length | LF | 0 |
+d road_lines | Lines along it (edge, lane and center) | EA | 0 |
+d gr_pct | Share of both sides with guardrail | % | 0 |
+d gr_runs | Guardrail runs | EA | 0 | Two end terminals on each
+d mot_wk | Weeks of traffic control, five days | WK | 0 |
+d br_l | Bridge length | FT | 0 |
+d br_w | Bridge deck width | FT | 40 |
+d br_beams | Beams across the width | EA | 5 |
+d br_type | Beams (1 = prestressed concrete, 2 = steel) |  | 1 |
+d br_plf | Steel girder weight | LB/LF | 250 |
+d track_ft | Track to build | TF | 0 |
+~ stripe_thermo | road_ft * road_lines
+~ guardrail | 2 * road_ft * gr_pct / 100
+~ guardrail_end | gr_runs * 2
+~ mot | mot_wk * 5
+~ rail_track | track_ft
+= BR-DECK | br_deck + br_l * br_w
+= BR-PCBEAM | br_pcbeam + (br_l * br_beams if br_type == 1 else 0)
+= BR-GIRDER | br_girder + (br_l * br_beams * br_plf / 2000 if br_type == 2 else 0)
+= BR-BEARING | br_bearing + (2 * br_beams if br_l > 0 else 0)
+= BR-JOINT | br_joint + (2 * br_w if br_l > 0 else 0)
+= BR-PARAPET | br_parapet + 2 * br_l
+# Mobilization and traffic control | RD-MOB, MOT, BAR-TEMP
+# Barrier and guardrail | GUARDRAIL, GUARDRAIL-END, BAR-CUSHION, RD-DELIN
+# Signs, signals and markings | SIGN-TRAFFIC, SIGN-OVER, SIGNAL, SIGNAL-PED, STRIPE-THERMO, RD-MARKER, RD-RUMBLE
+# Bridge superstructure | BR-DECK, BR-GIRDER, BR-PCBEAM, BR-BEARING, BR-JOINT, BR-PARAPET, BR-REPAIR
+# Railroad | RAIL-TRACK, RAIL-TIE, RAIL-SWITCH, RAIL-XING, RAIL-FLAG
+i Mobilization and traffic control for the weeks listed
+x Bridge foundations and abutments (concrete and deep foundation trades)
+x Railroad force account work and insurance unless listed
+x Right-of-way and permits by the agency
+n The agency's standard specifications, pay item list and recent bid tabs from the state DOT. Bid tabs beat any book here.
+
+@ 35-marine
+* MAR-PILE-TMBR| 31 62 19 | LF | PDR .7 OPC .3 | 0.12 | 9   | 24  | 3/7 | Marine pile; timber, treated, driven from a barge | timber pile
+* MAR-PILE-PIPE| 31 62 16 | LF | PDR .7 OPC .3 | 0.2  | 16  | 82  | 5/11 | Marine pile; steel pipe, coated, driven | pipe pile
+* MAR-PILE-CONC| 31 62 13 | LF | PDR .7 OPC .3 | 0.18 | 15  | 58  | 6/12 | Marine pile; prestressed concrete, driven | concrete pile
+* MAR-CAP      | 35 31 00 | CY | CAR .4 LAB .3 IRW .2 CEM .1 | 7 | 55 | 420 | 1/3 | Bulkhead accessories; concrete cap | pile cap
+* MAR-TIEROD   | 35 31 00 | EA | IRS .5 LAB .3 OPE .2 | 10 | 90 | 850 | 3/7 | Bulkhead accessories; tie rod with deadman or anchor | tie rod
+* MAR-WALE     | 35 31 00 | LF | IRS .6 OPC .4 | 0.6  | 10  | 78  | 3/7 | Bulkhead accessories; steel or timber wale | waler
+* MAR-BACKFILL | 31 23 23 | CY | OPE .6 LAB .4 | 0.08 | 6   | 28  | 0/1 | Backfill, bulkhead; granular | bulkhead fill
+* MAR-FLOAT    | 35 51 13 | SF | CAR .6 LAB .4 | 0.12 | 3   | 62  | 8/16 | Floating construction; dock, anchored | floating dock
+* MAR-GANGWAY  | 35 51 13 | EA | CAR .5 OPC .5 | 16   | 400 | 9800 | 8/16 | Floating construction; aluminum gangway | gangway
+* MAR-CLEAT    | 35 59 13 | EA | CAR 1         | 2    | 0   | 240 | 2/5 | Dock accessories; cleat or bollard | mooring cleat
+* MAR-LADDER   | 35 59 00 | EA | CAR 1         | 3    | 0   | 420 | 2/5 | Dock accessories; safety ladder | dock ladder
+* MAR-CURTAIN  | 35 20 00 | LF | LAB 1         | 0.08 | 1   | 13  | 1/3 | Turbidity curtain; set and removed | silt curtain
+* MAR-ANODE    | 35 31 00 | EA | PDR .5 LAB .5 | 3    | 40  | 260 | 3/7 | Bulkhead accessories; cathodic protection anode | anode
+* MAR-DIVER    | 35 05 00 | DAY | PDR 1        | 24   | 900 | 0   | 1/3 | Marine crews and plant; dive crew, per day | divers
+* MAR-SURVEY   | 35 05 00 | DAY | -            | 0    | 0   | 2600 | 1/3 | Marine crews and plant; hydrographic survey, per day | bathymetric survey
+* MAR-BARGE    | 35 05 00 | DAY | OPC .5 LAB .5 | 16  | 3200 | 0  | 1/4 | Marine crews and plant; crane barge and tug, per day | barge
+* MAR-REMOVE   | 02 41 13 | EA | PDR .6 OPC .4 | 5    | 180 | 0   | 0/1 | Site demolition; marine pile | pile removal
+* MAR-ROCK-LG  | 35 31 16 | TON | OPE .6 LAB .4 | 0.2 | 14  | 62  | 1/4 | Shore protection; armor stone, over 1 ton | armor stone
+d bh_lf | Bulkhead length | LF | 0 |
+d bh_exp | Exposed height | FT | 8 |
+d bh_emb | Embedment | FT | 12 | From the bulkhead design
+d bh_tie | Spacing of tie rods priced apart | FT | 0 | 0 leaves them out: the sheet price carries normal anchors
+d bh_cap | Concrete cap size, square | FT | 0 | 0 when the sheet price's steel cap is used
+d rr_lf | Stone slope length along the shore | LF | 0 |
+d rr_w | Slope length, top to toe | FT | 20 |
+d rr_t | Stone thickness | FT | 2.5 |
+d dk_l | Pier or dock length | FT | 0 |
+d dk_w | Pier or dock width | FT | 8 |
+d dr_sf | Dredge area | SF | 0 |
+d dr_ft | Dredge depth | FT | 0 |
+d curtain | Turbidity curtain around the work | LF | 0 |
+~ bulkhead | bh_lf * (bh_exp + bh_emb)
+~ riprap | rr_lf * rr_w * rr_t * 110 / 2000
+~ dock | dk_l * dk_w
+~ dredge | dr_sf * dr_ft / 27
+= MAR-TIEROD | mar_tierod + (ceil(bh_lf / bh_tie) if bh_tie > 0 and bh_lf > 0 else 0)
+= MAR-CAP | mar_cap + bh_lf * bh_cap ** 2 / 27
+= MAR-BACKFILL | mar_backfill + bh_lf * bh_exp * 6 / 27
+= MAR-CURTAIN | mar_curtain + curtain
+= MARINE-MOB | marine_mob + (1 if bh_lf + dk_l + dr_sf > 0 else 0)
+= GEOTEX | rr_lf * rr_w * 1.15
+# Plant, surveys and divers | MARINE-MOB, MAR-BARGE, MAR-SURVEY, MAR-DIVER
+# Bulkhead | BULKHEAD, MAR-TIEROD, MAR-WALE, MAR-CAP, MAR-BACKFILL, MAR-ANODE
+# Piles, piers and docks | MAR-PILE-TMBR, MAR-PILE-PIPE, MAR-PILE-CONC, DOCK, MAR-FLOAT, MAR-GANGWAY, FENDER, MAR-CLEAT, MAR-LADDER, MAR-REMOVE
+# Shore protection | RIPRAP, MAR-ROCK-LG, GEOTEX
+# Dredging and water quality | DREDGE, MAR-CURTAIN
+i Floating plant mobilization, surveys and turbidity control as listed
+x Work outside the environmental window
+x Unknown debris below the mudline
+n A marine contractor's plant rates and the permit conditions. The library has almost nothing on marine production.

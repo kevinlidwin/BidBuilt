@@ -1,0 +1,107 @@
+TEST FIXTURE for tests/test_labor.py. Invented rates laid out like a SAM.gov wage determination.
+This is not a real determination and its numbers are not real prevailing wages.
+
+"General Decision Number: NJ20269999 01/02/2026
+
+Superseded General Decision Number: NJ20259999
+
+State: New Jersey
+
+Construction Types: Building, Heavy and Highway
+
+Counties: Bergen, Essex, Hudson, Morris, Passaic and Union
+Counties in New Jersey.
+
+BUILDING, HEAVY AND HIGHWAY CONSTRUCTION PROJECTS
+
+Note: Contracts subject to the Davis-Bacon Act are generally
+required to pay at least the applicable minimum wage rate.
+
+ ____________________________________________________________________
+|If the contract is entered into on or   |. Executive Order 14026      |
+|after January 30, 2022, or the contract |  generally applies.          |
+|____________________________________________________________________|
+
+Modification Number     Publication Date
+          0             01/02/2026
+          1             01/16/2026
+          2             02/06/2026
+
+  ASBE0089-005 06/01/2025
+
+                                  Rates          Fringes
+
+ASBESTOS WORKER/HEAT & FROST
+INSULATOR........................$ 51.10            40.25
+----------------------------------------------------------------
+  BRNJ0004-002 06/01/2025
+
+                                  Rates          Fringes
+
+BRICKLAYER
+     BERGEN, HUDSON, PASSAIC.....$ 52.00            33.00
+     ESSEX, MORRIS, UNION........$ 50.50            32.50
+----------------------------------------------------------------
+  CARP0031-003 05/01/2025
+
+                                  Rates          Fringes
+
+CARPENTER (Including Drywall
+Hanging, Form Work, and Acoustical
+Ceiling Installation)............$ 57.00            38.00
+----------------------------------------------------------------
+  ELEC0102-002 06/01/2025
+
+BERGEN (Northwest of Route 23), ESSEX, MORRIS AND PASSAIC
+COUNTIES
+
+                                  Rates          Fringes
+
+ELECTRICIAN......................$ 64.00         3%+36.00
+----------------------------------------------------------------
+  ENGI0825-001 07/01/2025
+
+                                  Rates          Fringes
+
+POWER EQUIPMENT OPERATOR
+    Group A......................$ 60.00            39.00
+    Group B......................$ 58.00            39.00
+    Group C (including
+    rollers and pumps)...........$ 54.00            39.00
+----------------------------------------------------------------
+  IRON0011-001 07/01/2025
+
+                                  Rates          Fringes
+
+IRONWORKER, STRUCTURAL...........$ 53.00            50.00
+IRONWORKER, REINFORCING..........$ 49.00            49.00
+----------------------------------------------------------------
+  LABO0172-001 06/01/2025
+
+                                  Rates          Fringes
+
+LABORER
+    Group 1......................$ 45.00            35.00
+    Group 2......................$ 46.50            35.00
+----------------------------------------------------------------
+  PLUM0024-001 05/01/2025
+
+                                  Rates          Fringes
+
+PLUMBER/PIPEFITTER...............$ 60.50         37.00+a
+----------------------------------------------------------------
+  SUNJ2015-001 09/01/2015
+
+                                  Rates          Fringes
+
+TRUCK DRIVER: Dump Truck.........$ 28.00 **         9.50
+----------------------------------------------------------------
+
+FOOTNOTE:
+a. PAID HOLIDAYS: New Year's Day, Memorial Day, Independence
+Day, Labor Day, Thanksgiving Day and Christmas Day.
+
+WELDERS - Receive rate prescribed for craft performing
+operation to which welding is incidental.
+
+END OF GENERAL DECISION"

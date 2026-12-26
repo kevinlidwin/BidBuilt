@@ -1,0 +1,62 @@
+// Items from the round of Dec 26 2026 on dry docks, aircraft paint shops, waterfront upkeep and mooring hardware (list 327):
+// free federal guidance, BidLine's library notes. The notes give kinds of work, not hours or prices: hours are BidLine's own
+// task build-ups and materials are 2026 starter assumptions to replace with quotes (change list section 332). All typed.
+@ 31-foundations
+* PILE-SOCKET   | 31 62 00 | LF | OPE .5 PDR .5 | 1.1  | 85   | 40   | 1/3 | Pile accessories; socket drilled in rock under a driven pile, grouted | rock socket
+* PILE-CLEANOUT | 31 62 16 | LF | PDR .6 OPE .4 | 0.2  | 22   | 0    | 1/3 | Open pipe pile; soil cleaned out of the inside | pipe pile cleanout
+* PILE-PLUG     | 31 62 16 | CY | PDR .6 OPE .4 | 2    | 80   | 230  | 1/3 | Open pipe pile; grout plug placed under water | pile plug
+# Driven pile extras | PILE-SOCKET, PILE-CLEANOUT, PILE-PLUG
+
+@ 35-marine
+* PILE-WOODTOP  | 31 62 19 | EA | PDR 1         | 0.7  | 6    | 48   | 1/3 | Timber pile; head cut, soaked with preservative and capped | pile cap treatment
+* PILE-WRAP     | 35 59 00 | LF | PDR 1         | 0.55 | 14   | 38   | 2/5 | Timber pile; flexible wrap from the mud to above high water | pile wrap
+* PILE-MEASURE  | 02 25 00 | EA | PDR 1         | 1    | 45   | 0    | 1/3 | Old pile under a deck; cleaned and measured by a diver | pile inspection
+* DOCK-HEAVYDECK | 06 13 33 | BF | CAR 1        | 0.03 | 0.2 | 3.1 | 2/5 | Timber pier; heavy deck planks, 3 or 4 in thick, spiked or bolted | timber deck plank
+* MOOR-SURVEY   | 35 59 13 | EA | -             | 0    | 0    | 420  | 1/3 | Fitting survey; cleat, eye or anchor looked at, rated, photographed and drawn on a plan | mooring fitting survey
+* MOOR-BOLTPULL | 05 05 23 | EA | IRW 1         | 5    | 120  | 45   | 1/3 | Fitting survey; one anchor bolt of a base pulled, pocket opened and grouted again | anchor bolt pull test
+* TEST-WATERLOAD | 01 45 00 | SF | LAB .6 CAR .4 | 0.09 | 0.5  | 2.4  | 1/3 | Load test of a pier floor; basin, water, props below and gauges | water load test
+# Upkeep of piers and piles | PILE-WOODTOP, PILE-WRAP, PILE-MEASURE, DOCK-HEAVYDECK, MOOR-SURVEY, MOOR-BOLTPULL, TEST-WATERLOAD
+* GATE-SLUICE   | 35 20 16 | EA | IRS .6 OPC .2 ELE .2 | 70 | 1500 | 32000 | 20/36 | Water gates; cast iron sluice gate, about 4 x 4 ft, with motor, starter figure until a quote replaces it | slide gate
+* GATE-STOPLOG  | 35 20 16 | SF | IRS .7 OPC .3 | 0.6  | 14   | 165  | 12/24 | Water gates; stop logs in cast-in slots | stop log;bulkhead gate
+* GATE-TRASHRACK | 35 20 16 | SF | IRS .8 OPC .2 | 0.35 | 9   | 120  | 8/16 | Water gates; bar rack in front of an intake, removable | trash rack;bar screen
+* PUMP-DEWATERBIG | 22 14 29 | EA | PLU .5 OPC .2 ELE .3 | 320 | 9000 | 420000 | 40/70 | Dry dock; large low-lift pump, vertical shaft with motor, starter figure until a quote replaces it | dry dock pump
+* PIT-LEVELALARM | 22 14 29 | EA | ELE 1         | 9    | 0    | 1450 | 2/5 | Dry dock; second level sensor in a pit, with its own power and alarm | flood alarm
+* DOCK-CAPSTAN  | 35 59 13 | EA | IRW .5 ELE .5 | 60   | 900  | 78000 | 24/44 | Dry dock; electric capstan in a drained pit, starter figure until a quote replaces it | ship capstan
+* DOCK-MARKPLATE | 35 59 13 | EA | CEM .5 LAB .5 | 2    | 20   | 160  | 3/6 | Dry dock; brass marking plate set in concrete to a survey | dock marker
+* RAIL-LIFTOUT  | 05 52 00 | LF | IRW 1         | 0.45 | 0.5  | 95   | 6/10 | Dry dock; pipe railing in lift-out sections, floor sockets | removable railing
+# Water gates and dry dock equipment | GATE-SLUICE, GATE-STOPLOG, GATE-TRASHRACK, PUMP-DEWATERBIG, PIT-LEVELALARM, DOCK-CAPSTAN, DOCK-MARKPLATE, RAIL-LIFTOUT
+
+@ 31-support
+* SHEET-SLEEVE  | 31 41 16 | EA | IRS 1         | 6    | 60   | 420  | 2/5 | Steel sheet piling; sleeve for a pipe through the wall | sheet pile sleeve
+* SHEET-STIRRUP | 31 41 16 | EA | IRW 1         | 0.12 | 0.5  | 6    | 1/3 | Steel sheet piling; stirrup through the handling hole into the cap | sheet pile stirrup
+* COFFER-CELLRING | 31 52 00 | SF | PDR .7 OPC .3 | 0.075 | 8  | 21   | 6/14 | Cofferdam; ring of flat steel sheets for a round cell, set and taken out | cellular cofferdam sheets
+# Sheet piling details | SHEET-SLEEVE, SHEET-STIRRUP, COFFER-CELLRING
+
+@ 03-concrete
+* CONC-TRIAL    | 03 37 00 | EA | CAR .4 LAB .3 CEM .3 | 24 | 250 | 1900 | 2/5 | Thick concrete; trial block with thermometers | mass concrete mockup
+* CONC-COOLPIPE | 03 37 00 | LF | PLU .6 LAB .4 | 0.05 | 0.4  | 1.6  | 2/4 | Thick concrete; cooling pipe cast in, with pump and grouting | mass concrete cooling
+* CONC-TREMIE   | 03 37 00 | CY | CEM .4 LAB .3 OPC .3 | 0.6 | 45 | 185 | 1/3 | Concrete placed under water; seal slab through tremie pipes | tremie concrete
+* CONC-TREMIETOP | 03 37 00 | SF | LAB 1        | 0.05 | 0.4  | 0    | 0/1 | Concrete placed under water; top cleaned down in the dry before the finish pour | tremie seal cleaning
+# Thick concrete and concrete under water | CONC-TRIAL, CONC-COOLPIPE, CONC-TREMIE, CONC-TREMIETOP
+
+@ 23-hvac
+* BOOTH-AIRPLENUM | 23 38 00 | SF | SHM 1       | 0.32 | 1    | 34   | 6/12 | Paint bay; hollow supply wall with perforated steel face | supply plenum wall
+* BOOTH-EXHWALL | 23 38 00 | SF | SHM 1         | 0.28 | 1    | 42   | 6/12 | Paint bay; exhaust wall frame for layered filters | exhaust filter wall
+* BOOTH-FILTERSET | 23 40 00 | EA | LAB 1       | 6    | 0    | 1500 | 1/3 | Paint bay; set of exhaust filters changed, old ones bagged and hauled | paint filter change
+* BOOTH-INTERLOCK | 23 09 00 | EA | ELE 1       | 20   | 0    | 1700 | 3/6 | Paint bay; paint air tied to fan flow and fire system, wired and tried | spray interlock
+* BOOTH-AIRTEST | 01 91 00 | EA | -             | 0    | 0    | 2400 | 2/4 | Paint bay; air speeds measured by an independent firm, with report | booth airflow test
+* BOOTH-VAPORMON | 28 42 00 | EA | ELE 1        | 10   | 0    | 4600 | 4/10 | Paint bay; solvent vapor monitor in returned air | lel monitor
+* HV-AIRSHOWER  | 13 49 00 | EA | CAR .5 ELE .3 SHM .2 | 20 | 200 | 14500 | 8/16 | Clean and dirty side; air shower between two doors | decontamination air shower
+# Paint bays and clean rooms | BOOTH-AIRPLENUM, BOOTH-EXHWALL, BOOTH-FILTERSET, BOOTH-INTERLOCK, BOOTH-AIRTEST, BOOTH-VAPORMON, HV-AIRSHOWER
+
+@ 22-plumbing
+* BREATH-PURIFIER | 22 15 19 | EA | PLU .8 ELE .2 | 12 | 0    | 6200 | 4/10 | Breathing air; last purifier with carbon monoxide alarm | breathing air purifier
+* BREATH-OUTLET | 22 15 13 | EA | PLU 1         | 2.5  | 0    | 210  | 2/5 | Breathing air; outlet with its own coupling, pipe apart | breathing air station
+# Breathing air | BREATH-PURIFIER, BREATH-OUTLET
+
+@ 11-equipment
+* BOOTH-MIXROOM | 11 98 00 | EA | CAR .5 ELE .2 SHM .3 | 60 | 500 | 24000 | 8/16 | Paint mixing room; maker's kit with fan and spill floor, up to 150 SF | paint mix room
+* STRIP-MEDIASYS | 11 98 00 | EA | IRS .5 SHM .3 ELE .2 | 260 | 3500 | 240000 | 24/40 | Dry stripping; plastic grain return, sorting and dust collector, starter figure until a quote replaces it | media blast system
+* LIFT-ROOFHUNG | 14 40 00 | EA | IRS .7 ELE .3 | 240 | 5000 | 310000 | 30/52 | Work platform; telescoping lift hung from the roof frame, starter figure until a quote replaces it | overhead stacker platform
+* HANGAR-DOORSAFE | 08 34 16 | EA | ELE .7 CAR .3 | 26 | 150 | 5200 | 4/10 | Hangar door; horn, light, safety edge and lock with the small door | hangar door safety
+# Paint shop and hangar equipment | BOOTH-MIXROOM, STRIP-MEDIASYS, LIFT-ROOFHUNG, HANGAR-DOORSAFE

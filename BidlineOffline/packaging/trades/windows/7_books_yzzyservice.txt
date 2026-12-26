@@ -1,0 +1,114 @@
+// Items from the corrosion protection, hangar, fire system upkeep, vehicle barrier and wash yard round of Dec 26 2026 (list 304):
+// free federal guidance, BidLine's library notes. The notes give kinds of work, not hours or prices: hours are BidLine's own task
+// build-ups and materials are 2026 starter assumptions to replace with quotes (change list section 314). Every quantity is typed.
+@ 33-utilities
+* CP-RECTIFIER  | 26 42 00 | EA | ELE 1         | 22  | 60  | 4200 | 4/10 | Corrosion protection; power supply cabinet on a post or wall, wired and set | cathodic rectifier
+* CP-SOLAR      | 26 42 00 | EA | ELE .8 LAB .2 | 26  | 100 | 6800 | 6/12 | Corrosion protection; solar panels and batteries for a small direct current supply | solar cathodic supply
+* CP-DEEPWELL   | 26 42 00 | LF | OPE .5 LAB .5 | 0.3 | 22  | 14   | 1/4 | Corrosion protection; deep anode hole drilled, with vent pipe | deep anode bed
+* CP-WELLANODE  | 26 42 00 | EA | ELE .5 LAB .5 | 3   | 20  | 520  | 2/6 | Corrosion protection; anode lowered in a deep hole, own wire to the box | impressed current anode
+* CP-COKE       | 26 42 00 | CWT | LAB 1        | 0.5 | 8   | 62   | 1/4 | Corrosion protection; coke pumped around the anodes from the bottom | coke breeze
+* CP-TESTSTA    | 26 42 00 | EA | ELE .6 LAB .4 | 5   | 30  | 190  | 1/3 | Corrosion protection; test station with wires welded to the pipe | cathodic test station
+* CP-BONDWIRE   | 26 42 00 | EA | ELE .6 LAB .4 | 1   | 0   | 48   | 1/2 | Corrosion protection; bridging wire over a pipe joint, two welds and coating | joint bond
+* CP-ISOFLANGE  | 33 05 00 | EA | PLU 1         | 2.5 | 0   | 170  | 1/3 | Corrosion protection; isolation kit for a flange, 6 to 8 in, installed and tested | dielectric flange kit
+* CP-SURVEY     | 26 42 00 | DAY | -            | 0   | 0   | 1700 | 1/3 | Corrosion protection; field survey of soil and current, a specialist's price per day | corrosion survey
+* CP-STARTUP    | 26 42 00 | EA | -             | 0   | 0   | 3200 | 1/3 | Corrosion protection; start-up readings and report for one system, a specialist's price | cathodic commissioning
+* CP-REMOTE     | 26 42 00 | EA | ELE 1         | 5   | 0   | 1500 | 2/6 | Corrosion protection; monitor that reports by phone or satellite | remote rectifier monitor
+* CP-TANKRING   | 33 16 00 | EA | ELE .7 LAB .3 | 70  | 600 | 16000 | 6/12 | Corrosion protection; anode ring with float inside one water tank | tank cathodic protection
+# Corrosion protection | CP-RECTIFIER, CP-SOLAR, CP-DEEPWELL, CP-WELLANODE, CP-COKE, CP-TESTSTA, CP-BONDWIRE, CP-ISOFLANGE, CP-SURVEY, CP-STARTUP, CP-REMOTE, CP-TANKRING
+* FP-HYDSERV    | 33 01 10 | EA | PLU .5 LAB .5 | 1.2 | 0   | 12   | 0/0 | Hydrant service; opened, flushed, greased and checked | hydrant flushing
++ Water | FP-HYDSERV
+n Who brings power to a corrosion protection cabinet and who takes the yearly readings after the job ends.
+
+@ 22-plumbing
+* PL-WHANODE    | 22 01 00 | EA | PLU 1         | 1.8 | 0   | 65   | 0/1 | Water heater service; anode rod changed and tank flushed | water heater anode
++ Alterations, rigging and closeout | PL-WHANODE
+
+@ 08-openings
+* HANGAR-ROLL   | 08 34 16 | SF | IRW .8 ELE .2 | 0.12 | 1.5 | 78  | 14/28 | Hangar door; rolling steel leaves with guide, starter figure until a quote replaces it | sliding hangar door
+* HANGAR-FABRIC | 08 34 16 | SF | IRW .8 ELE .2 | 0.08 | 1.5 | 105 | 16/32 | Hangar door; fabric door that lifts, with motors, starter figure until a quote replaces it | vertical lift fabric door
+* HANGAR-FOLD   | 08 34 16 | SF | IRW .8 ELE .2 | 0.09 | 1.5 | 48  | 12/26 | Hangar door; one-piece or two-part door that folds up, starter figure until a quote replaces it | bifold door;hydraulic door
+* HANGAR-RAIL   | 08 34 16 | LF | IRW 1         | 0.45 | 3   | 46  | 4/10 | Hangar door; floor rail set to line and grade in the footing | door rail
+* HANGAR-RAILHEAT | 26 05 00 | LF | ELE 1       | 0.1  | 0   | 24  | 2/6 | Hangar door; heat cable along a floor rail | rail heat
+# Hangar doors | HANGAR-ROLL, HANGAR-FABRIC, HANGAR-FOLD, HANGAR-RAIL, HANGAR-RAILHEAT
+* DOOR-FIREINSP | 08 01 00 | EA | CAR 1         | 0.4 | 0   | 3    | 0/0 | Fire door service; one opening checked for closing and latching, with label | fire door inspection
++ Doors and frames | DOOR-FIREINSP
+
+@ 05-metals
+* HANGAR-SHORE  | 05 05 00 | EA | IRS .8 OPE .2 | 28  | 900 | 350  | 1/3 | Steel erection; temporary tower set, held and removed | shoring tower;erection tower
+* CRANE-CRITLIFT | 05 05 00 | EA | IRS .7 OPE .2 MGR .1 | 70 | 9500 | 2500 | 2/6 | Steel erection; engineered lift plan and one large roof lift, starter figure until a quote replaces it | critical lift
++ Frame | HANGAR-SHORE, CRANE-CRITLIFT
+
+@ 09-flooring
+* FLR-RESIN5    | 09 67 23 | SF | FLR 1         | 0.085 | 0.15 | 6.2 | 2/5 | Resinous flooring; thick troweled base, about 1/4 in, with top coats | troweled epoxy mortar floor
+* FLR-RESINTOP  | 09 67 23 | SF | FLR 1         | 0.02  | 0.08 | 1.5 | 1/3 | Resinous flooring; old floor sanded and given a new top coat | floor recoat
++ Wood, laminate, resinous and terrazzo | FLR-RESIN5, FLR-RESINTOP
+
+@ 21-fire
+* FP-DRAINFLOOR | 21 00 00 | SF | PLU .7 LAB .3 | 0.12 | 0.5 | 62  | 14/28 | Drained fire floor; sections with flush pipe and valves, starter figure until a quote replaces it | ignitable liquid drainage floor
++ Special systems | FP-DRAINFLOOR
+* FP-INSPYEAR   | 21 01 00 | EA | PLU 1         | 3   | 0   | 10   | 0/0 | Fire system service; one sprinkler riser, yearly visit with report | annual sprinkler inspection
+* FP-DRAINTEST  | 21 01 00 | EA | PLU 1         | 0.6 | 0   | 3    | 0/0 | Fire system service; main drain test and tag at one riser | main drain test
+* FP-BFPTEST    | 21 01 00 | EA | PLU 1         | 2.2 | 0   | 10   | 0/0 | Fire system service; full flow test of a backflow unit | backflow test
+* FP-PUMPTEST   | 21 01 00 | EA | PLU 1         | 7   | 60  | 20   | 0/0 | Fire system service; measured flow test of a fire pump | annual fire pump test
+* FP-HEADTEST   | 21 01 00 | EA | PLU 1         | 0.8 | 0   | 65   | 1/3 | Fire system service; old sprinkler taken out, sent to a laboratory and replaced | sprinkler sample test
+* FP-HEADSWAP   | 21 01 00 | EA | PLU 1         | 0.5 | 0   | 22   | 0/2 | Fire system service; old sprinkler changed, drain and refill apart | sprinkler head replacement
+* FP-HOODSERV   | 21 01 00 | EA | PLU 1         | 2   | 0   | 45   | 0/0 | Fire system service; kitchen hood system, half-yearly visit with new links | hood system inspection
+* ROOM-FANTEST  | 21 22 00 | EA | PLU 1         | 6   | 0   | 60   | 0/1 | Gas system room; door fan test with report | room integrity test
+# Yearly service | FP-INSPYEAR, FP-DRAINTEST, FP-BFPTEST, FP-PUMPTEST, FP-HEADTEST, FP-HEADSWAP, FP-HOODSERV, ROOM-FANTEST
+
+@ 28-security
+* FA-INSPYEAR   | 28 01 00 | EA | ELE 1         | 0.2 | 0   | 1    | 0/0 | Alarm service; one device tested and written down | annual fire alarm test
+* FA-DETSWAP    | 28 01 00 | EA | ELE 1         | 0.6 | 0   | 85   | 0/2 | Alarm service; smoke detector at its end date changed | smoke detector replacement
+# Yearly service | FA-INSPYEAR, FA-DETSWAP
+
+@ 26-electrical
+* EL-400HZ      | 26 18 00 | EA | ELE 1         | 60  | 600 | 68000 | 24/44 | Aircraft power; 400 cycle converter with cable, set and tested | 400 hz converter;ground power
+* EL-SERVPOST   | 26 05 00 | EA | ELE .7 PLU .3 | 22  | 100 | 4800 | 6/12 | Service post; power, air and data for one parking place | utility pedestal;service pit
+# Aircraft power | EL-400HZ, EL-SERVPOST
+* LT-EMTEST     | 26 01 00 | EA | ELE 1         | 0.2 | 0   | 0    | 0/0 | Emergency light service; 90 minute test, one light | emergency light test
+* LT-EMBATT     | 26 01 00 | EA | ELE 1         | 0.4 | 0   | 32   | 0/1 | Emergency light service; battery changed | emergency light battery
++ Lighting | LT-EMTEST, LT-EMBATT
+
+@ 23-hvac
+* HV-PCAIR      | 23 81 00 | EA | SHM .4 PLU .3 ELE .3 | 70 | 900 | 92000 | 26/46 | Aircraft cooling; cool air unit with hose for one plane, starter figure until a quote replaces it | preconditioned air unit
++ Air equipment | HV-PCAIR
+* HV-DAMPTEST   | 23 01 00 | EA | SHM 1         | 0.6 | 0   | 3    | 0/0 | Damper service; one fire or smoke damper closed, reset and written down | fire damper inspection
++ Controls, balancing and startup | HV-DAMPTEST
+
+@ 11-equipment
+* LIFELINE-RAIL | 11 81 29 | LF | IRW 1         | 0.5 | 4   | 135  | 8/16 | Fall protection; rigid overhead rail for lifelines, starter figure until a quote replaces it | overhead fall arrest rail
++ Shop cranes and hoists | LIFELINE-RAIL
+* WASH-MAST     | 11 11 26 | EA | PLU .7 LAB .3 | 14  | 80  | 3800 | 6/12 | Vehicle wash; mast with swivel arm, hose and nozzle | wash rack mast
+* WASH-CANNON   | 11 11 26 | EA | PLU .8 LAB .2 | 12  | 60  | 5200 | 6/12 | Vehicle wash; fixed water cannon with valve | wash monitor
+* WASH-FLEXPIPE | 11 11 26 | LF | IRW 1         | 0.35 | 2  | 46   | 3/8 | Vehicle wash; steel pipe set in the bath floor to shake tracks | tracked vehicle bath
+* WASH-TRENCHJET | 11 11 26 | EA | PLU 1        | 3   | 0   | 210  | 1/4 | Vehicle wash; flush nozzle in a trench drain, piped | trench flushing nozzle
+* WASH-SKIMMER  | 11 11 26 | EA | PLU .6 ELE .4 | 16  | 60  | 8200 | 6/12 | Vehicle wash; oil skimmer with motor and bracket | oil skimmer
+* WASH-CONTROL  | 11 11 26 | EA | ELE 1         | 40  | 0   | 14000 | 8/16 | Vehicle wash; control panel with level switches and valves, starter figure until a quote replaces it | wash rack control panel
++ Wash bay | WASH-MAST, WASH-CANNON, WASH-FLEXPIPE, WASH-TRENCHJET, WASH-SKIMMER, WASH-CONTROL
+
+@ 31-earthwork
+* WASH-SANDBED  | 31 23 23 | CY | LAB .6 OPE .4 | 0.45 | 9  | 62   | 0/2 | Wash yard basin; washed filter sand placed over a drained bed | sand filter bed
+* WASH-MUDOUT   | 31 23 16 | CY | OPE .6 LAB .4 | 0.12 | 16 | 14   | 0/0 | Wash yard basin; mud loaded from a basin and hauled | sediment removal
++ Haul and disposal | WASH-SANDBED, WASH-MUDOUT
+
+@ 10-specialties
+* BIRD-NET      | 10 81 00 | SF | LAB 1         | 0.035 | 0.35 | 1.4 | 1/3 | Bird control; net under a roof with edge cable | bird netting
+* BIRD-SPIKE    | 10 81 00 | LF | LAB 1         | 0.06  | 0.3  | 5   | 1/2 | Bird control; spikes or slopes on ledges and beams | bird spikes
+# Bird control | BIRD-NET, BIRD-SPIKE
+
+@ 01-general
+* FIREWATCH-HR  | 01 35 23 | HR | LAB 1         | 1   | 0   | 0    | 0/0 | Fire watch; one person while an alarm or sprinkler system is off, per hour | fire guard
++ Safety, cleaning and waste | FIREWATCH-HR
+
+@ 07-fireproofing
+* FIRESTOP-SURVEY | 07 84 00 | HR | CAR 1       | 1   | 0   | 4    | 0/0 | Firestop survey; walls looked over above the ceiling, per hour | barrier survey
++ Penetrations | FIRESTOP-SURVEY
+
+@ 34-transportation
+* BAR-WEDGE     | 34 71 13 | EA | IRS .4 ELE .4 LAB .2 | 110 | 2200 | 62000 | 20/36 | Moving vehicle barrier; tested unit for one lane with controls, footing apart, starter figure until a quote replaces it | wedge barrier;crash barrier
+* BAR-MOVPOST   | 34 71 13 | EA | IRS .4 ELE .4 LAB .2 | 44 | 700 | 19000 | 16/30 | Moving vehicle barrier; post that lowers into the paving, starter figure until a quote replaces it | retractable bollard
+* BAR-SAFELOOP  | 34 71 13 | EA | ELE .7 LAB .3 | 40  | 250 | 5200 | 4/10 | Moving vehicle barrier; loop, signs, lights and horn for one lane | barrier safety system
+* BAR-SERVYEAR  | 34 01 00 | EA | -             | 0   | 0   | 6500 | 0/2 | Moving vehicle barrier; yearly service contract, an allowance until a quote replaces it | barrier maintenance
++ Guarded vehicle entrance | BAR-WEDGE, BAR-MOVPOST, BAR-SAFELOOP, BAR-SERVYEAR
+* BAR-PLASTIC   | 01 55 26 | LF | LAB 1         | 0.06 | 0.8 | 11  | 1/3 | Traffic control; plastic units linked and filled with water, bought and placed | water filled barrier
++ Mobilization and traffic control | BAR-PLASTIC

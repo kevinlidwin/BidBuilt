@@ -1,0 +1,45 @@
+// Items from the round of Dec 26 2026 on upkeep of piers, sea walls and anchored moorings (list 331): free federal guidance,
+// BidLine's library notes. The notes give kinds of work, not hours or prices: hours are BidLine's own task build-ups and
+// materials are 2026 starter assumptions to replace with quotes (change list section 337). All typed.
+@ 35-marine
+* PILE-SURVEYDIVE | 02 25 00 | EA | PDR 1      | 0.25 | 10   | 0    | 1/3 | Old pier survey; pile looked at by a swimming diver, not cleaned | swim-by inspection
+* PILE-CORE     | 02 25 00 | EA | PDR 1         | 0.8  | 25   | 6    | 1/3 | Old pier survey; core drilled in a timber pile to find a hollow, hole plugged | pile coring
+* PIER-REPORT   | 02 25 00 | EA | -             | 0    | 0    | 9500 | 3/8 | Old pier survey; report with numbered pile plan, photos and repair costs, starter figure until a quote replaces it | pier condition report
+* WOOD-SPECIALWASTE | 02 41 13 | TON | LAB .5 TMS .5 | 1.4 | 40 | 145 | 1/3 | Old treated wood; hauled to a landfill as special waste, with papers | creosote disposal
+* PIER-CURB     | 06 13 33 | LF | CAR 1         | 0.4  | 4    | 44   | 2/5 | Timber pier repair; curb replaced from support to support, on blocks | bull rail
+* PILE-CROSSBRACE | 06 13 33 | EA | PDR .5 CAR .5 | 12  | 220  | 520  | 2/5 | Timber pier repair; pair of cross braces bolted between two piles | cross bracing
+* PILE-NEWTOP   | 31 62 00 | EA | PDR .7 CAR .3 | 48   | 900  | 2400 | 2/6 | Pile repair; bad top cut off, about 10 ft of new top joined with plates or side pieces | pile posting;pile post
+* PILE-THRUDECK | 02 41 19 | EA | LAB .5 CAR .2 CEM .15 IRW .15 | 26 | 160 | 380 | 1/3 | Pile repair; opening cut in a concrete deck for a new pile, bars joined and deck closed again | deck opening for pile
+* DOLPHIN-REPAIR | 35 59 00 | EA | PDR .7 OPC .3 | 90  | 6500 | 14000 | 6/14 | Pile cluster repair; opened, about four new piles driven, bolted and wrapped with wire rope | dolphin repair
+* PILE-RUBSTRIP | 35 59 00 | LF | PDR 1         | 0.3  | 3    | 46   | 4/8 | Fender system; slick plastic strip on the face of a pile | rub strip;uhmw
+* FENDER-FOAMCHECK | 35 59 00 | EA | PDR 1      | 6    | 140  | 260  | 1/3 | Fender system; foam ship fender measured, cuts mapped, skin patched | foam fender repair
+* SCOUR-STONE   | 31 37 00 | TON | OPC .5 LAB .5 | 0.35 | 32  | 58   | 1/3 | Hole in the sea bed; loose stone placed at piles by barge | scour repair
+* SCOUR-BAGS    | 31 37 00 | CF | PDR .8 CEM .2 | 0.22 | 9    | 11   | 1/3 | Hole in the sea bed; cloth bags filled with concrete, placed by divers | grout bags
+* WALL-WEEPCLEAN | 35 31 00 | EA | LAB 1        | 0.8  | 8    | 4    | 0/1 | Sea wall repair; drain hole cleaned from the front and flushed | weep hole cleaning
+* SHEET-HOLEPLATE | 31 41 16 | EA | PDR .5 IRS .5 | 9  | 160  | 210  | 1/3 | Sea wall repair; bent plate welded or bolted over a hole in the steel sheets | sheet pile patch
+* SHEET-BACKGROUT | 31 43 00 | CF | CEM .4 LAB .6 | 0.16 | 4 | 13   | 1/3 | Sea wall repair; grout pumped behind the wall to fill lost ground | void grouting
+* WALL-NEWFACE  | 03 30 00 | SF | CAR .5 PDR .2 IRW .15 CEM .15 | 0.55 | 7 | 26 | 2/5 | Sea wall repair; new concrete face, about 12 in, poured behind forms in front of the old sheets | concrete facing
+# Pier survey and repair | PILE-SURVEYDIVE, PILE-CORE, PIER-REPORT, WOOD-SPECIALWASTE, PIER-CURB, PILE-CROSSBRACE, PILE-NEWTOP, PILE-THRUDECK, DOLPHIN-REPAIR, PILE-RUBSTRIP, FENDER-FOAMCHECK
+# Sea wall and sea bed repair | SCOUR-STONE, SCOUR-BAGS, WALL-WEEPCLEAN, SHEET-HOLEPLATE, SHEET-BACKGROUT, WALL-NEWFACE
+* BUOY-SWAP     | 35 51 00 | EA | PDR .7 OPC .3 | 16   | 1500 | 220  | 1/4 | Mooring upkeep; large buoy lifted out, chain held at the deck edge, new one connected, buoy apart | buoy change-out
+* BUOY-OVERHAUL | 35 51 00 | EA | PNT .5 IRS .5 | 60   | 700  | 1900 | 3/8 | Mooring upkeep; steel buoy, about 12 ft across, blasted, measured, air tested and coated ashore | buoy refurbishment
+* BUOY-SLEEVE   | 35 51 00 | EA | IRS 1         | 14   | 180  | 650  | 2/5 | Mooring upkeep; worn sleeve in the lifting eye cut out, new one shrunk in | hawsepipe bushing
+* BUOY-TAPE     | 35 51 00 | EA | PDR 1         | 1.5  | 40   | 95   | 1/3 | Mooring upkeep; two reflective bands and the light checked or changed | reflective tape
+* MOOR-ZINC     | 26 42 00 | EA | PDR 1         | 0.6  | 25   | 85   | 1/3 | Mooring upkeep; zinc piece on one chain link changed by a diver | link anode
+* MOOR-VOLT     | 26 42 00 | EA | PDR 1         | 6    | 180  | 0    | 1/3 | Mooring upkeep; voltage readings along one chain by a diver, a day after new zinc | potential readings
+* MOOR-CHAINCUT | 35 51 00 | EA | PDR .7 OPC .3 | 12   | 900  | 380  | 1/4 | Mooring upkeep; worn length cut out on deck and new length joined in, chain apart | chain renewal
+* MOOR-JOINLINK | 35 51 00 | EA | PDR 1         | 2.5  | 40   | 460  | 3/8 | Mooring upkeep; joining link or swivel, set and locked with lead | detachable link
+* MOOR-FOLLOWER | 31 62 00 | EA | IRS 1         | 60   | 500  | 14000 | 4/10 | Plate anchor; long steel driving beam with chain eyes, made for the job | anchor follower
+* MOOR-ANCHOROUT | 02 41 13 | EA | PDR .5 OPC .5 | 14  | 1900 | 0    | 1/3 | Old mooring; sea anchor pulled out of the bottom with a crane barge | anchor recovery
+* MOOR-LEGOUT   | 02 41 13 | LF | PDR .6 OPC .4 | 0.09 | 9    | 0    | 1/3 | Old mooring; chain taken up length by length and hauled away | chain removal
+* CHAIN-REUSE   | 35 51 00 | LF | LAB .7 PNT .3 | 0.14 | 2.2  | 1.6  | 1/3 | Old mooring; used chain sorted, blasted, each link measured and oiled | chain reclaim
+* BUOY-GASFREE  | 01 35 43 | EA | -             | 0    | 0    | 650  | 0/1 | Closed steel tank or buoy; marine chemist's test before welding, one visit | gas free certificate
+* BARGE-CRANESTUDY | 01 54 19 | EA | -          | 0    | 0    | 7800 | 2/4 | Land crane on a barge; stability study, reduced load chart, tie-down plan and trial lift | floating crane study
+# Mooring upkeep and removal | BUOY-SWAP, BUOY-OVERHAUL, BUOY-SLEEVE, BUOY-TAPE, MOOR-ZINC, MOOR-VOLT, MOOR-CHAINCUT, MOOR-JOINLINK, MOOR-FOLLOWER, MOOR-ANCHOROUT, MOOR-LEGOUT, CHAIN-REUSE, BUOY-GASFREE, BARGE-CRANESTUDY
+
+@ 03-concrete
+* REP-DRYPACK   | 03 01 30 | CF | CEM 1         | 2.2  | 2    | 42   | 1/3 | Structural concrete repair; stiff mortar hammered into a deep narrow hole | dry pack
+* REP-STONEGROUT | 03 37 00 | CY | CEM .4 PDR .4 LAB .2 | 5 | 190 | 290 | 1/3 | Concrete repair under water; stones in a form, grout pumped from below | preplaced aggregate concrete
+* REP-UWEPOXY   | 03 01 30 | SF | PDR 1         | 0.6  | 16   | 34   | 1/3 | Concrete repair under water; putty laid by hand by divers | underwater epoxy
+* REP-SPRAY     | 03 37 13 | SF | CEM .6 LAB .4 | 0.16 | 3.2  | 6.5  | 1/3 | Structural concrete repair; sprayed in layers on mesh, about 4 in, old concrete cut out apart | shotcrete repair
+# Old concrete at the waterfront | REP-DRYPACK, REP-STONEGROUT, REP-UWEPOXY, REP-SPRAY

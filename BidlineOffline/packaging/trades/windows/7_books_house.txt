@@ -1,0 +1,52 @@
+// House system items (Dec 23 2026): gaps found by checking BidLine's house items against a homeowner's list of house systems (plumbing, heating, cooling, air quality, wiring).
+// Hours are BidLine's own task build-ups; materials are 2026 starter assumptions to replace with quotes.
+@ 22-plumbing
+* PL-WELLPUMP   | 22 11 23 | EA | PLU .7 ELE .3 | 12   | 150  | 2400 | 2/5 | Domestic water pumps; submersible well pump to about 200 ft, with drop pipe and wire | well pump;submersible well pump
+* PL-JETPUMP    | 22 11 23 | EA | PLU 1         | 6    | 0    | 950  | 1/3 | Domestic water pumps; shallow well jet pump | jet pump
+* PL-PRESSTANK  | 22 11 23 | EA | PLU 1         | 3    | 0    | 520  | 1/3 | Domestic water pumps; well pressure tank, about 40 gal, with switch and gauge | pressure tank;well tank
+* PL-HPWH       | 22 33 00 | EA | PLU .8 ELE .2 | 5    | 0    | 2300 | 1/4 | Water heaters; heat pump, 50 gal, with condensate drain | heat pump water heater;hybrid water heater
+* PL-ELWH       | 22 33 00 | EA | PLU .8 ELE .2 | 3.5  | 0    | 850  | 0/2 | Water heaters; electric tank, 50 gal | electric water heater
+* PL-ELTANKLESS | 22 33 00 | EA | PLU .6 ELE .4 | 5    | 0    | 1100 | 1/3 | Water heaters; tankless, electric whole-house | electric tankless
+* PL-SOFTENER   | 22 31 00 | EA | PLU 1         | 4    | 0    | 1400 | 1/3 | Water treatment, residential; water softener with bypass and drain | water softener
+* PL-WHFILTER   | 22 31 00 | EA | PLU 1         | 2    | 0    | 220  | 0/2 | Water treatment, residential; whole-house cartridge filter | whole house filter;sediment filter
+* PL-RO         | 22 31 00 | EA | PLU 1         | 2.5  | 0    | 450  | 0/2 | Water treatment, residential; reverse osmosis unit under the sink | reverse osmosis;ro unit
+* PL-UV         | 22 31 00 | EA | PLU .8 ELE .2 | 3    | 0    | 900  | 1/3 | Water treatment, residential; ultraviolet purifier | uv purifier;uv light water
+* PL-SHWR-RES   | 22 41 00 | EA | PLU 1         | 7    | 0    | 1100 | 1/3 | Residential fixtures; shower stall, one piece, with valve and trim | shower stall;fiberglass shower
+* PL-LAV-RES    | 22 41 16 | EA | PLU 1         | 2.5  | 0    | 320  | 0/2 | Residential fixtures, lavatory; vanity top bowl with faucet and drain | vanity sink;bathroom sink
++ Water piping and heating | PL-WELLPUMP, PL-JETPUMP, PL-PRESSTANK, PL-HPWH, PL-ELWH, PL-ELTANKLESS, PL-SOFTENER, PL-WHFILTER, PL-RO, PL-UV
++ Fixtures | PL-SHWR-RES, PL-LAV-RES
+x Well drilling, casing and the water test (priced by the well driller)
+@ 23-hvac
+* HV-OILFURN    | 23 54 00 | EA | SHM .6 PLU .4 | 12   | 0    | 3800 | 2/5 | Furnace; oil, with burner and venting, about 100 MBH | oil furnace
+* HV-OILTANK    | 23 13 23 | EA | PLU 1         | 6    | 0    | 1500 | 1/3 | Fuel oil storage; indoor tank, 275 gal, with fill, vent, gauge and filter | oil tank
+* HV-RESBOILER  | 23 52 16 | EA | PLU 1         | 20   | 0    | 5200 | 2/5 | Boilers, residential; gas hot water, about 100 MBH, with near-boiler piping and venting | residential boiler;gas boiler house
+* HV-FINTUBE    | 23 82 33 | LF | PLU 1         | 0.5  | 0    | 28   | 1/2 | Hydronic baseboard; fin-tube element with enclosure | fin tube;hot water baseboard
+* HV-RADIANT    | 23 83 16 | SF | PLU 1         | 0.045 | 0   | 5    | 1/2 | Radiant floor heating; PEX tubing in slab or underlayment, per SF of floor | radiant floor;in floor heat
+* HV-RADMANIF   | 23 83 16 | EA | PLU 1         | 4    | 0    | 650  | 1/3 | Radiant floor heating; manifold with zone actuators | radiant manifold
+* HV-GSHP       | 23 81 40 | EA | SHM .4 PLU .6 | 20   | 0    | 9000 | 4/8 | Heat pump; ground source, 3 ton, inside unit only | geothermal heat pump;ground source
+* HV-GLOOP      | 23 81 40 | TON | -            | 0    | 0    | 5500 | 4/8 | Heat pump; ground loop field, vertical bores, driller's price per ton | ground loop;geothermal loop
+* HV-WALLHTR    | 23 55 00 | EA | PLU .5 SHM .5 | 5    | 0    | 1300 | 1/3 | Fuel-fired heaters; direct-vent wall heater, gas, about 30 MBH | wall furnace;direct vent heater
+* HV-PELLET     | 23 55 00 | EA | SHM 1         | 6    | 0    | 3200 | 2/4 | Fuel-fired heaters; pellet stove with vent kit | pellet stove
+* HV-WOODSTOVE  | 23 55 00 | EA | SHM 1         | 6    | 0    | 2600 | 2/4 | Fuel-fired heaters; airtight wood stove, set on hearth, chimney separate | wood stove
+* HV-CHIMNEY    | 23 51 00 | VLF | SHM 1        | 0.5  | 0    | 95   | 1/2 | Chimneys and vents; factory-built insulated chimney, 6 to 8 in | metal chimney;class a chimney
+* HV-BVENT      | 23 51 00 | VLF | SHM 1        | 0.25 | 0    | 14   | 0/1 | Chimneys and vents; gas vent, type B, 4 in | b vent
+* HV-WHFAN      | 23 34 00 | EA | SHM .7 ELE .3 | 4    | 0    | 900  | 1/3 | Fans, whole-house fan; attic, with insulated shutter | whole house fan;attic fan
+* HV-EVAP       | 23 76 00 | EA | SHM .7 PLU .3 | 8    | 0    | 1600 | 2/4 | Evaporative coolers; residential, roof or wall | swamp cooler;evaporative cooler
+* HV-DEHUM      | 23 84 16 | EA | SHM .7 PLU .3 | 5    | 0    | 1900 | 1/3 | Dehumidifiers; whole-house, ducted, with condensate drain | dehumidifier
+* HV-HUMRES     | 23 84 13 | EA | SHM .5 PLU .5 | 3    | 0    | 550  | 0/2 | Humidifiers, residential; bypass or steam, on the furnace | furnace humidifier
+* HV-AIRCLEAN   | 23 41 00 | EA | SHM 1         | 2    | 0    | 650  | 0/2 | Air cleaners; media or electronic, at the furnace | air cleaner;media filter
+* HV-HRV        | 23 72 23 | EA | SHM .8 ELE .2 | 10   | 0    | 2200 | 2/4 | Energy recovery units, residential; HRV or ERV with ducts to outside | hrv;house erv
+* HV-RADON      | 31 21 13 | EA | SHM .5 LAB .5 | 10   | 0    | 900  | 0/2 | Radon mitigation; sub-slab suction with fan, pipe and vent | radon system;radon fan
++ Split, heat pump and residential | HV-OILFURN, HV-OILTANK, HV-GSHP, HV-GLOOP, HV-WALLHTR, HV-PELLET, HV-WOODSTOVE, HV-CHIMNEY, HV-BVENT, HV-WHFAN, HV-EVAP, HV-DEHUM, HV-HUMRES, HV-AIRCLEAN, HV-HRV, HV-RADON
++ Heating and cooling plant | HV-RESBOILER, HV-FINTUBE, HV-RADIANT, HV-RADMANIF
+x Hearths, masonry chimneys and fireplace surrounds
+@ 26-electrical
+* EL-CEILFAN    | 26 27 26 | EA | ELE 1         | 2.5  | 0    | 260  | 0/2 | Residential wiring, ceiling fan; fan-rated box, fan with light kit and wall control | ceiling fan
+* EL-3WAY       | 26 27 26 | EA | ELE 1         | 1.6  | 0    | 45   | 0/1 | Residential wiring, three-way switch pair; NM cable, boxes, devices and plates | three way switch;3 way switch
+* EL-AFCI       | 26 24 16 | EA | ELE 1         | 0.3  | 0    | 55   | 0/1 | Circuit breakers; combination arc-fault or dual-function, residential | afci;arc fault breaker
+* EL-MOTIONSW   | 26 09 23 | EA | ELE 1         | 0.6  | 0    | 45   | 0/1 | Lighting controls; motion-sensing wall switch | motion switch
+* EL-GENINLET   | 26 36 23 | EA | ELE 1         | 5    | 0    | 420  | 0/2 | Transfer switches; generator inlet with interlock, residential | generator inlet;interlock kit
+* EL-GENRES     | 26 32 13 | EA | ELE .8 PLU .2 | 16   | 0    | 9500 | 4/10 | Generators, residential; standby, natural gas, about 22 kW, with transfer switch | standby generator;home generator
++ Devices | EL-CEILFAN, EL-3WAY, EL-MOTIONSW
++ Service and distribution | EL-AFCI
++ Equipment, standby power and renewables | EL-GENINLET, EL-GENRES

@@ -1,0 +1,48 @@
+// Items from the sixth technical notes round of Dec 25 2026: block association notes on energy, sound, basement walls and walls
+// of two wythes (BidLine's library notes EN01 to EN27 and SD01 to SD17). The notes give methods, not hours or prices: hours are
+// BidLine's own task build-ups and materials are 2026 starter assumptions to replace with quotes. Every quantity is typed:
+// nothing here is added to a bid until a quantity is entered.
+@ 04-masonry
+// Block walls (EN16, EN23, SD03, SD10)
+* CMU-INSERT        | 04 22 00 | SF  | BRK 1         | 0.008 | 0    | 1.9  | 2/5 | Concrete block adders; molded insulation inserts in the cores, plant fitted or set by the mason, per SF of wall | insulation inserts;insulated block
+* CMU-SOLIDTOP      | 04 22 00 | LF  | BRK .6 LAB .4 | 0.09  | 0    | 2.6  | 0/1 | Solid top course of a block foundation wall; solid units or a course grouted full on a grout stop | solid top course;solid cap block
+* CMU-ACOUST        | 04 22 00 | SF  | BRK .6 LAB .4 | 0.03  | 0    | 6.5  | 4/8 | Concrete block adders; sound-absorbing units with slotted faces and fill in the cells, left unpainted | acoustical block;sound absorbing block
+* MAS-BARPOS        | 04 05 19 | EA  | BRK 1         | 0.015 | 0    | 0.55 | 0/1 | Masonry accessories; bar positioner holding a vertical bar toward one face of the cell | rebar positioner;bar positioner
+// Walls of two wythes (SD12 to SD15)
+* MAS-COLLAR        | 04 27 13 | SF  | BRK .7 LAB .3 | 0.025 | 0    | 0.75 | 0/0 | Composite wall; collar joint between two wythes filled solid with mortar or grout as the wall rises | collar joint;filled collar joint
+* MAS-HEADERBOND    | 04 27 13 | SF  | BRK .7 LAB .3 | 0.05  | 0    | 0.9  | 0/1 | Composite wall; wythes bonded by header courses in place of ties, per SF of wall | header bond;bonded wythes
+* MAS-COLLARBAR     | 04 27 13 | SF  | BRK .6 LAB .4 | 0.04  | 0.1  | 0    | 0/0 | Composite wall, reinforced; added labor for bars stood in a tied collar joint and grout placed in lifts, bars and grout priced apart | reinforced collar joint;grouted collar joint
+# Walls of two wythes | MAS-COLLAR, MAS-HEADERBOND, MAS-COLLARBAR
++ Block walls | CMU-INSERT, CMU-SOLIDTOP, CMU-ACOUST, MAS-BARPOS
+
+@ 32-walls
+// SD05, SD06
+* CMU-SOUNDWALL     | 32 35 16 | SF  | BRK .6 LAB .4 | 0.2   | 0.3  | 5.2  | 1/3 | Block sound barrier wall; built tight with no gaps, top stepped in courses, per SF of face, footing, bars and grout priced apart | sound wall;noise barrier wall
+* CMU-SOUNDWALL-GAP | 32 35 16 | EA  | BRK .6 LAB .4 | 24    | 60   | 1400 | 1/3 | Block sound barrier wall; maintenance door opening set behind a baffle wall or in a recessed length | sound wall door;baffle wall
+# Sound barrier wall | CMU-SOUNDWALL, CMU-SOUNDWALL-GAP
+
+@ 23-hvac
+// EN23, EN24
+* HV-RADON-PASSIVE  | 31 21 13 | EA  | PLU .5 LAB .5 | 5     | 0    | 260  | 0/1 | Radon rough-in in a new house; vent pipe from under the slab up through the roof, box left for a later fan | passive radon;radon rough in
++ Split, heat pump and residential | HV-RADON-PASSIVE
+
+@ 07-sealants
+// EN23, EN24
+* SEAL-SOILGAS      | 07 92 00 | EA  | LAB 1         | 4     | 0    | 140  | 0/1 | Sealing against soil gas; openings below grade caulked and the sump closed with a sealed lid, per house | soil gas sealing;radon sealing
+# Below grade | SEAL-SOILGAS
+
+@ 05-metals
+// EN10
+* SITE-WINWELL      | 05 50 00 | EA  | LAB .7 CAR .3 | 5     | 35   | 420  | 1/3 | Window well at a basement escape window; well set and anchored, backfilled, with a drain | window well;egress well
+# Window wells | SITE-WINWELL
+
+@ 09-painting
+// EN26, EN27
+* PNT-VAPOR         | 09 91 23 | SF  | PNT 1         | 0.006 | 0    | 0.16 | 0/0 | Interior painting; vapor control primer where the paint is the vapor retarder | vapor retarder primer;vapor barrier paint
++ Interior walls and ceilings | PNT-VAPOR
+
+@ 01-general
+// SD02, EN04, EN05
+* GEN-SOUNDTEST     | 01 45 23 | EA  | -             | 0     | 0    | 1300 | 0/2 | Field sound test of a wall or floor between dwellings; tester's visit and report, per test | sound test;stc field test
+* GEN-ENERGYDOCS    | 01 41 26 | EA  | SUP 1         | 6     | 0    | 450  | 0/1 | Energy code paperwork; envelope trade-off run and compliance report for the permit | energy compliance report;comcheck
++ Layout, permits, testing and closeout | GEN-SOUNDTEST, GEN-ENERGYDOCS

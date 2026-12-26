@@ -1,0 +1,34 @@
+// Taking out what a remodel does not keep, priced by the measures the building modeler has (app/bimphase.py).
+// Hours are BidLine's own build-ups, as assumptions: free it, cut it to size, lower it, carry it to the bin.
+//   steel 0.004 + 0.004 + 0.004 per LB; wood stair riser 0.2 + 0.15; steel stair riser 0.3 + 0.3 + 0.2; concrete stair riser 0.9 + 0.4
+//   pipe: cut and lower 0.03, 0.06, 0.13, 0.22 per LF by size, carry out 0.02, 0.04, 0.07, 0.10
+@ 02-demo
+* DEMO-STEEL   | 02 41 19 | LB | IRS .5 LAB .3 OPC .2 | 0.012 | 0.06 | 0.02 | 0/1 | Selective demolition, structure; steel beams and columns, per LB, shoring apart | remove steel beam;remove steel column
+* DEMO-STAIRWD | 02 41 19 | EA | LAB .7 CAR .3 | 0.35 | 0   | 1   | 0/0 | Selective demolition, stairs; wood, per riser | remove wood stair
+* DEMO-STAIRST | 02 41 19 | EA | IRS .5 LAB .5 | 0.8  | 3   | 2   | 0/1 | Selective demolition, stairs; steel, per riser | remove steel stair
+* DEMO-STAIRCO | 02 41 19 | EA | LAB 1         | 1.3  | 8   | 2   | 0/1 | Selective demolition, stairs; concrete, per riser | remove concrete stair
+* DEMO-RAIL    | 02 41 19 | LF | LAB 1         | 0.1  | 0   | 0.1 | 0/0 | Selective demolition, stairs; railing or handrail | remove railing
++ Building and structure | DEMO-STEEL
++ Interior | DEMO-STAIRWD, DEMO-STAIRST, DEMO-STAIRCO, DEMO-RAIL
+
+@ 22-plumbing
+* PL-PIPEDEMO2  | 22 05 05 | LF | PLU .5 LAB .5 | 0.05 | 0   | 0.1  | 0/0 | Plumbing demolition, pipe removal; up to 2 in, inside the building | remove inside pipe
+* PL-PIPEDEMO4  | 22 05 05 | LF | PLU .5 LAB .5 | 0.1  | 0   | 0.25 | 0/0 | Plumbing demolition, pipe removal; over 2 to 4 in, inside the building | remove 4 in pipe
+* PL-PIPEDEMO8  | 22 05 05 | LF | PLU .5 LAB .5 | 0.2  | 0.3 | 0.7  | 0/1 | Plumbing demolition, pipe removal; over 4 to 8 in, inside the building | remove 8 in pipe
+* PL-PIPEDEMO12 | 22 05 05 | LF | PLU .5 LAB .5 | 0.32 | 0.6 | 1.5  | 0/1 | Plumbing demolition, pipe removal; over 8 to 12 in, inside the building | remove 12 in pipe
++ Alterations, rigging and closeout | PL-PIPEDEMO2, PL-PIPEDEMO4, PL-PIPEDEMO8, PL-PIPEDEMO12
+
+@ 23-hvac
+* HV-DIFFDEMO   | 23 01 00 | EA | SHM .5 LAB .5 | 0.45 | 0   | 1.5  | 0/0 | HVAC alterations, air outlet removal; diffuser, grille or register, duct capped | remove diffuser
+* HV-INSDEMO    | 23 01 00 | LF | LAB 1         | 0.03 | 0   | 0.05 | 0/0 | HVAC alterations, pipe insulation removal; any size, not asbestos | remove pipe insulation
++ Alterations, coordination and closeout | HV-DIFFDEMO, HV-INSDEMO
+
+@ 26-electrical
+* LT-DEMO       | 26 01 00 | EA | ELE .7 LAB .3 | 0.5  | 0   | 3    | 0/0 | Electrical demolition, lighting; ceiling fixture, made safe | remove light fixture
+* EL-CONDDEMO   | 26 01 00 | LF | ELE 1         | 0.03 | 0   | 0.03 | 0/0 | Electrical demolition, raceway; conduit with its wire | remove conduit
+* EL-TRAYDEMO   | 26 01 00 | LF | ELE .6 LAB .4 | 0.08 | 0   | 0.3  | 0/0 | Electrical demolition, raceway; cable tray, emptied | remove cable tray
++ Temporary power, demolition, testing and permit | LT-DEMO, EL-CONDDEMO, EL-TRAYDEMO
+
+@ 09-painting
+* PNT-WALL-RES  | 09 91 23 | SF | PNT 1         | 0.02 | 0   | 0.33 | 0/1 | Interior painting; walls in a house, primer and two coats | house wall paint
++ Interior walls and ceilings | PNT-WALL-RES

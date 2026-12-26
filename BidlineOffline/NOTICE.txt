@@ -1,0 +1,44 @@
+Bidline
+Copyright (C) 2026 Bidline
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General
+Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option)
+any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied
+warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more
+details.
+
+You should have received a copy of the GNU Affero General Public License along with this program, in LICENSE.txt
+next to this file. If not, see <https://www.gnu.org/licenses/>.
+
+
+SOURCE CODE
+-----------
+The complete corresponding source of this copy of Bidline travels with it:
+
+  app\                 Bidline itself: the Python server and every page, in the form they are written and edited
+                       (the About & licenses page also offers it as one zip, bidline-source.zip).
+  source\              what the compiled parts are built from:
+                         bidline-model-builders-source.zip   the workbook compiler and the builders of the data
+                                                             center, contractor, project controls and retail store
+                                                             models (app\static\datacenter, gc, controls, retail)
+                         takeoff-workbench-source.zip        the Takeoff Workbench (app\static\takeoff\index.html is
+                                                             built from it): its modules, build script, tests, the
+                                                             trainer of its wall model and its agent server
+  workbench-agent\     the Takeoff Workbench's agent server as Bidline runs it (Node.js): agent\server.js and
+                       agent\more-tools.js, with the engine they share with the Workbench in src\. The same files
+                       are in takeoff-workbench-source.zip with their tests
+  setup.bat, run.bat, requirements.txt, packaging\
+                       how Bidline is installed, started and packaged
+
+Bidline also offers the same files while it runs, on its About & licenses page (in the menu of the Start screen). If
+you give Bidline to anyone, or let people use a changed copy over a network, pass these files on with it (sections 6
+and 13 of the license).
+
+
+THIRD-PARTY COMPONENTS
+----------------------
+Parts of Bidline come from other projects and keep their own licenses and copyright notices; nothing in them has been
+removed. They are listed in THIRD-PARTY-NOTICES.txt. One of them, PyMuPDF (which setup.bat installs),
+is itself under the GNU AGPL.

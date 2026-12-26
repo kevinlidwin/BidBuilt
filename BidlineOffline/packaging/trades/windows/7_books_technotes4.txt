@@ -1,0 +1,73 @@
+// Items from the fourth technical notes round of Dec 25 2026: the remaining concrete paver notes, articulating block and
+// manufactured stone veneer notes and ten block construction notes (BidLine's library notes PA01 to PA30, AB01 to AB08 and
+// CN01 to CN18). The notes give methods, not hours or prices: hours are BidLine's own task build-ups and materials are 2026
+// starter assumptions to replace with quotes. Every quantity is typed: nothing here is added to a bid until a quantity is entered.
+@ 32-paving
+// Bases, overlays and repairs (PA04 to PA14, PA24)
+* PAVER-RCC       | 32 13 13 | SY  | OPE .5 LAB .5 | 0.06  | 2.2  | 24   | 0/1 | Paver base; roller compacted concrete, laid by a paving machine and rolled | roller compacted concrete;rcc base
+* PAVER-HEADER    | 32 14 13 | LF  | LAB .5 CAR .3 CEM .2 | 0.4 | 1.5 | 20 | 0/1 | Concrete header beam across a steep paved slope; 6 x 12 in or larger, with a drain on the upslope side | header beam;slope restraint beam
+* PAVER-OVERLAY   | 32 14 13 | SF  | LAB .6 OPE .2 BRK .2 | 0.085 | 0.3 | 6.9 | 2/4 | Concrete unit pavers; overlay or inlay on old asphalt or concrete, cracks patched, fabric over joints | paver overlay;inlay pavers
+* PAVER-THIN      | 32 14 13 | SF  | LAB .6 BRK .4 | 0.09  | 0.1  | 6    | 2/4 | Concrete unit pavers; thin overlay units on an existing slab, walking areas | thin pavers;overlay pavers thin
+* PAVER-MORT      | 32 14 13 | SF  | BRK .6 LAB .4 | 0.2   | 0    | 7.6  | 2/4 | Concrete unit pavers; set in mortar on a concrete slab, joints filled | mortar set concrete pavers
+* PAVER-RESAND    | 32 01 00 | SF  | LAB 1         | 0.005 | 0.03 | 0.08 | 0/0 | Paver upkeep; joints topped up with dry sand, swept in and compacted | resand joints;joint sand top up
+* PAVER-REPLACE   | 32 01 00 | EA  | LAB .6 BRK .4 | 0.25  | 0    | 0.6  | 0/0 | Paver upkeep; single unit pulled and replaced from spare stock | replace paver;single paver
+* PAVER-PERMRELAY | 32 01 16 | SF  | LAB .6 OPE .3 BRK .1 | 0.2 | 0.6 | 2.6 | 0/1 | Permeable pavers lifted and relaid over a utility cut; stone layers kept clean or replaced and compacted in lifts | relay permeable pavers
+// Samples, tests and records (PA05 to PA08, PA18 to PA20, PA27, PA28)
+* PAVER-MOCKUP    | 01 43 39 | EA  | LAB .6 BRK .4 | 6     | 30   | 320  | 1/3 | Paver mock-up; about 7 x 7 ft, laid for approval | paver mockup;sample panel pavers
+* PAVER-SPARE     | 32 14 13 | SF  | -             | 0     | 0    | 4.2  | 2/4 | Spare pavers delivered to the owner; material only | attic stock pavers;spare pavers
+* PAVER-UNITTEST  | 01 45 29 | EA  | -             | 0     | 0    | 850  | 0/2 | Paver tests; sampling and laboratory tests for strength, absorption, freeze-thaw and size, per set | paver testing
+* PAVER-QCPLAN    | 01 45 00 | EA  | SUP 1         | 16    | 0    | 150  | 0/1 | Paver quality control; plan and records for a machine-laid job | qc plan pavers
+* PAVER-JOINTCHECK | 01 45 29 | EA | LAB 1         | 2     | 0    | 15   | 0/0 | Joint sand check of a finished paver area by probing; per area, with resanding where it fails | joint check;probe joints
+* PAVER-SLIPTEST  | 01 45 29 | EA  | -             | 0     | 0    | 600  | 0/1 | Slip or skid resistance test of a paver surface; per test set | slip test;skid test
+// Roof decks and snow melting (PA12, PA14 to PA17)
+* PAVER-ROOFSAND  | 07 76 16 | SF  | LAB .6 BRK .2 ROF .2 | 0.13 | 0.2 | 7.4 | 2/4 | Pavers over a structural slab; sand bed and fabric on a roof or plaza deck, layers below priced apart | roof pavers sand set;plaza pavers
+* PAVER-CRANE     | 01 54 19 | DAY | OPC 1         | 8     | 1400 | 0    | 0/1 | Equipment rental, paving; crane or hoist with operator to raise materials to a roof, per day | crane pavers;hoist pavers
+* PAVER-MEMBPROT  | 07 76 16 | SF  | LAB 1         | 0.008 | 0    | 0.45 | 0/0 | Pavers over a structural slab; temporary protection of the membrane on haul routes and stockpiles, placed and removed | membrane protection
+* SNOWMELT-CTRL   | 23 83 00 | EA  | ELE 1         | 8     | 0    | 1500 | 2/4 | Snow melting controls; pavement sensor, thermostat and controller, wired | snow melt controls;snow sensor
+# Paver samples, tests and records | PAVER-MOCKUP, PAVER-SPARE, PAVER-UNITTEST, PAVER-QCPLAN, PAVER-JOINTCHECK, PAVER-SLIPTEST
++ Unit pavers | PAVER-RCC, PAVER-HEADER, PAVER-OVERLAY, PAVER-THIN, PAVER-MORT, PAVER-PERMRELAY, PAVER-ROOFSAND, PAVER-CRANE, PAVER-MEMBPROT, SNOWMELT-CTRL
++ Paver upkeep, tests and permeable pavement care | PAVER-RESAND, PAVER-REPLACE
+
+@ 01-general
+// PA29
+* GEN-GREENDOCS   | 01 81 13 | EA  | SUP 1         | 12    | 0    | 100  | 0/1 | Green rating paperwork from a trade; supplier data collected and submitted | leed documentation;green submittals
+* GEN-WASTEPLAN   | 01 74 19 | EA  | SUP 1         | 16    | 0    | 250  | 0/0 | Construction waste management; plan, weight tickets and diversion report, bins priced apart | waste management plan;recycling plan
++ Layout, permits, testing and closeout | GEN-GREENDOCS, GEN-WASTEPLAN
+
+@ 31-erosion
+// Articulating concrete block facing (AB01 to AB05)
+* ACB-HAND        | 35 31 19 | SF  | LAB .8 OPE .2 | 0.07  | 0.3  | 6.8  | 3/6 | Articulating concrete block facing; interlocking blocks placed by hand on filter fabric | articulating block;acb;erosion control block
+* ACB-MAT         | 35 31 19 | SF  | LAB .6 OPE .4 | 0.03  | 0.5  | 9.5  | 4/8 | Articulating concrete block facing; cabled mats set with a spreader bar, crane priced apart | cabled mats;acb mats
+* ACB-FILTER      | 31 05 19 | SF  | LAB 1         | 0.005 | 0    | 0.4  | 0/1 | Filter geotextile under a block facing; lapped with the flow, wrapped into end trenches | filter fabric acb
+* ACB-SUBGRADE    | 31 22 19 | SF  | LAB .5 OPE .5 | 0.012 | 0.25 | 0    | 0/0 | Subgrade for a block facing; slope trimmed, compacted and raked smooth | acb subgrade;trim slope
+* ACB-TRENCH      | 35 31 19 | LF  | LAB .6 OPE .4 | 0.15  | 1.5  | 3    | 0/0 | End trench of a block facing; dug, facing turned in, backfilled or concreted | anchor trench;toe trench
+* ACB-GROUT       | 35 31 19 | LF  | LAB .6 CEM .4 | 0.12  | 0.2  | 4.5  | 0/0 | Grout seam of a block facing; gaps between mats and joints at structures filled flush | grout seam acb
+* ACB-FILL        | 35 31 19 | SF  | LAB .7 OPE .3 | 0.008 | 0.1  | 0.45 | 0/0 | Cells of a block facing filled; crushed stone, or topsoil and seed above the waterline | acb fill;cell fill
+* ACB-SOILTEST    | 01 45 29 | EA  | -             | 0     | 0    | 700  | 0/2 | Soil tests for a block facing subgrade; grading, limits and density by a laboratory, per set | acb soil test
+# Articulating block facing | ACB-HAND, ACB-MAT, ACB-FILTER, ACB-SUBGRADE, ACB-TRENCH, ACB-GROUT, ACB-FILL, ACB-SOILTEST
+
+@ 04-masonry
+// Adhered veneer (AB06 to AB08, CN07)
+* MFG-STONE-PREP  | 09 22 36 | SF  | BRK .5 LAB .5 | 0.07  | 0    | 1.9  | 0/1 | Backing for adhered stone veneer on sheathed studs; two layers of barrier, lath and scratch coat, where priced apart from the veneer | lath and scratch;veneer backing
+* MFG-STONE-MAS   | 04 73 00 | SF  | BRK .6 LAB .4 | 0.17  | 0.1  | 9.6  | 2/5 | Manufactured stone veneer; set straight onto clean block or concrete, no barrier or lath | stone veneer on block
+* CMU-ADHVEN      | 04 22 00 | SF  | BRK .6 LAB .4 | 0.24  | 0.1  | 7.5  | 2/5 | Adhered concrete masonry veneer units; on a mortar bed, joints pointed | adhered block veneer
+// Block construction (CN01 to CN18)
+* CMU-HYB-CONN    | 05 50 00 | EA  | IRS .5 BRK .5 | 1     | 2    | 65   | 2/4 | Hybrid masonry top connector; slotted steel plates fixed to the beam, through-bolted at the bond beam | hybrid masonry connector
+* CMU-HYB-GAP     | 04 05 23 | LF  | BRK 1         | 0.07  | 0    | 3.2  | 0/1 | Soft joint of a hybrid or infill wall; compressible filler and sealant at columns and top | soft joint;infill wall gap
+* MAS-ANCHOR-SEIS | 04 05 19 | EA  | BRK 1         | 0.03  | 0    | 1.6  | 1/3 | Brick veneer anchor for high seismic areas; clip hooks a continuous wire in the bed joint | seismic veneer anchor;seismic tie
+* TERMITE-SHIELD  | 07 62 00 | LF  | SHM .5 CAR .5 | 0.06  | 0    | 3.4  | 0/1 | Metal termite shield under the sill plate; seams soldered, bolt holes sealed | termite shield
+* MAS-MASTCLIMB   | 01 54 23 | MO  | BRK .5 LAB .5 | 40    | 6500 | 0    | 1/3 | Equipment rental, masonry; mast-climbing work platform, per month, with erection and dismantling share | mast climber;mast climbing platform
+* MAS-STOCK       | 04 05 00 | EA  | LAB .7 OPC .3 | 12    | 600  | 0    | 0/0 | Masonry materials stocked on a floor; block, mortar and bars lifted and spread, per floor | stock floor masonry;load out block
+* MAS-SILO        | 04 05 13 | MO  | LAB 1         | 4     | 0    | 900  | 0/1 | Equipment rental, masonry; silo mortar system, per month, refills priced with the mortar | mortar silo
+* CMU-PT-TENDON   | 04 05 19 | EA  | BRK .5 IRW .5 | 1.5   | 0    | 140  | 3/6 | Post-tensioning tendon in a block wall; bar or strand with anchors, plate and protection, per tendon | post tensioned masonry;pt tendon
+* CMU-PT-COUPLER  | 04 05 19 | EA  | IRW 1         | 0.25  | 0    | 28   | 3/6 | Post-tensioning tendon in a block wall; coupler joining bars as the wall rises | tendon coupler
+* CMU-PT-STRESS   | 04 05 19 | EA  | IRW 1         | 0.75  | 12   | 0    | 0/1 | Post-tensioning tendon in a block wall; stressed after cure, force and stretch recorded, per tendon | stress tendon
+* CMU-DIAPH       | 04 22 00 | SF  | BRK .6 LAB .4 | 0.48  | 0.3  | 9.5  | 1/3 | Block diaphragm wall; two wythes joined by block ribs, per SF of elevation, grout and bars priced apart | diaphragm wall
+* CMU-DIAPH-TIE   | 04 05 19 | EA  | BRK 1         | 0.03  | 0    | 1.8  | 1/3 | Block diaphragm wall; strap connector between rib and wythe | diaphragm tie
+* CMU-DIAPH-CAP   | 03 30 00 | LF  | CAR .4 LAB .3 CEM .3 | 0.5 | 1  | 16   | 0/1 | Block diaphragm wall; cast capping slab at the top, formed and reinforced | capping slab
+* FILL-CLAYCAP    | 31 23 23 | CY  | OPE .5 LAB .5 | 0.12  | 4    | 22   | 0/0 | Foundation backfill cap; low-permeability soil in the top layer, graded away from the building | clay cap;backfill cap
+# Hybrid, post-tensioned and diaphragm block walls | CMU-HYB-CONN, CMU-HYB-GAP, CMU-PT-TENDON, CMU-PT-COUPLER, CMU-PT-STRESS, CMU-DIAPH, CMU-DIAPH-TIE, CMU-DIAPH-CAP
++ Brick and stone | MFG-STONE-PREP, MFG-STONE-MAS, CMU-ADHVEN
++ Veneer accessories and openings | MAS-ANCHOR-SEIS
++ Repair, cleaning, scaffold and mock-up | MAS-MASTCLIMB, MAS-STOCK, MAS-SILO
++ Foundation walls, drains and shelters | TERMITE-SHIELD, FILL-CLAYCAP

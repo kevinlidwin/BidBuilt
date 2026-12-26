@@ -1,0 +1,655 @@
+{
+ "types": [
+  "school",
+  "office",
+  "health",
+  "lab",
+  "safety",
+  "recreation",
+  "garage",
+  "hotel"
+ ],
+ "load": 350.0,
+ "jobs": {
+  "S": {
+   "name": "middle school",
+   "place": "Somerset, Massachusetts",
+   "sf": 124200,
+   "types": [
+    "school"
+   ],
+   "url": "https://www.somersetschools.org/documents/Building%20Committee/Somerset-Middle-School-60CD-Estimate-2.9.22.pdf"
+  },
+  "I": {
+   "name": "elementary school",
+   "place": "Ipswich, Massachusetts",
+   "sf": 127958,
+   "types": [
+    "school"
+   ],
+   "url": "https://ipswichma.gov/DocumentCenter/View/10325/IPSWICH--ELEM-SCHOOL-SCHEM-2-15-18?bidId="
+  },
+  "W": {
+   "name": "elementary school",
+   "place": "Wellesley, Massachusetts",
+   "sf": 79039,
+   "types": [
+    "school"
+   ],
+   "url": "https://www.wellesleyma.gov/DocumentCenter/View/29550"
+  },
+  "H": {
+   "name": "elementary school",
+   "place": "Amherst, Massachusetts",
+   "sf": 105750,
+   "types": [
+    "school"
+   ],
+   "url": "https://www.amherstma.gov/DocumentCenter/View/66161"
+  },
+  "T": {
+   "name": "public works building",
+   "place": "Truro, Massachusetts",
+   "sf": 21040,
+   "types": [
+    "garage"
+   ],
+   "url": "https://www.truro-ma.gov/DocumentCenter/View/2688"
+  },
+  "A": {
+   "name": "public works building",
+   "place": "Acton, Massachusetts",
+   "sf": 42530,
+   "types": [
+    "garage"
+   ],
+   "url": "https://www.actonma.gov/DocumentCenter/View/10552"
+  },
+  "G": {
+   "name": "medical office building",
+   "place": "Townshend, Vermont",
+   "sf": 21120,
+   "types": [
+    "health"
+   ],
+   "url": "https://gmcboard.vermont.gov/sites/gmcb/files/documents/Binder1.pdf"
+  }
+ },
+ "systems": [
+  {
+   "id": "rooftop",
+   "label": "Rooftop units",
+   "what": "Packaged units with gas heat and cooling. The calculator's own starting point.",
+   "mark": [],
+   "parts": []
+  },
+  {
+   "id": "reheat",
+   "label": "Rooftop units, boilers and VAV boxes",
+   "what": "The rooftop units stay, with a box for each room or two that sets its air, and boilers whose hot water warms the air at the box.",
+   "mark": [
+    "hv_vavrh",
+    "hv_coilhook"
+   ],
+   "keep": true,
+   "parts": [
+    {
+     "key": "hv_boiler",
+     "counts": {
+      "G": 1950
+     },
+     "load": true,
+     "sizes": {
+      "hv_boiler200": 200,
+      "hv_boiler500": 500,
+      "hv_boiler1000": 1000,
+      "hv_boiler2000": 2000
+     }
+    },
+    {
+     "key": "hv_vavrh",
+     "counts": {
+      "G": 27
+     }
+    },
+    {
+     "key": "hv_pump",
+     "flat": 5
+    },
+    {
+     "key": "hv_coilhook",
+     "of": "hv_vavrh",
+     "each": 1,
+     "why": "one for each box"
+    },
+    {
+     "key": "hv_cu1",
+     "counts": {
+      "G": 1340
+     }
+    },
+    {
+     "key": "hv_stl2",
+     "counts": {
+      "G": 630
+     }
+    },
+    {
+     "key": "hv_stl4",
+     "counts": {
+      "G": 220
+     }
+    },
+    {
+     "key": "hv_pipeins",
+     "counts": {
+      "G": 1970
+     }
+    },
+    {
+     "key": "hv_pipeins4",
+     "counts": {
+      "G": 220
+     }
+    },
+    {
+     "key": "hv_uh",
+     "counts": {
+      "G": 6
+     }
+    },
+    {
+     "key": "hv_minisplit",
+     "counts": {
+      "G": 3
+     }
+    },
+    {
+     "key": "hv_airsep",
+     "flat": 1
+    },
+    {
+     "key": "hv_exptank35",
+     "flat": 1
+    },
+    {
+     "key": "hv_flush",
+     "of": null,
+     "each": 10000,
+     "why": "one for every 10,000 SF"
+    },
+    {
+     "key": "hv_ddc",
+     "counts": {
+      "G": 32
+     }
+    },
+    {
+     "key": "hv_waterbal",
+     "counts": {
+      "G": 33
+     }
+    },
+    {
+     "key": "hv_startup",
+     "counts": {
+      "G": 8
+     }
+    }
+   ]
+  },
+  {
+   "id": "boiler",
+   "label": "Boilers, chiller and air handlers",
+   "what": "Condensing boilers and an air-cooled chiller outdoors, water piped to air handlers, and boxes with heating coils in the ducts.",
+   "mark": [
+    "hv_chiller",
+    "hv_vavrh"
+   ],
+   "parts": [
+    {
+     "key": "hv_boiler",
+     "counts": {
+      "S": 5000
+     },
+     "load": true,
+     "sizes": {
+      "hv_boiler200": 200,
+      "hv_boiler500": 500,
+      "hv_boiler1000": 1000,
+      "hv_boiler2000": 2000
+     }
+    },
+    {
+     "key": "hv_chiller",
+     "counts": {
+      "S": 239
+     },
+     "load": true
+    },
+    {
+     "key": "hv_ahu",
+     "counts": {
+      "S": 97400
+     },
+     "load": true
+    },
+    {
+     "key": "hv_vavrh",
+     "counts": {
+      "S": 120
+     }
+    },
+    {
+     "key": "hv_pump",
+     "flat": 6
+    },
+    {
+     "key": "hv_coilhook",
+     "counts": {
+      "S": 26
+     }
+    },
+    {
+     "key": "hv_cu1",
+     "counts": {
+      "S": 10571
+     }
+    },
+    {
+     "key": "hv_stl2",
+     "counts": {
+      "S": 2426
+     }
+    },
+    {
+     "key": "hv_stl4",
+     "counts": {
+      "S": 2261
+     }
+    },
+    {
+     "key": "hv_stl6",
+     "counts": {
+      "S": 211
+     }
+    },
+    {
+     "key": "hv_pipeins",
+     "counts": {
+      "S": 12623
+     }
+    },
+    {
+     "key": "hv_pipeins4",
+     "counts": {
+      "S": 2635
+     }
+    },
+    {
+     "key": "hv_pipeins8",
+     "counts": {
+      "S": 211
+     }
+    },
+    {
+     "key": "hv_convector",
+     "counts": {
+      "S": 41
+     }
+    },
+    {
+     "key": "hv_uh",
+     "counts": {
+      "S": 4
+     }
+    },
+    {
+     "key": "hv_minisplit",
+     "counts": {
+      "S": 18
+     }
+    },
+    {
+     "key": "hv_airsep",
+     "flat": 2
+    },
+    {
+     "key": "hv_exptank35",
+     "flat": 2
+    },
+    {
+     "key": "hv_glycolfeed",
+     "flat": 2
+    },
+    {
+     "key": "hv_flush",
+     "of": null,
+     "each": 10000,
+     "why": "one for every 10,000 SF"
+    },
+    {
+     "key": "hv_ddc",
+     "counts": {
+      "S": 136
+     }
+    },
+    {
+     "key": "hv_waterbal",
+     "counts": {
+      "S": 126
+     }
+    },
+    {
+     "key": "hv_startup",
+     "counts": {
+      "S": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "fancoil",
+   "label": "Boilers, chiller and fan coil units",
+   "what": "Boilers and an air-cooled chiller, water piped to a fan coil unit in each room, and a separate unit for fresh air.",
+   "mark": [
+    "hv_chiller",
+    "hv_fcu"
+   ],
+   "parts": [
+    {
+     "key": "hv_boiler",
+     "counts": {
+      "I": 6000
+     },
+     "load": true,
+     "sizes": {
+      "hv_boiler200": 200,
+      "hv_boiler500": 500,
+      "hv_boiler1000": 1000,
+      "hv_boiler2000": 2000
+     }
+    },
+    {
+     "key": "hv_chiller",
+     "counts": {
+      "I": 375
+     },
+     "load": true
+    },
+    {
+     "key": "hv_fcu",
+     "of": "hv_chiller",
+     "each": 2,
+     "why": "one for two tons of cooling"
+    },
+    {
+     "key": "hv_doas",
+     "counts": {
+      "I": 15000
+     }
+    },
+    {
+     "key": "hv_ahu",
+     "counts": {
+      "I": 18000
+     },
+     "load": true
+    },
+    {
+     "key": "hv_pump",
+     "flat": 10
+    },
+    {
+     "key": "hv_pipe",
+     "counts": {
+      "H": 26588
+     }
+    },
+    {
+     "key": "hv_cond",
+     "counts": {
+      "W": 2580
+     }
+    },
+    {
+     "key": "hv_convector",
+     "counts": {
+      "I": 6
+     }
+    },
+    {
+     "key": "hv_uh",
+     "counts": {
+      "I": 8
+     }
+    },
+    {
+     "key": "hv_airsep",
+     "flat": 2
+    },
+    {
+     "key": "hv_exptank35",
+     "flat": 2
+    },
+    {
+     "key": "hv_glycolfeed",
+     "flat": 1
+    },
+    {
+     "key": "hv_flush",
+     "of": null,
+     "each": 10000,
+     "why": "one for every 10,000 SF"
+    },
+    {
+     "key": "hv_ddc",
+     "of": "hv_fcu",
+     "each": 1,
+     "why": "one for each unit, its controls not in the controls contractor's bid"
+    },
+    {
+     "key": "hv_waterbal",
+     "of": "hv_fcu",
+     "each": 1,
+     "why": "one for each fan coil unit"
+    },
+    {
+     "key": "hv_startup",
+     "of": "hv_fcu",
+     "each": 1,
+     "why": "one for each fan coil unit"
+    }
+   ]
+  },
+  {
+   "id": "vrf",
+   "label": "Variable refrigerant system",
+   "what": "Heat pumps outdoors with small refrigerant pipes to many indoor units, and a separate unit for fresh air.",
+   "mark": [
+    "hv_vrf"
+   ],
+   "parts": [
+    {
+     "key": "hv_vrf",
+     "counts": {
+      "W": 110
+     },
+     "load": true
+    },
+    {
+     "key": "hv_refrig",
+     "counts": {
+      "W": 11880
+     }
+    },
+    {
+     "key": "hv_doas",
+     "counts": {
+      "W": 20000
+     }
+    },
+    {
+     "key": "hv_ahu",
+     "counts": {
+      "W": 18500
+     },
+     "load": true
+    },
+    {
+     "key": "hv_vav",
+     "counts": {
+      "W": 80
+     }
+    },
+    {
+     "key": "hv_cond",
+     "counts": {
+      "W": 2580
+     }
+    },
+    {
+     "key": "hv_condpump",
+     "counts": {
+      "W": 86
+     }
+    },
+    {
+     "key": "hv_minisplit",
+     "counts": {
+      "W": 8
+     }
+    },
+    {
+     "key": "hv_uh",
+     "counts": {
+      "W": 4
+     }
+    },
+    {
+     "key": "hv_ddc",
+     "counts": {
+      "W": 84
+     }
+    },
+    {
+     "key": "hv_startup",
+     "counts": {
+      "W": 90
+     }
+    }
+   ]
+  },
+  {
+   "id": "ground",
+   "label": "Ground source heat pumps",
+   "what": "Wells and a water loop to a heat pump in each zone, and a separate unit for fresh air.",
+   "mark": [
+    "hv_gloop"
+   ],
+   "parts": [
+    {
+     "key": "hv_wshp",
+     "counts": {
+      "T": 60,
+      "A": 125,
+      "H": 280
+     },
+     "load": true
+    },
+    {
+     "key": "hv_gloop",
+     "counts": {
+      "T": 60,
+      "A": 125,
+      "H": 280
+     },
+     "load": true
+    },
+    {
+     "key": "hv_geotest",
+     "flat": 1
+    },
+    {
+     "key": "hv_geomanif",
+     "of": "hv_gloop",
+     "each": 40,
+     "why": "one for about ten wells of four tons"
+    },
+    {
+     "key": "hv_geoflush",
+     "of": "hv_gloop",
+     "each": 4,
+     "why": "one for each well of about four tons"
+    },
+    {
+     "key": "hv_doas",
+     "counts": {
+      "T": 7525,
+      "A": 10590,
+      "H": 24000
+     }
+    },
+    {
+     "key": "hv_pump",
+     "flat": 8
+    },
+    {
+     "key": "hv_pipe",
+     "counts": {
+      "T": 3360,
+      "A": 3200,
+      "H": 26588
+     }
+    },
+    {
+     "key": "hv_cond",
+     "counts": {
+      "T": 300,
+      "A": 240
+     }
+    },
+    {
+     "key": "hv_airsep",
+     "flat": 2
+    },
+    {
+     "key": "hv_exptank35",
+     "flat": 2
+    },
+    {
+     "key": "hv_buffer",
+     "flat": 1
+    },
+    {
+     "key": "hv_glycolfeed",
+     "flat": 1
+    },
+    {
+     "key": "hv_flush",
+     "of": null,
+     "each": 10000,
+     "why": "one for every 10,000 SF"
+    },
+    {
+     "key": "hv_ddc",
+     "of": "hv_wshp",
+     "each": 3,
+     "why": "one for each heat pump of about three tons"
+    },
+    {
+     "key": "hv_waterbal",
+     "of": "hv_wshp",
+     "each": 3,
+     "why": "one for each heat pump of about three tons"
+    },
+    {
+     "key": "hv_startup",
+     "of": "hv_wshp",
+     "each": 3,
+     "why": "one for each heat pump of about three tons"
+    }
+   ]
+  }
+ ]
+}

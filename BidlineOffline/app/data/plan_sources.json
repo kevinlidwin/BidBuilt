@@ -1,0 +1,2658 @@
+{
+  "title": "Construction drawing sources for quantity takeoff",
+  "checked_date": "2026-12-22",
+  "schema_version": "1.0",
+  "scope": "Source directory for a US takeoff model. Entries include project drawings, revisions, reference standards, historical procurement notices, sample models, annotated datasets and access routes. No third-party plan files are bundled.",
+  "reading_order": [
+    "M01",
+    "H01",
+    "T01",
+    "M08",
+    "D01",
+    "T03",
+    "S01",
+    "M11"
+  ],
+  "evidence_key": {
+    "Drawing PDF reviewed": "Selected pages or the drawing index were inspected. This does not certify the full package, issue status or every linked file.",
+    "Revision PDF reviewed": "Selected addendum pages or revision descriptions were inspected. Obtain the base issue and all changes before measuring.",
+    "Files listed": "The publishing page lists the files. Individual plan contents were not confirmed.",
+    "SAM attachment list": "The indexed federal notice identifies drawing attachments. The files were not downloaded. Availability may change.",
+    "Indexed listing": "An indexed source describes the resource. Access, scope or download remains unverified.",
+    "Reference": "Standard, teaching example, presentation or model sample. Keep separate from contract quantities.",
+    "Portal or restricted": "A discovery route or procurement with access requirements. No public project plan is claimed.",
+    "Dataset page": "Project documentation was reviewed. Archive contents and integrity were not tested."
+  },
+  "use_policy": {
+    "default": "Review each file before ingestion. None of these entries is an automatic commercial training allowlist.",
+    "access": "Public posting does not establish ML rights. Record a permission or license specific to the intended use and to the drawings, labels and derivatives. Exclude restricted files and redact personal details, signatures, sensitive annotations and private identifiers.",
+    "guidance_url": "https://www.usa.gov/government-copyright/",
+    "architectural_works_url": "https://www.copyright.gov/register/va-architecture.html"
+  },
+  "collection_plan": {
+    "basis": "Suggested 400-sheet starting sample. Quotas are planning targets, independent of the number of entries or files found. Assign each sheet to one primary group. Keep published ML datasets separate.",
+    "sheets": [
+      {
+        "primary_group": "Residential",
+        "target": 100,
+        "examples": "H01, H02, H03, H04, H05 and other cleared projects"
+      },
+      {
+        "primary_group": "Retail",
+        "target": 100,
+        "examples": "T01, T02, T03, T04, T05 and other cleared projects"
+      },
+      {
+        "primary_group": "Civil",
+        "target": 100,
+        "examples": "D01, D02, D03, M01, M02, M06 and other cleared projects"
+      },
+      {
+        "primary_group": "Building services",
+        "target": 100,
+        "examples": "40 HVAC, 20 plumbing, 20 electrical and 20 fire protection from M08–M12, S01, F01, H01, T05 and other cleared projects"
+      }
+    ],
+    "balance": "Aim for at least five independent drafting teams per group and cap each team or repeated template at 20% within a group. Count actual designers by discipline. When unknown, inspect title blocks and compare symbol libraries before counting a new style. An agency alone is weak evidence of a unique style.",
+    "split": "Aim for 70% train, 15% validation and 15% test by grouped projects. Keep all crops, revisions, alternate layouts, exports, mirrors and linked sheets together. Hold whole drafting firms and repeated templates out for testing. Prioritize separation over exact proportions. family_hint is a preliminary grouping cue, never a verified split.",
+    "leakage": "Deduplicate within and across datasets using source IDs, normalized geometry and visual similarity. Keep CubiCasa5K and matching FP-TXT labels together. Group the Princeton 5516 projects. Hide bid tables and schedules when testing geometry-only takeoffs.",
+    "layers": "Track native layer names only from a CAD source or an actual PDF optional-content group. Otherwise store the native layer as null, tag semantic classes as inferred and preserve a human review field. Revit categories and SVG label classes are separate from CAD layer names.",
+    "evaluation": "Track count error by type, length and area error by trade, and absolute errors where the reference is zero. Use approved manual takeoffs for geometry and separate bid-item reconciliation for pricing scope. Check calibrated scale per viewport and exclude unscaled details."
+  },
+  "suggested_label_fields": [
+    "source_id",
+    "document_url",
+    "document_revision",
+    "project_id",
+    "drawing_firm",
+    "template_family",
+    "split",
+    "sheet_id",
+    "pdf_page",
+    "viewport_id",
+    "drawing_status",
+    "discipline",
+    "scope_status",
+    "geometry_type",
+    "native_layer_or_null",
+    "layer_evidence",
+    "semantic_class",
+    "tag",
+    "material",
+    "dimension",
+    "calibration_reference",
+    "scale_x",
+    "scale_y",
+    "unit",
+    "measured_quantity",
+    "bid_item",
+    "bid_quantity",
+    "spec_section",
+    "reviewer",
+    "rights_evidence",
+    "rights_scope"
+  ],
+  "worked_example": {
+    "source_id": "M01",
+    "document": "Fishkill Avenue sewer and water replacement, Addendum 1",
+    "date": "2025-06-03",
+    "meaning": "Published estimated bid quantities. Use as extraction checks. They are not measured geometry, final installed quantities or prices.",
+    "check": "Use revised pages C-4 through C-17 and sheets 3–8. Do not sum base and revised sheets. Notice that sidewalk removal is in LF while new sidewalk is in SF. Item 73 applies to driveways and parking lots.",
+    "items": [
+      {
+        "item": 51,
+        "description": "Curb stop box",
+        "quantity": 10,
+        "unit": "EA",
+        "bid_page": "C-12",
+        "pdf_page": 13,
+        "source_url": "https://beaconny.gov/wp-content/uploads/2025/06/Fishkill-Avenue-Sewer-and-Water-Replacement-Addendum-No-1.pdf#page=13"
+      },
+      {
+        "item": 52,
+        "description": "12 in SDR-35 PVC sewer",
+        "quantity": 1387,
+        "unit": "LF",
+        "bid_page": "C-12",
+        "pdf_page": 13,
+        "source_url": "https://beaconny.gov/wp-content/uploads/2025/06/Fishkill-Avenue-Sewer-and-Water-Replacement-Addendum-No-1.pdf#page=13"
+      },
+      {
+        "item": 53,
+        "description": "8 in SDR-35 PVC sewer",
+        "quantity": 20,
+        "unit": "LF",
+        "bid_page": "C-12",
+        "pdf_page": 13,
+        "source_url": "https://beaconny.gov/wp-content/uploads/2025/06/Fishkill-Avenue-Sewer-and-Water-Replacement-Addendum-No-1.pdf#page=13"
+      },
+      {
+        "item": 54,
+        "description": "6 in SDR-35 PVC sewer",
+        "quantity": 185,
+        "unit": "LF",
+        "bid_page": "C-12",
+        "pdf_page": 13,
+        "source_url": "https://beaconny.gov/wp-content/uploads/2025/06/Fishkill-Avenue-Sewer-and-Water-Replacement-Addendum-No-1.pdf#page=13"
+      },
+      {
+        "item": 73,
+        "description": "3 in Type 6FX top course",
+        "quantity": 450,
+        "unit": "SY",
+        "bid_page": "C-15",
+        "pdf_page": 16,
+        "source_url": "https://beaconny.gov/wp-content/uploads/2025/06/Fishkill-Avenue-Sewer-and-Water-Replacement-Addendum-No-1.pdf#page=16"
+      },
+      {
+        "item": 75,
+        "description": "Sidewalk removal",
+        "quantity": 125,
+        "unit": "LF",
+        "bid_page": "C-15",
+        "pdf_page": 16,
+        "source_url": "https://beaconny.gov/wp-content/uploads/2025/06/Fishkill-Avenue-Sewer-and-Water-Replacement-Addendum-No-1.pdf#page=16"
+      },
+      {
+        "item": 76,
+        "description": "New concrete curb",
+        "quantity": 300,
+        "unit": "LF",
+        "bid_page": "C-15",
+        "pdf_page": 16,
+        "source_url": "https://beaconny.gov/wp-content/uploads/2025/06/Fishkill-Avenue-Sewer-and-Water-Replacement-Addendum-No-1.pdf#page=16"
+      },
+      {
+        "item": 77,
+        "description": "New concrete sidewalk",
+        "quantity": 650,
+        "unit": "SF",
+        "bid_page": "C-15",
+        "pdf_page": 16,
+        "source_url": "https://beaconny.gov/wp-content/uploads/2025/06/Fishkill-Avenue-Sewer-and-Water-Replacement-Addendum-No-1.pdf#page=16"
+      }
+    ]
+  },
+  "records": [
+    {
+      "id": "A01",
+      "group": "Datasets",
+      "region": "Global",
+      "title": "CubiCasa5K",
+      "publisher": "CubiCasa",
+      "design_firms": [],
+      "evidence": "Dataset page",
+      "disciplines": [
+        "Floor plans",
+        "Architecture",
+        "Segmentation"
+      ],
+      "locate": "One of the two datasets in your reading list. The project reports 5,000 plan images with polygon annotations spanning over 80 object categories. The README links to Zenodo record 2613548.",
+      "exercise": "Benchmark room masks, wall boundaries, doors and windows. Compare predictions with the polygons after aligning image dimensions. Preserve the published test partition.",
+      "links": [
+        {
+          "label": "README",
+          "url": "https://github.com/CubiCasa/CubiCasa5k/blob/master/README.md",
+          "base_url": "https://github.com/CubiCasa/CubiCasa5k/blob/master/README.md"
+        },
+        {
+          "label": "Zenodo record",
+          "url": "https://zenodo.org/record/2613548",
+          "base_url": "https://zenodo.org/record/2613548"
+        },
+        {
+          "label": "License",
+          "url": "https://github.com/CubiCasa/CubiCasa5k/blob/master/LICENSE",
+          "base_url": "https://github.com/CubiCasa/CubiCasa5k/blob/master/LICENSE"
+        },
+        {
+          "label": "Data license clarification",
+          "url": "https://github.com/CubiCasa/CubiCasa5k/issues/18",
+          "base_url": "https://github.com/CubiCasa/CubiCasa5k/issues/18"
+        }
+      ],
+      "rights_note": "CC BY-NC 4.0. The project contributor says the license covers both data and model. Obtain separate permission for commercial use. The archive was not downloaded.",
+      "training_clearance": "noncommercial_terms",
+      "family_hint": "CubiCasa5K overlap",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "A02",
+      "group": "Datasets",
+      "region": "Global",
+      "title": "FloorPlanCAD",
+      "publisher": "FloorPlanCAD authors",
+      "design_firms": [],
+      "evidence": "Dataset page",
+      "disciplines": [
+        "Floor plans",
+        "CAD",
+        "Fixtures",
+        "Symbols"
+      ],
+      "locate": "The second dataset in your reading list. Over 15,000 residential and commercial plans with annotated SVG geometry and PNGs. The authors report the project shut down in 2022. Linked Drive file pages opened.",
+      "exercise": "Pair vector primitives with symbol labels. Test instance counts separately from continuous wall geometry. Keep the test archive out of training.",
+      "links": [
+        {
+          "label": "Project and terms",
+          "url": "https://floorplancad.github.io/",
+          "base_url": "https://floorplancad.github.io/"
+        },
+        {
+          "label": "Class list",
+          "url": "https://floorplancad.github.io/classes-page.html",
+          "base_url": "https://floorplancad.github.io/classes-page.html"
+        },
+        {
+          "label": "Train 00",
+          "url": "https://drive.google.com/file/d/1HcyKt6qWeXog-tRfvEjdO3O3TN91PXGL/view?usp=share_link",
+          "base_url": "https://drive.google.com/file/d/1HcyKt6qWeXog-tRfvEjdO3O3TN91PXGL/view?usp=share_link"
+        },
+        {
+          "label": "Train 01",
+          "url": "https://drive.google.com/file/d/1kSS7OB_EEu7VJzb0W8DK9_nu1EvshioV/view?usp=sharing",
+          "base_url": "https://drive.google.com/file/d/1kSS7OB_EEu7VJzb0W8DK9_nu1EvshioV/view?usp=sharing"
+        },
+        {
+          "label": "Test 00",
+          "url": "https://drive.google.com/file/d/1jxpYgxnLUbXEzMOsjaMPQFSuvmvHimiZ/view?usp=sharing",
+          "base_url": "https://drive.google.com/file/d/1jxpYgxnLUbXEzMOsjaMPQFSuvmvHimiZ/view?usp=sharing"
+        }
+      ],
+      "rights_note": "CC BY-NC 4.0 applies to the annotations and website. The authors disclaim ownership of the drawings. Verify underlying rights separately.",
+      "training_clearance": "noncommercial_annotations_separate_drawing_rights",
+      "family_hint": "A02",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "A03",
+      "group": "Datasets",
+      "region": "Global",
+      "title": "ResPlan",
+      "publisher": "ResPlan authors",
+      "design_firms": [],
+      "evidence": "Dataset page",
+      "disciplines": [
+        "Residential",
+        "Floor plans",
+        "Geometry"
+      ],
+      "locate": "17,000 residential layouts with room polygons, connectivity graphs and metric coordinates. The README flags near-duplicates across the provided split.",
+      "exercise": "Evaluate room adjacency, areas and openings. Preserve the official benchmark for comparison and create a separate project-grouped test for your estimator. Do not mix metres and feet.",
+      "links": [
+        {
+          "label": "Repository",
+          "url": "https://github.com/m-agour/ResPlan",
+          "base_url": "https://github.com/m-agour/ResPlan"
+        },
+        {
+          "label": "Data and code license",
+          "url": "https://github.com/m-agour/ResPlan/blob/main/LICENSE",
+          "base_url": "https://github.com/m-agour/ResPlan/blob/main/LICENSE"
+        }
+      ],
+      "rights_note": "CC BY 4.0 covers the authors’ contributions to the derived dataset. Code is MIT. Review attribution and provenance. The original listing images are outside this grant.",
+      "training_clearance": "attribution_license_review_scope",
+      "family_hint": "A03",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "A04",
+      "group": "Datasets",
+      "region": "CH",
+      "title": "Swiss Dwellings · version 1.0.0",
+      "publisher": "Zenodo · record 7070952",
+      "design_firms": [],
+      "evidence": "Indexed listing",
+      "disciplines": [
+        "Residential",
+        "Floor plans",
+        "Geometry"
+      ],
+      "locate": "This version reports 42,207 apartments in 3,093 buildings. The geometries.csv file describes room areas, walls, windows, columns, doors and fixtures.",
+      "exercise": "Use as a metric geometry check. Split at building level, keep all apartments in a building together and report errors separately from US construction sheets.",
+      "links": [
+        {
+          "label": "Record and files",
+          "url": "https://zenodo.org/records/7070952",
+          "base_url": "https://zenodo.org/records/7070952"
+        }
+      ],
+      "rights_note": "Check license, attribution and any restrictions on this specific version before use. The record was indexed and the files were not tested.",
+      "training_clearance": "unverified",
+      "family_hint": "A04",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "A05",
+      "group": "Datasets",
+      "region": "Global",
+      "title": "FP-TXT · text location labels",
+      "publisher": "Ruhr University Bochum · Zenodo",
+      "design_firms": [],
+      "evidence": "Indexed listing",
+      "disciplines": [
+        "Floor plans",
+        "OCR",
+        "Annotations"
+      ],
+      "locate": "COCO text bounding boxes for CubiCasa5K, CVC-FP and BRIDGE. The classes separate machine print from handwriting. This is an annotation supplement.",
+      "exercise": "Evaluate detection of text that crosses geometry. Match source image IDs before splitting so that CubiCasa examples cannot appear twice.",
+      "links": [
+        {
+          "label": "Annotation record",
+          "url": "https://zenodo.org/records/7921780",
+          "base_url": "https://zenodo.org/records/7921780"
+        }
+      ],
+      "rights_note": "Check annotation terms and each source image license separately. An overlay does not grant rights to the base plans.",
+      "training_clearance": "unverified",
+      "family_hint": "CubiCasa5K overlap",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "A06",
+      "group": "Datasets",
+      "region": "Global",
+      "title": "MEP2BIM",
+      "publisher": "CrossStyle project",
+      "design_firms": [],
+      "evidence": "Dataset page",
+      "disciplines": [
+        "HVAC",
+        "Electrical",
+        "Plumbing",
+        "Annotations"
+      ],
+      "locate": "The project README identifies three building-services demonstrations and a COCO-format dataset. Look in the dataset directory and inspect its categories first.",
+      "exercise": "Map classes to your object vocabulary. Validate symbols independently from the connected system. Do not assume a bounding box describes a connected pipe run.",
+      "links": [
+        {
+          "label": "Project and dataset",
+          "url": "https://github.com/CrossStyle/MEP2BIM",
+          "base_url": "https://github.com/CrossStyle/MEP2BIM"
+        }
+      ],
+      "rights_note": "No explicit ML reuse license was verified for the dataset. Confirm terms with the project before ingesting.",
+      "training_clearance": "unverified",
+      "family_hint": "A06",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "A07",
+      "group": "Datasets",
+      "region": "Global",
+      "title": "Snowdon Towers sample models",
+      "publisher": "Autodesk · Revit 2026",
+      "design_firms": [],
+      "evidence": "Reference",
+      "disciplines": [
+        "BIM",
+        "HVAC",
+        "Architecture",
+        "Electrical",
+        "Plumbing",
+        "Structures"
+      ],
+      "locate": "The coordinated model group lists architecture, electrical, façade, HVAC, plumbing, site and structural files, plus point clouds. These are model examples.",
+      "exercise": "With suitable rights, export a view and compare visible objects with model categories and IDs. Document the view settings and keep every export of this building in one split.",
+      "links": [
+        {
+          "label": "Model downloads",
+          "url": "https://help.autodesk.com/cloudhelp/2026/ENU/Revit-GetStarted/files/GUID-61EF2F22-3A1F-4317-B925-1E85F138BE88.htm",
+          "base_url": "https://help.autodesk.com/cloudhelp/2026/ENU/Revit-GetStarted/files/GUID-61EF2F22-3A1F-4317-B925-1E85F138BE88.htm"
+        }
+      ],
+      "rights_note": "Check Autodesk sample content terms before creating derivatives or using the material for ML.",
+      "training_clearance": "unverified",
+      "family_hint": "A07",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "D01",
+      "group": "State DOT",
+      "region": "IL",
+      "title": "Hagaman Road bridge over Solomon Creek · 93828",
+      "publisher": "Illinois DOT",
+      "design_firms": [],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Civil",
+        "Structures",
+        "Earthwork",
+        "Drainage"
+      ],
+      "locate": "54 sheets. Quantities on 5–9, profiles on 11–14, grading on 15–18, structures on 19–31 and sections on 32–54.",
+      "exercise": "Calculate cut and fill between stations and check units against the quantity schedule. Keep skewed bridge sections separate from roadway sections.",
+      "links": [
+        {
+          "label": "Bridge plans",
+          "url": "https://apps.dot.illinois.gov/eplan/desenv/061325/172-93828/PLANS/PL-93828-172.pdf",
+          "base_url": "https://apps.dot.illinois.gov/eplan/desenv/061325/172-93828/PLANS/PL-93828-172.pdf"
+        },
+        {
+          "label": "Quantities",
+          "url": "https://apps.dot.illinois.gov/eplan/desenv/061325/172-93828/PLANS/PL-93828-172.pdf#page=5",
+          "base_url": "https://apps.dot.illinois.gov/eplan/desenv/061325/172-93828/PLANS/PL-93828-172.pdf"
+        },
+        {
+          "label": "Sections",
+          "url": "https://apps.dot.illinois.gov/eplan/desenv/061325/172-93828/PLANS/PL-93828-172.pdf#page=32",
+          "base_url": "https://apps.dot.illinois.gov/eplan/desenv/061325/172-93828/PLANS/PL-93828-172.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "IDOT",
+      "starter": true,
+      "review_order": 5,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "D02",
+      "group": "State DOT",
+      "region": "IL",
+      "title": "Hassell Road · 61L23",
+      "publisher": "Illinois DOT · Hoffman Estates",
+      "design_firms": [],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Civil",
+        "Paving",
+        "Drainage"
+      ],
+      "locate": "Use the sheet 2 index, summary of quantities on 4–9 and typical sections on 10. Pair the set with the contract proposal.",
+      "exercise": "Reconcile pavement areas, removal limits and storm connections with pay items. Check whether incidental work already sits in another item.",
+      "links": [
+        {
+          "label": "Plans",
+          "url": "https://apps.dot.illinois.gov/eplan/desenv/030725/013-61L23/PLANS/PL-61L23-013.pdf",
+          "base_url": "https://apps.dot.illinois.gov/eplan/desenv/030725/013-61L23/PLANS/PL-61L23-013.pdf"
+        },
+        {
+          "label": "Proposal and provisions",
+          "url": "https://apps.dot.illinois.gov/eplan/desenv/030725/013-61L23/61L23-013.pdf",
+          "base_url": "https://apps.dot.illinois.gov/eplan/desenv/030725/013-61L23/61L23-013.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "IDOT",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "D03",
+      "group": "State DOT",
+      "region": "NC",
+      "title": "Guilford County roadway · DG00682 / U-5841",
+      "publisher": "NCDOT · Division 7",
+      "design_firms": [
+        "STV Engineers"
+      ],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Civil",
+        "Paving",
+        "Drainage",
+        "Concrete"
+      ],
+      "locate": "Roadway package. Sheet 1A indexes sidewalk detail 2C-5 and ramp details 2C-6 to 2C-7. The proposal covers the wider contract.",
+      "exercise": "Count ramps from plan locations. Use details for dimensions only. Keep roadway scope separate from other packages in the proposal.",
+      "links": [
+        {
+          "label": "Roadway PDF",
+          "url": "https://connect.ncdot.gov/letting/Division%207%20Letting/12-03-2026/DG00682%20STANDARD%20PDF%20PLANS%20-%20ROADWAY.pdf",
+          "base_url": "https://connect.ncdot.gov/letting/Division%207%20Letting/12-03-2026/DG00682%20STANDARD%20PDF%20PLANS%20-%20ROADWAY.pdf"
+        },
+        {
+          "label": "Proposal",
+          "url": "https://connect.ncdot.gov/letting/Division%207%20Letting/12-03-2026/DG00682%20PROPOSAL.pdf",
+          "base_url": "https://connect.ncdot.gov/letting/Division%207%20Letting/12-03-2026/DG00682%20PROPOSAL.pdf"
+        },
+        {
+          "label": "Invitation",
+          "url": "https://connect.ncdot.gov/letting/Division%207%20Letting/12-03-2026/DG00682%20INVITE.pdf",
+          "base_url": "https://connect.ncdot.gov/letting/Division%207%20Letting/12-03-2026/DG00682%20INVITE.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "NCDOT",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "D04",
+      "group": "State DOT",
+      "region": "NC",
+      "title": "Combined plan set · DA00704",
+      "publisher": "NCDOT · Division 1",
+      "design_firms": [],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Civil",
+        "Survey",
+        "Paving"
+      ],
+      "locate": "Find 2A-1 for pavement and typical sections, sheet 4 for the plan and profile, and RW-1 through RW-4 for survey information.",
+      "exercise": "Identify station limits and benchmark labels. Compare vertical and horizontal scales before estimating slopes or pipe lengths.",
+      "links": [
+        {
+          "label": "Combined plans",
+          "url": "https://connect.ncdot.gov/letting/Division%201%20Letting%20%20new/11-04-2026/DA00704%20Combined%20Plans.pdf",
+          "base_url": "https://connect.ncdot.gov/letting/Division%201%20Letting%20%20new/11-04-2026/DA00704%20Combined%20Plans.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "NCDOT",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "D05",
+      "group": "State DOT",
+      "region": "NC",
+      "title": "Roadway and markings · DK00432",
+      "publisher": "NCDOT · Division 11",
+      "design_firms": [],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Civil",
+        "Paving",
+        "Striping"
+      ],
+      "locate": "Start with summaries on 3B-1, plan and profile on 4, and pavement marking layouts PMP-1 to PMP-3.",
+      "exercise": "Measure solid versus broken striping in LF. Use the specified stripe and gap pattern before converting route length to paint length.",
+      "links": [
+        {
+          "label": "Letting plans",
+          "url": "https://connect.ncdot.gov/letting/Division%2011%20Letting/07-17-2025/DK00432%20Plans.pdf",
+          "base_url": "https://connect.ncdot.gov/letting/Division%2011%20Letting/07-17-2025/DK00432%20Plans.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "NCDOT",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "D06",
+      "group": "State DOT",
+      "region": "ME",
+      "title": "Mitchell Bridge replacement · 022238.00",
+      "publisher": "MaineDOT · Gorham and Scarborough",
+      "design_firms": [],
+      "evidence": "Files listed",
+      "disciplines": [
+        "Civil",
+        "Structures",
+        "Demolition"
+      ],
+      "locate": "The January 2025 listing pairs final plans with existing plans, contract book and bid tabulations. The existing-plan filename has a different number. Confirm the title block.",
+      "exercise": "Compare existing and replacement geometry. Look up tabulated prices separately from plans and distinguish removal limits from proposed work.",
+      "links": [
+        {
+          "label": "Project index",
+          "url": "https://www.maine.gov/dot/doing-business/bid-opportunities/02223800-gorham-scarborough-region-1-wed-01082025-1200",
+          "base_url": "https://www.maine.gov/dot/doing-business/bid-opportunities/02223800-gorham-scarborough-region-1-wed-01082025-1200"
+        },
+        {
+          "label": "Final plans",
+          "url": "https://www.maine.gov/dot/sites/maine.gov.dot/files/dot-project-documents/fp022238.00.pdf",
+          "base_url": "https://www.maine.gov/dot/sites/maine.gov.dot/files/dot-project-documents/fp022238.00.pdf"
+        },
+        {
+          "label": "Existing plans",
+          "url": "https://www.maine.gov/dot/sites/maine.gov.dot/files/dot-project-documents/ep023888.00.pdf",
+          "base_url": "https://www.maine.gov/dot/sites/maine.gov.dot/files/dot-project-documents/ep023888.00.pdf"
+        },
+        {
+          "label": "Bid book",
+          "url": "https://www.maine.gov/dot/sites/maine.gov.dot/files/doing-business/bid-opportunities/bid-books/bp022238.00.pdf",
+          "base_url": "https://www.maine.gov/dot/sites/maine.gov.dot/files/doing-business/bid-opportunities/bid-books/bp022238.00.pdf"
+        },
+        {
+          "label": "Bid tab",
+          "url": "https://www.maine.gov/dot/sites/maine.gov.dot/files/doing-business/bid-opportunities/bid-tabs/bt022238.00.pdf",
+          "base_url": "https://www.maine.gov/dot/sites/maine.gov.dot/files/doing-business/bid-opportunities/bid-tabs/bt022238.00.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "MaineDOT",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "D07",
+      "group": "State DOT",
+      "region": "ME",
+      "title": "Hogan Road interchange · 018595.11",
+      "publisher": "MaineDOT · Bangor",
+      "design_firms": [],
+      "evidence": "Indexed listing",
+      "disciplines": [
+        "Civil",
+        "Structures",
+        "Geotechnical"
+      ],
+      "locate": "I-95 Exit 187 diverging diamond interchange. Search the January 2026 listing for four final plan volumes and the reports on bridge foundations and piles.",
+      "exercise": "Join volumes using bridge and station IDs. Inspect the foundation notes before classifying existing piles for reuse or removal.",
+      "links": [
+        {
+          "label": "Contract listing",
+          "url": "https://www.maine.gov/dot/doing-business/bid-opportunities/01859511-bangor-region-4-wed-01282026-1200",
+          "base_url": "https://www.maine.gov/dot/doing-business/bid-opportunities/01859511-bangor-region-4-wed-01282026-1200"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "MaineDOT",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "D08",
+      "group": "State DOT",
+      "region": "NJ",
+      "title": "Roadway and bridge sample plans",
+      "publisher": "NJDOT",
+      "design_firms": [],
+      "evidence": "Reference",
+      "disciplines": [
+        "Civil",
+        "Structures",
+        "Sheet reading"
+      ],
+      "locate": "2016 CADD examples showing the state’s plan conventions. These illustrate drafting standards and are separate from awarded work.",
+      "exercise": "Build a dictionary of title blocks, sheet names, line types, roadway symbols and callouts. Keep this template family out of project-level scoring.",
+      "links": [
+        {
+          "label": "Sample plan PDF",
+          "url": "https://www.nj.gov/transportation/eng/CADD/v8/pdf/SamplePlans.pdf",
+          "base_url": "https://www.nj.gov/transportation/eng/CADD/v8/pdf/SamplePlans.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "D08",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "D09",
+      "group": "State DOT",
+      "region": "MN",
+      "title": "Drainage plan and profile pair",
+      "publisher": "MnDOT · Metro District",
+      "design_firms": [],
+      "evidence": "Reference",
+      "disciplines": [
+        "Civil",
+        "Drainage"
+      ],
+      "locate": "Complementary sample documents cover drainage plans and longitudinal drainage profiles.",
+      "exercise": "Match the same structure ID across views. Extract invert elevations, material, diameter and slope without counting the run twice.",
+      "links": [
+        {
+          "label": "Drainage plan",
+          "url": "https://www.dot.state.mn.us/metro/finaldesign/pdf/sampleplan/drainpln.pdf",
+          "base_url": "https://www.dot.state.mn.us/metro/finaldesign/pdf/sampleplan/drainpln.pdf"
+        },
+        {
+          "label": "Drainage profile",
+          "url": "https://www.dot.state.mn.us/metro/finaldesign/pdf/sampleplan/drnprof.pdf",
+          "base_url": "https://www.dot.state.mn.us/metro/finaldesign/pdf/sampleplan/drnprof.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "D09",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "D10",
+      "group": "State DOT",
+      "region": "TX",
+      "title": "Plans Online letting archive",
+      "publisher": "TxDOT",
+      "design_firms": [],
+      "evidence": "Portal or restricted",
+      "disciplines": [
+        "Civil",
+        "Paving",
+        "Aviation"
+      ],
+      "locate": "Open a highway, maintenance or aviation letting. Find the same contract in the plans, proposal, amendments and bid tabulations.",
+      "exercise": "Sample projects from multiple districts and consultants. Keep one contractor’s unit prices separate from the agency’s estimated quantities.",
+      "links": [
+        {
+          "label": "Plans Online",
+          "url": "https://www.txdot.gov/business/plans-online-bid-lettings.html",
+          "base_url": "https://www.txdot.gov/business/plans-online-bid-lettings.html"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "D10",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "D11",
+      "group": "State DOT",
+      "region": "NY",
+      "title": "Construction contract documents",
+      "publisher": "NYSDOT",
+      "design_firms": [],
+      "evidence": "Portal or restricted",
+      "disciplines": [
+        "Civil",
+        "Structures"
+      ],
+      "locate": "Follow the electronic contract documents link under Plan Sales. Use the contract number to collect the proposal, plans, supplemental information and amendments.",
+      "exercise": "Look for an upstate culvert job and a downstate urban intersection. Compare pay-item codes and temporary work across regions.",
+      "links": [
+        {
+          "label": "Plan sales instructions",
+          "url": "https://www.dot.ny.gov/main/business-center/contractors/plan-sales?nd=nysdot",
+          "base_url": "https://www.dot.ny.gov/main/business-center/contractors/plan-sales?nd=nysdot"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "D11",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "F01",
+      "group": "SAM.gov",
+      "region": "US",
+      "title": "Sterile processing upgrades · 36C26224B0007",
+      "publisher": "Department of Veterans Affairs",
+      "design_firms": [],
+      "evidence": "SAM attachment list",
+      "disciplines": [
+        "HVAC",
+        "Electrical",
+        "Plumbing",
+        "Fire protection",
+        "Civil",
+        "Structures",
+        "Architecture"
+      ],
+      "locate": "Project 501-21-101. The notice lists 1A general, 1B civil, 1C structural, 1D architectural, 1E fire protection, 1F plumbing, 1G mechanical, 1H electrical and 1I telecom. Attachment 2 contains specifications.",
+      "exercise": "Assemble a nine-discipline index. Link one equipment tag to its architectural location, power and piping requirements. Keep all nine volumes in the same split.",
+      "links": [
+        {
+          "label": "SAM attachments",
+          "url": "https://sam.gov/opp/ec1b12323e984d1abcb748c24518dc42/view",
+          "base_url": "https://sam.gov/opp/ec1b12323e984d1abcb748c24518dc42/view"
+        },
+        {
+          "label": "Scope notice",
+          "url": "https://sam.gov/opp/97e801d3dac44d1180d9d3d961c40610/view",
+          "base_url": "https://sam.gov/opp/97e801d3dac44d1180d9d3d961c40610/view"
+        }
+      ],
+      "rights_note": "Confirm file availability and authorship. Check agency and contractor terms for each attachment.",
+      "training_clearance": "unverified",
+      "family_hint": "F01",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": "36C26224B0007",
+      "sam_notice_uuid": "ec1b12323e984d1abcb748c24518dc42"
+    },
+    {
+      "id": "F02",
+      "group": "SAM.gov",
+      "region": "PA",
+      "title": "Coatesville Building 58 · 36C24423R0083",
+      "publisher": "Department of Veterans Affairs",
+      "design_firms": [],
+      "evidence": "SAM attachment list",
+      "disciplines": [
+        "HVAC",
+        "Architecture",
+        "Renovation"
+      ],
+      "locate": "Look for the 81 MB design drawings, separate updated M-601 and Building 58 bid form for project 542-19-113.",
+      "exercise": "Check which revision governs the mechanical sheet. Compare schedule rows against plan tags without counting a replacement sheet twice.",
+      "links": [
+        {
+          "label": "SAM attachments",
+          "url": "https://sam.gov/opp/9cc0e875c2414cacaddc0c4d1014c150/view",
+          "base_url": "https://sam.gov/opp/9cc0e875c2414cacaddc0c4d1014c150/view"
+        }
+      ],
+      "rights_note": "Confirm file availability and authorship. Check agency and contractor terms for each attachment.",
+      "training_clearance": "unverified",
+      "family_hint": "F02",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": "36C24423R0083",
+      "sam_notice_uuid": "9cc0e875c2414cacaddc0c4d1014c150"
+    },
+    {
+      "id": "F03",
+      "group": "SAM.gov",
+      "region": "FL",
+      "title": "Pine Island housing unit 124 · 140P5425R0005",
+      "publisher": "National Park Service",
+      "design_firms": [],
+      "evidence": "SAM attachment list",
+      "disciplines": [
+        "Residential",
+        "Renovation"
+      ],
+      "locate": "The May 2025 notice lists attachment 0002 for drawings, about 6.44 MB, and 0001 for specifications.",
+      "exercise": "Identify the residential repair scope and distinguish items retained, replaced and repaired. Check inclusions in the matching specification.",
+      "links": [
+        {
+          "label": "SAM attachments",
+          "url": "https://sam.gov/workspace/contract/opp/014ccf94abe1489da92c4ac506bef2a5/view",
+          "base_url": "https://sam.gov/workspace/contract/opp/014ccf94abe1489da92c4ac506bef2a5/view"
+        }
+      ],
+      "rights_note": "Confirm file availability and authorship. Check agency and contractor terms for each attachment.",
+      "training_clearance": "unverified",
+      "family_hint": "F03",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": "140P5425R0005",
+      "sam_notice_uuid": "014ccf94abe1489da92c4ac506bef2a5"
+    },
+    {
+      "id": "F04",
+      "group": "SAM.gov",
+      "region": "US",
+      "title": "Garvin House rehabilitation · 140P6023B0005",
+      "publisher": "National Park Service",
+      "design_firms": [],
+      "evidence": "SAM attachment list",
+      "disciplines": [
+        "Residential",
+        "Renovation"
+      ],
+      "locate": "The August 2023 listing includes B08 attachment 2 for drawings, 1 for specifications and 5 for submittals.",
+      "exercise": "Inspect wood elements and openings for different treatment notes. Compare existing-condition symbols to new work before assigning scope.",
+      "links": [
+        {
+          "label": "SAM attachments",
+          "url": "https://sam.gov/opp/829b234737ce4596a1af078974626367/view",
+          "base_url": "https://sam.gov/opp/829b234737ce4596a1af078974626367/view"
+        }
+      ],
+      "rights_note": "Confirm file availability and authorship. Check agency and contractor terms for each attachment.",
+      "training_clearance": "unverified",
+      "family_hint": "F04",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": "140P6023B0005",
+      "sam_notice_uuid": "829b234737ce4596a1af078974626367"
+    },
+    {
+      "id": "F05",
+      "group": "SAM.gov",
+      "region": "US",
+      "title": "Pa-Hay-Okee parking lot · 140P5425R0023",
+      "publisher": "National Park Service",
+      "design_firms": [],
+      "evidence": "SAM attachment list",
+      "disciplines": [
+        "Civil",
+        "Paving"
+      ],
+      "locate": "The August 2025 attachment list pairs drawing file 0002 with specifications 0001.",
+      "exercise": "Compare pavement restoration limits and surface types. Verify wedge, patch and full-depth repair areas against details before assigning depths.",
+      "links": [
+        {
+          "label": "SAM attachments",
+          "url": "https://sam.gov/opp/07959d26ebb64e4e8efb4790352eab71/view",
+          "base_url": "https://sam.gov/opp/07959d26ebb64e4e8efb4790352eab71/view"
+        }
+      ],
+      "rights_note": "Confirm file availability and authorship. Check agency and contractor terms for each attachment.",
+      "training_clearance": "unverified",
+      "family_hint": "F05",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": "140P5425R0023",
+      "sam_notice_uuid": "07959d26ebb64e4e8efb4790352eab71"
+    },
+    {
+      "id": "F06",
+      "group": "SAM.gov",
+      "region": "ID",
+      "title": "Moyer Creek crossing · 1282B123R0057",
+      "publisher": "US Forest Service · Salmon-Challis",
+      "design_firms": [],
+      "evidence": "SAM attachment list",
+      "disciplines": [
+        "Structures",
+        "Civil",
+        "Earthwork"
+      ],
+      "locate": "Attachment 4 contains final G-074 drawings, 10 the approved bridge shop drawings, 1 the item schedule and 2 the work statement.",
+      "exercise": "Distinguish the government-furnished bridge from contractor abutments and installation. Compare design geometry with fabrication details without duplicating quantities.",
+      "links": [
+        {
+          "label": "SAM attachments",
+          "url": "https://sam.gov/opp/f7f29b7cbe674593bb33488e588b37ee/view",
+          "base_url": "https://sam.gov/opp/f7f29b7cbe674593bb33488e588b37ee/view"
+        }
+      ],
+      "rights_note": "Confirm file availability and authorship. Check agency and contractor terms for each attachment.",
+      "training_clearance": "unverified",
+      "family_hint": "F06",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": "1282B123R0057",
+      "sam_notice_uuid": "f7f29b7cbe674593bb33488e588b37ee"
+    },
+    {
+      "id": "F07",
+      "group": "SAM.gov",
+      "region": "AZ",
+      "title": "Black Jack Campground renovations · 127EAX26Q0023",
+      "publisher": "US Forest Service · Apache-Sitgreaves",
+      "design_firms": [],
+      "evidence": "SAM attachment list",
+      "disciplines": [
+        "Civil",
+        "Sitework"
+      ],
+      "locate": "The April 2026 listing shows drawings in attachment 5, the specification in 4 and a revised scope and map in 3.",
+      "exercise": "Identify repeated campsite details and reconcile actual locations to the scope map. Keep the standard detail separate from its occurrences.",
+      "links": [
+        {
+          "label": "SAM attachments",
+          "url": "https://sam.gov/opp/813cb9597b7241f99c4dd16a25e01c40/view",
+          "base_url": "https://sam.gov/opp/813cb9597b7241f99c4dd16a25e01c40/view"
+        }
+      ],
+      "rights_note": "Confirm file availability and authorship. Check agency and contractor terms for each attachment.",
+      "training_clearance": "unverified",
+      "family_hint": "F07",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": "127EAX26Q0023",
+      "sam_notice_uuid": "813cb9597b7241f99c4dd16a25e01c40"
+    },
+    {
+      "id": "F08",
+      "group": "SAM.gov",
+      "region": "UT",
+      "title": "Duchesne office mechanical room · 1240LT26Q0080",
+      "publisher": "US Forest Service · Ashley",
+      "design_firms": [],
+      "evidence": "Indexed listing",
+      "disciplines": [
+        "HVAC",
+        "Plumbing",
+        "Renovation"
+      ],
+      "locate": "The June 2026 notice describes amendment P0002 and a revised C04 attachment 4 containing photos and drawings. Check the current attachment list.",
+      "exercise": "Separate photographs, diagrams and measurable plans. Match visible connections to notes but withhold any dimension inferred only from a photograph.",
+      "links": [
+        {
+          "label": "SAM notice",
+          "url": "https://sam.gov/workspace/contract/opp/b5856d739bfb48d881bd9dd74ca543f8/view",
+          "base_url": "https://sam.gov/workspace/contract/opp/b5856d739bfb48d881bd9dd74ca543f8/view"
+        }
+      ],
+      "rights_note": "Confirm file availability and authorship. Check agency and contractor terms for each attachment.",
+      "training_clearance": "unverified",
+      "family_hint": "F08",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": "1240LT26Q0080",
+      "sam_notice_uuid": "b5856d739bfb48d881bd9dd74ca543f8"
+    },
+    {
+      "id": "F09",
+      "group": "SAM.gov",
+      "region": "CO",
+      "title": "Domestic hot water check valves · 554-22-147",
+      "publisher": "Department of Veterans Affairs · Aurora",
+      "design_firms": [],
+      "evidence": "SAM attachment list",
+      "disciplines": [
+        "Plumbing",
+        "Piping",
+        "Renovation"
+      ],
+      "locate": "Search by project number. Attachment 1 is the project drawing, 2 the specifications and 5 a redlined copy of plumbing detail 00.PP.406.",
+      "exercise": "Identify the redlines and classify existing piping, new valves and changed connections. Link the scope to the Division 22 specifications.",
+      "links": [
+        {
+          "label": "SAM attachments",
+          "url": "https://sam.gov/opp/6d820cdfe57046b29b4d667ee2cc116a/view",
+          "base_url": "https://sam.gov/opp/6d820cdfe57046b29b4d667ee2cc116a/view"
+        }
+      ],
+      "rights_note": "Confirm file availability and authorship. Check agency and contractor terms for each attachment.",
+      "training_clearance": "unverified",
+      "family_hint": "F09",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": "554-22-147",
+      "sam_notice_uuid": "6d820cdfe57046b29b4d667ee2cc116a"
+    },
+    {
+      "id": "F10",
+      "group": "SAM.gov",
+      "region": "US",
+      "title": "Preserve Building 10 windows · 36C26326B0038",
+      "publisher": "Department of Veterans Affairs",
+      "design_firms": [],
+      "evidence": "SAM attachment list",
+      "disciplines": [
+        "Openings",
+        "Renovation"
+      ],
+      "locate": "Project 656-22-342. C1 lists 14 drawing pages, B1 has the specifications and A1 is the two-page work statement.",
+      "exercise": "Compare a short window drawing set against a long spec. Count by opening mark and track repair versus replacement requirements.",
+      "links": [
+        {
+          "label": "SAM attachments",
+          "url": "https://sam.gov/opp/b81b192e62114bd68fb727666c59791c/view",
+          "base_url": "https://sam.gov/opp/b81b192e62114bd68fb727666c59791c/view"
+        }
+      ],
+      "rights_note": "Confirm file availability and authorship. Check agency and contractor terms for each attachment.",
+      "training_clearance": "unverified",
+      "family_hint": "F10",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": "36C26326B0038",
+      "sam_notice_uuid": "b81b192e62114bd68fb727666c59791c"
+    },
+    {
+      "id": "F11",
+      "group": "SAM.gov",
+      "region": "US",
+      "title": "Canteen expansion · VA-69D-10-RA-0151",
+      "publisher": "Department of Veterans Affairs",
+      "design_firms": [],
+      "evidence": "Indexed listing",
+      "disciplines": [
+        "Retail",
+        "Food service",
+        "Renovation"
+      ],
+      "locate": "This 2010 archive lists separate canteen drawing and specification ZIPs. Current downloads and file contents remain unconfirmed.",
+      "exercise": "If retrievable, compare legacy food-service symbols and responsibility notes with newer café designs. Retain the archive date and scan quality.",
+      "links": [
+        {
+          "label": "Archived notice",
+          "url": "https://sam.gov/opp/ec01d031cc100730192d1d4322fd89cc/view",
+          "base_url": "https://sam.gov/opp/ec01d031cc100730192d1d4322fd89cc/view"
+        }
+      ],
+      "rights_note": "Archive access is uncertain. Verify the ZIP contents and reuse terms with the contracting office.",
+      "training_clearance": "unverified",
+      "family_hint": "F11",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": "VA-69D-10-RA-0151",
+      "sam_notice_uuid": "ec01d031cc100730192d1d4322fd89cc"
+    },
+    {
+      "id": "H01",
+      "group": "Residential",
+      "region": "OH",
+      "title": "Grayhill Apartments modernization",
+      "publisher": "Springfield Metropolitan Housing Authority",
+      "design_firms": [
+        "RDA Group Architects",
+        "E2M Consulting Engineering"
+      ],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Residential",
+        "HVAC",
+        "Demolition",
+        "Interiors",
+        "Electrical"
+      ],
+      "locate": "Pair D1.11 with A1.11 for the ground floor, A1.12 for ceiling, A1.13 and A1.14 for finishes and M1.11 for mechanical. The next floor uses A1.21–24.",
+      "exercise": "Align existing, proposed and mechanical views. Count each apartment occurrence once. Measure only its changed finishes and compare with the ceiling plan.",
+      "links": [
+        {
+          "label": "Bid set",
+          "url": "https://smhaohio.gov/wp-content/uploads/2026/03/2026-02-10-SMHA-Grayhill-Bid-Dwgs-FINAL.pdf",
+          "base_url": "https://smhaohio.gov/wp-content/uploads/2026/03/2026-02-10-SMHA-Grayhill-Bid-Dwgs-FINAL.pdf"
+        },
+        {
+          "label": "First floor",
+          "url": "https://smhaohio.gov/wp-content/uploads/2026/03/2026-02-10-SMHA-Grayhill-Bid-Dwgs-FINAL.pdf#page=26",
+          "base_url": "https://smhaohio.gov/wp-content/uploads/2026/03/2026-02-10-SMHA-Grayhill-Bid-Dwgs-FINAL.pdf"
+        },
+        {
+          "label": "M1.11",
+          "url": "https://smhaohio.gov/wp-content/uploads/2026/03/2026-02-10-SMHA-Grayhill-Bid-Dwgs-FINAL.pdf#page=63",
+          "base_url": "https://smhaohio.gov/wp-content/uploads/2026/03/2026-02-10-SMHA-Grayhill-Bid-Dwgs-FINAL.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "H01",
+      "starter": true,
+      "review_order": 2,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "H02",
+      "group": "Residential",
+      "region": "CT",
+      "title": "Beckett Avenue residential rehabilitation · 1034",
+      "publisher": "Connecticut Department of Housing",
+      "design_firms": [
+        "Aris Crist Architects"
+      ],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Residential",
+        "Structures",
+        "HVAC",
+        "Plumbing",
+        "Electrical"
+      ],
+      "locate": "The title sheet pairs S-1.1 foundations with DE, DM and DP demolition drawings and E-1.0, M-1.0, M-2.0 and P-1.0. The bid set also carries a construction-use warning.",
+      "exercise": "Separate demolition from new work for three services. Join equipment marks to schedules before counting and preserve both issue labels.",
+      "links": [
+        {
+          "label": "Bid drawings",
+          "url": "https://portal.ct.gov/-/media/doh/sandy_relief_docs/sandy-projects-archive-docs/103451beckettavenuebiddrawingspdf.pdf?hash=670F336A50FC46560EF8EFE766B1AFE1&rev=5baeab42452a49dd963e5035a1a67112",
+          "base_url": "https://portal.ct.gov/-/media/doh/sandy_relief_docs/sandy-projects-archive-docs/103451beckettavenuebiddrawingspdf.pdf?hash=670F336A50FC46560EF8EFE766B1AFE1&rev=5baeab42452a49dd963e5035a1a67112"
+        }
+      ],
+      "rights_note": "The title sheet explicitly identifies protected architectural work. Obtain appropriate rights before ML use.",
+      "training_clearance": "unverified",
+      "family_hint": "H02",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "H03",
+      "group": "Residential",
+      "region": "CA",
+      "title": "Two-story house · San Jose Avenue",
+      "publisher": "City of Burbank",
+      "design_firms": [
+        "designNRK"
+      ],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Residential",
+        "Framing",
+        "Structures"
+      ],
+      "locate": "The project index lists roof sheet A2.3 and combined framing and foundation sheet S3. This is a planning submission.",
+      "exercise": "Compare roof geometry with structural supports. Distinguish walls, bearing lines and foundation edges and flag unresolved structural references.",
+      "links": [
+        {
+          "label": "Submitted plans",
+          "url": "https://www.burbankca.gov/documents/173607/0/2022_PLanning%2B_%2B830%2BE%2BSanJose%2BPLans%2BRecommended%2BProject%2BPlans.pdf/999cc8a8-4355-59a8-87ea-d10d5bc21505?download=true&imagePreview=1&t=1645112511964&version=1.0",
+          "base_url": "https://www.burbankca.gov/documents/173607/0/2022_PLanning%2B_%2B830%2BE%2BSanJose%2BPLans%2BRecommended%2BProject%2BPlans.pdf/999cc8a8-4355-59a8-87ea-d10d5bc21505?download=true&imagePreview=1&t=1645112511964&version=1.0"
+        }
+      ],
+      "rights_note": "The file carries a designer ownership notice. Verify permission before use.",
+      "training_clearance": "unverified",
+      "family_hint": "H03",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "H04",
+      "group": "Residential",
+      "region": "NC",
+      "title": "The Wheeler single-family residence",
+      "publisher": "Guilford County",
+      "design_firms": [
+        "Home Patterns"
+      ],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Residential",
+        "Framing",
+        "Structures"
+      ],
+      "locate": "The county record contains the A0 cover at PDF page 13 and indexes foundation and first-floor plans at A1. Look for masonry foundation and wood framing notes.",
+      "exercise": "Detect where building sheets start within a larger record. Link wall and floor assemblies to the correct level. Strip private permit information.",
+      "links": [
+        {
+          "label": "County file",
+          "url": "https://gisdv.guilfordcountync.gov/WaterQuality_Docs/140673.pdf",
+          "base_url": "https://gisdv.guilfordcountync.gov/WaterQuality_Docs/140673.pdf"
+        },
+        {
+          "label": "A0 cover",
+          "url": "https://gisdv.guilfordcountync.gov/WaterQuality_Docs/140673.pdf#page=13",
+          "base_url": "https://gisdv.guilfordcountync.gov/WaterQuality_Docs/140673.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "H04",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "H05",
+      "group": "Residential",
+      "region": "CA",
+      "title": "375-square-foot ADU prototype",
+      "publisher": "City of Lemoore",
+      "design_firms": [],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Residential",
+        "Architecture",
+        "Plumbing"
+      ],
+      "locate": "The 2026 standard plan contains a compact floor layout, wall hatches and bathroom fixtures. Start on PDF page 4.",
+      "exercise": "Trace inside and outside wall faces separately. Compare room areas, count fixtures and check section references without inferring hidden structural details.",
+      "links": [
+        {
+          "label": "Standard plans",
+          "url": "https://www.lemoore.gov/DocumentCenter/View/1337/Accessory-Dwelling-ADU--Pre-Approved-Plan-375-sq-ft-ADU---CITY-OF-LEMOORE-2026?bidId=",
+          "base_url": "https://www.lemoore.gov/DocumentCenter/View/1337/Accessory-Dwelling-ADU--Pre-Approved-Plan-375-sq-ft-ADU---CITY-OF-LEMOORE-2026?bidId="
+        },
+        {
+          "label": "Floor plan",
+          "url": "https://www.lemoore.gov/DocumentCenter/View/1337/Accessory-Dwelling-ADU--Pre-Approved-Plan-375-sq-ft-ADU---CITY-OF-LEMOORE-2026?bidId=#page=4",
+          "base_url": "https://www.lemoore.gov/DocumentCenter/View/1337/Accessory-Dwelling-ADU--Pre-Approved-Plan-375-sq-ft-ADU---CITY-OF-LEMOORE-2026?bidId="
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "H05",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "H06",
+      "group": "Residential",
+      "region": "OR",
+      "title": "Detached ADU · four construction variants",
+      "publisher": "City of Portland",
+      "design_firms": [],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Residential",
+        "Framing",
+        "Structures"
+      ],
+      "locate": "Choose gable or shed roof and slab-on-grade or post-and-beam foundation. All four PDFs were sampled. The layouts are related.",
+      "exercise": "Hold the floor layout constant while changing roof and foundation assemblies. Keep all four in the same split to prevent near-duplicate leakage.",
+      "links": [
+        {
+          "label": "Program",
+          "url": "https://www.portland.gov/ppd/residential-permitting/detached-adu-pre-approved-plans",
+          "base_url": "https://www.portland.gov/ppd/residential-permitting/detached-adu-pre-approved-plans"
+        },
+        {
+          "label": "Gable slab",
+          "url": "https://www.portland.gov/ppd/residential-permitting/documents/adu-gable-roof-slab-grade-foundation/download",
+          "base_url": "https://www.portland.gov/ppd/residential-permitting/documents/adu-gable-roof-slab-grade-foundation/download"
+        },
+        {
+          "label": "Shed slab",
+          "url": "https://www.portland.gov/ppd/residential-permitting/documents/adu-shed-roof-slab-grade-foundation/download",
+          "base_url": "https://www.portland.gov/ppd/residential-permitting/documents/adu-shed-roof-slab-grade-foundation/download"
+        },
+        {
+          "label": "Gable posts",
+          "url": "https://www.portland.gov/ppd/residential-permitting/documents/adu-gable-roof-post-and-beam-foundation/download",
+          "base_url": "https://www.portland.gov/ppd/residential-permitting/documents/adu-gable-roof-post-and-beam-foundation/download"
+        },
+        {
+          "label": "Shed posts",
+          "url": "https://www.portland.gov/ppd/residential-permitting/documents/adu-shed-roof-post-and-beam-foundation/download",
+          "base_url": "https://www.portland.gov/ppd/residential-permitting/documents/adu-shed-roof-post-and-beam-foundation/download"
+        }
+      ],
+      "rights_note": "The cover limits the intended use to permitting and applications. Treat the plans as restricted for ML until separately authorized.",
+      "training_clearance": "permit_use_only_pending_permission",
+      "family_hint": "Portland ADU variants",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "H07",
+      "group": "Residential",
+      "region": "OR",
+      "title": "The Joel · detached ADU",
+      "publisher": "City of Eugene",
+      "design_firms": [],
+      "evidence": "Files listed",
+      "disciplines": [
+        "Residential",
+        "Architecture",
+        "Framing"
+      ],
+      "locate": "The city links a combined plan and individual sheets, including porch and roof options. The combined PDF was listed but could not be inspected.",
+      "exercise": "Match single sheets to their counterparts in the combined PDF. Keep just one copy of each drawing and group porch variants together.",
+      "links": [
+        {
+          "label": "Plan library",
+          "url": "https://www.eugene-or.gov/4792/The-Joel-by-City-of-Eugene---Free-Plan-S",
+          "base_url": "https://www.eugene-or.gov/4792/The-Joel-by-City-of-Eugene---Free-Plan-S"
+        },
+        {
+          "label": "Combined file",
+          "url": "https://www.eugene-or.gov/DocumentCenter/View/62108/COE-ADU-Plan-Set-576-SFT",
+          "base_url": "https://www.eugene-or.gov/DocumentCenter/View/62108/COE-ADU-Plan-Set-576-SFT"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "H07",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "H08",
+      "group": "Residential",
+      "region": "MA",
+      "title": "Putnam School Apartments renovation",
+      "publisher": "Cambridge Housing Authority · city filing",
+      "design_firms": [
+        "Bargmann Hendrie",
+        "Archetype"
+      ],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Residential",
+        "Renovation",
+        "Architecture"
+      ],
+      "locate": "The 95% design review set in the city filing includes basement and first-floor drawings on PDF page 16.",
+      "exercise": "Separate existing rooms from proposed alterations. Exclude filing forms and use review drawings only at their stated level of completeness.",
+      "links": [
+        {
+          "label": "City filing",
+          "url": "https://www.cambridgema.gov/-/media/files/inspectionalservicesdepartment/bzadocuments/86otisstbza118194documents.pdf",
+          "base_url": "https://www.cambridgema.gov/-/media/files/inspectionalservicesdepartment/bzadocuments/86otisstbza118194documents.pdf"
+        },
+        {
+          "label": "Plan example",
+          "url": "https://www.cambridgema.gov/-/media/files/inspectionalservicesdepartment/bzadocuments/86otisstbza118194documents.pdf#page=16",
+          "base_url": "https://www.cambridgema.gov/-/media/files/inspectionalservicesdepartment/bzadocuments/86otisstbza118194documents.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "H08",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "M01",
+      "group": "Municipal",
+      "region": "NY",
+      "title": "Fishkill Avenue sewer and water replacement",
+      "publisher": "City of Beacon",
+      "design_firms": [
+        "Lanc & Tully"
+      ],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Civil",
+        "Water",
+        "Sewer",
+        "Excavation",
+        "Paving"
+      ],
+      "locate": "Use the nine-sheet set, specifications and Addendum 1 of June 3, 2025. It replaces sheets 3–8, bid pages C-4 through C-17 and specification 02641.",
+      "exercise": "Trace pipe by diameter and status, then compare with the revised bid form. Distinguish grouting from removal.",
+      "links": [
+        {
+          "label": "Original plans",
+          "url": "https://beaconny.gov/wp-content/uploads/2025/05/Fishkill-Avenue-Sewer-and-Water-Replacement-Project-Plans.pdf",
+          "base_url": "https://beaconny.gov/wp-content/uploads/2025/05/Fishkill-Avenue-Sewer-and-Water-Replacement-Project-Plans.pdf"
+        },
+        {
+          "label": "Specs and bid form",
+          "url": "https://beaconny.gov/wp-content/uploads/2025/05/Fishkill-Avenue-Sewer-and-Water-Replacement-Contract-Docs-Tech-Specs.pdf",
+          "base_url": "https://beaconny.gov/wp-content/uploads/2025/05/Fishkill-Avenue-Sewer-and-Water-Replacement-Contract-Docs-Tech-Specs.pdf"
+        },
+        {
+          "label": "Addendum 1",
+          "url": "https://beaconny.gov/wp-content/uploads/2025/06/Fishkill-Avenue-Sewer-and-Water-Replacement-Addendum-No-1.pdf",
+          "base_url": "https://beaconny.gov/wp-content/uploads/2025/06/Fishkill-Avenue-Sewer-and-Water-Replacement-Addendum-No-1.pdf"
+        },
+        {
+          "label": "Revised plan",
+          "url": "https://beaconny.gov/wp-content/uploads/2025/06/Fishkill-Avenue-Sewer-and-Water-Replacement-Addendum-No-1.pdf#page=24",
+          "base_url": "https://beaconny.gov/wp-content/uploads/2025/06/Fishkill-Avenue-Sewer-and-Water-Replacement-Addendum-No-1.pdf"
+        },
+        {
+          "base_url": "https://beaconny.gov/wp-content/uploads/2025/06/Fishkill-Avenue-Sewer-and-Water-Replacement-Addendum-No-1.pdf",
+          "url": "https://beaconny.gov/wp-content/uploads/2025/06/Fishkill-Avenue-Sewer-and-Water-Replacement-Addendum-No-1.pdf#page=13",
+          "label": "Pipe items"
+        },
+        {
+          "base_url": "https://beaconny.gov/wp-content/uploads/2025/06/Fishkill-Avenue-Sewer-and-Water-Replacement-Addendum-No-1.pdf",
+          "url": "https://beaconny.gov/wp-content/uploads/2025/06/Fishkill-Avenue-Sewer-and-Water-Replacement-Addendum-No-1.pdf#page=16",
+          "label": "Paving items"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "M01",
+      "starter": true,
+      "review_order": 1,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "M02",
+      "group": "Municipal",
+      "region": "NJ",
+      "title": "Terhune Road improvements · Harrison to Grover",
+      "publisher": "Municipality of Princeton",
+      "design_firms": [],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Civil",
+        "Paving",
+        "Concrete"
+      ],
+      "locate": "The plan labels adjoining private work and refers to C-06 for quantity distribution. Examine the station range 0+00 to 8+35.",
+      "exercise": "Mask the gray area excluded from the contract. Separate concrete sidewalk, curb and asphalt thicknesses and check C-06 before summing.",
+      "links": [
+        {
+          "label": "Plan set",
+          "url": "https://www.princetonnj.gov/DocumentCenter/View/19673/Terhune-Road-Improvements-Harrison-to-Grover-Plan-Set",
+          "base_url": "https://www.princetonnj.gov/DocumentCenter/View/19673/Terhune-Road-Improvements-Harrison-to-Grover-Plan-Set"
+        },
+        {
+          "label": "Example view",
+          "url": "https://www.princetonnj.gov/DocumentCenter/View/19673/Terhune-Road-Improvements-Harrison-to-Grover-Plan-Set#page=5",
+          "base_url": "https://www.princetonnj.gov/DocumentCenter/View/19673/Terhune-Road-Improvements-Harrison-to-Grover-Plan-Set"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "Princeton municipal streets",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "M03",
+      "group": "Municipal",
+      "region": "NJ",
+      "title": "Witherspoon Street roadway improvements · Phase II",
+      "publisher": "Municipality of Princeton",
+      "design_firms": [],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Civil",
+        "Concrete",
+        "Paving"
+      ],
+      "locate": "Use the base bidding set with the Addendum 1 narrative, which flags sheet 75 and a sidewalk and paver detail.",
+      "exercise": "Identify which detail changed and which bid items may be affected. Obtain the replacement drawing before accepting a revised dimension.",
+      "links": [
+        {
+          "label": "Bidding plans",
+          "url": "https://www.princetonnj.gov/DocumentCenter/View/11786/Witherspoon-Phase-2-Bidding-Plan-Set-221006?bidId=",
+          "base_url": "https://www.princetonnj.gov/DocumentCenter/View/11786/Witherspoon-Phase-2-Bidding-Plan-Set-221006?bidId="
+        },
+        {
+          "label": "Addendum narrative",
+          "url": "https://www.princetonnj.gov/DocumentCenter/View/11914/Addendum-1-Narrative---Phase-II-Roadway-Improvements-to-Witherspoon-PDF?bidId=",
+          "base_url": "https://www.princetonnj.gov/DocumentCenter/View/11914/Addendum-1-Narrative---Phase-II-Roadway-Improvements-to-Witherspoon-PDF?bidId="
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "Princeton municipal streets",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "M04",
+      "group": "Municipal",
+      "region": "GA",
+      "title": "2025 sidewalk repair program",
+      "publisher": "Town of Tyrone",
+      "design_firms": [],
+      "evidence": "Files listed",
+      "disciplines": [
+        "Civil",
+        "Concrete",
+        "Demolition"
+      ],
+      "locate": "The town lists the project manual, plans, first addendum and bid tabulation together. The addendum and tabulation opened here. The base plan link was listed only.",
+      "exercise": "Compare the bid scope with the plan limits. Separate replacement area, removals and accessory work and check whether the tab gives item prices or totals.",
+      "links": [
+        {
+          "label": "Bid index",
+          "url": "https://www.tyronega.gov/2025-sidewalk-repair-project",
+          "base_url": "https://www.tyronega.gov/2025-sidewalk-repair-project"
+        },
+        {
+          "label": "Plans",
+          "url": "https://www.tyronega.gov/sites/default/files/uploads/2025-sidewalk-repairs-project-plans.pdf",
+          "base_url": "https://www.tyronega.gov/sites/default/files/uploads/2025-sidewalk-repairs-project-plans.pdf"
+        },
+        {
+          "label": "Manual",
+          "url": "https://www.tyronega.gov/sites/default/files/uploads/2025-sidewalk-repairs-project-manual.pdf",
+          "base_url": "https://www.tyronega.gov/sites/default/files/uploads/2025-sidewalk-repairs-project-manual.pdf"
+        },
+        {
+          "label": "Addendum",
+          "url": "https://www.tyronega.gov/sites/default/files/uploads/2025-sidewalk-repairs-addendum-1.pdf",
+          "base_url": "https://www.tyronega.gov/sites/default/files/uploads/2025-sidewalk-repairs-addendum-1.pdf"
+        },
+        {
+          "label": "Bid tab",
+          "url": "https://www.tyronega.gov/sites/default/files/uploads/2025-sidewalk-repairs-bid-tab.pdf",
+          "base_url": "https://www.tyronega.gov/sites/default/files/uploads/2025-sidewalk-repairs-bid-tab.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "M04",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "M05",
+      "group": "Municipal",
+      "region": "CA",
+      "title": "Jollyman Park inclusive playground",
+      "publisher": "City of Cupertino",
+      "design_firms": [
+        "MIG",
+        "BKF"
+      ],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Civil",
+        "Drainage",
+        "Landscape",
+        "Electrical"
+      ],
+      "locate": "Look for west grading on C3.10, stormwater on C5.10, landscape sheets L1.10 and L1.11, and electrical sheet E8.00.",
+      "exercise": "Classify hardscape and pervious surfaces, then link drainage points to the grading plan. Identify repeated details and avoid duplicate counts.",
+      "links": [
+        {
+          "label": "Drawings",
+          "url": "https://www.cupertino.gov/files/assets/city/v/1/departments/documents/public-works/capital-improvement-program/all-inclusive-playground/jollyman-aipg-bid-documents_drawings.pdf",
+          "base_url": "https://www.cupertino.gov/files/assets/city/v/1/departments/documents/public-works/capital-improvement-program/all-inclusive-playground/jollyman-aipg-bid-documents_drawings.pdf"
+        },
+        {
+          "label": "Stormwater",
+          "url": "https://www.cupertino.gov/files/assets/city/v/1/departments/documents/public-works/capital-improvement-program/all-inclusive-playground/jollyman-aipg-bid-documents_drawings.pdf#page=16",
+          "base_url": "https://www.cupertino.gov/files/assets/city/v/1/departments/documents/public-works/capital-improvement-program/all-inclusive-playground/jollyman-aipg-bid-documents_drawings.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "M05",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "M06",
+      "group": "Municipal",
+      "region": "UT",
+      "title": "George A. Barker River Park expansion · Phase 1",
+      "publisher": "Town of Springdale",
+      "design_firms": [
+        "Rosenberg Associates"
+      ],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Civil",
+        "Landscape",
+        "Irrigation",
+        "Architecture"
+      ],
+      "locate": "February 2026 bid set. The index includes phasing, demolition, grading, drainage, materials, and north and south planting and irrigation sheets.",
+      "exercise": "Split site takeoff by phase and match line. Extract plant quantities by symbol and isolate irrigation routing from other utilities.",
+      "links": [
+        {
+          "label": "Park bid set",
+          "url": "https://www.springdale.utah.gov/DocumentCenter/View/2478/2026-02-11-Springdale-River-Park-Site-Plan-and-Restroom-Phase-1",
+          "base_url": "https://www.springdale.utah.gov/DocumentCenter/View/2478/2026-02-11-Springdale-River-Park-Site-Plan-and-Restroom-Phase-1"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "M06",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "M07",
+      "group": "Municipal",
+      "region": "FL",
+      "title": "Hubert Avenue Park and right-of-way · 26-C-00013",
+      "publisher": "City of Tampa",
+      "design_firms": [],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Civil",
+        "Landscape"
+      ],
+      "locate": "Open landscape sheet LP101 in the landscape package. The adjoining street work and park appear on the same plan.",
+      "exercise": "Count symbols inside the work boundary and compare plant keys to the schedule. Keep individual trees separate from planted areas.",
+      "links": [
+        {
+          "label": "Landscape volume",
+          "url": "https://www.tampa.gov/sites/default/files/bid/docs/26-c-00013-plans_landscape.pdf",
+          "base_url": "https://www.tampa.gov/sites/default/files/bid/docs/26-c-00013-plans_landscape.pdf"
+        },
+        {
+          "label": "LP101",
+          "url": "https://www.tampa.gov/sites/default/files/bid/docs/26-c-00013-plans_landscape.pdf#page=33",
+          "base_url": "https://www.tampa.gov/sites/default/files/bid/docs/26-c-00013-plans_landscape.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "M07",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "M08",
+      "group": "Municipal",
+      "region": "MA",
+      "title": "Franklin fire station rooftop units · 8467-W6",
+      "publisher": "City of Worcester",
+      "design_firms": [
+        "NV5"
+      ],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "HVAC",
+        "Demolition",
+        "Electrical"
+      ],
+      "locate": "June 2025 bid drawings. Start with MD101 for removal, M101 for roof ductwork and E001 for the electrical legend.",
+      "exercise": "Pair removed and replacement units by location. Trace only new duct transitions and distinguish reused curbs, new adapters and electrical reconnections.",
+      "links": [
+        {
+          "label": "Bid drawings",
+          "url": "https://www.worcesterma.gov/sites/default/files/bids/8467-W6-RTU%20Replacement-Franklin%20Fire-Drawings.pdf",
+          "base_url": "https://www.worcesterma.gov/sites/default/files/bids/8467-W6-RTU%20Replacement-Franklin%20Fire-Drawings.pdf"
+        },
+        {
+          "label": "M101",
+          "url": "https://www.worcesterma.gov/sites/default/files/bids/8467-W6-RTU%20Replacement-Franklin%20Fire-Drawings.pdf#page=4",
+          "base_url": "https://www.worcesterma.gov/sites/default/files/bids/8467-W6-RTU%20Replacement-Franklin%20Fire-Drawings.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "M08",
+      "starter": true,
+      "review_order": 4,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "M09",
+      "group": "Municipal",
+      "region": "VA",
+      "title": "Old Town Hall rehabilitation · Phase 2",
+      "publisher": "City of Fairfax",
+      "design_firms": [
+        "MTFA Architecture",
+        "Linton Engineering",
+        "RW Consultants"
+      ],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "HVAC",
+        "Piping",
+        "Renovation"
+      ],
+      "locate": "The January 2025 bid set includes a mechanical roof plan on PDF page 71 with heat pumps HP-1 through HP-3 and vents.",
+      "exercise": "Trace refrigerant connections between units, identify penetrations and cross-check equipment tags. Flag any vertical run missing a dimension.",
+      "links": [
+        {
+          "label": "Full set",
+          "url": "https://www.fairfaxva.gov/files/assets/city/v/1/public-works/documents/projects/old-town-hall-renovation/6-oth-final-design.pdf",
+          "base_url": "https://www.fairfaxva.gov/files/assets/city/v/1/public-works/documents/projects/old-town-hall-renovation/6-oth-final-design.pdf"
+        },
+        {
+          "label": "Mechanical roof",
+          "url": "https://www.fairfaxva.gov/files/assets/city/v/1/public-works/documents/projects/old-town-hall-renovation/6-oth-final-design.pdf#page=71",
+          "base_url": "https://www.fairfaxva.gov/files/assets/city/v/1/public-works/documents/projects/old-town-hall-renovation/6-oth-final-design.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "M09",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "M10",
+      "group": "Municipal",
+      "region": "OH",
+      "title": "Service Center addition and renovation",
+      "publisher": "City of Dublin",
+      "design_firms": [],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Fire protection",
+        "Architecture",
+        "Renovation"
+      ],
+      "locate": "See first-floor fire protection sheet FP1.22, Area B, in the 2016 bid set.",
+      "exercise": "Label protected-area boundaries, coverage and floor references. Do not infer sprinkler head counts or fabrication routing from performance areas alone.",
+      "links": [
+        {
+          "label": "Bid plans",
+          "url": "https://dublinohiousa.gov/dev/dev/wp-content/uploads/2016/04/Service-Center-Addition-Renovation-Plans.pdf",
+          "base_url": "https://dublinohiousa.gov/dev/dev/wp-content/uploads/2016/04/Service-Center-Addition-Renovation-Plans.pdf"
+        },
+        {
+          "label": "FP1.22",
+          "url": "https://dublinohiousa.gov/dev/dev/wp-content/uploads/2016/04/Service-Center-Addition-Renovation-Plans.pdf#page=73",
+          "base_url": "https://dublinohiousa.gov/dev/dev/wp-content/uploads/2016/04/Service-Center-Addition-Renovation-Plans.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "M10",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "M11",
+      "group": "Municipal",
+      "region": "RI",
+      "title": "Bay Spring Community Center",
+      "publisher": "Town of Barrington",
+      "design_firms": [],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Fire protection",
+        "Piping"
+      ],
+      "locate": "F1.0 shows basement and first-floor new work at 3/16 inch per foot. Look for risers, drains and work limits.",
+      "exercise": "Calibrate both views. Match riser IDs between levels, then count connections and measure only dimensioned runs inside the indicated scope.",
+      "links": [
+        {
+          "label": "Bid set",
+          "url": "https://www.barrington.ri.gov/DocumentCenter/View/2117/2402_BSCC_BID-SET_020725",
+          "base_url": "https://www.barrington.ri.gov/DocumentCenter/View/2117/2402_BSCC_BID-SET_020725"
+        },
+        {
+          "label": "F1.0",
+          "url": "https://www.barrington.ri.gov/DocumentCenter/View/2117/2402_BSCC_BID-SET_020725#page=25",
+          "base_url": "https://www.barrington.ri.gov/DocumentCenter/View/2117/2402_BSCC_BID-SET_020725"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "M11",
+      "starter": true,
+      "review_order": 8,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "M12",
+      "group": "Municipal",
+      "region": "NM",
+      "title": "District Attorney office renovation",
+      "publisher": "Santa Fe County",
+      "design_firms": [],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "HVAC",
+        "Fire protection",
+        "Demolition",
+        "Interiors"
+      ],
+      "locate": "Conformed bid set incorporating Addenda 1 and 2. Find G-2 for phasing, D-1 for demolition, A-7 and A-8 for sprinklers and M-4 for equipment schedules.",
+      "exercise": "Classify using the sheet title as well as its prefix. Here sprinkler sheets use an A prefix. Avoid applying incorporated changes a second time.",
+      "links": [
+        {
+          "label": "Conformed drawings",
+          "url": "https://www.santafecountynm.gov/documents/solicitations/2024_0210_PW_APS_Packet_DA_Office_Complex_Renovation.pdf",
+          "base_url": "https://www.santafecountynm.gov/documents/solicitations/2024_0210_PW_APS_Packet_DA_Office_Complex_Renovation.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "M12",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "M13",
+      "group": "Municipal",
+      "region": "NY",
+      "title": "South Creek Park poolhouse · 220968-02",
+      "publisher": "Town of Evans",
+      "design_firms": [
+        "Fisher Associates"
+      ],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Architecture",
+        "Civil",
+        "Landscape"
+      ],
+      "locate": "The PDF in the MEP folder has a cover index for architecture, civil and landscape. Look for A-007, A-101, A-103, C-100 and L-301.",
+      "exercise": "Link openings to their schedules and distinguish deleted sheet numbers from missing ones. Classify by actual page contents even when the folder name is misleading.",
+      "links": [
+        {
+          "label": "Drawings",
+          "url": "https://townofevansny.gov/docs/legal-public-notices/bids-proposals/2026-screek-pool-house-bid-proposal/mepdocs/scph-bid-drawings-mep/?layout=file",
+          "base_url": "https://townofevansny.gov/docs/legal-public-notices/bids-proposals/2026-screek-pool-house-bid-proposal/mepdocs/scph-bid-drawings-mep/?layout=file"
+        },
+        {
+          "label": "Publisher folder",
+          "url": "https://townofevansny.gov/docs/legal-public-notices/bids-proposals/2026-screek-pool-house-bid-proposal/mepdocs/",
+          "base_url": "https://townofevansny.gov/docs/legal-public-notices/bids-proposals/2026-screek-pool-house-bid-proposal/mepdocs/"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "M13",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "S01",
+      "group": "Schools",
+      "region": "NJ",
+      "title": "Princeton High School renovations · 5516A2",
+      "publisher": "Princeton Public Schools",
+      "design_firms": [
+        "Fraytak Veisz Hopkins Duthie",
+        "French & Parrello Associates"
+      ],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "HVAC",
+        "Piping",
+        "Schools"
+      ],
+      "locate": "PDF page 26, M3.0, shows new mechanical work. The district lists bid drawings, a manual and Addendum 1. This sheet itself bears a progress stamp.",
+      "exercise": "Match fan-coil tags, ductwork, condensate and diffusers. Flag the progress issue for review before using it as a final quantity reference.",
+      "links": [
+        {
+          "label": "Drawings",
+          "url": "https://resources.finalsite.net/images/v1772030346/princetonk12org/q8dcy9pgg9nxzknkdqny/5516a2-bid-set-drawings_1.pdf",
+          "base_url": "https://resources.finalsite.net/images/v1772030346/princetonk12org/q8dcy9pgg9nxzknkdqny/5516a2-bid-set-drawings_1.pdf"
+        },
+        {
+          "label": "M3.0",
+          "url": "https://resources.finalsite.net/images/v1772030346/princetonk12org/q8dcy9pgg9nxzknkdqny/5516a2-bid-set-drawings_1.pdf#page=26",
+          "base_url": "https://resources.finalsite.net/images/v1772030346/princetonk12org/q8dcy9pgg9nxzknkdqny/5516a2-bid-set-drawings_1.pdf"
+        },
+        {
+          "label": "Manual and changes",
+          "url": "https://www.princetonk12.org/offices/business/rfps-bids-and-quotes",
+          "base_url": "https://www.princetonk12.org/offices/business/rfps-bids-and-quotes"
+        },
+        {
+          "base_url": "https://resources.finalsite.net/images/v1772030309/princetonk12org/zopaur9jl7zy0lu1mdo3/5516a2-ProjectManual.pdf",
+          "url": "https://resources.finalsite.net/images/v1772030309/princetonk12org/zopaur9jl7zy0lu1mdo3/5516a2-ProjectManual.pdf",
+          "label": "Project manual"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "Princeton Public Schools 5516",
+      "starter": true,
+      "review_order": 7,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "S02",
+      "group": "Schools",
+      "region": "NJ",
+      "title": "Princeton Middle School · 5516B",
+      "publisher": "Princeton Public Schools",
+      "design_firms": [
+        "Fraytak Veisz Hopkins Duthie",
+        "Edwards Engineering Group"
+      ],
+      "evidence": "Files listed",
+      "disciplines": [
+        "Architecture",
+        "Schools"
+      ],
+      "locate": "The district lists two drawing volumes, two manual volumes and Addendum 1 under 5516B. Use the bid index if the file redirects change.",
+      "exercise": "Build a single sheet index across volumes and classify the disciplines before pairing details with specifications. Group this with the other Princeton packages for evaluation.",
+      "links": [
+        {
+          "label": "Bid index",
+          "url": "https://www.princetonk12.org/offices/business/rfps-bids-and-quotes",
+          "base_url": "https://www.princetonk12.org/offices/business/rfps-bids-and-quotes"
+        },
+        {
+          "label": "Volume 1",
+          "url": "https://www.princetonk12.org/fs/resource-manager/view/475cf6cc-ed46-4a36-a24f-91163e46adba",
+          "base_url": "https://www.princetonk12.org/fs/resource-manager/view/475cf6cc-ed46-4a36-a24f-91163e46adba"
+        },
+        {
+          "label": "Volume 2",
+          "url": "https://www.princetonk12.org/fs/resource-manager/view/f93f83f5-5bfc-404b-83d9-26379b1b1c76",
+          "base_url": "https://www.princetonk12.org/fs/resource-manager/view/f93f83f5-5bfc-404b-83d9-26379b1b1c76"
+        },
+        {
+          "base_url": "https://resources.finalsite.net/images/v1768524051/princetonk12org/u260nszip6qcnbxnc06w/5516b-project-manual-vol-2-of-2.pdf",
+          "url": "https://resources.finalsite.net/images/v1768524051/princetonk12org/u260nszip6qcnbxnc06w/5516b-project-manual-vol-2-of-2.pdf",
+          "label": "Manual vol. 2"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "Princeton Public Schools 5516",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "S03",
+      "group": "Schools",
+      "region": "NJ",
+      "title": "Community Park Elementary School · 5516C",
+      "publisher": "Princeton Public Schools",
+      "design_firms": [
+        "Fraytak Veisz Hopkins Duthie",
+        "French & Parrello Associates"
+      ],
+      "evidence": "Revision PDF reviewed",
+      "disciplines": [
+        "Architecture",
+        "Schools",
+        "HVAC"
+      ],
+      "locate": "Addendum 1 includes floor plans on pages 54–55 and roof sheet M6.1 on page 59. The district lists both drawing volumes and three addenda. Check later changes before measuring.",
+      "exercise": "Build a register of the latest issue for every sheet. Link each superseded drawing to its replacement and retain both for change detection.",
+      "links": [
+        {
+          "label": "District index",
+          "url": "https://www.princetonk12.org/offices/business/rfps-bids-and-quotes",
+          "base_url": "https://www.princetonk12.org/offices/business/rfps-bids-and-quotes"
+        },
+        {
+          "label": "Volume 1",
+          "url": "https://www.princetonk12.org/fs/resource-manager/view/f34191f4-2476-4dbd-85a9-b3d0d351a2cb",
+          "base_url": "https://www.princetonk12.org/fs/resource-manager/view/f34191f4-2476-4dbd-85a9-b3d0d351a2cb"
+        },
+        {
+          "label": "Volume 2",
+          "url": "https://www.princetonk12.org/fs/resource-manager/view/6ce6ebdb-0d20-4d28-b6d4-745890e2f232",
+          "base_url": "https://www.princetonk12.org/fs/resource-manager/view/6ce6ebdb-0d20-4d28-b6d4-745890e2f232"
+        },
+        {
+          "base_url": "https://resources.finalsite.net/images/v1769019052/princetonk12org/v3pl19ts9h5mojvqsvuw/5516c-addendum-no-1_.pdf",
+          "url": "https://resources.finalsite.net/images/v1769019052/princetonk12org/v3pl19ts9h5mojvqsvuw/5516c-addendum-no-1_.pdf#page=54",
+          "label": "Addendum 1"
+        },
+        {
+          "base_url": "https://resources.finalsite.net/images/v1769019052/princetonk12org/v3pl19ts9h5mojvqsvuw/5516c-addendum-no-1_.pdf",
+          "url": "https://resources.finalsite.net/images/v1769019052/princetonk12org/v3pl19ts9h5mojvqsvuw/5516c-addendum-no-1_.pdf#page=59",
+          "label": "M6.1"
+        },
+        {
+          "base_url": "https://resources.finalsite.net/images/v1770138490/princetonk12org/kuh6l4e3s0uncsuscnot/5516c-addendum-no-3_.pdf",
+          "url": "https://resources.finalsite.net/images/v1770138490/princetonk12org/kuh6l4e3s0uncsuscnot/5516c-addendum-no-3_.pdf",
+          "label": "Addendum 3"
+        },
+        {
+          "base_url": "https://resources.finalsite.net/images/v1768583439/princetonk12org/kwk7zdwvnqqlo3t42gmx/5516c-project-manual-volume-1-of-2_.pdf",
+          "url": "https://resources.finalsite.net/images/v1768583439/princetonk12org/kwk7zdwvnqqlo3t42gmx/5516c-project-manual-volume-1-of-2_.pdf",
+          "label": "Manual vol. 1"
+        }
+      ],
+      "rights_note": "The roof sheet requires written permission from French & Parrello Associates for copying or reuse. Verify rights for each discipline.",
+      "training_clearance": "written_authorization_required",
+      "family_hint": "Princeton Public Schools 5516",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "S04",
+      "group": "Schools",
+      "region": "OR",
+      "title": "Irving and Danebo elementary cooling upgrades",
+      "publisher": "Bethel School District",
+      "design_firms": [],
+      "evidence": "Files listed",
+      "disciplines": [
+        "HVAC",
+        "Schools"
+      ],
+      "locate": "Under the cooling solicitation, find separate sets dated October 15, 2025, a shared specification and two addenda. Pages inside the linked PDFs were not inspected.",
+      "exercise": "Compare HVAC legends and equipment schedules for two campuses using a shared specification. Treat both as one template family until verified.",
+      "links": [
+        {
+          "label": "District list",
+          "url": "https://www.bethel.k12.or.us/rfp",
+          "base_url": "https://www.bethel.k12.or.us/rfp"
+        },
+        {
+          "label": "Irving drawings",
+          "url": "https://files.smartsites.parentsquare.com/5244/2025-10-15_bethel_sd_irving_es_cooling_100p_cd_drawings.pdf",
+          "base_url": "https://files.smartsites.parentsquare.com/5244/2025-10-15_bethel_sd_irving_es_cooling_100p_cd_drawings.pdf"
+        },
+        {
+          "label": "Danebo drawings",
+          "url": "https://files.smartsites.parentsquare.com/5244/2025-10-15_bethel_sd_danebo_es_cooling_100p_cd_drawings.pdf",
+          "base_url": "https://files.smartsites.parentsquare.com/5244/2025-10-15_bethel_sd_danebo_es_cooling_100p_cd_drawings.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "Bethel cooling pair",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "S05",
+      "group": "Schools",
+      "region": "CA",
+      "title": "Creekview Ranch School expansion",
+      "publisher": "Dry Creek Joint Elementary School District",
+      "design_firms": [],
+      "evidence": "Files listed",
+      "disciplines": [
+        "Architecture",
+        "Schools"
+      ],
+      "locate": "The project page lists Increment 01 drawings and specifications, Increment 2 building drawings, front-end documents and Addenda 1–3.",
+      "exercise": "Separate site and building scope after inspecting the indexes. Link match lines and identify exclusions or overlaps between increments.",
+      "links": [
+        {
+          "label": "Project documents",
+          "url": "https://www.drycreek.k12.ca.us/departments/facilities-maintenance-operations/creekview-ranch-school-expansion-project",
+          "base_url": "https://www.drycreek.k12.ca.us/departments/facilities-maintenance-operations/creekview-ranch-school-expansion-project"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "S05",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "S06",
+      "group": "Schools",
+      "region": "CA",
+      "title": "Fairsite Elementary · classroom and restroom modernization",
+      "publisher": "Galt Joint Union Elementary School District",
+      "design_firms": [],
+      "evidence": "Files listed",
+      "disciplines": [
+        "Architecture",
+        "Plumbing",
+        "Schools"
+      ],
+      "locate": "Open the Fairsite section for the state-approved drawing and specification file. The linked Drive viewer may request sign-in.",
+      "exercise": "Compare classroom partitions and plumbing fixtures after confirming the package. Separate room elevations from plan counts.",
+      "links": [
+        {
+          "label": "Formal bids",
+          "url": "https://www.galt.k12.ca.us/Our-District/Facilities-and-Planning/Formal-Bids/index.html",
+          "base_url": "https://www.galt.k12.ca.us/Our-District/Facilities-and-Planning/Formal-Bids/index.html"
+        },
+        {
+          "label": "Drawing and spec viewer",
+          "url": "https://drive.google.com/file/d/1gn80agu4F4CQWua9hqIFFLAmQukdfaKk/view?usp=drive_web",
+          "base_url": "https://drive.google.com/file/d/1gn80agu4F4CQWua9hqIFFLAmQukdfaKk/view?usp=drive_web"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "S06",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "S07",
+      "group": "Schools",
+      "region": "IL",
+      "title": "Robert Nathaniel Dett school annex · C1604",
+      "publisher": "Public Building Commission of Chicago",
+      "design_firms": [],
+      "evidence": "Revision PDF reviewed",
+      "disciplines": [
+        "Schools",
+        "Interiors",
+        "Framing",
+        "Electrical"
+      ],
+      "locate": "Addendum 5 revises A-210 millwork and A-221 detail links. Addendum 6 includes A-430 framing and ED-203 electrical demolition clarifications.",
+      "exercise": "Make a change log from the notices and revised material. Test whether an obsolete detail reference is caught. These are revision packages only.",
+      "links": [
+        {
+          "label": "Addendum 5",
+          "url": "https://pbcchicago.com/wp-content/uploads/2023/06/AD_PBC_PXM_RNDettESAnnexandRenoC1604_AddendumNo5_20230609_Final.pdf",
+          "base_url": "https://pbcchicago.com/wp-content/uploads/2023/06/AD_PBC_PXM_RNDettESAnnexandRenoC1604_AddendumNo5_20230609_Final.pdf"
+        },
+        {
+          "label": "Addendum 6",
+          "url": "https://pbcchicago.com/wp-content/uploads/2023/06/AD_PBC_PXM_RNDettESAnnexandRenoC1604_AddendumNo6_20230615_Final.pdf",
+          "base_url": "https://pbcchicago.com/wp-content/uploads/2023/06/AD_PBC_PXM_RNDettESAnnexandRenoC1604_AddendumNo6_20230615_Final.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "S07",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "S08",
+      "group": "Schools",
+      "region": "PA",
+      "title": "Vare-Washington Elementary · B-028 of 2020/21",
+      "publisher": "School District of Philadelphia",
+      "design_firms": [],
+      "evidence": "Revision PDF reviewed",
+      "disciplines": [
+        "Schools",
+        "Interiors",
+        "Ceilings"
+      ],
+      "locate": "Addendum 1 includes a second-floor reflected ceiling drawing with finish and repair notes. Start on PDF page 3.",
+      "exercise": "Separate exposed ceiling work from ceiling tile areas, and flag ducts or beams that carry a paint requirement.",
+      "links": [
+        {
+          "label": "Addendum 1",
+          "url": "https://www.philasd.org/capitalprograms/wp-content/uploads/sites/18/2021/02/Vare-WashingtonES_Addendum1-1.pdf",
+          "base_url": "https://www.philasd.org/capitalprograms/wp-content/uploads/sites/18/2021/02/Vare-WashingtonES_Addendum1-1.pdf"
+        },
+        {
+          "label": "Ceiling plan",
+          "url": "https://www.philasd.org/capitalprograms/wp-content/uploads/sites/18/2021/02/Vare-WashingtonES_Addendum1-1.pdf#page=3",
+          "base_url": "https://www.philasd.org/capitalprograms/wp-content/uploads/sites/18/2021/02/Vare-WashingtonES_Addendum1-1.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "S08",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "S09",
+      "group": "Schools",
+      "region": "NY",
+      "title": "Room layouts and standard details",
+      "publisher": "NYC School Construction Authority",
+      "design_firms": [],
+      "evidence": "Reference",
+      "disciplines": [
+        "Schools",
+        "CAD",
+        "Architecture",
+        "Sheet reading"
+      ],
+      "locate": "The design standards and downloads pages identify groups of standard details and room layouts, including AutoCAD DWG options. These are standards, separate from a particular bid.",
+      "exercise": "Inspect actual layer names where available. Pair a permitted DWG with its plotted page and record which layers are hidden, merged or shown as references.",
+      "links": [
+        {
+          "label": "Design standards",
+          "url": "https://www.nycsca.org/Design/Design-Standards",
+          "base_url": "https://www.nycsca.org/Design/Design-Standards"
+        },
+        {
+          "label": "SCA downloads",
+          "url": "https://www.nycsca.org/Design/Downloads",
+          "base_url": "https://www.nycsca.org/Design/Downloads"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "NYC SCA",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "S10",
+      "group": "Schools",
+      "region": "NY",
+      "title": "Project-specific school bid sets",
+      "publisher": "NYC School Construction Authority",
+      "design_firms": [],
+      "evidence": "Portal or restricted",
+      "disciplines": [
+        "Schools",
+        "Procurement"
+      ],
+      "locate": "Use the Construction Process page and its bid solicitation instructions. Look up the solicitation number and consult the Bid Set Website guide. Access varies by procurement.",
+      "exercise": "Look for separate boiler, HVAC, roof and addition contracts. Record access terms and only collect files available to you under the project rules.",
+      "links": [
+        {
+          "label": "Bid set instructions",
+          "url": "https://www.nycsca.org/Vendor/Construction-Process",
+          "base_url": "https://www.nycsca.org/Vendor/Construction-Process"
+        },
+        {
+          "label": "Project listings",
+          "url": "https://nycsca.org/quick-links-home/projects",
+          "base_url": "https://nycsca.org/quick-links-home/projects"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "NYC SCA",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "S11",
+      "group": "Schools",
+      "region": "NJ",
+      "title": "New Trenton elementary school · WT-0024-B01",
+      "publisher": "NJ Schools Development Authority",
+      "design_firms": [],
+      "evidence": "Portal or restricted",
+      "disciplines": [
+        "Schools",
+        "Procurement"
+      ],
+      "locate": "Section C of this advertisement limits the design-build information package to qualifying firms that submitted a project rating proposal and attended the mandatory visit.",
+      "exercise": "Use this notice to recognize a restricted plan source. The public PDF is an advertisement. The full drawings require authorized access.",
+      "links": [
+        {
+          "label": "Access terms",
+          "url": "https://www.njsda.gov/SDA_BUSINESS/Content/advertisement/WT-0024-B01.pdf",
+          "base_url": "https://www.njsda.gov/SDA_BUSINESS/Content/advertisement/WT-0024-B01.pdf"
+        }
+      ],
+      "rights_note": "Controlled procurement. No open plan package was verified. Exclude from ingestion without authorization.",
+      "training_clearance": "controlled_access",
+      "family_hint": "S11",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "S12",
+      "group": "Schools",
+      "region": "MA",
+      "title": "Elementary model schools · plan comparisons",
+      "publisher": "Massachusetts School Building Authority",
+      "design_firms": [],
+      "evidence": "Reference",
+      "disciplines": [
+        "Schools",
+        "Architecture"
+      ],
+      "locate": "A single presentation includes East Fairhaven on page 4, Williamstown on page 7 and Northeast Academy on page 13.",
+      "exercise": "Compare classroom clusters, room adjacencies and colored versus monochrome plans. Avoid scale-based quantities from reduced presentation slides.",
+      "links": [
+        {
+          "label": "Presentation",
+          "url": "https://www.massschoolbuildings.org/sites/default/files/edit-contentfiles/About_Us/Board_Meetings/2010_Board/7_28_10/Model_School_PPT_7_28_10.pdf",
+          "base_url": "https://www.massschoolbuildings.org/sites/default/files/edit-contentfiles/About_Us/Board_Meetings/2010_Board/7_28_10/Model_School_PPT_7_28_10.pdf"
+        },
+        {
+          "label": "East Fairhaven",
+          "url": "https://www.massschoolbuildings.org/sites/default/files/edit-contentfiles/About_Us/Board_Meetings/2010_Board/7_28_10/Model_School_PPT_7_28_10.pdf#page=4",
+          "base_url": "https://www.massschoolbuildings.org/sites/default/files/edit-contentfiles/About_Us/Board_Meetings/2010_Board/7_28_10/Model_School_PPT_7_28_10.pdf"
+        },
+        {
+          "label": "Williamstown",
+          "url": "https://www.massschoolbuildings.org/sites/default/files/edit-contentfiles/About_Us/Board_Meetings/2010_Board/7_28_10/Model_School_PPT_7_28_10.pdf#page=7",
+          "base_url": "https://www.massschoolbuildings.org/sites/default/files/edit-contentfiles/About_Us/Board_Meetings/2010_Board/7_28_10/Model_School_PPT_7_28_10.pdf"
+        },
+        {
+          "label": "Northeast Academy",
+          "url": "https://www.massschoolbuildings.org/sites/default/files/edit-contentfiles/About_Us/Board_Meetings/2010_Board/7_28_10/Model_School_PPT_7_28_10.pdf#page=13",
+          "base_url": "https://www.massschoolbuildings.org/sites/default/files/edit-contentfiles/About_Us/Board_Meetings/2010_Board/7_28_10/Model_School_PPT_7_28_10.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "S12",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "S13",
+      "group": "Schools",
+      "region": "NJ",
+      "title": "Littlebrook Elementary · 5516D",
+      "publisher": "Princeton Public Schools",
+      "design_firms": [
+        "Fraytak Veisz Hopkins Duthie",
+        "French & Parrello Associates",
+        "Edwards Engineering Group"
+      ],
+      "evidence": "Revision PDF reviewed",
+      "disciplines": [
+        "Schools",
+        "HVAC",
+        "Architecture"
+      ],
+      "locate": "The March 2026 Addendum 2 includes A503 miscellaneous details and M6.0 mechanical schedules. View the revision block at PDF page 111.",
+      "exercise": "Use title blocks to identify the same consultants across different schools. Keep their related plans and revisions together when evaluating unfamiliar drafting styles.",
+      "links": [
+        {
+          "label": "Addendum 2",
+          "url": "https://resources.finalsite.net/images/v1774446264/princetonk12org/u20sguut0dvhtr2lzahb/5516d-addendum-no-2_.pdf",
+          "base_url": "https://resources.finalsite.net/images/v1774446264/princetonk12org/u20sguut0dvhtr2lzahb/5516d-addendum-no-2_.pdf"
+        },
+        {
+          "label": "A503",
+          "url": "https://resources.finalsite.net/images/v1774446264/princetonk12org/u20sguut0dvhtr2lzahb/5516d-addendum-no-2_.pdf#page=111",
+          "base_url": "https://resources.finalsite.net/images/v1774446264/princetonk12org/u20sguut0dvhtr2lzahb/5516d-addendum-no-2_.pdf"
+        }
+      ],
+      "rights_note": "Check the drawing notices and obtain appropriate reuse permission from the relevant authors.",
+      "training_clearance": "unverified",
+      "family_hint": "Princeton Public Schools 5516",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "T01",
+      "group": "Retail",
+      "region": "IN",
+      "title": "JCPenney 0355 · Sephora shop-in-shop",
+      "publisher": "City of Greenwood · permit 2015-491",
+      "design_firms": [],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Retail",
+        "Interiors",
+        "Finishes",
+        "Fixtures"
+      ],
+      "locate": "Check A200 for enlarged Sephora layouts and A300 for partitions and merchandise walls. I101 covers floor finishes and J111 is listed for fixtures. Inspect issue marks.",
+      "exercise": "Trace the tenant boundary. Separate the feature shop from department-store finishes and match enlarged views back to the overall plan.",
+      "links": [
+        {
+          "label": "Permit and bid PDF",
+          "url": "https://media.greenwood.in.gov/files/cds/Building_Open_Commercial_Permits/2015-491.pdf",
+          "base_url": "https://media.greenwood.in.gov/files/cds/Building_Open_Commercial_Permits/2015-491.pdf"
+        },
+        {
+          "label": "Finish sheet",
+          "url": "https://media.greenwood.in.gov/files/cds/Building_Open_Commercial_Permits/2015-491.pdf#page=10",
+          "base_url": "https://media.greenwood.in.gov/files/cds/Building_Open_Commercial_Permits/2015-491.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "T01",
+      "starter": true,
+      "review_order": 3,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "T02",
+      "group": "Retail",
+      "region": "IN",
+      "title": "Kroger J-909 grocery remodel",
+      "publisher": "City of Greenwood · permit 2015-386",
+      "design_firms": [
+        "pdt architects"
+      ],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Retail",
+        "Finishes",
+        "Fixtures"
+      ],
+      "locate": "Use floor finish sheet A1.5 on PDF page 14 and its references to A4.1 and A4.2 for fixture placement.",
+      "exercise": "Trace flooring by material, isolate tile borders and note moved fixtures. Use fixture locations to test whether tags are attached to the correct finish zone.",
+      "links": [
+        {
+          "label": "Remodel set",
+          "url": "https://media.greenwood.in.gov/files/cds/Building_Open_Commercial_Permits/2015-386.pdf",
+          "base_url": "https://media.greenwood.in.gov/files/cds/Building_Open_Commercial_Permits/2015-386.pdf"
+        },
+        {
+          "label": "A1.5",
+          "url": "https://media.greenwood.in.gov/files/cds/Building_Open_Commercial_Permits/2015-386.pdf#page=14",
+          "base_url": "https://media.greenwood.in.gov/files/cds/Building_Open_Commercial_Permits/2015-386.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "T02",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "T03",
+      "group": "Retail",
+      "region": "NC",
+      "title": "Starbucks café refresh",
+      "publisher": "Western Carolina University",
+      "design_firms": [
+        "Biloba Architecture"
+      ],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Retail",
+        "Food service",
+        "Ceilings",
+        "Lighting"
+      ],
+      "locate": "A100 shows the overall plan. On A101, view 1 is the floor and view 2 is the reflected ceiling. The backbar section is referenced as 5/A101.",
+      "exercise": "Separate views on the same page. Count luminaires on the reflected ceiling plan and take floor areas from the corresponding plan view.",
+      "links": [
+        {
+          "label": "Refresh set",
+          "url": "https://www.wcu.edu/WebFiles/FM-Starbucks-Refresh-Drawings-09.04.20.pdf",
+          "base_url": "https://www.wcu.edu/WebFiles/FM-Starbucks-Refresh-Drawings-09.04.20.pdf"
+        },
+        {
+          "label": "A101",
+          "url": "https://www.wcu.edu/WebFiles/FM-Starbucks-Refresh-Drawings-09.04.20.pdf#page=5",
+          "base_url": "https://www.wcu.edu/WebFiles/FM-Starbucks-Refresh-Drawings-09.04.20.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "T03",
+      "starter": true,
+      "review_order": 6,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "T04",
+      "group": "Retail",
+      "region": "WA",
+      "title": "Scoop Marketplace fit-out",
+      "publisher": "City of Kirkland",
+      "design_firms": [],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Retail",
+        "Finishes",
+        "Fixtures"
+      ],
+      "locate": "A4-1 on PDF page 8 is the first-floor finish plan. The shop includes kitchen and service-counter labels.",
+      "exercise": "Separate finish codes from equipment abbreviations and measure by floor zone. Flag discipline-specific symbols that look like material tags.",
+      "links": [
+        {
+          "label": "Tenant plans",
+          "url": "https://permits.kirklandwa.gov/WebDocs/2020121140/c80d10ac-1a02-4238-b0e8-61168eacea13.pdf",
+          "base_url": "https://permits.kirklandwa.gov/WebDocs/2020121140/c80d10ac-1a02-4238-b0e8-61168eacea13.pdf"
+        },
+        {
+          "label": "A4-1",
+          "url": "https://permits.kirklandwa.gov/WebDocs/2020121140/c80d10ac-1a02-4238-b0e8-61168eacea13.pdf#page=8",
+          "base_url": "https://permits.kirklandwa.gov/WebDocs/2020121140/c80d10ac-1a02-4238-b0e8-61168eacea13.pdf"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "T04",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "T05",
+      "group": "Retail",
+      "region": "CO",
+      "title": "Ice cream store in a former coffee shop",
+      "publisher": "City of Westminster · BLDG26-2699",
+      "design_firms": [],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Retail",
+        "Food service",
+        "HVAC",
+        "Plumbing",
+        "Electrical"
+      ],
+      "locate": "Use the index for A1.5 finishes, M0.1 schedules, M1.0 air distribution, P1.0 waste and P1.1 water. The scope calls for reuse of existing services.",
+      "exercise": "Separate retained services from tenant distribution. Link equipment to power, water and waste without treating each utility connection as a new appliance.",
+      "links": [
+        {
+          "label": "Permit drawings",
+          "url": "https://develop.cityofwestminster.us/eTRAKiT/viewAttachment.aspx?ActivityNo=BLDG26-2699&Group=PERMIT&key=LRAG%3A260721085401209",
+          "base_url": "https://develop.cityofwestminster.us/eTRAKiT/viewAttachment.aspx?ActivityNo=BLDG26-2699&Group=PERMIT&key=LRAG%3A260721085401209"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "T05",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "T06",
+      "group": "Retail",
+      "region": "CT",
+      "title": "GARAGE apparel store 530 · stockroom",
+      "publisher": "Town of Greenwich",
+      "design_firms": [],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Retail",
+        "Fixtures",
+        "Structures"
+      ],
+      "locate": "In the revised submission, L1 covers shelving and D1–D3 cover elevations, components and mobile-unit details. See PDF page 48.",
+      "exercise": "Count fixed and mobile rack bays and distinguish anchorage from shelving length. The specialist detail package covers a limited scope.",
+      "links": [
+        {
+          "label": "Revised plans",
+          "url": "https://www.greenwichct.gov/DocumentCenter/View/54143/88-Greenwich-Avenue---Revised-Plans",
+          "base_url": "https://www.greenwichct.gov/DocumentCenter/View/54143/88-Greenwich-Avenue---Revised-Plans"
+        },
+        {
+          "label": "L1 shelving",
+          "url": "https://www.greenwichct.gov/DocumentCenter/View/54143/88-Greenwich-Avenue---Revised-Plans#page=48",
+          "base_url": "https://www.greenwichct.gov/DocumentCenter/View/54143/88-Greenwich-Avenue---Revised-Plans"
+        }
+      ],
+      "rights_note": "No ML permission verified. Check the title block, publisher terms and project authorization.",
+      "training_clearance": "unverified",
+      "family_hint": "T06",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    },
+    {
+      "id": "T07",
+      "group": "Retail",
+      "region": "CT",
+      "title": "McDonald’s kitchen equipment · P817-1",
+      "publisher": "Mansfield municipal document portal",
+      "design_firms": [
+        "Lingle Design Group"
+      ],
+      "evidence": "Drawing PDF reviewed",
+      "disciplines": [
+        "Retail",
+        "Food service",
+        "Fixtures"
+      ],
+      "locate": "The February 2025 permit and bid package includes K2.0 kitchen equipment and elevations on PDF page 60.",
+      "exercise": "Use the locator for a permission request. If cleared, match equipment IDs across plan and elevation and assign a unique count to each appliance.",
+      "links": [
+        {
+          "label": "Published submission",
+          "url": "https://mansfield.civicweb.net/document/225515/_P817-1%20-%20Final%20Architectural%20Plans%20Full%20Set%20-%20McD.pdf?handle=886F0BB4C06E4551AB6625B1FD0DE493",
+          "base_url": "https://mansfield.civicweb.net/document/225515/_P817-1%20-%20Final%20Architectural%20Plans%20Full%20Set%20-%20McD.pdf?handle=886F0BB4C06E4551AB6625B1FD0DE493"
+        },
+        {
+          "label": "K2.0",
+          "url": "https://mansfield.civicweb.net/document/225515/_P817-1%20-%20Final%20Architectural%20Plans%20Full%20Set%20-%20McD.pdf?handle=886F0BB4C06E4551AB6625B1FD0DE493#page=60",
+          "base_url": "https://mansfield.civicweb.net/document/225515/_P817-1%20-%20Final%20Architectural%20Plans%20Full%20Set%20-%20McD.pdf?handle=886F0BB4C06E4551AB6625B1FD0DE493"
+        }
+      ],
+      "rights_note": "The architect explicitly requires written authorization for reuse. Do not ingest without authorization.",
+      "training_clearance": "written_authorization_required",
+      "family_hint": "T07",
+      "starter": false,
+      "review_order": null,
+      "contract_or_project_id": null
+    }
+  ]
+}

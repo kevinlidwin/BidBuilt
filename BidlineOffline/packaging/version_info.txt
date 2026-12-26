@@ -1,0 +1,33 @@
+# Windows version resource for BidlineOffline.exe (shown on the file's Properties > Details tab).
+# PyInstaller reads this via the spec's version= argument. Edit the version numbers and company name to suit.
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 5, 0, 0),
+    prodvers=(1, 5, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0),
+  ),
+  kids=[
+    StringFileInfo(
+      [
+        StringTable(
+          "040904B0",
+          [
+            StringStruct("CompanyName", "Bidline"),
+            StringStruct("FileDescription", "Bidline Offline - retaining-wall estimating"),
+            StringStruct("FileVersion", "1.5.0.0"),
+            StringStruct("InternalName", "BidlineOffline"),
+            StringStruct("OriginalFilename", "BidlineOffline.exe"),
+            StringStruct("ProductName", "Bidline Offline"),
+            StringStruct("ProductVersion", "1.5.0.0"),
+          ],
+        )
+      ]
+    ),
+    VarFileInfo([VarStruct("Translation", [1033, 1200])]),
+  ],
+)

@@ -1,0 +1,26 @@
+# Standalone installer
+Bidline_Standalone_Combined27_Install.bat
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Private credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary files
+*.log
+*.tmp
+Thumbs.db
+.DS_Store

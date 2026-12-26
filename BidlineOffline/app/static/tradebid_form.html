@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'; base-uri 'none'">
+<title>__TITLE__</title>
+<style>
+:root{--paper:#F2F4F7;--sheet:#fff;--ink:#0F1A22;--ink2:#5B6A75;--rule:#C9D3DB;--line:#E3E8ED;--accent:#2563EB;--bad:#B42318;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--paper:#0E161C;--sheet:#15212A;--ink:#E6EDF2;--ink2:#9DB0BD;--rule:#3A4C58;--line:#22313B;--accent:#3B82F6;--bad:#F2897C;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,sans-serif}
+main{max-width:1060px;margin:0 auto;padding:24px 16px 110px}h1{font-size:26px;line-height:1.2;margin:0 0 4px}h2{font-size:18px;margin:0 0 10px}
+section{background:var(--sheet);border:1px solid var(--line);border-radius:10px;padding:18px;margin-top:16px}
+.mut{color:var(--ink2)}.small{font-size:13px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+label{font-size:13px;font-weight:600;color:var(--ink2);display:block}label.in{display:flex;gap:7px;align-items:center;font-weight:400;color:inherit;font-size:14px}
+input,textarea{font:inherit;color:inherit;background:var(--sheet);border:1px solid var(--rule);border-radius:7px;padding:7px 9px;width:100%}input[type=checkbox],input[type=radio]{width:auto}
+textarea{min-height:110px;resize:vertical}:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%}th{font-size:12px;text-align:left;color:var(--ink2)}th,td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.n input{width:110px;text-align:right}tr.off{opacity:.5}
+button{font:inherit;font-weight:600;border:1px solid var(--rule);background:var(--sheet);color:inherit;border-radius:7px;padding:8px 14px;cursor:pointer}button.go{background:var(--accent);border-color:var(--accent);color:#fff}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--sheet);border-top:1px solid var(--rule)}.bar div{max-width:1060px;margin:0 auto;padding:12px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.bar b{font-size:22px;font-variant-numeric:tabular-nums}.sp{flex:1}#msg{color:var(--bad)}ul{margin:4px 0;padding-left:20px}
+@media print{.bar,.noprint{display:none!important}body{background:#fff}section{border:0;padding:0;break-inside:auto}main{padding:0}}
+</style></head><body><main id="m"></main>
+<div class="bar"><div><span class="small mut">Your bid</span><b id="tot">$0.00</b><span class="small" id="msg" role="status"></span><span class="sp"></span>
+<input type="file" id="openf" accept=".json" hidden><button id="openb">Open a saved bid</button><button id="print">Print</button><button class="go" id="save">Save bid file</button></div></div>
+<script>
+"use strict";
+const K="__PACKAGE__";
+const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money=v=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD"}).format(v||0), num=v=>{const x=parseFloat(String(v??"").replace(/[$,\s]/g,""));return Number.isFinite(x)&&x>=0?x:0}, snum=v=>{const x=parseFloat(String(v??"").replace(/[$,\s]/g,""));return Number.isFinite(x)?x:0};
+const qf=v=>v==null?"":String(+(+v).toFixed(2)), KEY="bidline-"+K.package;
+const uid=()=>{const a=new Uint8Array(9);crypto.getRandomValues(a);return [...a].map(x=>x.toString(36)).join("").slice(0,16)};
+const fresh=()=>({format:K.format,package:K.package,uid:uid(),bidder:{},mode:"lines",lump:"",lines:K.lines.map(l=>({id:l.id,on:true,qty:qf(l.qty),price:""})),extra:[],alternates:[],
+  exclusions:K.exclusions.join("\n"),clarifications:"",schedule:"",valid_days:30,addenda:[],signed:""});
+/* a saved bid, laid over an empty one so a missing or odd part cannot break the form */
+function take(d){const f=fresh();if(!d||typeof d!=="object"||d.format!==K.format||d.package!==K.package)return null;
+  const s=(v,x)=>typeof v==="string"||typeof v==="number"?String(v):x;
+  f.uid=s(d.uid,f.uid);for(const k of ["name","contact","phone","email","license"])f.bidder[k]=s(d.bidder?.[k],"");
+  f.mode=d.mode==="lump"?"lump":"lines";for(const k of ["lump","exclusions","clarifications","schedule","valid_days","signed"])f[k]=s(d[k],f[k]);
+  const by=new Map((Array.isArray(d.lines)?d.lines:[]).filter(x=>x&&typeof x==="object").map(x=>[x.id,x]));
+  f.lines=f.lines.map(l=>{const x=by.get(l.id);return x?{id:l.id,on:x.on===true,qty:s(x.qty,l.qty),price:s(x.price,"")}:l});
+  f.extra=(Array.isArray(d.extra)?d.extra:[]).filter(x=>x&&typeof x==="object").map(x=>({desc:s(x.desc,""),unit:s(x.unit,""),qty:s(x.qty,""),price:s(x.price,"")}));
+  f.alternates=(Array.isArray(d.alternates)?d.alternates:[]).filter(x=>x&&typeof x==="object").map(x=>({desc:s(x.desc,""),amount:s(x.amount,"")}));
+  f.addenda=(Array.isArray(d.addenda)?d.addenda:[]).filter(a=>K.addenda.includes(a));return f}
+let B=null;try{B=take(JSON.parse(localStorage.getItem(KEY)||"null"))}catch(e){}B=B||fresh();
+const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify(B))}catch(e){}};
+const r2=v=>Math.round((v+Number.EPSILON)*100)/100;
+const total=()=>B.mode==="lump"?r2(num(B.lump)):r2(B.lines.reduce((s,l)=>s+(l.on?r2(num(l.qty)*num(l.price)):0),0)+B.extra.reduce((s,l)=>s+(l.desc.trim()?r2(num(l.qty)*num(l.price)):0),0));
+const list=a=>`<ul class="small">${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;
+const fld=(k,l,v,ex="")=>`<div><label for="i-${k}">${l}</label><input id="i-${k}" data-f="${k}" value="${esc(v??"")}" ${ex}></div>`;
+function draw(){
+  const R=K.reply_to, lump=B.mode==="lump";
+  $("#m").innerHTML=`<h1>${esc(K.trade.name)} bid</h1><div>${esc(K.project.name)}${K.project.location?", "+esc(K.project.location):""}</div>
+  <div class="mut small">${K.due?`Due ${esc(K.due)}. `:""}${R.company?`For ${esc(R.company)}. `:""}</div>
+  ${K.note?`<section><h2>Note</h2><div style="white-space:pre-line">${esc(K.note)}</div></section>`:""}
+  <section class="noprint"><h2>How to send your bid</h2><div>Fill in this page, press <b>Save bid file</b>, then email the saved file${R.contact||R.company?` to ${esc(R.contact||R.company)}`:""}${R.email?` at ${esc(R.email)}`:""}${R.phone?` (${esc(R.phone)})`:""}. This page works without the internet and sends nothing by itself.</div></section>
+  <section><h2>Your company</h2><div class="grid">${fld("b.name","Company (required)",B.bidder.name)}${fld("b.contact","Contact",B.bidder.contact)}${fld("b.phone","Phone",B.bidder.phone)}${fld("b.email","Email",B.bidder.email)}${fld("b.license","License",B.bidder.license)}</div></section>
+  <section><h2>Your price</h2><div class="noprint" style="display:flex;gap:18px;flex-wrap:wrap;margin-bottom:10px"><label class="in"><input type="radio" name="mode" value="lines" ${lump?"":"checked"}> Price each item</label><label class="in"><input type="radio" name="mode" value="lump" ${lump?"checked":""}> One lump sum</label></div>
+   ${lump?`<div style="max-width:260px;margin-bottom:12px">${fld("lump","Lump sum $",B.lump,'inputmode="decimal"')}</div>`:""}
+   ${K.lines.length?`<p class="small mut" style="margin-top:0">Quantities are for reference. Check them against the drawings and change any that differ. Untick what you do not include.</p>
+   <div class="tw"><table><thead><tr><th>In bid</th><th>Item</th><th class="n">Quantity</th><th>Unit</th>${lump?"":`<th class="n">Installed $/unit</th><th class="n">Total</th>`}</tr></thead><tbody>${K.lines.map((l,i)=>{const x=B.lines[i];return `<tr class="${x.on?"":"off"}"><td><input type="checkbox" data-l="${i}|on" ${x.on?"checked":""} aria-label="Include ${esc(l.desc)}"></td><td>${esc(l.desc)}${l.where?`<div class="small mut">${esc(l.where)}</div>`:""}</td><td class="n"><input data-l="${i}|qty" inputmode="decimal" value="${esc(x.qty)}" aria-label="Quantity of ${esc(l.desc)}"></td><td>${esc(l.unit)}</td>${lump?"":`<td class="n"><input data-l="${i}|price" inputmode="decimal" value="${esc(x.price)}" aria-label="Price per unit for ${esc(l.desc)}"></td><td class="n" data-t="${i}"></td>`}</tr>`}).join("")}</tbody></table></div>`:""}
+   ${B.extra.length?`<h2 style="margin-top:16px">Items you added</h2><div class="tw"><table><thead><tr><th>Item</th><th class="n">Quantity</th><th>Unit</th>${lump?"":`<th class="n">Installed $/unit</th><th class="n">Total</th>`}<th></th></tr></thead><tbody>${B.extra.map((x,i)=>`<tr><td><input data-x="${i}|desc" value="${esc(x.desc)}" aria-label="Item"></td><td class="n"><input data-x="${i}|qty" inputmode="decimal" value="${esc(x.qty)}" aria-label="Quantity"></td><td><input data-x="${i}|unit" value="${esc(x.unit)}" style="width:70px" aria-label="Unit"></td>${lump?"":`<td class="n"><input data-x="${i}|price" inputmode="decimal" value="${esc(x.price)}" aria-label="Price per unit"></td><td class="n" data-xt="${i}"></td>`}<td><button data-xd="${i}" aria-label="Delete item">×</button></td></tr>`).join("")}</tbody></table></div>`:""}
+   <button class="noprint" id="addx" style="margin-top:10px">Add an item</button></section>
+  <section><h2>Terms</h2><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(290px,1fr))"><div><label for="i-exclusions">Exclusions, one per line</label><textarea id="i-exclusions" data-f="exclusions">${esc(B.exclusions)}</textarea></div><div><label for="i-clarifications">Clarifications, one per line</label><textarea id="i-clarifications" data-f="clarifications">${esc(B.clarifications)}</textarea></div></div>
+   <div class="grid" style="margin-top:12px">${fld("schedule","Schedule or crew availability",B.schedule)}${fld("valid_days","Bid valid (days)",B.valid_days,'inputmode="numeric"')}${fld("signed","Submitted by (your name)",B.signed)}</div>
+   ${K.addenda.length?`<div style="margin-top:12px"><div class="small mut">Addenda received</div>${K.addenda.map((a,i)=>`<label class="in"><input type="checkbox" data-a="${i}" ${B.addenda.includes(a)?"checked":""}> ${esc(a)}</label>`).join("")}</div>`:""}
+   <h2 style="margin-top:16px">Alternates</h2>${B.alternates.map((x,i)=>`<div style="display:flex;gap:8px;margin-bottom:6px"><input data-al="${i}|desc" value="${esc(x.desc)}" placeholder="Alternate" aria-label="Alternate"><input data-al="${i}|amount" style="width:150px" inputmode="decimal" value="${esc(x.amount)}" placeholder="Add $ (− deduct)" aria-label="Alternate amount, minus to deduct"><button data-ald="${i}" aria-label="Delete alternate">×</button></div>`).join("")}<button class="noprint" id="addal">Add an alternate</button></section>
+  <section><h2>Scope for this trade</h2>${K.inclusions.length?`<b class="small">Usually included</b>${list(K.inclusions)}`:""}${K.watch.length?`<b class="small">Also check in other divisions</b>${list(K.watch)}`:""}
+   ${K.specs.length?`<b class="small">Specification sections</b>${K.specs.map(s=>`<div class="small" style="margin-top:4px">${esc(s.section)} ${esc(s.title)}${s.submittals.length?`<details><summary class="mut">Submittals</summary>${list(s.submittals)}</details>`:""}</div>`).join("")}`:""}
+   ${K.sheets.length?`<b class="small" style="display:block;margin-top:10px">Pages in the PDF</b>${list(K.sheets.map(s=>[s.no,s.title].filter(Boolean).join(" ")||"Page"))}`:""}
+   ${K.notes.length?`<b class="small">Notes on the drawings</b>${list(K.notes.map(n=>n.where+": "+n.text))}`:""}</section>`;
+  sum();
+}
+function sum(){B.lines.forEach((l,i)=>{const t=$(`[data-t="${i}"]`);if(t)t.textContent=l.on&&num(l.price)?money(r2(num(l.qty)*num(l.price))):"";});
+  B.extra.forEach((l,i)=>{const t=$(`[data-xt="${i}"]`);if(t)t.textContent=num(l.price)?money(r2(num(l.qty)*num(l.price))):""});$("#tot").textContent=money(total());keep()}
+$("#m").addEventListener("input",e=>{const d=e.target.dataset,v=e.target.value;
+  if(d.f){if(d.f.startsWith("b."))B.bidder[d.f.slice(2)]=v;else B[d.f]=v}
+  else if(d.l){const [i,k]=d.l.split("|");if(k==="on"){B.lines[i].on=e.target.checked;e.target.closest("tr").classList.toggle("off",!e.target.checked)}else B.lines[i][k]=v}
+  else if(d.x){const [i,k]=d.x.split("|");B.extra[i][k]=v}else if(d.al){const [i,k]=d.al.split("|");B.alternates[i][k]=v}
+  else if(d.a){const a=K.addenda[d.a];B.addenda=e.target.checked?[...B.addenda,a]:B.addenda.filter(x=>x!==a)}
+  else if(e.target.name==="mode"){B.mode=v;draw();return}
+  $("#msg").textContent="";sum()});
+$("#m").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+  if(b.id==="addx")B.extra.push({desc:"",unit:"",qty:"1",price:""});else if(b.id==="addal")B.alternates.push({desc:"",amount:""});
+  else if(b.dataset.xd)B.extra.splice(+b.dataset.xd,1);else if(b.dataset.ald)B.alternates.splice(+b.dataset.ald,1);else return;draw()});
+$("#print").onclick=()=>window.print();
+$("#openb").onclick=()=>$("#openf").click();
+$("#openf").onchange=async e=>{const f=e.target.files[0];e.target.value="";if(!f)return;let d=null;try{d=take(JSON.parse(await f.text()))}catch(x){}
+  if(!d){$("#msg").textContent="That file is not a saved bid for this package.";return}B=d;draw()};
+$("#save").onclick=()=>{const say=(m,s)=>{$("#msg").textContent=m;if(s){const x=$(s);if(x)x.focus()}};
+  if(!(B.bidder.name||"").trim())return say("Enter your company name first.",'[data-f="b.name"]');
+  const t=total();if(!t)return say("Enter a price first.",B.mode==="lump"?'[data-f="lump"]':'[data-l$="price"],[data-x$="price"],#addx');
+  const out={...B,total:t,saved:new Date().toISOString(),lump:B.mode==="lump"?num(B.lump):null,valid_days:num(B.valid_days)||30,lines:B.lines.map(l=>({...l,qty:String(l.qty).trim()===""?null:num(l.qty),price:num(l.price)})),
+    extra:B.extra.filter(x=>x.desc.trim()).map(x=>({...x,qty:num(x.qty),price:num(x.price)})),alternates:B.alternates.filter(x=>x.desc.trim()).map(x=>({desc:x.desc,amount:snum(x.amount)}))};
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(out,null,1)],{type:"application/json"}));
+  a.download=`${K.trade.name} bid - ${B.bidder.name}`.replace(/[^A-Za-z0-9 _-]+/g,"").trim()+".bidline.json";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+  const z=B.mode==="lines"?B.lines.filter(l=>l.on&&!num(l.price)).length:0;
+  $("#msg").textContent=`Saved to your downloads.${K.reply_to.email?` Email it to ${K.reply_to.email}.`:""}${z?` ${z} included item${z>1?"s have":" has"} no price.`:""}`};
+draw();
+</script></body></html>

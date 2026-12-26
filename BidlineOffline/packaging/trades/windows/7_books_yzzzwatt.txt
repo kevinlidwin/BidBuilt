@@ -1,0 +1,56 @@
+// Section 349: site power, energy storage and landfill work, from the books thread's list 342. All quantities are typed.
+@ 26-electrical
+* EL-PVBALLAST  | 26 31 00 | KW | ELE .55 LAB .3 OPE .15 | 15 | 60 | 1420 | 6/14 | Solar electric; ground frame on concrete weights, no holes in the ground, per kW, fence and feed apart | ballasted ground mount
+* EL-PVTRACK    | 26 31 00 | KW | ELE .55 LAB .25 OPE .2 | 16 | 75 | 1400 | 8/16 | Solar electric; ground tables that turn with the sun, motor and control, per kW, fence and feed apart | single axis tracker
+* EL-PVBOLT     | 26 31 00 | EA | ELE .5 LAB .5 | 0.15 | 0    | 4    | 1/3 | Solar electric; panel bolted through for storm areas, extra for each panel | through bolted module
+* EL-PVCENTRAL  | 26 31 00 | EA | ELE .8 OPE .2 | 90   | 1200 | 78000 | 20/40 | Solar electric; central inverter to 750 kW on a pad, pad apart, starter figure until a quote replaces it | central inverter
+* EL-PVCOMBINER | 26 31 00 | EA | ELE 1         | 6    | 0    | 1100 | 3/8 | Solar electric; box that joins strings, fused, sealed against salt air | combiner box
+* EL-PVWASH     | 26 01 30 | SF | LAB 1         | 0.002 | 0.01 | 0.01 | 0/1 | Solar electric; panels washed with clean water, one wash | solar panel cleaning
+* EL-PVSCAN     | 26 01 30 | DAY | ELE 1        | 9    | 160  | 40   | 1/3 | Solar electric; panels, boxes and inverters checked with a heat camera, per day with report | thermal imaging solar
+* EL-GLARESTUDY | 01 41 00 | EA | -             | 0    | 0    | 6500 | 3/6 | Site power; glare or shadow study for neighbors and airports | glare study
+* EL-GRIDSTUDY  | 26 05 73 | EA | -             | 0    | 0    | 18000 | 12/40 | Power company connection; studies and deposit for a new plant, allowance until the company answers | interconnection study
+* EL-GRIDRELAY  | 26 13 00 | EA | ELE 1         | 60   | 100  | 38000 | 16/32 | Power company connection; relay cabinet, meter and data link, starter figure until a quote replaces it | interconnection relay
+* EL-STEPUP     | 26 12 19 | EA | ELE .7 OPE .3 | 44   | 1300 | 62000 | 40/80 | Site power; transformer, about 1,000 kVA, that raises the voltage to the line, on a pad with an oil curb | step-up transformer
+* WIND-MAST     | 26 32 23 | EA | IRW .5 ELE .3 LAB .2 | 60 | 1800 | 34000 | 8/16 | Wind study; mast with sensors at two or three heights, one year of readings | meteorological mast
+* EL-MGCTRL     | 26 09 00 | EA | ELE 1         | 160  | 0    | 145000 | 20/40 | Microgrid; site controller with operator screens, starter figure until a quote replaces it | microgrid controller
+* EL-MGNODE     | 26 09 00 | EA | ELE 1         | 20   | 0    | 7200 | 8/20 | Microgrid; controller and data link at one source or switch | microgrid node
+* EL-MGSWITCH   | 26 13 00 | EA | ELE .85 OPE .15 | 90 | 1100 | 98000 | 36/60 | Microgrid; main switch that cuts the site loose, with relays, starter figure until a quote replaces it | islanding switch
+* EL-SHEDSW     | 26 24 00 | EA | ELE 1         | 7    | 0    | 1900 | 6/14 | Load shedding; motor on an existing breaker with its control wire | motorized breaker
+* EL-METERTEMP  | 26 27 13 | EA | ELE 1         | 5    | 0    | 420  | 1/2 | Load study; rented meter for 30 days, set, read and removed | load recording meter
+* EL-SWGUPS     | 26 33 00 | EA | ELE 1         | 24   | 0    | 11500 | 10/20 | Switchgear; battery and charger so that it can open and close in the dark | switchgear control battery
+* EL-MGTEST     | 01 91 00 | EA | ELE 1         | 120  | 1500 | 16000 | 2/6 | Microgrid; whole site tested with the outside power cut, outside tester | microgrid commissioning
+* EL-GENTEMP    | 26 32 13 | WK | ELE 1         | 8    | 3900 | 250  | 1/2 | Rented generator, about 250 kW; stands by during a tie-in, with cable and fuel tank, per week, fuel apart | temporary generator
+* EL-ESSBOX     | 26 33 13 | KWH | ELE .8 OPC .2 | 0.1 | 2.5  | 340  | 26/60 | Battery energy storage; large outdoor container with cooling and two-way inverter, per kWh | battery container
+* EL-ESSHAZ     | 26 33 13 | EA | -             | 0    | 0    | 24000 | 6/12 | Battery energy storage; written study of the dangers, and a lesson for the fire crew | hazard mitigation analysis
+* EL-FUELCELL   | 26 32 00 | KW | ELE .4 PLU .4 OPE .2 | 5 | 60 | 6800 | 30/60 | Fuel cell; packaged unit on a pad with gas and heat piping, per kW, pad apart, starter figure until a quote replaces it | fuel cell plant
+# Solar fields and wind | EL-PVBALLAST, EL-PVTRACK, EL-PVBOLT, EL-PVCENTRAL, EL-PVCOMBINER, EL-PVWASH, EL-PVSCAN, EL-GLARESTUDY, WIND-MAST
+# Connection to the power line | EL-GRIDSTUDY, EL-GRIDRELAY, EL-STEPUP
+# Microgrid and load shedding | EL-MGCTRL, EL-MGNODE, EL-MGSWITCH, EL-SHEDSW, EL-METERTEMP, EL-SWGUPS, EL-MGTEST, EL-GENTEMP
+# Large batteries and fuel cells | EL-ESSBOX, EL-ESSHAZ, EL-FUELCELL
+
+@ 03-concrete
+* EL-ESSPAD     | 03 30 00 | EA | CEM .4 LAB .4 CAR .2 | 90 | 900 | 9500 | 2/5 | Battery energy storage; pad, fence, posts and signs for one container | battery container pad
+* WIND-BASE     | 03 30 00 | CY | CEM .35 LAB .35 IRS .3 | 2.6 | 45 | 520 | 3/8 | Wind machine; foundation concrete with bars and anchor cage | wind turbine foundation
+* CONC-TIPFLOOR | 03 53 00 | SF | CEM .7 LAB .3 | 0.13 | 1.6  | 13   | 1/4 | Tipping floor; wear layer of hard concrete, about 3 in, on a cleaned slab | tipping floor topping
+* CONC-PUSHWALL | 03 30 00 | SF | CAR .4 CEM .3 IRS .2 LAB .1 | 0.42 | 3 | 36 | 2/5 | Push wall; thick concrete with steel edges, one side measured | push wall
+# Waste stations and energy yards | CONC-TIPFLOOR, CONC-PUSHWALL, EL-ESSPAD, WIND-BASE
+
+@ 33-utilities
+* LFG-WELL      | 33 58 00 | LF | OPE .5 LAB .5 | 0.45 | 32   | 24   | 1/4 | Landfill gas; upright well drilled in waste, pipe, stone and clay seal | gas extraction well
+* LFG-WELLHEAD  | 33 58 00 | EA | PLU .6 LAB .4 | 3    | 15   | 690  | 2/6 | Landfill gas; well head with valve, test port and flexible hose | landfill gas wellhead
+* LFG-TRENCH    | 33 58 00 | LF | OPE .4 LAB .6 | 0.24 | 9    | 26   | 1/4 | Landfill gas; flat collector pipe in a stone trench | horizontal gas collector
+* LFG-HEADER    | 33 58 00 | LF | PLU .3 OPE .3 LAB .4 | 0.11 | 4 | 12.5 | 1/4 | Landfill gas; bendable main pipe, 6 to 8 in, laid to slope and covered | landfill gas header
+* LFG-LOWPOINT  | 33 58 00 | EA | PLU .4 OPE .3 LAB .3 | 44 | 1200 | 15500 | 4/10 | Landfill gas; low point with trap and pump | condensate sump
+* LFG-BLOWER    | 33 58 00 | EA | PLU .4 ELE .4 OPE .2 | 110 | 1800 | 88000 | 16/30 | Landfill gas; pair of spark-safe blowers with water separator, starter figure until a quote replaces it | gas blower skid
+* LFG-FLARE     | 33 58 00 | EA | PLU .4 ELE .3 OPE .3 | 150 | 4500 | 230000 | 20/36 | Landfill gas; closed flare with pilot and alarms, starter figure until a quote replaces it | enclosed flare
+* LFG-CLEAN     | 33 58 00 | EA | PLU .5 ELE .3 OPE .2 | 160 | 3500 | 310000 | 26/44 | Landfill gas; skid that dries and cleans the gas for an engine, starter figure until a quote replaces it | gas conditioning skid
+* LFG-PROBE     | 33 58 00 | EA | OPE .5 LAB .5 | 9    | 620  | 540  | 1/4 | Landfill gas; probe at the edge of the fill, several depths | perimeter gas probe
+# Landfill gas | LFG-WELL, LFG-WELLHEAD, LFG-TRENCH, LFG-HEADER, LFG-LOWPOINT, LFG-BLOWER, LFG-FLARE, LFG-CLEAN, LFG-PROBE
+
+@ 11-equipment
+* SCALE-TRUCK   | 10 88 00 | EA | IRW .4 ELE .2 LAB .4 | 70 | 3200 | 47000 | 8/16 | Truck scale; above ground, full truck length, with printer and gate, foundation apart | weighbridge
+# Truck scale | SCALE-TRUCK
+
+@ 01-general
+* WIND-ROAD     | 01 55 00 | MI | OPE .6 LAB .4 | 220 | 14000 | 26000 | 2/6 | Long load route; curves widened, wires and signs moved, all put back, per mile | heavy haul route
+# Long load route | WIND-ROAD

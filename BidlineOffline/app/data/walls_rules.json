@@ -1,0 +1,301 @@
+{
+ "_about": "Plan notes and soil-report sentences that matter to a retaining-wall bid. Each rule maps a regular expression (case-insensitive) to a scope checklist item number (see walls_scope.json). status: the status to propose for that item, or null to keep the estimator's status and only add the note. Edit freely.",
+ "scope": [
+  {
+   "rx": "DELEGATED|DESIGNED BY THE CONTRACTOR|CONTRACTOR'?S (ENGINEER|DESIGNER)|DESIGN-BUILD",
+   "item": 79,
+   "status": null,
+   "note": "Delegated design called for"
+  },
+  {
+   "rx": "ENGINEER OF RECORD|DESIGNED BY .*(ENGINEER|CONSULTANT) OF RECORD",
+   "item": 79,
+   "status": "Verify",
+   "note": "Wall designed by the engineer of record: delegated design may not be needed"
+  },
+  {
+   "rx": "FORM ?LINER|ASHLAR|ARCHITECTURAL (CONCRETE )?FINISH|FRACTURED FIN",
+   "item": 77,
+   "status": "Verify",
+   "note": "Form liner shown: carry ALT-1 in the base bid?"
+  },
+  {
+   "rx": "EPOXY[- ]COATED|EPOXY COAT|GALVANIZED (REINFORC|REBAR|BARS)",
+   "item": 78,
+   "status": "Verify",
+   "note": "Coated reinforcing shown: carry ALT-2 in the base bid?"
+  },
+  {
+   "rx": "(CHAIN[- ]?LINK|SAFETY|ORNAMENTAL|PICKET) FENCE|FENCE (ON|AT|ALONG) (THE )?TOP",
+   "item": 102,
+   "status": "Verify",
+   "note": "Fence on the wall shown: carry ALT-3 in the base bid?"
+  },
+  {
+   "rx": "GUARD ?RAIL|HAND ?RAIL|VEHICLE BARRIER|BARRIER RAIL|PEDESTRIAN RAIL|TRAFFIC BARRIER",
+   "item": 103,
+   "status": null,
+   "note": "Railing or barrier shown"
+  },
+  {
+   "rx": "TIE-?BACK|GROUND ANCHOR|SOIL NAIL|HELICAL ANCHOR|DEADMAN",
+   "item": 94,
+   "status": "Verify",
+   "note": "Anchors or tiebacks shown: the bid assumes a cantilever design"
+  },
+  {
+   "rx": "GALVANIZ|COAT(ED|ING) (EXPOSED )?(STEEL|PILES?)|CORROSION PROTECTION|SACRIFICIAL STEEL",
+   "item": 95,
+   "status": "Verify",
+   "note": "Corrosion protection of steel called for"
+  },
+  {
+   "rx": "TEMPORARY EXCAVATION SUPPORT|SUPPORT OF EXCAVATION|SHORING|SHEET ?PIL|TRENCH BOX",
+   "item": 51,
+   "status": "Verify",
+   "note": "Excavation support noted: enter the shored length on the Wall Schedule (column O)"
+  },
+  {
+   "rx": "UNDERDRAIN|PERFORATED (PVC|HDPE|PIPE)|WEEP ?HOLE|OUTLETS? AT",
+   "item": 67,
+   "status": null,
+   "note": "Wall drainage detailed"
+  },
+  {
+   "rx": "DRAINAGE (STONE|AGGREGATE|COMPOSITE|BLANKET)|FILTER FABRIC|GEOTEXTILE",
+   "item": 66,
+   "status": null,
+   "note": "Drainage stone or fabric detailed"
+  },
+  {
+   "rx": "DAMPPROOF|WATERPROOF",
+   "item": 76,
+   "status": null,
+   "note": "Dampproofing or waterproofing called for"
+  },
+  {
+   "rx": "SELECT (GRANULAR )?BACKFILL|STRUCTURAL BACKFILL|FREE[- ]DRAINING (BACKFILL|MATERIAL)|IMPORTED BACKFILL",
+   "item": 56,
+   "status": null,
+   "note": "Backfill material specified"
+  },
+  {
+   "rx": "COMPACT(ED|ION)? TO \\d{2}|\\d{2} ?% (OF )?(MODIFIED|STANDARD)? ?PROCTOR|MAXIMUM DRY DENSITY",
+   "item": 57,
+   "status": null,
+   "note": "Compaction requirement"
+  },
+  {
+   "rx": "CONTAMINAT|REGULATED (SOIL|FILL|MATERIAL)|HISTORIC FILL|PETROLEUM|HAZARDOUS",
+   "item": 61,
+   "status": "Verify",
+   "note": "Contaminated or regulated soil mentioned: the bid excludes it"
+  },
+  {
+   "rx": "NIGHT WORK|WORK HOURS|TRACK OUTAGE|TRACK WINDOW|WEEKEND WORK",
+   "item": 46,
+   "status": "Verify",
+   "note": "Restricted work hours mentioned: the bid excludes shift premiums"
+  },
+  {
+   "rx": "LIQUIDATED DAMAGES",
+   "item": 10,
+   "status": null,
+   "note": "Liquidated damages stated"
+  },
+  {
+   "rx": "SPECIAL INSPECTION|THIRD[- ]PARTY INSPECT|TESTING AGENCY|OWNER'?S (TESTING|INSPECTION)",
+   "item": 101,
+   "status": null,
+   "note": "Owner testing or special inspection noted"
+  },
+  {
+   "rx": "VIBRATION MONITOR|PRE-?CONSTRUCTION (CONDITION )?SURVEY|SETTLEMENT MONITOR|MONITORING POINTS",
+   "item": 31,
+   "status": null,
+   "note": "Condition survey or monitoring required"
+  },
+  {
+   "rx": "TRAFFIC CONTROL|MAINTENANCE (AND|&) PROTECTION OF TRAFFIC|\\bMPT\\b|LANE CLOSURE|FLAGGER",
+   "item": 20,
+   "status": null,
+   "note": "Traffic control required"
+  },
+  {
+   "rx": "EROSION|SEDIMENT|SILT FENCE|INLET PROTECTION|CONSTRUCTION ENTRANCE",
+   "item": 24,
+   "status": null,
+   "note": "Erosion and sediment control required"
+  },
+  {
+   "rx": "TREE (REMOVAL|PROTECTION)|REMOVE (EXISTING )?TREES?",
+   "item": 48,
+   "status": null,
+   "note": "Tree work shown"
+  },
+  {
+   "rx": "SAWCUT|PAVEMENT (REMOVAL|RESTORATION|REPAIR)|SIDEWALK (REMOVAL|REPLACEMENT)",
+   "item": 49,
+   "status": null,
+   "note": "Pavement or walk tie-in work shown"
+  },
+  {
+   "rx": "TOPSOIL|HYDROSEED|SEED AND MULCH|\\bSOD\\b",
+   "item": 63,
+   "status": null,
+   "note": "Topsoil and seeding shown"
+  },
+  {
+   "rx": "PLANTING|LANDSCAPE PLAN|SHRUBS",
+   "item": 65,
+   "status": null,
+   "note": "Landscaping shown"
+  },
+  {
+   "rx": "CAP (UNIT|BLOCK)S?|COPING",
+   "item": 82,
+   "status": null,
+   "note": "Wall caps or coping detailed"
+  },
+  {
+   "rx": "CAP BEAM|WALER",
+   "item": 90,
+   "status": null,
+   "note": "Cap beam detailed"
+  },
+  {
+   "rx": "LEVELING PAD",
+   "item": 81,
+   "status": null,
+   "note": "Leveling pad detailed"
+  },
+  {
+   "rx": "GEOGRID|REINFORCED (SOIL )?ZONE",
+   "item": 83,
+   "status": null,
+   "note": "Geogrid or reinforced zone detailed"
+  },
+  {
+   "rx": "WINTER|COLD WEATHER CONCRET",
+   "item": 33,
+   "status": null,
+   "note": "Cold-weather requirements"
+  }
+ ],
+ "geotech": [
+  {
+   "topic": "Groundwater",
+   "rx": "GROUND ?WATER|WATER LEVEL|SEEPAGE|PERCHED WATER",
+   "items": [
+    60,
+    21
+   ],
+   "status": "Verify"
+  },
+  {
+   "topic": "Rock",
+   "rx": "AUGER REFUSAL|BEDROCK|ROCK WAS ENCOUNTERED|WEATHERED ROCK|BOULDERS|COBBLES",
+   "items": [
+    58
+   ],
+   "status": "Verify"
+  },
+  {
+   "topic": "Bearing",
+   "rx": "BEARING (PRESSURE|CAPACITY)",
+   "items": [
+    1
+   ],
+   "status": null
+  },
+  {
+   "topic": "Design soil values",
+   "rx": "FRICTION ANGLE|UNIT WEIGHT|EQUIVALENT FLUID|EARTH PRESSURE|COHESION|UNDRAINED SHEAR|SHEAR STRENGTH|COEFFICIENT OF (BASE |SLIDING )?FRICTION|FRICTION COEFFICIENT",
+   "items": [
+    1
+   ],
+   "status": null
+  },
+  {
+   "topic": "Unsuitable soils",
+   "rx": "ORGANIC|UNSUITABLE|UNCONTROLLED FILL|EXISTING FILL|SOFT (CLAY|SOIL)|PEAT|UNDERCUT",
+   "items": [
+    59
+   ],
+   "status": "Verify"
+  },
+  {
+   "topic": "Frost",
+   "rx": "FROST",
+   "items": [
+    1
+   ],
+   "status": null
+  },
+  {
+   "topic": "Seismic",
+   "rx": "SEISMIC|SITE CLASS",
+   "items": [
+    1
+   ],
+   "status": null
+  },
+  {
+   "topic": "Corrosion",
+   "rx": "\\bPH\\b|RESISTIVITY|SULFATE|CHLORIDE|CORROSIV",
+   "items": [
+    95
+   ],
+   "status": "Verify"
+  },
+  {
+   "topic": "Backfill reuse",
+   "rx": "RE-?USED?|SUITABLE (FOR USE )?AS (STRUCTURAL )?(BACK)?FILL|NOT SUITABLE",
+   "items": [
+    56,
+    85
+   ],
+   "status": null
+  },
+  {
+   "topic": "Temporary excavations",
+   "rx": "OSHA|TEMPORARY (EXCAVATION|SLOPE|CUT)S?|TYPE [ABC] SOIL",
+   "items": [
+    51
+   ],
+   "status": null
+  },
+  {
+   "topic": "Global stability",
+   "rx": "GLOBAL STABILITY|FACTOR OF SAFETY|SLOPE STABILITY",
+   "items": [
+    1
+   ],
+   "status": null
+  },
+  {
+   "topic": "Contamination",
+   "rx": "CONTAMINAT|PETROLEUM|ODOR|STAINING|PID READING|HISTORIC FILL|URBAN FILL|REGULATED (SOIL|FILL)",
+   "items": [
+    61
+   ],
+   "status": "Verify"
+  },
+  {
+   "topic": "Inspection",
+   "rx": "GEOTECHNICAL ENGINEER SHOULD (OBSERVE|INSPECT)|OBSERVE (ALL )?(FOOTING )?SUBGRADE|SUBGRADE (OBSERVATION|INSPECTION)",
+   "items": [
+    101
+   ],
+   "status": null
+  },
+  {
+   "topic": "Caving or obstructions",
+   "rx": "\\bCASING\\b|\\bCAVING\\b|COBBLES|BOULDERS|OBSTRUCTIONS",
+   "items": [
+    87
+   ],
+   "status": null
+  }
+ ]
+}

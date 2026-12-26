@@ -1,0 +1,68 @@
+// Starting values for six more types of construction (change list section 299): hotel, police or fire station (safety), vehicle garage
+// and public works building (garage), parking garage (parking), laboratory (lab), gym, pool or community center (recreation).
+// BidLine's own first guesses beside the values the nearest older type already had; every one can be typed over in its window.
+@ 01-general
+t hotel | weeks=65, pm_share=100
+t lab | weeks=70, pm_share=100
+t safety,recreation | weeks=56, pm_share=75
+t garage,parking | weeks=48, pm_share=60
+@ 05-metals
+t hotel,safety,lab,recreation | steel_psf=12
+@ 07-insulation
+t hotel,safety,lab,recreation | ext_wrb=2, ext_ci=2, ext_ht=13, ext_open=25
+t garage | ext_wrb=2, ext_ci=2, ext_ht=18, ext_open=15
+@ 07-cladding
+t hotel,safety,lab,recreation | clad_sys=3, ext_ht=14, ext_open=25
+t garage | clad_sys=1, ext_ht=20, ext_open=15
+@ 08-openings
+t lab,recreation | door_rate=40
+t safety | door_rate=40, door_wd_pct=30
+t garage,parking | door_wd_pct=0
+@ 09-drywall
+t hotel | part_ht=9, to_deck=60
+t safety,lab | part_ht=12, to_deck=40
+t recreation | part_ht=12, to_deck=30
+t garage | part_ht=12
+@ 09-ceilings
+t lab | stock=2
+@ 09-flooring
+t hotel | mix_cpt=45, mix_lvt=35, mix_tile=20
+t safety | mix_lvt=60, mix_cpt=25, mix_tile=15
+t lab | mix_lvt=90, mix_tile=10
+t recreation | mix_lvt=50, mix_tile=35, mix_cpt=15
+@ 09-painting
+t hotel | part_ht=9
+t safety,lab,recreation | part_ht=12
+t garage,parking | room_clg=0
+@ 21-fire
+t hotel,safety,lab,recreation | coverage=170, drop_pct=60
+t garage,parking | coverage=130
+@ 22-plumbing
+t hotel | valve_per=4
+t lab | valve_per=3, dw_per=30
+@ 23-hvac
+t hotel | sf_per_ton=450, rtu_pct=0, duct_psf=0.6
+t safety | sf_per_ton=350, duct_psf=1.1
+t garage | sf_per_ton=900, duct_psf=0.5, diff_sf=600
+t lab | sf_per_ton=200, duct_psf=1.8
+t recreation | sf_per_ton=300, duct_psf=1
+@ 25-automation
+t lab | ahu_pts=20, vav_pts=8
+@ 26-electrical
+t hotel | recept_sf=80, troffer_pct=30, panel_sf=4000
+t safety | recept_sf=110, troffer_sf=80, panel_sf=4000
+t garage | recept_sf=500, switch_sf=2000, troffer_pct=25, panel_sf=8000
+t parking | recept_sf=5000, switch_sf=20000, troffer_pct=0, panel_sf=30000
+t lab | recept_sf=60, troffer_sf=64, panel_sf=2500
+t recreation | recept_sf=250, troffer_sf=80, panel_sf=7000
+@ 27-communications
+t hotel | drop_sf=250, wap_sf=1200
+t safety | drop_sf=100, wap_sf=2000
+t garage | drop_sf=1000, wap_sf=5000
+t parking | drop_sf=20000, wap_sf=20000
+t lab | drop_sf=90, wap_sf=2000
+t recreation | drop_sf=500, wap_sf=2000
+@ 28-security
+t hotel,safety,lab,recreation | fa_sf=300
+t garage | fa_sf=1000
+t parking | fa_sf=3000

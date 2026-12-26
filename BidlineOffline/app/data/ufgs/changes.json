@@ -1,0 +1,458 @@
+{
+"from": "August 2026",
+"to": "November 2026",
+"added": [
+{
+"number": "01 20 10",
+"date": "11/26",
+"change": 0,
+"change_date": "",
+"title": "METHOD OF ESTIMATING PERCENTAGE OF MATERIAL WITHIN SPECIFICATION LIMITS (PWL)",
+"division": "01"
+},
+{
+"number": "01 45 00.25 10",
+"date": "08/26",
+"change": 0,
+"change_date": "",
+"title": "CONSTRUCTION MANAGEMENT PLATFORM (CMP)",
+"division": "01"
+},
+{
+"number": "07 41 16",
+"date": "11/26",
+"change": 0,
+"change_date": "",
+"title": "INSULATED METAL ROOF PANELS",
+"division": "07"
+},
+{
+"number": "11 53 13",
+"date": "08/26",
+"change": 0,
+"change_date": "",
+"title": "LABORATORY FUME HOODS AND BIOLOGICAL SAFETY CABINETS",
+"division": "11"
+},
+{
+"number": "23 09 53",
+"date": "11/26",
+"change": 0,
+"change_date": "",
+"title": "NON-NETWORKED HVAC CONTROL SYSTEMS",
+"division": "23"
+},
+{
+"number": "23 82 00",
+"date": "11/26",
+"change": 0,
+"change_date": "",
+"title": "TERMINAL HEATING UNIT SYSTEMS",
+"division": "23"
+},
+{
+"number": "41 22 13.16",
+"date": "11/26",
+"change": 0,
+"change_date": "",
+"title": "GANTRY CRANES",
+"division": "41"
+}
+],
+"removed": [
+{
+"number": "07 41 63",
+"date": "08/25",
+"change": 0,
+"change_date": "",
+"title": "FABRICATED ROOF PANEL ASSEMBLIES",
+"division": "07"
+},
+{
+"number": "11 53 00",
+"date": "08/26",
+"change": 0,
+"change_date": "",
+"title": "LABORATORY FUME HOODS AND BIOLOGICAL SAFETY CABINETS",
+"division": "11"
+},
+{
+"number": "23 09 23.01",
+"date": "08/24",
+"change": 0,
+"change_date": "",
+"title": "LONWORKS DIRECT DIGITAL CONTROL FOR HVAC AND OTHER BUILDING CONTROL SYSTEMS",
+"division": "23"
+},
+{
+"number": "23 09 53.00 20",
+"date": "02/10",
+"change": 3,
+"change_date": "08/24",
+"title": "SPACE TEMPERATURE CONTROL SYSTEMS",
+"division": "23"
+},
+{
+"number": "23 52 00",
+"date": "04/08",
+"change": 5,
+"change_date": "11/19",
+"title": "HEATING BOILERS",
+"division": "23"
+},
+{
+"number": "23 80 20.00 10",
+"date": "05/20",
+"change": 0,
+"change_date": "",
+"title": "GAS-FIRED HEATING EQUIPMENT",
+"division": "23"
+},
+{
+"number": "23 82 00.00 20",
+"date": "02/16",
+"change": 1,
+"change_date": "08/18",
+"title": "TERMINAL HEATING UNITS",
+"division": "23"
+},
+{
+"number": "23 83 00.00 20",
+"date": "04/06",
+"change": 0,
+"change_date": "",
+"title": "ELECTRIC SPACE HEATING EQUIPMENT",
+"division": "23"
+},
+{
+"number": "33 63 14",
+"date": "04/06",
+"change": 0,
+"change_date": "",
+"title": "EXTERIOR BURIED PUMPED CONDENSATE RETURN",
+"division": "33"
+}
+],
+"redated": [
+{
+"number": "01 14 00",
+"title": "WORK RESTRICTIONS",
+"was": "11/22, CHG 5: 05/25",
+"now": "11/26"
+},
+{
+"number": "01 30 00",
+"title": "ADMINISTRATIVE REQUIREMENTS",
+"was": "11/20, CHG 5: 02/25",
+"now": "11/26"
+},
+{
+"number": "01 35 29.13",
+"title": "HEALTH, SAFETY, AND EMERGENCY RESPONSE PROCEDURES FOR CONTAMINATED SITES",
+"was": "11/15, CHG 1: 08/22",
+"now": "11/26"
+},
+{
+"number": "01 58 00",
+"title": "PROJECT IDENTIFICATION",
+"was": "08/19, CHG 5: 08/22",
+"now": "11/26"
+},
+{
+"number": "03 01 00",
+"title": "REHABILITATION OF CONCRETE",
+"was": "02/18",
+"now": "11/26"
+},
+{
+"number": "03 11 19.00",
+"title": "INSULATING CONCRETE FORMING",
+"was": "08/22",
+"now": "11/26"
+},
+{
+"number": "03 23 00",
+"title": "STRESSED TENDON REINFORCING",
+"was": "05/16, CHG 1: 08/18",
+"now": "11/26"
+},
+{
+"number": "03 30 00",
+"title": "CAST-IN-PLACE CONCRETE",
+"was": "02/19, CHG 10: 08/25",
+"now": "11/26"
+},
+{
+"number": "03 31 29",
+"title": "MARINE CONCRETE WITH SERVICE LIFE MODELING",
+"was": "05/24",
+"now": "11/26"
+},
+{
+"number": "03 31 30",
+"title": "MARINE CONCRETE",
+"was": "05/24",
+"now": "11/26"
+},
+{
+"number": "03 33 00",
+"title": "CAST-IN-PLACE ARCHITECTURAL CONCRETE",
+"was": "08/26",
+"now": "11/26"
+},
+{
+"number": "03 37 00",
+"title": "PREPLACED-AGGREGATE CONCRETE",
+"was": "08/26",
+"now": "11/26"
+},
+{
+"number": "03 37 13",
+"title": "SHOTCRETE",
+"was": "08/26",
+"now": "11/26"
+},
+{
+"number": "03 37 23",
+"title": "ROLLER-COMPACTED CONCRETE FOR MASS CONCRETE CONSTRUCTION",
+"was": "11/09",
+"now": "11/26"
+},
+{
+"number": "03 37 29",
+"title": "CONCRETE FOR CONCRETE CUTOFF WALLS",
+"was": "11/09, CHG 1: 11/23",
+"now": "11/26"
+},
+{
+"number": "03 41 16.08",
+"title": "PRECAST CONCRETE ROOF SLABS (MAX. SPAN 8 FEET O.C.)",
+"was": "08/26",
+"now": "11/26"
+},
+{
+"number": "03 41 33",
+"title": "PRECAST STRUCTURAL PRETENSIONED CONCRETE",
+"was": "08/26",
+"now": "11/26"
+},
+{
+"number": "03 42 13.00 10",
+"title": "PLANT-PRECAST CONCRETE PRODUCTS FOR BELOW GRADE CONSTRUCTION",
+"was": "08/26",
+"now": "11/26"
+},
+{
+"number": "03 44 00",
+"title": "REINFORCED AUTOCLAVE AERATED CONCRETE PANELS",
+"was": "02/13",
+"now": "11/26"
+},
+{
+"number": "03 45 00",
+"title": "PRECAST ARCHITECTURAL CONCRETE",
+"was": "05/16, CHG 3: 08/25",
+"now": "11/26"
+},
+{
+"number": "03 45 33",
+"title": "PRECAST[ PRESTRESSED] STRUCTURAL CONCRETE",
+"was": "05/16, CHG 1: 11/21",
+"now": "11/26"
+},
+{
+"number": "03 47 13",
+"title": "TILT-UP CONCRETE",
+"was": "08/16",
+"now": "11/26"
+},
+{
+"number": "03 51 13",
+"title": "CEMENTITIOUS WOOD FIBER DECKS",
+"was": "05/16",
+"now": "11/26"
+},
+{
+"number": "03 53 14",
+"title": "LIGHT REFLECTIVE NONFERROUS METALLIC AGGREGATE FLOOR SYSTEM",
+"was": "08/21",
+"now": "11/26"
+},
+{
+"number": "06 17 19",
+"title": "CROSS-LAMINATED TIMBER",
+"was": "11/16, CHG 2: 05/21",
+"now": "11/26"
+},
+{
+"number": "12 00 01.00 20",
+"title": "FURNITURE, FIXTURES AND EQUIPMENT (FF&E) PACKAGE",
+"was": "02/23",
+"now": "11/26"
+},
+{
+"number": "23 09 13",
+"title": "INSTRUMENTATION AND CONTROL DEVICES FOR HVAC",
+"was": "11/15, CHG 2: 05/21",
+"now": "11/26"
+},
+{
+"number": "32 01 11.51",
+"title": "[RUBBER] [AND] [PAINT] REMOVAL FROM AIRFIELD PAVEMENTS",
+"was": "11/23",
+"now": "11/23, CHG 1: 11/26"
+},
+{
+"number": "32 01 13.63",
+"title": "GILSONITE MODIFIED ASPHALT [EMULSION][-HEAVY] [and] [RAPID CURE] SEAL COATS",
+"was": "02/16, CHG 1: 08/16",
+"now": "11/26"
+},
+{
+"number": "32 11 26.19",
+"title": "BITUMINOUS-STABILIZED BASE AND SUBBASE COURSES",
+"was": "05/20",
+"now": "11/26"
+},
+{
+"number": "32 14 13.13",
+"title": "INTERLOCKING PRECAST CONCRETE UNIT PAVING",
+"was": "11/19",
+"now": "11/26"
+},
+{
+"number": "32 17 23.19",
+"title": "AIRFIELD PAVEMENT MARKINGS",
+"was": "11/24",
+"now": "11/24, CHG 1: 11/26"
+},
+{
+"number": "40 60 00",
+"title": "PROCESS CONTROL",
+"was": "05/20",
+"now": "11/26"
+},
+{
+"number": "41 22 13.19",
+"title": "JIB CRANES",
+"was": "05/25, CHG 1: 05/26",
+"now": "05/25, CHG 2: 11/26"
+},
+{
+"number": "41 22 13.55",
+"title": "BRIDGE CRANES, AIRCRAFT MAINTENANCE HANGAR",
+"was": "11/25, CHG 1: 05/26",
+"now": "11/25, CHG 2: 11/26"
+},
+{
+"number": "41 22 23.19",
+"title": "MONORAIL HOISTS",
+"was": "05/25, CHG 1: 05/26",
+"now": "05/25, CHG 2: 11/26"
+},
+{
+"number": "46 30 13",
+"title": "ADVANCED OXIDATION PROCESSES (AOP)",
+"was": "08/25",
+"now": "11/26"
+},
+{
+"number": "46 71 16",
+"title": "RESIDUALS THICKENING EQUIPMENT",
+"was": "08/25",
+"now": "11/26"
+}
+],
+"retitled": [
+{
+"number": "02 42 91",
+"was": "REMOVAL AND SALVAGE OF HISTORIC Page 1 CONSTRUCTION MATERIALS",
+"now": "REMOVAL AND SALVAGE OF HISTORIC CONSTRUCTION MATERIALS"
+},
+{
+"number": "03 41 16.08",
+"was": "PRECAST CONCRETE ROOF SLABS (MAX. SPAN Page 2 8 FEET O.C.)",
+"now": "PRECAST CONCRETE ROOF SLABS (MAX. SPAN 8 FEET O.C.)"
+},
+{
+"number": "06 41 16.00 10",
+"was": "PLASTIC-LAMINATE-CLAD ARCHITECTURAL Page 3 CABINETS",
+"now": "PLASTIC-LAMINATE-CLAD ARCHITECTURAL CABINETS"
+},
+{
+"number": "07 92 00",
+"was": "JOINT SEALANTS Page 4",
+"now": "JOINT SEALANTS"
+},
+{
+"number": "09 01 90.50",
+"was": "PREPARATION OF HISTORIC WOOD AND METAL SURFACES FOR PAINTING Page 5",
+"now": "PREPARATION OF HISTORIC WOOD AND METAL SURFACES FOR PAINTING"
+},
+{
+"number": "10 21 13",
+"was": "TOILET COMPARTMENTS Page 6",
+"now": "TOILET COMPARTMENTS"
+},
+{
+"number": "13 21 48",
+"was": "PREFABRICATED AUDIOMETRIC ROOMS Page 7",
+"now": "PREFABRICATED AUDIOMETRIC ROOMS"
+},
+{
+"number": "22 15 19.19",
+"was": "NONLUBRICATED ROTARY SCREW AIR Page 8 COMPRESSORS (100 HP AND LARGER)",
+"now": "NONLUBRICATED ROTARY SCREW AIR COMPRESSORS (100 HP AND LARGER)"
+},
+{
+"number": "23 52 00.03",
+"was": "STEAM BOILERS AND EQUIPMENT (400,000 - 6,000,000 BTU/HR INPUT) Page 9",
+"now": "STEAM BOILERS AND EQUIPMENT (400,000 - 6,000,000 BTU/HR INPUT)"
+},
+{
+"number": "26 12 19",
+"was": "PAD-MOUNTED, LIQUID-FILLED, Page 10 MEDIUM-VOLTAGE TRANSFORMERS",
+"now": "PAD-MOUNTED, LIQUID-FILLED, MEDIUM-VOLTAGE TRANSFORMERS"
+},
+{
+"number": "31 41 16",
+"was": "METAL SHEET PILING Page 12",
+"now": "METAL SHEET PILING"
+},
+{
+"number": "32 01 13.63",
+"was": "GILSONITE MODIFIED ASPHALT EMULSION SEAL COATS",
+"now": "GILSONITE MODIFIED ASPHALT [EMULSION][-HEAVY] [and] [RAPID CURE] SEAL COATS"
+},
+{
+"number": "32 11 33.13",
+"was": "PORTLAND CEMENT-STABILIZED BASE COURSES Page 13",
+"now": "PORTLAND CEMENT-STABILIZED BASE COURSES"
+},
+{
+"number": "33 01 50.65",
+"was": "INSPECTION OF FIELD FABRICATED FUEL STORAGE TANKS Page 14",
+"now": "INSPECTION OF FIELD FABRICATED FUEL STORAGE TANKS"
+},
+{
+"number": "33 60 02",
+"was": "ABOVEGROUND HEAT DISTRIBUTION SYSTEM Page 15",
+"now": "ABOVEGROUND HEAT DISTRIBUTION SYSTEM"
+},
+{
+"number": "35 20 23.23",
+"was": "NATIONAL DREDGING QUALITY MANAGEMENT Page 16 PROGRAM - HOPPER DREDGE",
+"now": "NATIONAL DREDGING QUALITY MANAGEMENT PROGRAM - HOPPER DREDGE"
+},
+{
+"number": "44 41 00",
+"was": "WATER POLLUTION CONTAINMENT AND CLEANUP EQUIPMENT Page 17",
+"now": "WATER POLLUTION CONTAINMENT AND CLEANUP EQUIPMENT"
+},
+{
+"number": "46 71 16",
+"was": "GRAVITY BELT THICKENERS",
+"now": "RESIDUALS THICKENING EQUIPMENT"
+}
+]
+}

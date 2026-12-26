@@ -1,0 +1,33 @@
+# Builds BidlineOffline.exe on a Windows machine in the cloud (GitHub Actions) and offers it as a download.
+# Run it: push this repo to GitHub, then open the Actions tab -> "Build Windows exe" -> Run workflow. When it finishes,
+# download "BidlineOffline-exe" from the run's Artifacts. (This repo's root is the BidlineOffline folder.)
+name: Build Windows exe
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install libraries and PyInstaller
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt pywebview pyinstaller pywin32
+
+      - name: Build the single-file exe
+        run: pyinstaller --noconfirm --clean packaging/bidline.spec
+
+      - name: Upload BidlineOffline.exe
+        uses: actions/upload-artifact@v4
+        with:
+          name: BidlineOffline-exe
+          path: dist/BidlineOffline.exe
+          if-no-files-found: error

@@ -1,0 +1,16 @@
+{
+ "demo": {
+  "active": null,
+  "companies": []
+ },
+ "workbook": {
+  "read_at": "2026-12-26 12:15:36",
+  "seen": [
+   1797428843760508100,
+   13260
+  ],
+  "read_note": "Read your company"
+ },
+ "company_history": [],
+ "v": 1
+}

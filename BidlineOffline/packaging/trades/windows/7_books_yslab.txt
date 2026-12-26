@@ -1,0 +1,61 @@
+// Items from the floor slab and earthquake bracing round of Dec 25 2026: a free federal floor slab manual and its guide to bracing
+// building parts (BidLine's library notes GF and LQ). The notes give kinds of work, not hours or prices: hours are BidLine's own
+// task build-ups and materials are 2026 starter assumptions to replace with quotes (change list section 277). Every quantity is typed.
+@ 03-concrete
+// GF01, GF06, GF11, GF13, GF18, GF23, GF28
+* CONC-SOG8      | 03 30 00 | SF  | CEM .35 LAB .4 CAR .15 OPE .1 | 0.05 | 0.35 | 5.6 | 1/3 | Slab on grade; 8 in industrial floor on 4 in stone, joints and steel priced apart | industrial floor slab;warehouse slab
+* CONC-STRIPTHK  | 03 30 00 | LF  | LAB .6 CEM .4 | 0.18  | 0.6  | 9    | 0/1 | Slab on grade; thickened strip under a partition, digging included | thickened slab
+* CONC-LASERSCR  | 03 35 00 | SF  | OPE .5 CEM .5 | 0.002 | 0.28 | 0    | 0/1 | Concrete finishing; laser screed adder on a large pour | laser screed
+* CONC-FNUM      | 03 35 00 | SF  | CEM 1         | 0.006 | 0.06 | 0    | 0/1 | Concrete finishing; adder for a flat floor, FF 35 and FL 25 | flat floor adder
+* CONC-BONDTOP   | 03 53 00 | SF  | CEM .7 LAB .3 | 0.045 | 0.25 | 1.7  | 1/3 | Concrete topping; bonded, 1-1/2 in, on a blasted slab | bonded topping
+* CONC-STLFIBER  | 03 24 00 | LB  | LAB 1         | 0.001 | 0    | 0.95 | 1/3 | Fiber reinforcing; steel fiber mixed in, per pound | steel fibers
+* CONC-MACROFIB  | 03 24 00 | LB  | LAB 1         | 0.004 | 0    | 6.5  | 1/3 | Fiber reinforcing; coarse plastic fiber mixed in, per pound | macro fiber;synthetic fiber
++ Slabs | CONC-SOG8, CONC-STRIPTHK, CONC-LASERSCR, CONC-FNUM, CONC-BONDTOP, CONC-STLFIBER, CONC-MACROFIB
+// GF17, GF19, GF20, GF21, GF23, GF26, GF27; LQ04
+* CONC-PLATEDOW  | 03 15 00 | EA  | CAR 1         | 0.12  | 0    | 13   | 1/3 | Dowels; plate dowel with sleeve at a pour stop | plate dowel;diamond dowel
+* CONC-ARMORJT   | 03 15 00 | LF  | CAR .7 CEM .3 | 0.2   | 0.5  | 31   | 3/6 | Slab joints; steel-edged joint with dowels, set as the edge form | armored joint
+* CONC-COLBOX    | 03 15 00 | EA  | CAR .5 CEM .5 | 1.6   | 1    | 48   | 0/1 | Slab joints; isolation box or round form at a column, poured back | column isolation
+* CONC-WETCURE   | 03 39 00 | SF  | LAB 1         | 0.007 | 0.01 | 0.2  | 0/1 | Curing; wet cover sheets for seven days | wet cure
+* CONC-WINDSCR   | 03 39 00 | LF  | LAB 1         | 0.09  | 0.2  | 1.8  | 0/0 | Curing; wind screen along a pour, set and taken away | wind break
+* CONC-EVAPFILM  | 03 39 00 | SF  | CEM 1         | 0.0008 | 0   | 0.03 | 0/1 | Curing; evaporation film sprayed during finishing | evaporation retarder
+* CONC-FNSURVEY  | 01 45 00 | DAY | -             | 0     | 0    | 1450 | 0/1 | Floor flatness survey; within a day of the pour, with report, per day | floor flatness test
+* CONC-SCAN      | 03 01 00 | DAY | -             | 0     | 0    | 1700 | 0/1 | Slab scan; steel and pipes found before drilling, with marks, per day | ground radar scan;gpr
+# Slab joints, curing and floor tests | CONC-PLATEDOW, CONC-ARMORJT, CONC-COLBOX, CONC-WETCURE, CONC-WINDSCR, CONC-EVAPFILM, CONC-FNSURVEY, CONC-SCAN
+
+@ 07-insulation
+* INS-VAPOR15    | 07 26 00 | SF  | LAB 1         | 0.006 | 0    | 0.32 | 0/1 | Vapor retarder; 15 mil under slab, seams taped, pipes sealed | 15 mil vapor barrier
+* FRZ-UNDERINS   | 07 21 13 | SF  | INS .5 LAB .5 | 0.024 | 0    | 5.4  | 1/3 | Freezer floor; board insulation in two layers, 6 in, joints offset | freezer floor insulation
++ Continuous and below-grade insulation | INS-VAPOR15, FRZ-UNDERINS
+
+@ 07-sealants
+* SEAL-SFILLRET  | 03 01 30 | LF  | CEM 1         | 0.022 | 0.15 | 0.7  | 0/1 | Slab joint filler; return trip after 6 to 12 months to close gaps | joint filler touch-up
++ Floors and paving | SEAL-SFILLRET
+
+@ 23-hvac
+* FRZ-HEATPIPE   | 13 21 26 | SF  | PLU 1         | 0.03  | 0    | 3.6  | 2/4 | Freezer floor; warm pipes in the sub-slab against frost, pump and mixing priced apart | under-floor freezer heat
++ Air equipment | FRZ-HEATPIPE
+// LQ03, LQ04, LQ05, LQ08
+* HV-SEISDUCT    | 23 05 48 | EA  | SHM 1         | 1.6   | 0    | 70   | 1/3 | Seismic restraint, ductwork; brace with two anchors | duct sway brace
+* HV-SEISPIPE    | 23 05 48 | EA  | PLU 1         | 1.5   | 0    | 72   | 1/3 | Seismic restraint, HVAC and plumbing piping; brace with two anchors | pipe sway brace
+* HV-SEISEQUIP   | 23 05 48 | EA  | PLU .5 SHM .5 | 4     | 0    | 420  | 2/5 | Seismic restraint, equipment; set of snubbers or stops at one unit | seismic snubbers
+* HV-SEISLOOP    | 23 05 48 | EA  | PLU 1         | 4.5   | 0    | 980  | 3/6 | Seismic loop; flexible, 2 to 3 in pipe at a building gap | seismic flexible loop
+* ANCH-SEISEPOXY | 05 05 19 | EA  | PLU 1         | 0.35  | 0    | 9    | 0/1 | Anchor in concrete; type tested for earthquakes, 1/2 to 5/8 in | seismic anchor
+* MEP-SEISDESIGN | 01 35 00 | EA  | -             | 0     | 0    | 4200 | 2/5 | Earthquake bracing design; sealed drawings and calculations for one trade | seismic bracing design
+* MEP-SEISCERT   | 01 35 00 | EA  | -             | 0     | 0    | 650  | 3/8 | Equipment certificate for earthquake use; plate and manual file, per unit | seismic certificate
+# Earthquake bracing | HV-SEISDUCT, HV-SEISPIPE, HV-SEISEQUIP, HV-SEISLOOP, ANCH-SEISEPOXY, MEP-SEISDESIGN, MEP-SEISCERT
+n Whether the building must be braced for earthquakes, and who designs the braces: the drawings' seismic design category says.
+
+@ 22-plumbing
+# Earthquake bracing | HV-SEISPIPE, HV-SEISLOOP, ANCH-SEISEPOXY, MEP-SEISDESIGN, MEP-SEISCERT
+
+@ 26-electrical
+* EL-SEISBRACE   | 26 05 48 | EA  | ELE 1         | 1.5   | 0    | 68   | 1/3 | Seismic restraint, conduit rack or cable tray; brace with two anchors | conduit sway brace
+# Earthquake bracing | EL-SEISBRACE, ANCH-SEISEPOXY, MEP-SEISDESIGN, MEP-SEISCERT
+
+@ 09-drywall
+* DRY-PARTBRACE  | 09 22 16 | EA  | DRY 1         | 0.4   | 0    | 7    | 0/1 | Partition bracing; stud brace to the structure above a tall wall | kicker brace
++ Metal stud partitions | DRY-PARTBRACE
+
+@ 01-general
+* EQ-MATS        | 01 54 00 | DAY | OPE .5 LAB .5 | 3     | 60   | 190  | 0/1 | Timber mats for a crane or trucks on a floor; about 10 mats, laid and lifted, per day | crane mats
++ Site setup and temporary facilities | EQ-MATS

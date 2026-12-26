@@ -1,0 +1,58 @@
+// Items from the book round of Dec 25 2026: Peurifoy and Oberlender, Estimating Construction Costs (BidLine's library notes PY01 to PY44).
+// The book showed which lines were missing. None of its rates, prices or worked examples is used: hours are BidLine's own task
+// build-ups and materials are 2026 starter assumptions to replace with quotes. Every quantity is typed: nothing here is added
+// to a bid until a quantity is entered.
+@ 31-earthwork
+// PY18
+* SITE-CLEAR-AC  | 31 11 00 | ACRE | OPE .6 LAB .4 | 40   | 2600 | 0    | 0/0 | Clearing, wooded land; trees felled and stumps grubbed by machine, medium growth, per acre | clear and grub acre;land clearing
+* SITE-BURN      | 31 11 00 | ACRE | OPE .5 LAB .5 | 12   | 900  | 150  | 0/1 | Disposal of cleared material; piled and burned where allowed, or chipped, per acre cleared | burn brush;chipping
++ Mobilization, stripping and layout | SITE-CLEAR-AC, SITE-BURN
+n For clearing: with or without stumps, and piled, burned or hauled.
+
+@ 31-support
+// PY21
+* TRENCH-SHEET   | 31 41 33 | SF  | CAR .5 LAB .5 | 0.09  | 0.15 | 1.6  | 0/1 | Timber trench sheeting; planks, wales and cross braces, set and pulled, per SF of sheeted face | trench sheeting;timber shoring
++ Trenches and underpinning | TRENCH-SHEET
+
+@ 31-foundations
+// PY22
+* PILE-SPARE     | 31 62 00 | EA  | -             | 0     | 0    | 1400 | 2/5 | Spare piles for breakage in driving; bought, not driven, about 40 ft each | spare piles;pile breakage
++ Driven piles | PILE-SPARE
+n Bought length against driven length, the percent of spare piles assumed, and who carries the cut-off when payment is by driven foot.
+
+@ 03-concrete
+// PY23, PY24, PY33
+* FORM-COLRND    | 03 11 00 | LF  | CAR .7 LAB .3 | 0.35  | 0    | 9    | 0/2 | Formwork; round column in a single-use tube form to 18 in, set, braced and stripped, per LF of column | tube form;round column form
+* FORM-SHORE     | 03 11 00 | SF  | CAR .5 LAB .5 | 0.02  | 0.45 | 0    | 0/1 | Slab shoring; rented posts or frames, set and removed, per SF of floor per use | shoring;reshoring;post shores
+* FORM-STAIR     | 03 11 00 | EA  | CAR .8 LAB .2 | 1.6   | 0    | 14   | 0/0 | Formwork; cast-in-place stair, stringers, risers and soffit, per riser | stair forms
++ Forming, placing and finishing priced apart | FORM-COLRND, FORM-SHORE, FORM-STAIR
+n The number of form uses assumed, and whether overtime for finishers waiting on a late pour is carried.
+
+@ 05-metals
+// PY26, PY32
+* STL-FREIGHT    | 05 12 00 | TON | -             | 0     | 0    | 85   | 0/0 | Steel freight; fabricated steel by the truckload from shop to site, for quotes priced at the shop | steel freight;trucking steel
+* STL-DECK-SHORE | 05 31 00 | SF  | CAR .5 LAB .5 | 0.012 | 0.3  | 0    | 0/1 | Temporary shoring under composite deck; until the slab cures, set and removed | deck shoring
++ Frame | STL-FREIGHT
++ Deck | STL-DECK-SHORE
+n Whether the steel quote is delivered or at the shop, and whether bridging and extended ends are in the joist price.
+
+@ 32-paving
+// PY19, PY20
+* PAVE-JOINT     | 32 13 73 | LF  | CEM .5 LAB .5 | 0.03  | 0.35 | 0.9  | 0/0 | Concrete pavement joint; sawed in two cuts, backer rod and sealant | pavement joint;joint sealing
+* PAVE-TIEBAR    | 32 13 13 | EA  | LAB 1         | 0.03  | 0    | 2.2  | 0/0 | Tie bar at a longitudinal pavement joint; deformed bar set in the fresh slab or on chairs | tie bar
++ Concrete flatwork and curb | PAVE-JOINT, PAVE-TIEBAR
+n Whether sawing, sealing, dowels and tie bars are inside the concrete paving price, and whether the asphalt binder price is a dated quote.
+
+@ 33-utilities
+// PY37 to PY39
+* MH-DROP        | 33 05 61 | EA  | LAB .6 OPE .2 BRK .2 | 8 | 120 | 520  | 0/2 | Manhole; drop connection, outside drop pipe with fittings and concrete encasement | drop manhole;drop connection
+* SAN-CO         | 33 31 11 | EA  | LAB .7 PLU .3 | 3     | 30   | 260  | 0/1 | Sewer cleanout at the end of a line; riser, cast boot and concrete collar | sewer cleanout;cleanout
+* SAN-WYE        | 33 31 11 | EA  | LAB .6 PLU .4 | 2     | 25   | 140  | 0/1 | Service connection on a sewer main; wye or saddle with a short stub and stopper | sewer wye;service saddle;lateral connection
+* WATER-WRAP     | 33 14 16 | LF  | LAB 1         | 0.012 | 0    | 0.55 | 0/1 | Polyethylene encasement; on ductile iron pipe in corrosive soil | poly wrap;polywrap
+* UT-MICROTUN    | 33 05 07 | LF  | -             | 0     | 0    | 1400 | 4/8 | Trenchless installation; microtunneling with jacking pipe, a specialist's price per LF of drive, shafts priced apart | microtunnel;pipe jacking
+* UT-SHAFT       | 33 05 07 | EA  | OPE .3 LAB .5 CAR .2 | 80 | 6500 | 9000 | 1/3 | Jacking or reception shaft for trenchless work; sheeted, with thrust block or seal slab | jacking shaft;reception pit
++ Sanitary sewer | MH-DROP, SAN-CO, SAN-WYE
++ Water | WATER-WRAP
++ Trench, bore and restoration | UT-MICROTUN, UT-SHAFT
+n Manholes counted from the plan (junctions and changes of grade, direction or size), not from spacing alone.
+n On unit price bids, the work that has no pay item of its own and the item that carries it.

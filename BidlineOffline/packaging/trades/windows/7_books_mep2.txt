@@ -1,0 +1,59 @@
+// Electrical and mechanical kinds of work that had no line (Dec 25 2026, section 217). The list of kinds came from reading two
+// labor manuals (BidLine's library notes LU01 to LU18 and ME01 to ME20); no hour or price here is taken from them. Hours are
+// BidLine's own task build-ups and materials are 2026 starter assumptions to replace with quotes. Every quantity is typed:
+// nothing here is added to a bid until a quantity is entered.
+@ 28-security
+* FA-DOORHOLD   | 28 46 00 | EA  | ELE 1         | 2     | 0    | 130   | 1/3  | Magnetic door holder; wall or floor mounted, wired and released by the alarm | door holder;hold open magnet
+* FA-BEAM       | 28 46 00 | EA  | ELE 1         | 5     | 25   | 950   | 2/5  | Beam smoke detector for a high space; sender and reflector pair, aimed and tested | beam detector
+* FA-ASPIR      | 28 46 00 | EA  | ELE 1         | 12    | 0    | 4800  | 4/8  | Air sampling smoke detection; detector unit, set and commissioned, sampling pipe priced apart | aspirating detector;air sampling detector
++ Fire alarm | FA-DOORHOLD, FA-BEAM, FA-ASPIR
+* SEC-LOCKWIRE  | 28 13 00 | EA  | ELE 1         | 5     | 0    | 340   | 1/4  | Electrified lock wiring; power, door loop and request to exit for a lock, strike or magnet supplied with the hardware | electric strike wiring;maglock wiring
+* SEC-ENTRY     | 28 13 00 | EA  | ELE 1         | 6     | 0    | 1650  | 2/6  | Door entry station; telephone or video, with release button | video intercom;telephone entry
++ Access control | SEC-LOCKWIRE, SEC-ENTRY
+
+@ 26-electrical
+* EL-MTS        | 26 36 00 | EA  | ELE 1         | 9     | 0    | 3300  | 6/14 | Transfer switches; manual, 200 A, set and terminated | manual transfer switch
+* EL-XFMR-PAD   | 26 12 00 | EA  | ELE .7 OPC .15 LAB .15 | 40 | 350 | 42000 | 30/60 | Transformers; pad mounted, about 500 kVA, owner's own, set and terminated, pad and cable priced apart | pad mount transformer
+* EL-CTCAB      | 26 27 13 | EA  | ELE 1         | 12    | 0    | 1900  | 4/12 | Electric metering; current transformer cabinet and meter socket, service above 200 A | ct cabinet
+* EL-BUSFTG     | 26 25 00 | EA  | ELE 1         | 4     | 0    | 1700  | 10/20 | Busway; elbow, tee or flanged end | busway fitting;bus duct elbow
+* EL-EPO        | 26 05 00 | EA  | ELE 1         | 4     | 0    | 260   | 1/3  | Emergency power off station; guarded button, wired to the shunt trip and tested | epo button;shunt trip station
+* EL-GRRING     | 26 05 26 | LF  | ELE 1         | 0.035 | 0    | 6.5   | 1/2  | Grounding; buried ground ring, bare copper, trench priced apart | ground ring;counterpoise
+* EL-GRWELL     | 26 05 26 | EA  | ELE .7 LAB .3 | 1.5   | 0    | 110   | 1/2  | Grounding; test well with cover | ground test well;ground inspection well
++ Service and distribution | EL-XFMR-PAD, EL-CTCAB, EL-EPO, EL-GRRING, EL-GRWELL
+* EL-IMC2       | 26 05 33 | LF  | ELE 1         | 0.14  | 0    | 9     | 1/2  | Conduit, intermediate metal; 2 in, exposed, threaded | imc 2
+* EL-FLEXLT     | 26 05 33 | LF  | ELE 1         | 0.09  | 0    | 4.2   | 0/1  | Conduit, liquidtight flexible; about 3/4 in, with fittings | sealtite;liquidtight flex
+* EL-CONDEXP    | 26 05 33 | EA  | ELE 1         | 1.2   | 0    | 190   | 1/3  | Conduit expansion and deflection fitting; at a building joint, 2 in, with bonding jumper | expansion fitting conduit
+* EL-FEED-AL    | 26 05 19 | LF  | ELE 1         | 0.25  | 0    | 15    | 1/3  | Feeder, conduit and wire; 200 A, aluminum conductors | aluminum feeder
++ Feeders and raceway | EL-BUSFTG, EL-IMC2, EL-FLEXLT, EL-CONDEXP, EL-FEED-AL
+* EL-DUCTHTR    | 23 82 39 | EA  | ELE .6 SHM .4 | 7     | 0    | 1500  | 3/8  | Electric duct heater; about 10 kW, set in the duct and wired | duct heater;reheat electric
+* LT-HVLS       | 23 34 00 | EA  | ELE .7 LAB .3 | 14    | 150  | 4600  | 4/10 | Large slow ceiling fan; 12 to 16 ft, hung, guyed and wired | hvls fan;big ceiling fan;destratification fan
+* EL-LOADBANK   | 26 32 13 | DAY | ELE 1         | 12    | 1100 | 0     | 1/3  | Generator load bank test; rented bank, cable and operator, per day | load bank test
++ Equipment, standby power and renewables | EL-MTS, EL-DUCTHTR, LT-HVLS, EL-LOADBANK
+* LT-SPORTS     | 26 56 68 | EA  | ELE .7 OPC .3 | 24    | 450  | 16500 | 10/20 | Sports lighting pole; about 60 to 70 ft with LED fixtures and drivers, base priced apart | field lighting;high mast pole
+* LT-POOL       | 26 55 00 | EA  | ELE 1         | 6     | 0    | 900   | 2/6  | Underwater light; niche, junction box and bonding | pool light
++ Lighting | LT-SPORTS, LT-POOL
+
+@ 23-hvac
+* HV-UH-GAS     | 23 55 00 | EA  | PLU .6 SHM .4 | 11    | 30   | 1700  | 2/6  | Fuel-fired heaters; gas unit heater, about 100 MBH, hung, vented and piped | gas unit heater
+* HV-INFRARED   | 23 55 00 | EA  | PLU .6 SHM .4 | 14    | 60   | 2300  | 3/8  | Fuel-fired heaters; infrared tube heater, about 30 ft, hung and vented | radiant tube heater;infrared heater
+* HV-WSHP       | 23 81 46 | TON | PLU .5 SHM .5 | 4.5   | 10   | 1250  | 6/12 | Heat pump, water source; hung above the ceiling, with hoses and valves, per ton | water source heat pump
+* HV-PTAC       | 23 81 13 | EA  | SHM .6 LAB .4 | 4     | 0    | 1350  | 2/6  | Through the wall packaged unit; with sleeve and grille | ptac;through wall unit
++ Split, heat pump and residential | HV-UH-GAS, HV-INFRARED, HV-WSHP, HV-PTAC
+* HV-AIRCURT    | 23 34 33 | EA  | SHM .7 ELE .3 | 7     | 0    | 1900  | 3/8  | Air curtain; over a door to 6 ft wide, mounted and wired | air curtain;fly fan
+* HV-UNITVENT   | 23 82 23 | EA  | PLU .5 SHM .5 | 18    | 40   | 7800  | 10/18 | Unit ventilator; classroom, with wall sleeve and piping connections | unit ventilator
+* HV-FILTBANK   | 23 40 00 | EA  | SHM 1         | 6     | 0    | 1400  | 3/8  | Filter bank or housing; frame, about 2 x 4 ft face, with first filters | filter bank;hepa housing
++ Air equipment | HV-AIRCURT, HV-UNITVENT, HV-FILTBANK
+* HV-COIL       | 23 82 16 | EA  | PLU .5 SHM .5 | 8     | 0    | 1300  | 4/8  | Duct mounted coil; hot or chilled water, about 24 x 24 in, set in the duct, piping hookup priced apart | duct coil;reheat coil
+* HV-COILHOOK   | 23 21 16 | EA  | PLU 1         | 8     | 0    | 620   | 1/3  | Hydronic hookup at a coil or unit; shutoffs, strainer, balancing valve, unions, gauges and vent, 3/4 to 1 in | coil hookup;coil piping package
+* HV-CTRLVLV    | 23 09 13 | EA  | PLU 1         | 1.5   | 0    | 420   | 2/5  | HVAC valves, automatic control; body set in the pipe, about 1 in, actuator wired with the controls | control valve body
+* HV-STRAINER   | 23 05 23 | EA  | PLU 1         | 3     | 0    | 420   | 1/3  | HVAC valves, strainer; 2 to 4 in, with blowdown valve | y strainer
+* HV-SUCTDIFF   | 23 21 23 | EA  | PLU 1         | 7     | 0    | 1900  | 2/6  | Hydronic specialties, suction diffuser and triple duty valve; 3 to 4 in, pair at one pump | suction diffuser;triple duty valve
+* HV-FLUSH      | 23 25 00 | EA  | PLU 1         | 24    | 0    | 900   | 0/1  | Hydronic system flushing; cleaned, flushed and first treatment, per system of about 10,000 SF served | system flush;water treatment first fill
++ Heating and cooling plant | HV-COIL, HV-COILHOOK, HV-CTRLVLV, HV-STRAINER, HV-SUCTDIFF, HV-FLUSH
+* HV-CONDPUMP   | 23 05 00 | EA  | PLU 1         | 2     | 0    | 150   | 0/1  | Condensate pump; small, with tubing and safety switch | condensate pump
+* HV-DRAINPAN   | 23 33 00 | EA  | SHM 1         | 1.5   | 0    | 95    | 0/1  | Auxiliary drain pan; under a hung unit, with float switch | secondary drain pan
++ Duct and air distribution | HV-CONDPUMP, HV-DRAINPAN
+* HV-WATERBAL   | 23 05 93 | EA  | PLU 1         | 0.8   | 0    | 10    | 0/1  | Water side balancing; per terminal unit or pump, with report | hydronic balancing;water balancing
++ Controls, balancing and startup | HV-WATERBAL
+* HV-FIELDMEAS  | 23 31 13 | HR  | SHM 1         | 1     | 0    | 0     | 0/0  | Field measuring and sketching; duct in an existing building, per hour | field measure duct
++ Alterations, coordination and closeout | HV-FIELDMEAS

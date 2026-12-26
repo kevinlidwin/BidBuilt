@@ -1,0 +1,69 @@
+// Items from the third technical notes round of Dec 25 2026: eleven concrete paver notes and eighteen notes on water, cleaning,
+// upkeep and details of block walls (BidLine's library notes PV01 to PV26 and CW01 to CW25). The notes give methods, not hours
+// or prices: hours are BidLine's own task build-ups and materials are 2026 starter assumptions to replace with quotes. Every
+// quantity is typed: nothing here is added to a bid until a quantity is entered.
+@ 32-paving
+// Edges, base and repairs (PV05 to PV11, PV24, PV25)
+* PAVER-EDGE-CONC | 32 14 13 | LF  | LAB .6 CEM .4 | 0.18  | 0.3  | 6.5  | 0/1 | Paver edge restraint; concrete cast on site, hidden under the edge pavers or troweled on the base | concrete edge restraint;concrete paver edge
+* PAVER-EDGE-PC   | 32 14 13 | LF  | LAB .7 OPE .3 | 0.2   | 0.8  | 14   | 2/4 | Paver edge restraint; full-depth precast concrete or cut stone on a compacted or concrete bed | precast edge;stone edging
+* PAVER-COLLAR    | 32 14 13 | EA  | LAB .6 CEM .4 | 2.5   | 5    | 60   | 0/1 | Concrete collar around a utility cover or inlet in paver work; cast after the base | utility collar;manhole collar pavers
+* PAVER-XWALKBEAM | 32 14 13 | LF  | LAB .5 CAR .3 CEM .2 | 0.45 | 1.5 | 24 | 0/1 | Concrete beam at the end of a paver crosswalk; formed, reinforced and cast | crosswalk beam;header beam
+* PAVER-STRIP     | 31 05 19 | LF  | LAB 1         | 0.006 | 0    | 0.3  | 0/1 | Geotextile strip, 12 in; along edge restraints and over joints of a concrete base | fabric strip
+* PAVER-BASEDRAIN | 32 14 13 | EA  | LAB 1         | 0.4   | 3    | 6    | 0/0 | Drain hole through a concrete or asphalt base under pavers; 2 in, gravel filled, fabric patch | base drain hole;drain hole pavers
+* PAVER-CURBWEEP  | 32 16 00 | EA  | LAB 1         | 0.35  | 2    | 3    | 0/0 | Weep hole through a curb at paver work; 1 in, with fabric patch | curb weep
+* PAVER-RELAY     | 32 01 16 | SF  | LAB .7 BRK .3 | 0.14  | 0.25 | 1.4  | 0/1 | Existing pavers lifted, stacked and relaid over a utility cut; new bedding sand, border cut, breakage allowance | relay pavers;reinstate pavers
+* FILL-FLOWTRENCH | 31 23 23 | CY  | LAB .7 OPE .3 | 0.1   | 4    | 135  | 0/1 | Trench backfill; flowable low-strength fill, diggable mix, struck off below the paver bed | flowable trench fill;clsm
+* PAVER-BIT       | 32 14 13 | SF  | BRK .4 LAB .6 | 0.15  | 0.3  | 8.2  | 2/4 | Concrete pavers; on a bitumen-sand bed with tack coat and adhesive, base priced apart | bitumen set pavers
+// Grid, slab and machine-laid pavers (PV15 to PV18, PV25, PV26)
+* PAVER-GRID      | 32 14 13 | SF  | LAB .7 OPE .2 BRK .1 | 0.06 | 0.25 | 5.2 | 2/4 | Concrete grid pavers; on a sand bed over dense base, base priced apart | grid pavers;turf block;grass pavers
+* PAVER-GRIDFILL  | 32 14 13 | SF  | LAB 1         | 0.012 | 0.05 | 0.55 | 0/1 | Concrete grid pavers; openings filled with topsoil and seed, sod plugs or stone | grid fill
+* PAVER-GRIDSLOPE | 32 14 13 | SF  | LAB .8 OPE .2 | 0.09  | 0.3  | 6    | 2/4 | Concrete grid pavers; erosion control on a bank or ditch, on fabric, staked | grid slope protection
+* PAVER-MACH      | 32 14 13 | SF  | LAB .5 OPE .4 BRK .1 | 0.03 | 0.4 | 6.3 | 2/4 | Concrete unit pavers; laid by machine in layers, hand-laid edges priced apart | machine laid pavers;mechanical installation
+* PAVER-SLAB      | 32 14 13 | SF  | LAB .6 OPE .2 BRK .2 | 0.09 | 0.3 | 9.5 | 3/6 | Concrete paving slabs; on a sand bed, base priced apart | paving slabs;large format pavers
+* PAVER-PLANK     | 32 14 13 | SF  | LAB .6 OPE .2 BRK .2 | 0.1  | 0.3 | 10.5 | 3/6 | Concrete plank pavers; on a pre-compacted sand bed | plank pavers
+* PAVER-VACLIFT   | 32 14 13 | DAY | OPE 1         | 8     | 320  | 0    | 0/1 | Equipment rental, paving; vacuum lifter for slabs, per day with operator | vacuum lifter;slab lifter
+// Upkeep, tests and permeable pavement care (PV11 to PV14, PV20 to PV22)
+* PAVER-CLEAN     | 32 01 00 | SF  | LAB 1         | 0.012 | 0.05 | 0.12 | 0/0 | Paver upkeep; pressure wash and efflorescence cleaner, plants protected | clean pavers;paver cleaning
+* PAVER-SEALER    | 32 01 00 | SF  | LAB 1         | 0.008 | 0    | 0.4  | 0/1 | Paver upkeep; sealer, one coat | paver sealer;seal pavers
+* PAVER-SANDTEST  | 01 45 29 | EA  | -             | 0     | 0    | 650  | 0/2 | Bedding sand tests for vehicle areas; by a laboratory, per set | bedding sand test
+* PAVER-OBSWELL   | 32 14 43 | EA  | LAB 1         | 2     | 0    | 95   | 0/1 | Permeable pavement; observation well, perforated pipe at the low point, capped | observation well
+* PAVER-SEDPROT   | 32 14 43 | SF  | LAB 1         | 0.01  | 0.05 | 0.35 | 0/0 | Permeable pavement; protection from sediment during construction, placed and stripped | sediment protection pavers
+* PAVER-VACUUM    | 32 14 43 | SF  | LAB .5 OPE .5 | 0.004 | 0.12 | 0.15 | 0/0 | Permeable pavement; vacuum cleaning of joints and refilling with joint stone | vacuum pavers;vacuum sweeping
+* PAVER-TOPUP     | 32 14 43 | SF  | LAB 1         | 0.003 | 0.02 | 0.06 | 0/0 | Permeable pavement; return visit to top up joint stone | joint top up
+* PAVER-INFILTEST | 01 45 29 | EA  | -             | 0     | 0    | 450  | 0/1 | Permeable pavement; surface infiltration test at acceptance | infiltration test
+# Grid, slab and machine-laid pavers | PAVER-GRID, PAVER-GRIDFILL, PAVER-GRIDSLOPE, PAVER-MACH, PAVER-SLAB, PAVER-PLANK, PAVER-VACLIFT
+# Paver upkeep, tests and permeable pavement care | PAVER-CLEAN, PAVER-SEALER, PAVER-SANDTEST, PAVER-OBSWELL, PAVER-SEDPROT, PAVER-VACUUM, PAVER-TOPUP, PAVER-INFILTEST
++ Unit pavers | PAVER-EDGE-CONC, PAVER-EDGE-PC, PAVER-COLLAR, PAVER-XWALKBEAM, PAVER-STRIP, PAVER-BASEDRAIN, PAVER-CURBWEEP, PAVER-RELAY, FILL-FLOWTRENCH, PAVER-BIT
+
+@ 04-masonry
+// Water and coatings (CW01 to CW11)
+* CMU-REPEL-INT   | 04 22 00 | SF  | -             | 0     | 0    | 0.55 | 1/3 | Concrete block adders; integral water repellent in block and mortar | integral water repellent
+* MAS-REPELTEST   | 01 45 29 | EA  | LAB 1         | 1     | 0    | 180  | 0/1 | Water repellency check of block; field droplet tests, with an allowance for laboratory tests | repellency test;droplet test
+* MAS-FILLCOAT    | 09 97 00 | SF  | PNT 1         | 0.02  | 0    | 0.45 | 0/1 | Exterior block coating; fill coat or cement-based paint scrubbed in and cured damp | fill coat;cement paint;block filler exterior
+* MAS-PARGE       | 07 11 00 | SF  | BRK .7 LAB .3 | 0.05  | 0    | 0.6  | 0/0 | Parge coat on block below grade; portland cement, 3/8 in, beveled top | parge;parging
+* FDN-DRAIN       | 33 46 13 | LF  | LAB .7 OPE .3 | 0.12  | 1.2  | 9.5  | 0/1 | Foundation drain; perforated pipe in washed stone with fabric | footing drain;foundation drain;drain tile
+* FDN-FTGPIPE     | 33 46 13 | EA  | LAB 1         | 0.3   | 0    | 7    | 0/0 | Drain pipe through a footing; links inside and outside drains | footing pipe;bleeder pipe
+* MAS-FLASH-PAN   | 07 65 00 | LF  | BRK 1         | 0.14  | 0    | 9.5  | 1/3 | Masonry flashing, single wythe block wall; pan or two-piece type that keeps bond | pan flashing;single wythe flashing
+// Upkeep and repair (CW12 to CW15)
+* MAS-RETROCJ     | 04 01 20 | LF  | BRK .6 LAB .4 | 0.45  | 1.8  | 3.2  | 0/1 | Masonry restoration; control joint sawn through an existing block wall, backer rod and sealant both faces | retrofit control joint;saw control joint
+* MAS-CRACKMON    | 04 01 20 | EA  | BRK 1         | 1.5   | 0    | 35   | 0/1 | Masonry restoration; crack monitor set and read over a period | crack monitor;crack gauge
+* MAS-CRACKPARGE  | 04 01 20 | LF  | BRK 1         | 0.12  | 0    | 0.7  | 0/0 | Masonry restoration; parged band over a stable crack, two coats | parge crack
+* CMU-UNITREPL    | 04 01 20 | EA  | BRK .7 LAB .3 | 1     | 0.5  | 6    | 0/1 | Masonry restoration; damaged block cut out and replaced, per unit | replace block;block replacement
+* CMU-FACESHELL   | 04 01 20 | EA  | BRK 1         | 0.75  | 0.5  | 5    | 0/1 | Masonry restoration; face shell replaced on a grouted or reinforced block | face shell repair
+* MAS-EFFLO       | 04 01 20 | SF  | LAB 1         | 0.012 | 0    | 0.02 | 0/0 | Masonry restoration; efflorescence removal by dry brushing and rinsing | efflorescence;remove efflorescence
+* MAS-EFFLO-ACID  | 04 01 20 | SF  | LAB .5 BRK .5 | 0.03  | 0.03 | 0.15 | 0/0 | Masonry restoration; efflorescence removal by weak acid wash, wall wetted before and rinsed after | acid wash efflorescence
+// Details (CW19 to CW25)
+* MAS-BAND        | 04 05 23 | LF  | BRK 1         | 0.06  | 0    | 1.6  | 0/1 | Band of unlike masonry in a wall; joint reinforcement above and below and added ties, per LF of band | masonry band;accent band
+* MAS-BAND-SLIP   | 04 05 23 | LF  | BRK 1         | 0.14  | 0    | 3.4  | 0/1 | Band of unlike masonry in a wall; slip planes above and below, joints raked and sealed, per LF of band | band slip plane
+* CMU-PIER        | 04 22 00 | VLF | BRK .6 LAB .4 | 0.7   | 0.4  | 13   | 1/3 | Block foundation pier; 16 x 16 in, grouted, per vertical foot | block pier;cmu pier
+* CONC-MUDSLAB    | 03 30 00 | SF  | LAB .6 CEM .4 | 0.018 | 0.1  | 1.9  | 0/1 | Crawlspace mud slab; 2-1/2 in over a vapor retarder | mud slab;rat slab
+* MAS-LEDGER      | 04 05 19 | LF  | BRK .5 CAR .5 | 0.2   | 0    | 7.5  | 0/2 | Ledger on a block wall; anchors set in grouted cells or a bond beam, ledger included | ledger;ledger anchors
+* MAS-POCKET      | 04 22 00 | EA  | BRK 1         | 0.75  | 0    | 9    | 0/0 | Beam or joist pocket formed in a block wall; bearing grouted solid | beam pocket;joist pocket
+* MAS-DOORJAMB    | 04 22 00 | EA  | BRK .6 LAB .4 | 5     | 2    | 110  | 0/1 | Rolling door jamb in block; grouted, reinforced jamb each side, per opening | rolling door jamb;overhead door jamb
+* MAS-REBARLOC    | 04 01 20 | EA  | BRK 1         | 1     | 45   | 0    | 0/1 | Masonry restoration; reinforcement located in an existing block wall before drilling, per opening | locate rebar;rebar scan
+* CMU-SHELTER     | 13 34 00 | SF  | BRK .6 LAB .4 | 0.36  | 0.3  | 9.8  | 1/3 | Storm shelter wall; 8 in block grouted solid and reinforced | storm shelter;safe room wall
+* SHELTER-ANCHOR  | 13 34 00 | EA  | CAR 1         | 0.5   | 1    | 12   | 0/1 | Storm shelter anchor to an existing slab; at corners and door jambs | safe room anchor
+# Foundation walls, drains and shelters | MAS-PARGE, FDN-DRAIN, FDN-FTGPIPE, CMU-PIER, CONC-MUDSLAB, CMU-SHELTER, SHELTER-ANCHOR
++ Block walls | CMU-REPEL-INT, MAS-BAND, MAS-BAND-SLIP, MAS-LEDGER, MAS-POCKET, MAS-DOORJAMB
++ Veneer accessories and openings | MAS-FLASH-PAN
++ Repair, cleaning, scaffold and mock-up | MAS-REPELTEST, MAS-FILLCOAT, MAS-RETROCJ, MAS-CRACKMON, MAS-CRACKPARGE, CMU-UNITREPL, CMU-FACESHELL, MAS-EFFLO, MAS-EFFLO-ACID, MAS-REBARLOC

@@ -1,0 +1,54 @@
+// Items from the foundation round of Dec 25 2026: chapters 5 to 7 of UFS 3-220-20, Foundations and Earth Structures (free federal
+// document; BidLine's library notes FD01 to FD38). The notes give kinds of work, not hours or prices: hours are BidLine's own task
+// build-ups and materials are 2026 starter assumptions to replace with quotes. Specialty lines were set beside public bids where any
+// were found (change list section 237). Every quantity is typed: nothing here is added to a bid until a quantity is entered.
+@ 31-foundations
+// Drilled shafts (FD10, FD18, FD19, FD24, FD32, FD34)
+* SHAFT-SLURRY    | 31 63 29 | LF  | OPE .5 LAB .5 | 0.18  | 14   | 12   | 1/3 | Drilled shaft adders; drilled under slurry, with tanks, sand removal and concrete placed by pipe from the bottom | wet shaft;tremie shaft
+* SHAFT-CASELEFT  | 31 63 29 | LF  | OPE .6 LAB .4 | 0.15  | 8    | 130  | 2/6 | Drilled shaft adders; steel casing left in the ground, 30 in | permanent casing
+* SHAFT-BELL      | 31 63 29 | EA  | OPE .5 LAB .5 | 5     | 260  | 340  | 1/3 | Drilled shaft adders; bell cut at the bottom in clay, with its concrete, 30 in shaft | belled shaft;underream
+* SHAFT-PROBE     | 31 63 29 | EA  | OPE .6 LAB .4 | 3     | 220  | 0    | 0/1 | Drilled shaft adders; probe hole in the rock below the bottom, about 10 ft | probe hole
+* SHAFT-TUBES     | 31 63 29 | LF  | IRW .5 LAB .5 | 0.05  | 0    | 4.5  | 0/2 | Drilled shaft adders; test tubes tied to the cage and later grouted, per LF of tube | access tubes;csl tubes
+* SHAFT-TIPGROUT  | 31 63 29 | EA  | OPE .4 LAB .6 | 14    | 900  | 1400 | 2/6 | Drilled shaft adders; grout pumped under the tip of a finished shaft, quote line | tip grouting;base grouting
+* SHAFT-JACKTEST  | 31 63 29 | EA  | -             | 0     | 0    | 95000 | 6/12 | Drilled shaft testing; load test with a jack cast into the shaft, quote line | bi-directional load test;osterberg cell
+* SHAFT-CORE      | 31 63 29 | EA  | -             | 0     | 0    | 4200 | 1/3 | Drilled shaft testing; core drilled the length of a finished shaft, tested, hole grouted | shaft coring;concrete core
++ Drilled piles and shafts | SHAFT-SLURRY, SHAFT-CASELEFT, SHAFT-BELL, SHAFT-PROBE, SHAFT-TUBES, SHAFT-TIPGROUT
++ Testing | SHAFT-JACKTEST, SHAFT-CORE
+// Piles (FD12, FD14, FD16, FD20, FD22, FD26, FD27, FD30 to FD33)
+* PILE-DISP       | 31 63 00 | LF  | PDR .5 OPE .3 LAB .2 | 0.11 | 17 | 24  | 2/5 | Drilled displacement pile; 16 in, soil pushed aside, almost no spoil | displacement pile
+* PILE-RESTRIKE   | 31 62 00 | EA  | PDR .7 OPC .3 | 8     | 500  | 0    | 0/1 | Pile testing; rig brought back to hit a driven pile again after some days | restrike;redrive
+* PILE-TENSTEST   | 31 62 00 | EA  | -             | 0     | 0    | 22000 | 2/4 | Pile testing; pull test, static | tension load test;uplift test
+* PILE-LATTEST    | 31 62 00 | EA  | -             | 0     | 0    | 18000 | 2/4 | Pile testing; sideways load test on a pile or a pair of piles | lateral load test
+* PILE-RAPIDTEST  | 31 62 00 | EA  | -             | 0     | 0    | 32000 | 3/6 | Pile testing; rapid load test, no reaction piles | statnamic;rapid load test
+* PILE-COAT       | 31 62 00 | LF  | -             | 0     | 0    | 16   | 2/4 | Driven pile accessories; shop coating of a steel pile against rust or drag, per LF coated | pile coating;coal tar epoxy pile
+* PILE-JACKET     | 31 62 00 | LF  | LAB .5 CAR .3 OPE .2 | 3 | 60 | 260  | 2/6 | Pile jacket; concrete or plastic shell filled with grout around a pile at the water line, set over water | pile encasement;pile wrap
+* PILE-JET        | 31 62 00 | LF  | OPE .5 LAB .5 | 0.04  | 3.5  | 0    | 0/1 | Driven pile operations; water jetting ahead of a pile in sand | jetting
+* PILE-DOWEL      | 31 62 00 | EA  | IRW .6 LAB .4 | 1.5   | 5    | 55   | 0/2 | Driven pile accessories; bars or studs that tie a pile head into its cap, per pile | pile head anchorage;tension connection
+* PILE-BATTER     | 31 62 00 | LF  | PDR .7 OPC .3 | 0.03  | 4.5  | 0    | 0/0 | Driven pile operations; adder for a pile driven at a slant | batter pile;raked pile
+* MICROPILE-LF    | 31 63 33 | LF  | PDR .5 OPE .3 LAB .2 | 0.42 | 40 | 80  | 3/6 | Micropile adder; length beyond the first 40 ft | micropile extra length
+* MICROPILE-TEST  | 31 63 33 | EA  | PDR .4 OPE .3 LAB .3 | 24 | 1100 | 2500 | 1/3 | Micropile testing; proof load test with a reaction frame | micropile load test
+* HELICAL-EXT     | 31 63 26 | LF  | OPE .5 LAB .5 | 0.08  | 4    | 24   | 1/3 | Helical pile adder; extension shaft beyond the first 20 ft | helical extension
++ Driven piles | PILE-COAT, PILE-JACKET, PILE-JET, PILE-DOWEL, PILE-BATTER
++ Drilled piles and shafts | PILE-DISP, MICROPILE-LF, HELICAL-EXT
++ Testing | PILE-RESTRIKE, PILE-TENSTEST, PILE-LATTEST, PILE-RAPIDTEST, MICROPILE-TEST
+n For shafts: dry or wet drilling, whether casing stays, and how many shafts get test tubes, cores or a load test.
+n For piles: how many are tested, by which test, and the wait before a pile is hit again.
+
+@ 31-support
+// FD08
+* ANCHOR-HOLD     | 31 68 00 | EA  | PDR .5 LAB .3 OPE .2 | 14 | 700 | 1900 | 3/6 | Ground anchors; vertical hold-down under a slab against groundwater, double protected, tested and locked off | uplift anchor;tie-down anchor
++ Bracing and anchors | ANCHOR-HOLD
+
+@ 35-marine
++ Piles, piers and docks | PILE-JACKET, PILE-JET, PILE-COAT
+
+@ 03-concrete
+// FD06, FD07, FD10
+* CONC-MAT        | 03 30 00 | CY  | CEM .3 LAB .4 CAR .2 OPE .1 | 0.9 | 6 | 178 | 0/1 | Mat foundation; thick slab placed in one go, edge forms, pump and finish, bars priced apart | mat slab;raft foundation
+* VOID-FORM       | 03 11 00 | SF  | CAR .4 LAB .6 | 0.025 | 0    | 4.2  | 1/3 | Void form; collapsible box under a grade beam or floor over swelling clay | carton form;crushable void
++ Footings and foundations | CONC-MAT, VOID-FORM
+
+@ 26-electrical
+// FD29
+* POLEBASE-CIP    | 26 56 00 | EA  | LAB .4 ELE .25 OPE .2 IRW .15 | 8 | 130 | 420 | 1/3 | Exterior lighting; pole footing cast in an augered hole, 24 in wide and about 7 ft deep, with cage, form top, anchor bolts and conduit | cast light pole base;pole foundation
++ Lighting | POLEBASE-CIP
